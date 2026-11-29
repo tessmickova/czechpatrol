@@ -1,95 +1,24 @@
 {
-  "nacteno": "2026-11-29T04:01:23.563Z",
-  "odeslano": "2026-11-28T09:08:20.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261128090820.XOCZ50_OKPR_000423",
+  "nacteno": "2026-11-29T16:01:12.878Z",
+  "odeslano": "2026-11-29T09:30:37.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261129093037.XOCZ50_OKPR_000424",
   "vystrahy": [
     {
-      "id": "chmi:Silný mráz:2026-11-28T17:00:00.000Z:Moravskoslezský",
-      "typ": "oficialni-pokyn",
-      "uzemi": {
-        "druh": "kraje",
-        "kraje": [
-          "Moravskoslezský"
-        ]
-      },
-      "titulek": "Silný mráz",
-      "text": "Minimální teploty pod -12 °C.\n\nMožné komplikace zejména v kolejové dopravě. Počínající deformace kolejnic, zamrzání výhybek v kolejové dopravě. Možné poruchy vodovodních řadů.",
-      "textJe": "zneni-vydavatele",
-      "pokyn": "Prověřit funkčnost všech systémů vytápění a systémů záložních zdrojů energie u citlivých provozů. Pečlivě plánovat cesty a sledovat aktuální situaci v dopravě, u elektromobilů sledovat stav nabití akumulátoru a včas dobíjet.",
-      "vydavatel": "ČHMÚ, Marjan Sandev",
-      "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-11-28T09:08:20.000Z",
-      "platiOd": "2026-11-28T17:00:00.000Z",
-      "platiDo": "2026-11-29T08:00:00.000Z",
-      "odvolano": null,
-      "opraveno": null,
-      "coNevime": [],
-      "jistota": "Likely",
-      "puvod": "ČHMÚ, výstražná služba (CAP)",
-      "detail": null
-    },
-    {
-      "id": "chmi:Silný mráz:2026-11-28T17:00:00.000Z:nezname",
+      "id": "chmi:Silný vítr:2026-11-29T13:00:00.000Z:nezname",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "nezname",
-        "popis": "Olomoucký kraj (Hranice, Jeseník, Šumperk), Zlínský kraj (Rožnov pod Radhoštěm, Valašské Meziříčí)"
-      },
-      "titulek": "Silný mráz",
-      "text": "Minimální teploty pod -12 °C.\n\nMožné komplikace zejména v kolejové dopravě. Počínající deformace kolejnic, zamrzání výhybek v kolejové dopravě. Možné poruchy vodovodních řadů.",
-      "textJe": "zneni-vydavatele",
-      "pokyn": "Prověřit funkčnost všech systémů vytápění a systémů záložních zdrojů energie u citlivých provozů. Pečlivě plánovat cesty a sledovat aktuální situaci v dopravě, u elektromobilů sledovat stav nabití akumulátoru a včas dobíjet.",
-      "vydavatel": "ČHMÚ, Marjan Sandev",
-      "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-11-28T09:08:20.000Z",
-      "platiOd": "2026-11-28T17:00:00.000Z",
-      "platiDo": "2026-11-29T08:00:00.000Z",
-      "odvolano": null,
-      "opraveno": null,
-      "coNevime": [],
-      "jistota": "Likely",
-      "puvod": "ČHMÚ, výstražná služba (CAP)",
-      "detail": null
-    },
-    {
-      "id": "chmi:Silná zátěž chladem:2026-11-28T09:06:33.000Z:nezname",
-      "typ": "oficialni-pokyn",
-      "uzemi": {
-        "druh": "nezname",
-        "popis": "Olomoucký kraj (Hranice, Olomouc, Šternberk, Uničov), Moravskoslezský kraj (Bruntál, Odry, Rýmařov, Vítkov)"
-      },
-      "titulek": "Silná zátěž chladem",
-      "text": "Očekáváme silnou zátěž chladem.\n\nRiziko omrzlin, podchlazení. Ztížení venkovních prací. Zvýšená zátěž sociálních služeb (zejména péče o osoby bez domova) a zdravotnického systému (kardiovaskulární problémy u chronických pacientů, zejména s ICHS).",
-      "textJe": "zneni-vydavatele",
-      "pokyn": "Dbát na vhodné oblečení, omezit venkovní aktivity, zejména v nejchladnější části dne (většinou ráno). Plánovat zvýšenou fyzickou zátěž na teplejší část dne. Sledovat svůj zdravotní stav. Plánovat cesty s ohledem na aktuální situaci v dopravě.",
-      "vydavatel": "ČHMÚ, Marjan Sandev",
-      "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-11-28T09:08:20.000Z",
-      "platiOd": "2026-11-28T09:06:33.000Z",
-      "platiDo": "2026-11-29T05:00:00.000Z",
-      "odvolano": null,
-      "opraveno": null,
-      "coNevime": [],
-      "jistota": "Likely",
-      "puvod": "ČHMÚ, výstražná služba (CAP)",
-      "detail": null
-    },
-    {
-      "id": "chmi:Silný vítr:2026-11-28T09:06:33.000Z:nezname",
-      "typ": "oficialni-pokyn",
-      "uzemi": {
-        "druh": "nezname",
-        "popis": "Olomoucký kraj (Hranice, Olomouc, Šternberk, Uničov), Moravskoslezský kraj (Bruntál, Odry, Rýmařov, Vítkov)"
+        "popis": "Liberecký kraj (Frýdlant)"
       },
       "titulek": "Silný vítr",
-      "text": "Silný severovýchodní vítr s nárazy 15 až 20 m/s (55 až 70 km/h).\n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
+      "text": "Silný jihovýchodní vítr s nárazy 15 až 20 m/s (55 až 70 km/h).\n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
       "textJe": "zneni-vydavatele",
       "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
       "vydavatel": "ČHMÚ, Marjan Sandev",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-11-28T09:08:20.000Z",
-      "platiOd": "2026-11-28T09:06:33.000Z",
-      "platiDo": "2026-11-28T17:00:00.000Z",
+      "vydano": "2026-11-29T09:30:37.000Z",
+      "platiOd": "2026-11-29T13:00:00.000Z",
+      "platiDo": "2026-11-30T06:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
@@ -98,21 +27,46 @@
       "detail": null
     },
     {
-      "id": "chmi:Rizikové sněhové jevy:2026-11-28T09:06:33.000Z:nezname",
+      "id": "chmi:Rizikové sněhové jevy:2026-11-29T09:30:00.000Z:Vysočina",
       "typ": "oficialni-pokyn",
       "uzemi": {
-        "druh": "nezname",
-        "popis": "Olomoucký kraj (Hranice, Lipník nad Bečvou, Olomouc, Prostějov, Šternberk, Šumperk), Olomoucký kraj (Jeseník), Moravskoslezský kraj (Bílovec, Bruntál, Český Těšín, Frýdek-Místek, Havířov, Kopřivnice, Nový Jičín, Odry, Ostrava, Rýmařov, Vítkov)"
+        "druh": "kraje",
+        "kraje": [
+          "Vysočina"
+        ]
       },
       "titulek": "Rizikové sněhové jevy",
-      "text": "V kombinaci sněhu a silnějšího větru se budou nad 400 m tvořit sněhové jazyky.\n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "text": "V kombinaci sněhu a silnějšího větru se budou tvořit sněhové jazyky.\n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
       "textJe": "zneni-vydavatele",
       "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, Marjan Sandev",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-11-28T09:08:20.000Z",
-      "platiOd": "2026-11-28T09:06:33.000Z",
-      "platiDo": "2026-11-28T20:00:00.000Z",
+      "vydano": "2026-11-29T09:30:37.000Z",
+      "platiOd": "2026-11-29T09:30:00.000Z",
+      "platiDo": "2026-11-30T09:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null
+    },
+    {
+      "id": "chmi:Rizikové sněhové jevy:2026-11-29T09:30:00.000Z:nezname",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "nezname",
+        "popis": "Jihočeský kraj (Dačice), Pardubický kraj (Hlinsko, Polička, Svitavy)"
+      },
+      "titulek": "Rizikové sněhové jevy",
+      "text": "V kombinaci sněhu a silnějšího větru se budou tvořit sněhové jazyky.\n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, Marjan Sandev",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-11-29T09:30:37.000Z",
+      "platiOd": "2026-11-29T09:30:00.000Z",
+      "platiDo": "2026-11-30T09:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
