@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-11-30T16:01:20.213Z",
+  "kdy": "2026-11-30T20:01:23.665Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -225,10 +225,11 @@
     },
     {
       "klic": "minv-sk",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "chmi-cap",
@@ -241,7 +242,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 2,
+      "pocetPolozek": 3,
       "vysledek": "ok"
     },
     {
