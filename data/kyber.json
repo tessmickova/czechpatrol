@@ -1,8 +1,17 @@
 {
-  "aktualizovano": "2026-12-01T10:01:27.259Z",
-  "nacteno": "2026-12-01T10:01:27.259Z",
+  "aktualizovano": "2026-12-01T12:01:25.924Z",
+  "nacteno": "2026-12-01T12:01:25.924Z",
   "stav": "pozor",
   "zpravy": [
+    {
+      "id": "digitalni-a-informacni-agentura-se-omluvila-za-vypadek-porta",
+      "druh": "vypadek",
+      "titulek": "Digitální a informační agentura se omluvila za výpadek Portálu občana a eDokladů. Od rána opět fungují",
+      "vydavatel": "iROZHLAS",
+      "odkaz": "https://www.irozhlas.cz/zpravy-domov/digitalni-a-informacni-agentura-se-omluvila-za-vypadek-portalu-obcana-a-edokladu_2612011121_dci",
+      "kdy": "2026-12-01T10:21:00.000Z",
+      "uredni": false
+    },
     {
       "id": "portal-obcana-po-nedelnim-kybernetickem-utoku-znovu-funguje",
       "druh": "utok",
@@ -13,30 +22,12 @@
       "uredni": false
     },
     {
-      "id": "portal-obcana-i-edoklady-po-hackerskem-utoku-obnovuji-provoz",
-      "druh": "utok",
-      "titulek": "Portál občana i eDoklady po hackerském útoku obnovují provoz",
-      "vydavatel": "iDNES.cz",
-      "odkaz": "https://www.idnes.cz/zpravy/domaci/portal-obcana-i-edoklady-po-hackerskem-utoku-obnovuji-provoz.A261201_091315_domaci_vank#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "kdy": "2026-12-01T08:36:00.000Z",
-      "uredni": false
-    },
-    {
       "id": "portal-obcana-po-kybernetickem-utoku-znovu-funguje",
       "druh": "utok",
       "titulek": "Portál občana po kybernetickém útoku znovu funguje",
       "vydavatel": "ČTK",
       "odkaz": "https://www.ceskenoviny.cz/zpravy/portal-obcana-po-kybernetickem-utoku-znovu-funguje/2908251?utm_source=rss&utm_medium=feed",
       "kdy": "2026-12-01T08:34:00.000Z",
-      "uredni": false
-    },
-    {
-      "id": "stat-po-kyberutoku-obnovuje-sluzby-nabihat-budou-postupne",
-      "druh": "utok",
-      "titulek": "Stát po kyberútoku obnovuje služby. Nabíhat budou postupně",
-      "vydavatel": "Novinky.cz",
-      "odkaz": "https://www.novinky.cz/clanek/internet-a-pc-edoklady-uz-funguji-40611366",
-      "kdy": "2026-12-01T08:17:34.000Z",
       "uredni": false
     }
   ]
