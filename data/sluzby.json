@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-01T08:03:27.206Z",
+  "aktualizovano": "2026-12-01T10:03:27.755Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,25 +18,19 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-01T08:03:27.206Z",
+      "zkontrolovano": "2026-12-01T10:03:27.755Z",
       "chyba": null
     },
     {
       "klic": "zoom",
       "stav": "omezeni",
       "popis": "Service Under Maintenance",
-      "incidenty": [
-        {
-          "nazev": "Service Degradation Affecting Meeting AI Summary in EU Region",
-          "odkaz": "https://stspg.io/98hq1m8jvmsy",
-          "aktualizovano": "2026-12-01T00:00:34.389-08:00"
-        }
-      ],
+      "incidenty": [],
       "postizene": [
         "Zoom Phone",
         "Zoom Phone - EMEA"
       ],
-      "zkontrolovano": "2026-12-01T08:03:27.206Z",
+      "zkontrolovano": "2026-12-01T10:03:27.755Z",
       "chyba": null
     },
     {
@@ -45,7 +39,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-01T08:03:27.206Z",
+      "zkontrolovano": "2026-12-01T10:03:27.755Z",
       "chyba": null
     }
   ]
