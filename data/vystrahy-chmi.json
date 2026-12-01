@@ -1,24 +1,30 @@
 {
-  "nacteno": "2026-12-01T02:01:21.531Z",
-  "odeslano": "2026-11-30T10:21:29.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261130102129.XOCZ50_OKPR_000425",
+  "nacteno": "2026-12-01T22:31:26.952Z",
+  "odeslano": "2026-12-01T10:02:45.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261201100245.XOCZ50_OKPR_000426",
   "vystrahy": [
     {
-      "id": "chmi:Silná zátěž chladem:2026-11-30T17:00:00.000Z:nezname",
+      "id": "chmi:Silný mráz:2026-12-01T19:00:00.000Z:Vysočina,Jihomoravský,Olomoucký,Zlínský,Moravskoslezský",
       "typ": "oficialni-pokyn",
       "uzemi": {
-        "druh": "nezname",
-        "popis": "Olomoucký kraj (Jeseník), Moravskoslezský kraj (Bruntál, Kravaře, Krnov, Odry, Opava, Rýmařov, Vítkov)"
+        "druh": "kraje",
+        "kraje": [
+          "Vysočina",
+          "Jihomoravský",
+          "Olomoucký",
+          "Zlínský",
+          "Moravskoslezský"
+        ]
       },
-      "titulek": "Silná zátěž chladem",
-      "text": "Očekáváme silnou zátěž chladem.\n\nRiziko omrzlin, podchlazení. Ztížení venkovních prací. Zvýšená zátěž sociálních služeb (zejména péče o osoby bez domova) a zdravotnického systému (kardiovaskulární problémy u chronických pacientů, zejména s ICHS).",
+      "titulek": "Silný mráz",
+      "text": "Při déletrvajícím vyjasnění a slabém větru očekáváme minimální teploty pod -12 °C.\n\nMožné komplikace zejména v kolejové dopravě. Počínající deformace kolejnic, zamrzání výhybek v kolejové dopravě. Možné poruchy vodovodních řadů.",
       "textJe": "zneni-vydavatele",
-      "pokyn": "Dbát na vhodné oblečení, omezit venkovní aktivity, zejména v nejchladnější části dne (většinou ráno). Plánovat zvýšenou fyzickou zátěž na teplejší část dne. Sledovat svůj zdravotní stav. Plánovat cesty s ohledem na aktuální situaci v dopravě.",
+      "pokyn": "Prověřit funkčnost všech systémů vytápění a systémů záložních zdrojů energie u citlivých provozů. Pečlivě plánovat cesty a sledovat aktuální situaci v dopravě, u elektromobilů sledovat stav nabití akumulátoru a včas dobíjet.",
       "vydavatel": "ČHMÚ, Petra Sýkorová",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-11-30T10:21:29.000Z",
-      "platiOd": "2026-11-30T17:00:00.000Z",
-      "platiDo": "2026-12-01T09:00:00.000Z",
+      "vydano": "2026-12-01T10:02:45.000Z",
+      "platiOd": "2026-12-01T19:00:00.000Z",
+      "platiDo": "2026-12-02T08:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
@@ -27,102 +33,48 @@
       "detail": null
     },
     {
-      "id": "chmi:Výhled jevů:2026-12-01T23:00:00.000Z:Jihočeský,Pardubický,Vysočina,Jihomoravský,Zlínský",
-      "typ": "oficialni-pokyn",
-      "uzemi": {
-        "druh": "kraje",
-        "kraje": [
-          "Jihočeský",
-          "Pardubický",
-          "Vysočina",
-          "Jihomoravský",
-          "Zlínský"
-        ]
-      },
-      "titulek": "Výhled jevů",
-      "text": "V noci na středu (2. prosince) a čtvrtek (3. prosince) budou teploty při malé oblačnosti a slabém větru klesat pod -12 °C. Předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
-      "textJe": "zneni-vydavatele",
-      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
-      "vydavatel": "ČHMÚ, Petra Sýkorová",
-      "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-11-30T10:21:29.000Z",
-      "platiOd": "2026-12-01T23:00:00.000Z",
-      "platiDo": "2026-12-03T09:00:00.000Z",
-      "odvolano": null,
-      "opraveno": null,
-      "coNevime": [],
-      "jistota": "Unknown",
-      "puvod": "ČHMÚ, výstražná služba (CAP)",
-      "detail": null
-    },
-    {
-      "id": "chmi:Výhled jevů:2026-12-01T23:00:00.000Z:nezname",
+      "id": "chmi:Silný mráz:2026-12-01T19:00:00.000Z:nezname",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "nezname",
-        "popis": "Středočeský kraj (Benešov, Čáslav, Kutná Hora, Sedlčany, Vlašim, Votice), Olomoucký kraj (Hranice, Konice, Lipník nad Bečvou, Litovel, Mohelnice, Olomouc, Prostějov, Přerov, Šternberk, Šumperk, Uničov, Zábřeh)"
+        "popis": "Středočeský kraj (Čáslav, Kutná Hora, Vlašim), Jihočeský kraj (Český Krumlov, Dačice, Jindřichův Hradec, Kaplice, Soběslav, Tábor, Trhové Sviny, Třeboň)"
       },
-      "titulek": "Výhled jevů",
-      "text": "V noci na středu (2. prosince) a čtvrtek (3. prosince) budou teploty při malé oblačnosti a slabém větru klesat pod -12 °C. Předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
+      "titulek": "Silný mráz",
+      "text": "Při déletrvajícím vyjasnění a slabém větru očekáváme minimální teploty pod -12 °C.\n\nMožné komplikace zejména v kolejové dopravě. Počínající deformace kolejnic, zamrzání výhybek v kolejové dopravě. Možné poruchy vodovodních řadů.",
       "textJe": "zneni-vydavatele",
-      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "pokyn": "Prověřit funkčnost všech systémů vytápění a systémů záložních zdrojů energie u citlivých provozů. Pečlivě plánovat cesty a sledovat aktuální situaci v dopravě, u elektromobilů sledovat stav nabití akumulátoru a včas dobíjet.",
       "vydavatel": "ČHMÚ, Petra Sýkorová",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-11-30T10:21:29.000Z",
-      "platiOd": "2026-12-01T23:00:00.000Z",
-      "platiDo": "2026-12-03T09:00:00.000Z",
+      "vydano": "2026-12-01T10:02:45.000Z",
+      "platiOd": "2026-12-01T19:00:00.000Z",
+      "platiDo": "2026-12-02T08:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
-      "jistota": "Unknown",
+      "jistota": "Likely",
       "puvod": "ČHMÚ, výstražná služba (CAP)",
       "detail": null
     },
     {
-      "id": "chmi:Výhled jevů:2026-12-01T23:00:00.000Z:Moravskoslezský",
-      "typ": "oficialni-pokyn",
-      "uzemi": {
-        "druh": "kraje",
-        "kraje": [
-          "Moravskoslezský"
-        ]
-      },
-      "titulek": "Výhled jevů",
-      "text": "V noci na středu (2. prosince) a čtvrtek (3. prosince) budou teploty při malé oblačnosti a slabém větru klesat pod -12 °C. V místech s mírným větrem očekáváme silnou zátěž chladem. Předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
-      "textJe": "zneni-vydavatele",
-      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
-      "vydavatel": "ČHMÚ, Petra Sýkorová",
-      "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-11-30T10:21:29.000Z",
-      "platiOd": "2026-12-01T23:00:00.000Z",
-      "platiDo": "2026-12-03T09:00:00.000Z",
-      "odvolano": null,
-      "opraveno": null,
-      "coNevime": [],
-      "jistota": "Unknown",
-      "puvod": "ČHMÚ, výstražná služba (CAP)",
-      "detail": null
-    },
-    {
-      "id": "chmi:Výhled jevů:2026-12-01T23:00:00.000Z:nezname",
+      "id": "chmi:Silná zátěž chladem:2026-12-01T17:00:00.000Z:nezname",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "nezname",
-        "popis": "Olomoucký kraj (Jeseník)"
+        "popis": "Ústecký kraj (Rumburk, Varnsdorf), Liberecký kraj (Jablonec nad Nisou, Liberec, Nový Bor), Královéhradecký kraj (Broumov, Dobruška, Náchod, Nové Město nad Metují, Rychnov nad Kněžnou), Pardubický kraj (Hlinsko, Chrudim, Králíky, Lanškroun, Moravská Třebová, Polička, Svitavy, Žamberk), Kraj Vysočina (Bystřice nad Pernštejnem, Havlíčkův Brod, Chotěboř, Jihlava, Moravské Budějovice, Náměšť nad Oslavou, Nové Město na Moravě, Telč, Třebíč, Velké Meziříčí, Žďár nad Sázavou), Olomoucký kraj (Hranice, Jeseník), Moravskoslezský kraj (Bílovec, Bohumín, Bruntál, Hlučín, Kravaře, Krnov, Nový Jičín, Odry, Opava, Ostrava, Rýmařov, Vítkov)"
       },
-      "titulek": "Výhled jevů",
-      "text": "V noci na středu (2. prosince) a čtvrtek (3. prosince) budou teploty při malé oblačnosti a slabém větru klesat pod -12 °C. V místech s mírným větrem očekáváme silnou zátěž chladem. Předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
+      "titulek": "Silná zátěž chladem",
+      "text": "Očekáváme silnou zátěž chladem.\n\nRiziko omrzlin, podchlazení. Ztížení venkovních prací. Zvýšená zátěž sociálních služeb (zejména péče o osoby bez domova) a zdravotnického systému (kardiovaskulární problémy u chronických pacientů, zejména s ICHS).",
       "textJe": "zneni-vydavatele",
-      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "pokyn": "Dbát na vhodné oblečení, omezit venkovní aktivity, zejména v nejchladnější části dne (většinou ráno). Plánovat zvýšenou fyzickou zátěž na teplejší část dne. Sledovat svůj zdravotní stav. Plánovat cesty s ohledem na aktuální situaci v dopravě.",
       "vydavatel": "ČHMÚ, Petra Sýkorová",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-11-30T10:21:29.000Z",
-      "platiOd": "2026-12-01T23:00:00.000Z",
-      "platiDo": "2026-12-03T09:00:00.000Z",
+      "vydano": "2026-12-01T10:02:45.000Z",
+      "platiOd": "2026-12-01T17:00:00.000Z",
+      "platiDo": "2026-12-02T08:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
-      "jistota": "Unknown",
+      "jistota": "Likely",
       "puvod": "ČHMÚ, výstražná služba (CAP)",
       "detail": null
     }
