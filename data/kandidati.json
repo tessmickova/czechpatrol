@@ -1,5 +1,48 @@
 [
   {
+    "id": "k-0d5489d1afa47c47",
+    "zachyceno": "2026-12-01T06:03:42.014Z",
+    "publikovano": "2026-11-30T21:10:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065422/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Estonia closes land border with Russia",
+    "titulekPuvodni": "Estonia closes land border with Russia",
+    "shrnuti": "Estonia has closed its land border crossings with Russia in response to Moscow's escalating campaign of sabotage, espionage and covert operations.",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "sabotaz",
+      "hranice",
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotage",
+      "border+closed",
+      "espionage",
+      "border",
+      "russia"
+    ],
+    "naliehave": {
+      "druh": "hranice-nato",
+      "stupen": 2,
+      "proc": "operation+border"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Estonia shuts all land border checkpoints with Russia for at least six months | Ukrainska Pravda\nPhoto: ERR\nAll land border checkpoints between Estonia and Russia have ceased operations on 30 November. They are initially expected to remain closed for six months, although Tallinn has made their reopening conditional on the security situation.\nSource: European Pravda\nDetails: After Russian military intelligence organised an attempted act of sabotage at the Estonian defence company Threod Systems, Estonia decided to close all land border checkpoints with Russia from 1 December for at least six months.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nUntil now, Estonia's land border checkpoints with Russia had been operating reduced hours, mostly from 07:00 to 19:00 local time. Overnight traffic through the main border crossings had been suspended. This means that the checkpoints closed on the evening of 30 November and will not reopen on Tuesday 1 December.\nFrom 1 December, the Narva border crossing and the Koidula, Luhamaa and Saatse checkpoints on the Estonian-Russian border will remain closed for six months. However, teams will remain on duty at the checkpoints as the risk of illegal border crossings…",
+      "stazeno": "2026-12-01T06:03:42.166Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-437b212691a30aaf",
     "zachyceno": "2026-11-30T08:03:28.256Z",
     "publikovano": "2026-11-30T04:22:00.000Z",
@@ -1985,6 +2028,180 @@
     }
   },
   {
+    "id": "k-71de85849c472f60",
+    "zachyceno": "2026-12-01T06:03:38.266Z",
+    "publikovano": "2026-12-01T05:50:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/online-rusky-utok-na-zaporozi-zabil-muze-a-zranil-dve-zeny-izjum-zasahlo-devet_2612010650_dci",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "ONLINE: Ruský útok na Záporoží zabil muže a zranil dvě ženy. Izjum zasáhlo devět leteckých pum",
+    "titulekPuvodni": "ONLINE: Ruský útok na Záporoží zabil muže a zranil dvě ženy. Izjum zasáhlo devět leteckých pum",
+    "shrnuti": "Jeden muž zahynul a dvě ženy utrpěly zranění při ruském útoku, který v úterý brzy ráno zasáhl třípatrový dům v Záporoží na jihovýchodě Ukrajiny. Informoval o tom náčelník regionální správy Mychajlo Semikin.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "utok na",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-01T06:03:42.227Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-7da458b7fe15f111",
+    "zachyceno": "2026-12-01T06:03:41.971Z",
+    "publikovano": "2026-12-01T05:45:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-society/4190260-ukraines-air-raid-alert-system-could-serve-as-model-for-weather-warnings-climatologist.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Ukraine’s air raid alert system could serve as model for weather warnings – climatologist",
+    "titulekPuvodni": "Ukraine’s air raid alert system could serve as model for weather warnings – climatologist",
+    "shrnuti": "Ukraine’s experience in promptly alerting the public to air threats could be useful to other countries in developing early warning systems for hazardous weather events.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "air raid alert"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukraine’s air raid alert system could serve as model for weather warnings – climatologist\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 01 December 2026, 08:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nUkraine&rsquo;s experience in promptly alerting the public to air threats could be useful to other countries in developing early warning systems for hazardous weather events.\nSvitlana Krakovska, head of the Applied Climatology Laboratory at the Ukrainian Hydrometeorological Institute, said this in a comment to Ukrinform following the UN Climate Change Conference COP31 in Antalya.\n\r\n\r\n&ldquo;Ukraine&rsquo;s experience shows how warnings about danger can be promptly delivered to people in a specific area. The same principle could…",
+      "stazeno": "2026-12-01T06:03:42.281Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-a5e06438467c1881",
+    "zachyceno": "2026-12-01T06:03:38.402Z",
+    "publikovano": "2026-12-01T05:40:00.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-estonsko-narva-jeden-kufr-a-igelitka-irina-vyuzila-posledni-sanci-a-odesla-z-nato-do-ruska-321881",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Jeden kufr a igelitka. Irina využila poslední šanci a odešla z NATO do Ruska",
+    "titulekPuvodni": "Jeden kufr a igelitka. Irina využila poslední šanci a odešla z NATO do Ruska",
+    "shrnuti": "„Za všechno může Putin a tohle je jen reakce,“ říká ruskojazyčná obyvatelka Narvy Polina a oponuje Irině, která si na svých deset let života v Estonsku stěžuje. Hraniční přechody do Ruska zůstávají od teď na půl roku uzavřené.",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "hybridni",
+      "hranice",
+      "nato",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "putin+eston+ruskojazyc",
+      "hranic+uzavr",
+      "nato",
+      "hranicni prechod",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Jeden kufr a igelitka. Irina využila poslední šanci a odešla z NATO do Ruska - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nJeden kufr a igelitka. Irina využila poslední šanci a odešla z NATO do Ruska\nAnna Hrdinová redaktorka\n7:18\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Profimedia.cz\nŽena na rusko-estonské hranici (ilustrační snímek).\n6:40\n„Za všechno může Putin a tohle je jen reakce,“ říká ruskojazyčná obyvatelka Narvy Polina a oponuje Irině, která si na svých deset let života v Estonsku stěžuje. Hraniční přechody do Ruska zůstávají od teď na půl roku uzavřené.\nČlánek\n/Od zvláštní zpravodajky v Narvě/\nJe pár stupňů pod nulou a na estonsko-ruské hranici odbývají poslední hodiny, kdy je možné ji přejít. Od pondělního večera Estonsko přechody uzavřelo.\nReklama\nSedmapadesátiletá Irina si na cestu do Ruska vzala jen kufr na kolečkách a velkou igelitovou tašku. Víc toho prý ani nepotřebuje, protože jede podle svých slov domů.\n„Žila jsem v Narvě posledních skoro deset let, ale nikdy jsem se tu necítila dobře. Estonci vůči nám mají předsudky a vnucují nám, co si máme myslet,“ popisuje s tím, že si zde ale jako pokladní vydělávala více než v Rusku.\nNakonec pro ni…",
+      "stazeno": "2026-12-01T06:03:43.689Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-bac9914349bf0fe9",
+    "zachyceno": "2026-12-01T06:03:41.974Z",
+    "publikovano": "2026-12-01T05:23:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4190261-drone-attack-sparks-fire-at-warehouse-in-kyiv.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Drone debris falls in several districts as Russia attacks Kyiv",
+    "titulekPuvodni": "Drone debris falls in several districts as Russia attacks Kyiv",
+    "shrnuti": "A Russian attack sparked a fire at a warehouse in Kyiv’s Sviatoshynskyi district.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "debris+dron",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Drone debris falls in several districts as Russia attacks Kyiv\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 01 December 2026, 08:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nA Russian attack sparked a fire at a warehouse in Kyiv&rsquo;s Sviatoshynskyi district.\nThe Kyiv City Military Administration reported this on Telegram , Ukrinform says.\n\r\n\r\n&ldquo;A fire broke out at a warehouse in the Sviatoshynskyi district as a result of an enemy attack,&rdquo; the statement said.\n\r\n\r\nRead also: Russian strike on Zaporizhzhia apartment building kills man, injures two women \r\n\r\nEarlier, the Kyiv City Military Administration reported that, according to preliminary information, drone debris had fallen in an open area in the Solomianskyi…",
+      "stazeno": "2026-12-01T06:03:44.768Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-c0eaa0eeac6f1157",
+    "zachyceno": "2026-12-01T06:03:40.920Z",
+    "publikovano": "2026-12-01T05:05:22.000Z",
+    "zdroj": {
+      "nazev": "NOS Nieuws (Nizozemsko)",
+      "url": "https://nos.nl/l/2641744",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ests-Russische grens dicht: 'Ik weet niet wanneer ik mijn familie weer zie'",
+    "titulekPuvodni": "Ests-Russische grens dicht: 'Ik weet niet wanneer ik mijn familie weer zie'",
+    "shrnuti": "Estland heeft de grensovergangen met Rusland gesloten. Het land had de grenssluitingen al aangekondigd, en sinds 06.00 uur vanochtend zijn alle grensovergangen officieel dicht. Aanleiding zijn sabotageacties waarvan Estland zegt dat Rusland erachter zit. De sluiting heeft grote gevolgen voor Esten, ",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotage"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ests-Russische grens dicht: 'Ik weet niet wanneer ik mijn familie weer zie'\nAFP\nNOS Nieuws • vandaag, 06:05\nEsts-Russische grens dicht: 'Ik weet niet wanneer ik mijn familie weer zie'\nTekstgrootte\nKlein\nNormaal\nGroot\nGroter\nDyslexievriendelijke letters\nUit\nAan\nDeel dit artikel\nKopieer link\nX (opent in nieuw venster)\nE-mail (opent in nieuw venster)\nFacebook (opent in nieuw venster)\nWhatsApp (opent in nieuw venster)\nFleur Kleinhuis redacteur Buitenland\nEstland heeft de grensovergangen met Rusland gesloten. Het land had de grenssluitingen al aangekondigd, en sinds 06.00 uur vanochtend zijn alle grensovergangen officieel dicht. Aanleiding zijn sabotageacties waarvan Estland zegt dat Rusland erachter zit. De sluiting heeft grote gevolgen voor Esten, Russen en ook voor Oekraïners.\nDe 75-jarige Russische Tatjana woont vlak bij de grensstad Narva in Estland. Haar zoon, schoondochter en kleinkinderen wonen in Sint-Petersburg. Normaal gesproken ging ze vanaf de grens met de bus naar de Russische metropool, een rit van zo'n vier uur. Na het sluiten van de grens kan dat niet meer.\nOp de vraag hoe Tatjana haar kind en kleinkinderen in Rusland de komende tijd gaat zien, heeft ze geen antwoord.…",
+      "stazeno": "2026-12-01T06:03:45.241Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-bd04325fc9ae6a0b",
     "zachyceno": "2026-12-01T05:03:51.765Z",
     "publikovano": "2026-12-01T04:02:49.000Z",
@@ -2050,6 +2267,40 @@
     "vyrez": {
       "text": "Under Russian bombs, poverty creeps across Kyiv - RTL Today\nUnder Russian bombs, poverty creeps across Kyiv\nAFP\nPublished: 01.12.26 03:48 , Update: 01.12.26 04:01\nNearly five years into the Russian invasion, demand for humanitarian assistance is on the rise\n© AFP\nHer face reddened by the cold, 65-year-old Lyuba was hoping for a hot meal, as she pressed around a steaming pot with a group of Kyiv residents.\nThe city was once again suffering power cuts, triggered by Russian attack on Ukraine's energy system, and many pensioners had turned up to the pop-up food kitchen, run by Caritas, a Catholic NGO.\n\"When you have an electric stove and there's no electricity, that's it... You can't cook yourself any food or even make yourself tea,\" she said, clutching a metal mug as steam fogged her glasses.\nMany came in worn-out clothes, while some of the women had put on lipstick -- a sign, volunteers say, of the increasing diversity of the people turning to charity.\nNearly five years into the Russian invasion, demand for humanitarian assistance is on the rise.\n\"We weren't visible, because we didn't gather anywhere,\" Lyuba sighed. \n\"Look how many of us there are now\".\nThe volunteer gives out a…",
       "stazeno": "2026-12-01T03:03:37.611Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-90fd243aff8af8f9",
+    "zachyceno": "2026-12-01T06:03:39.106Z",
+    "publikovano": "2026-12-01T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "BTA (státní agentura Bulharska)",
+      "url": "https://www.bta.bg/en/news/economy/1258014-transport-minister-calls-emergency-meetings-with-sofia-airport-railway-manageme",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Transport Minister Calls Emergency Meetings with Sofia Airport, Railway Management over Flight, Train Delays",
+    "titulekPuvodni": "Transport Minister Calls Emergency Meetings with Sofia Airport, Railway Management over Flight, Train Delays",
+    "shrnuti": "",
+    "kodZeme": "BG",
+    "zeme": "Bulharsko",
+    "kategorie": [
+      "diplomacie",
+      "infrastruktura"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "emergency meeting",
+      "railway"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "BTA :: Transport Minister Calls Emergency Meetings with Sofia Airport, Railway Management over Flight, Train Delays\nWorld\nBalkans\nnews.images\nEconomy\nCulture\nnews.images\nSport\nBG World\nnews.images\nExchange rates\nForeign exchange rate of BNB 30.11.2026\n1 EUR = 1.9558 BGN\n1 USD = 0.9179 EUR\n1 CHF = 1.0925 EUR\n1 GBP = 1.1977 EUR\nBulgarian News Agency\nMy BTA\nLogin\nHave no account?\nsite.bta Transport Minister Calls Emergency Meetings with Sofia Airport, Railway Management over Flight, Train Delays\nTatiana Marinova\nTransport and Communications Minister Georgi Peev, Sofia, November 29, 2026 (BTA Photo/Minko Chernev)\nSofia,\n01.12.2026 07:30\n(BTA)\nTransport and Communications Minister Georgi Peev called emergency working meetings on Tuesday with the management of Vasil Levski Sofia Airport concessionaire SOF Connect, ground handling operators, the Civil Aviation Administration Directorate General, Bulgarian State Railways (BDZ) and the National Railway Infrastructure Company (NRIC), the Ministry's press office said.\nThe meetings come amid problems with passenger services and disruptions to flight and train schedules caused by severe weather conditions in recent days.\nOn Sunday, Vasil…",
+      "stazeno": "2026-12-01T06:03:45.294Z",
       "stav": 200
     }
   },
@@ -2126,6 +2377,42 @@
     "vyrez": {
       "text": "Estonia’s border crossings with Russia sit nearly empty on their final day after people waited in line for a day or more last week — Meduza\nSkip to main content\nnews\nEstonia’s border crossings with Russia sit nearly empty on their final day after people waited in line for a day or more last week\nNovember 30, 2026, 10:10 pm\nSource: Meduza\nnews\nEstonia’s border crossings with Russia sit nearly empty on their final day after people waited in line for a day or more last week\nNovember 30, 2026, 10:10 pm\nSource: Meduza\nThe border checkpoint in Narva, Estonia, a few hours before the border closure. November 30, 2026\nWojtek Radwanski / AFP / Scanpix / LETA\nEstonia will close every crossing on its land border with Russia on December 1 for at least six months. The Estonian government decided to close the border because of an attempt to set fire to a building belonging to defense company Threod Systems. Estonian authorities accused Russian intelligence of organizing the attempt. Russia has denied the accusations and lodged a protest over the border closure. Estonian President Ülle Madise and Jaan Toots , the mayor of the border city of Narva, also opposed the government’s decision. Many…",
       "stazeno": "2026-11-30T23:38:20.279Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-db465ff98230840e",
+    "zachyceno": "2026-12-01T06:03:42.012Z",
+    "publikovano": "2026-11-30T21:31:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065425/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russia drops nine guided aerial bombs on Izium, injuring 10 people, including nine-year-old girl – photos",
+    "titulekPuvodni": "Russia drops nine guided aerial bombs on Izium, injuring 10 people, including nine-year-old girl – photos",
+    "shrnuti": "More than 40 houses, two cars and a kindergarten building have been damaged in a Russian attack on Izium in Kharkiv Oblast.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "sabotaz",
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian guided aerial bomb attack on Izium leaves 10 people injured | Ukrainska Pravda\nDamage caused by Russia. Photo: Kharkiv Oblast Military Administration\nRussian forces attacked the city of Izium in Kharkiv Oblast with nine guided aerial bombs on 30 November, injuring 10 people, including a nine-year-old girl.\nSource: Oleh Syniehubov, Head of Kharkiv Oblast Military Administration, on Telegram\nQuote: \"Ten people have been injured in the attack, including a nine-year-old girl. The child is suffering from shock. All those injured are receiving medical treatment.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nФото: Харківська ОВА\r\n\r\n\r\n\r\nDetails: Syniehubov said more than 40 houses, two cars and a kindergarten building had been damaged.\n\r\n\r\n\r\n\r\n\r\n\r\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nKharkiv Oblast\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKharkiv Oblast\nOne killed and one injured in Russian attack on Chuhuiv\nTwo injured in Russian drone strike on nine-storey apartment building in Kharkiv\nRussian forces attack Lozova with jet-powered drones, injuring two people\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
+      "stazeno": "2026-12-01T06:03:46.200Z",
       "stav": 200
     }
   },
@@ -4301,6 +4588,41 @@
     "vyrez": {
       "text": "Russia attacked Ukraine with over 3,500 drones, bombs, missiles in past week, Zelensky says\nWar Russia attacked Ukraine with over 3,500 drones, bombs, missiles in past week, Zelensky says\nNovember 29, 2026 11:03 pm • 3 min read\nPrefer on Google\nby Lachlan Hyatt\nVolodymyr Zelensky, Ukraine's president, during an interview at his office in Kyiv, Ukraine, on Monday, Nov. 23, 2026. (Andrew Kravchenko/Bloomberg via Getty Images)\nOver the past week, Russian forces attacked Ukraine with over 1,960 attack drones, 1,600 guided aerial bombs, and 8 missiles, President Volodymyr Zelensky said on Nov. 29.\n\"The Russians are trying to take advantage of the approaching cold weather to attack energy infrastructure and other critical facilities,\" Zelensky said.\nIn a bid to sow chaos and hurt Ukrainian morale, Russian energy attacks have caused widespread blackouts and water outages across the nation as temperatures decrease.\nSince September, Russia has carried out more than 1,000 attacks on Ukraine's energy infrastructure , targeting not only power plants but also high-voltage substations and transmission lines, according to the Center for Economic Strategy (CES).\nIn the past week, Russian forces…",
       "stazeno": "2026-11-30T00:03:22.802Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-96ddc117695b45c9",
+    "zachyceno": "2026-12-01T06:03:37.660Z",
+    "publikovano": "2026-11-30T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "Estonská policie — news",
+      "url": "https://www.politsei.ee/en/news/the-road-border-crossings-between-estonia-and-russia-will-be-closed-from-1-december-13972",
+      "typ": "primary",
+      "primarni": true
+    },
+    "titulek": "The road border crossings between Estonia and Russia will be closed from 1 December",
+    "titulekPuvodni": "The road border crossings between Estonia and Russia will be closed from 1 December",
+    "shrnuti": "",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "hranice",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "border+closed",
+      "border",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "The road border crossings between Estonia and Russia will be closed from 1 December - News - Police and Border Guard Board\nThe road border crossings between Estonia and Russia will be closed from 1 December\n26. November 2026\nThe Government has decided that crossings at the road border between Estonia and Russia will be suspended from 1 December 2026. Border crossings will be suspended at all road border crossing points between Estonia and Russia: in Narva, Koidula, Luhamaa and Saatse.\nThe decision has been made for an indefinite period. In six months’ time, the government will reassess whether the restriction, which was introduced in the interests of national security and to ensure public order, needs to be continued, amended or lifted.\nWhy were the border crossing points closed?\nThe security situation in Europe has changed significantly in recent years. Russia’s actions are not limited solely to military operations in Ukraine, but also include activities aimed at influencing, provoking and sabotaging European countries.\nThe Estonian state continuously assesses security risks and, where necessary, implements measures to help protect Estonia’s security, public order and the…",
+      "stazeno": "2026-12-01T06:03:46.242Z",
       "stav": 200
     }
   },
@@ -10427,315 +10749,6 @@
     "vyrez": {
       "text": "'Vulnerable waters': Spain scrambles to stop huge oil spill after ship sinks near Ibiza | Euronews\nAdvertisement\nBy&nbsp Liam Gilliver\nPublished on\n26 November 2026 - 12:00 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nAny pollution entering the water could have a possible impact on Mediterranean seagrasses that absorb substantial quantities of climate-heating carbon dioxide.\nSpanish authorities are scrambling to contain any damage to its \"vulnerable\" Mediterranean waters following a huge oil spill.\nADVERTISEMENT\nADVERTISEMENT\nOn Thursday (26 November), a tanker carrying up to 7,000 tonnes of diesel sank off the coast of Ibiza, leaving one dead.\nThe Maltese-flagged Med Emre was travelling from the southern port of Algeciras to Barcelona when it sank in the early hours of the morning. 17 crew members were rescued but one was later confirmed dead in hospital.\nAccording to maritime data tracking firm Kpler, the vessel was transporting around 66,000 barrels of refined products.\nIt is currently unclear what caused the sinking.\nRelated\nEarth News ‘Historic victory’: Caged farm animals could be banned in the EU after landmark…",
       "stazeno": "2026-11-26T12:03:40.209Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-e5a6fe2019a73035",
-    "zachyceno": "2026-11-26T12:03:34.605Z",
-    "publikovano": "2026-11-26T10:56:31.000Z",
-    "zdroj": {
-      "nazev": "Le Monde (Francie)",
-      "url": "https://www.lemonde.fr/economie/article/2026/11/26/airbags-takata-stellantis-et-l-equipementier-joyson-safety-systems-france-ont-ete-perquisitionnes-selon-le-parquet-de-paris_6815521_3234.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Airbags Takata : Stellantis et l’équipementier Joyson Safety Systems France ont été perquisitionnés, selon le parquet de Paris",
-    "titulekPuvodni": "Airbags Takata : Stellantis et l’équipementier Joyson Safety Systems France ont été perquisitionnés, selon le parquet de Paris",
-    "shrnuti": "Un juge d’instruction enquête à Paris depuis avril 2025, notamment pour mise en danger de la vie d’autrui, après une plainte de l’association UFC-Que choisir et de propriétaires de véhicules de Stellantis. Le constructeur est soupçonné d’avoir manqué de réactivité à remplacer les airbags défaillants",
-    "kodZeme": "FR",
-    "zeme": "Francie",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explosion"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
-      "stazeno": "2026-11-26T12:03:40.224Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-15ba7890b215c5d0",
-    "zachyceno": "2026-11-26T12:03:33.390Z",
-    "publikovano": "2026-11-26T10:47:27.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/6QbWBfH/rusky-vojensky-sud-nariadil-zatknutie-zastupcu-velitela-vzdusno-kozmickych-sil-generalplukovnika-jurija-grechova/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ruský vojenský súd nariadil zatknutie zástupcu veliteľa Vzdušno-kozmických síl generálplukovníka Jurija Grechova",
-    "titulekPuvodni": "Ruský vojenský súd nariadil zatknutie zástupcu veliteľa Vzdušno-kozmických síl generálplukovníka Jurija Grechova",
-    "shrnuti": "Ďalší vysokopostavený ruský generál skončil za mrežami pre podozrenie z korupcie. Vojenský súd v stredu vydal zatykač na 64-ročného zástupcu veliteľa ruských vzdušno-kozmických síl Jurija Grechova pre obvinenie z prijatia úplatku v mimoriadne vysokej výške.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "obvin+rusk",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ruský vojenský súd nariadil zatknutie zástupcu veliteľa Vzdušno-kozmických síl generálplukovníka Jurija Grechova | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n0 °C -\nBratislava\nštvrtok 26. 11.\n26. 11.\nKornel\nSprávy dnes 26. Nov 2026 o 11:47\n1 min. čítania\nPridať do Google\nRuský vojenský súd nariadil zatknutie zástupcu veliteľa Vzdušno-kozmických síl generálplukovníka Jurija Grechova\n1 fotka v galérii\nRusko, Moskva Zdroj: istock\nTASR\nAktuality.sk\nUložiť článok\nĎalší vysokopostavený ruský generál skončil za mrežami pre podozrenie z korupcie. Vojenský súd v stredu vydal zatykač na 64-ročného zástupcu veliteľa ruských vzdušno-kozmických síl Jurija Grechova pre obvinenie z prijatia úplatku v mimoriadne vysokej výške.\nRuský vojenský súd v stredu nariadil zatknutie zástupcu veliteľa Vzdušno-kozmických síl (VKS) Ruskej federácie generálplukovníka Jurija Grechova. Vo štvrtok na to upozornil denník Kommersant, informuje TASR.\nObvinenie z mimoriadne vysokého úplatku\nPodľa denníka o zatykač na Grechova požiadal Vojenský vyšetrovací výbor. Zdroje denníka ďalej uviedli, že 64-ročný generál je obvinený z prijatia úplatku „v mimoriadne vysokej výške“. Vyšetrovaním…",
-      "stazeno": "2026-11-26T12:03:40.427Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-50de7c18042422e7",
-    "zachyceno": "2026-11-26T12:03:35.819Z",
-    "publikovano": "2026-11-26T10:38:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4188825-russian-forces-drop-two-aerial-bombs-on-sloviansk-killing-one-person-injuring-another.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian forces drop two aerial bombs on Sloviansk, killing one person, injuring another",
-    "titulekPuvodni": "Russian forces drop two aerial bombs on Sloviansk, killing one person, injuring another",
-    "shrnuti": "Russian forces dropped two 250-kilogram aerial bombs on the city of Sloviansk in the Donetsk region, killing one man and injuring another.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian forces drop two aerial bombs on Sloviansk, killing one person, injuring another\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nThursday, 26 November 2026, 14:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nRussian forces dropped two 250-kilogram aerial bombs on the city of Sloviansk in the Donetsk region, killing one man and injuring another.\nAccording to Ukrinform, this was reported on Facebook by Vadym Liakh, Head of the Sloviansk City Military Administration.\n\r\n\r\n\r\n\r\n\r\n\r\n&ldquo;In the morning of November 26, the enemy dropped two FAB-250 aerial bombs on residential neighborhoods of Sloviansk. A 37-year-old man was killed. Another man, born in 1986, was injured,&rdquo; Liakh wrote.\n\r\n\r\nThe attack partially destroyed an apartment…",
-      "stazeno": "2026-11-26T12:03:42.020Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-842ac769f61d542a",
-    "zachyceno": "2026-11-26T12:03:35.910Z",
-    "publikovano": "2026-11-26T10:32:09.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/11/26/deputy-commander-of-russia-s-aerospace-forces-arrested-on-bribery-charges-amid-ongoing-crackdown-on-senior-military-officials",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Deputy commander of Russia’s Aerospace Forces arrested on bribery charges amid ongoing crackdown on senior military officials",
-    "titulekPuvodni": "Deputy commander of Russia’s Aerospace Forces arrested on bribery charges amid ongoing crackdown on senior military officials",
-    "shrnuti": "Moscow’s 235th Garrison Military Court ordered the arrest of Colonel General Yuri Grekhov, deputy commander-in-chief of Russia’s Aerospace Forces for armament. Kommersant, a Russian business daily, found the information in the court’s database.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "arrested+russia",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Deputy commander of Russia’s Aerospace Forces arrested on bribery charges amid ongoing crackdown on senior military officials — Meduza\nSkip to main content\nDeputy commander of Russia’s Aerospace Forces arrested on bribery charges amid ongoing crackdown on senior military officials\nNovember 26, 2026, 10:32 am\nSource: Kommersant\nMoscow’s 235th Garrison Military Court ordered the arrest of Colonel General Yuri Grekhov, deputy commander-in-chief of Russia’s Aerospace Forces for armament. Kommersant, a Russian business daily, found the information in the court’s database.\nThe court ordered his arrest on November 25. According to RBC, a Russian business news outlet, Grekhov is accused of receiving a large-scale bribe.\nYuri Grekhov is 64 years old and has been in military service since 1979. From 2007 to 2009, Grekhov served as chief of staff and deputy commander of an air defense division in the Special Purpose Command. In 2013, he was appointed first deputy commander of the Air and Missile Defense Forces, and two years later he moved to an equivalent post in the Aerospace Forces. Grekhov became deputy commander-in-chief of the Aerospace Forces for armament in 2021.\nIn May 2024,…",
-      "stazeno": "2026-11-26T12:03:42.492Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-90eb1ba5d6d3af14",
-    "zachyceno": "2026-11-26T12:03:34.631Z",
-    "publikovano": "2026-11-26T10:27:14.000Z",
-    "zdroj": {
-      "nazev": "ANSA (Itálie, anglicky)",
-      "url": "https://www.ansa.it/english/news/2026/11/26/italy-considering-boosting-security-of-troops-in-libya-after-ukraines-attacks_fe3ab6f1-5967-4a55-a35d-cc06184a1b77.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Italy considering boosting security of troops in Libya after Ukraine's attacks",
-    "titulekPuvodni": "Italy considering boosting security of troops in Libya after Ukraine's attacks",
-    "shrnuti": "(ANSA) - ROME, 26 NOV - The government is considering boosting security measures for the 200 Italian military personnel involved in the Miasit mission in Libya and deployed between Tripoli and Misrata, following the Ukrainian attacks on Russian ships in Benghazi on November 22, military sources said",
-    "kodZeme": "IT",
-    "zeme": "Itálie",
-    "kategorie": [
-      "diplomacie",
-      "vojsko",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "summoned+security",
-      "troops+deployed",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Italy considering boosting security of troops in Libya after Ukraine's attacks - TopNews - Ansa.it\nSe hai scelto di non accettare i cookie di profilazione e tracciamento, puoi aderire all&rsquo;abbonamento \"Consentless\" a un costo molto accessibile, oppure scegliere un altro abbonamento per accedere ad ANSA.it.\nTi invitiamo a leggere le Condizioni Generali di Servizio , la Cookie Policy e l' Informativa Privacy .\nABBONAMENTO CONSENTLESS\nPuoi leggere tutti i titoli di ANSA.it e 10 contenuti ogni 30 giorni a &euro;16,99/anno\nServizio equivalente a quello accessibile prestando il consenso ai cookie di profilazione pubblicitaria e tracciamento\nDurata annuale (senza rinnovo automatico)\nUn pop-up ti avvertir&agrave; che hai raggiunto i contenuti consentiti in 30 giorni (potrai continuare a vedere tutti i titoli del sito, ma per aprire altri contenuti dovrai attendere il successivo periodo di 30 giorni)\nPubblicit&agrave; presente ma non profilata o gestibile mediante il pannello delle preferenze\nIscrizione alle Newsletter tematiche curate dalle redazioni ANSA.\nALTRI ABBONAMENTI\nPer accedere senza limiti a tutti i contenuti di ANSA.it\nScegli il piano di abbonamento pi&ugrave; adatto alle…",
-      "stazeno": "2026-11-26T12:10:09.023Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-9127dba5e8a93f4c",
-    "zachyceno": "2026-11-26T12:03:32.036Z",
-    "publikovano": "2026-11-26T10:21:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-rusko-valka-charkov-kyjev.A261126_103955_zahranicni_pluh#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ukrajinci trefili „energetické srdce“ jižního Ruska i stanici Transněfti na Urale",
-    "titulekPuvodni": "Ukrajinci trefili „energetické srdce“ jižního Ruska i stanici Transněfti na Urale",
-    "shrnuti": "Ukrajina v noci na čtvrtek zaútočila na energetickou infrastrukturu ve Stavropolském kraji na jihu Ruska. Drony mířily i na ropnou přečerpávací stanici v Baškortostánu. Ruský ranní útok na ukrajinský Charkov naopak zabil mladý manželský pár. Kyjev čelil v noci dalšímu ruskému útoku balistickými stře",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na",
-      "dron",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ukrajinské drony zasáhly „energetické srdce“ jižního Ruska - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m zobrazov�ny v r�mci…",
-      "stazeno": "2026-11-26T12:10:09.658Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-e693f93e794d7d05",
-    "zachyceno": "2026-11-26T12:03:35.913Z",
-    "publikovano": "2026-11-26T10:06:30.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/11/26/five-year-old-girl-dies-of-starvation-in-russian-family-with-11-children-parents-reportedly-detained",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Five-year-old girl dies of starvation in Russian family with 11 children, parents reportedly detained",
-    "titulekPuvodni": "Five-year-old girl dies of starvation in Russian family with 11 children, parents reportedly detained",
-    "shrnuti": "A 5-year-old girl from a large family with 10 brothers and sisters has died in Vologda, according to the regional office of the Russian federal investigating authority.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "detained+russia",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Five-year-old girl dies of starvation in Russian family with 11 children, parents reportedly detained — Meduza\nSkip to main content\nFive-year-old girl dies of starvation in Russian family with 11 children, parents reportedly detained\nNovember 26, 2026, 10:06 am\nSource: Interfax\nA 5-year-old girl from a large family with 10 brothers and sisters has died in Vologda, according to the regional office of the Russian federal investigating authority.\nInvestigators said the girl was in a state of exhaustion. The family had already been placed on a preventive register, and authorities are now deciding whether to remove the children from their parents.\nThe Russian security services-linked Telegram channel Baza reported that the girl died of starvation at home. Her mother called an ambulance. The other children were taken to the hospital. One of them, a 7-year-old boy, is in intensive care in critical condition, while the remaining nine children are receiving medical care.\nThe channel said the parents — 38-year-old Nikolai and Vera — received 2.5 million rubles a year in child benefits.\nThe Russian federal investigating authority opened criminal cases on charges of murder of a minor and…",
-      "stazeno": "2026-11-26T12:10:12.384Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-1f88b4d62026c04a",
-    "zachyceno": "2026-11-26T12:03:35.824Z",
-    "publikovano": "2026-11-26T10:00:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-polytics/4188805-trump-and-rutte-urge-putin-not-to-expand-war-in-ukraine.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Trump and Rutte urge Putin not to expand war in Ukraine",
-    "titulekPuvodni": "Trump and Rutte urge Putin not to expand war in Ukraine",
-    "shrnuti": "U.S. President Donald Trump and NATO Secretary General Mark Rutte issued a joint statement following their meeting in Florida on November 25, calling on Russia to refrain from actions that could expand the war against Ukraine.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "nato",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "putin+nato+war",
-      "nato",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Trump and Rutte urge Putin not to expand war in Ukraine\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nThursday, 26 November 2026, 14:10\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nU.S. President Donald Trump and NATO Secretary General Mark Rutte issued a joint statement following their meeting in Florida on November 25, calling on Russia to refrain from actions that could expand the war against Ukraine.\nAccording to Ukrinform, the statement was published on the NATO website .\n\r\n\r\nThe meeting took place at the Mar-a-Lago resort. The White House described it as &ldquo;outstanding&rdquo; and &ldquo;highly influential.&rdquo;\n\r\n\r\nThe main topics discussed were Russia&rsquo;s war against Ukraine and the conflict in Iran.\n\r\n\r\n&ldquo;We also…",
-      "stazeno": "2026-11-26T12:10:12.678Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-24f2738e7a5c4f77",
-    "zachyceno": "2026-11-26T12:03:32.807Z",
-    "publikovano": "2026-11-26T09:46:56.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/11/26/new-danish-data-breach-hits-11000-despite-security-upgrades",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "New Danish data breach hits 11,000 despite security upgrades",
-    "titulekPuvodni": "New Danish data breach hits 11,000 despite security upgrades",
-    "shrnuti": "The latest incident comes despite Denmark upgrading its cybersecurity systems after an earlier breach exposed data linked to millions of people.",
-    "kodZeme": "DK",
-    "zeme": "Dánsko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "data breach",
-      "cyber"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "New Danish data breach hits 11,000 despite security upgrades | Euronews\nAdvertisement\nBy&nbsp Jonathan Benton &nbsp&&nbsp AFP\nPublished on\n26 November 2026 - 10:46 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nThe latest incident comes despite Denmark upgrading its cybersecurity systems after an earlier breach exposed data linked to millions of people.\nHackers broke into Denmark's national registry and accessed the personal information of 11,000 people, the Danish government said on Thursday, two months after another huge data hack.\nADVERTISEMENT\nADVERTISEMENT\nDanish authorities said they had updated and modernised their security systems since the previous attack in early October, when the data of 8.8 million people was illegally accessed.\nDespite that, \"the administration of the Civil Registration System (CPR) has discovered a new security breach,\" the digital affairs ministry said.\n\"Unauthorised third parties have accessed the CPR data of 11,000 people.\"\nIt added: \"The incident was stopped thanks to a new technical monitoring system for consultations, introduced after the first incident.\"\nNeither the perpetrators of…",
-      "stazeno": "2026-11-26T12:10:13.629Z",
       "stav": 200
     }
   }
