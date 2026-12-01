@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-01T03:03:37.846Z",
+  "aktualizovano": "2026-12-01T04:03:20.806Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,19 +18,25 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-01T03:03:37.846Z",
+      "zkontrolovano": "2026-12-01T04:03:20.806Z",
       "chyba": null
     },
     {
       "klic": "zoom",
       "stav": "omezeni",
       "popis": "Service Under Maintenance",
-      "incidenty": [],
+      "incidenty": [
+        {
+          "nazev": "Service Degradation Affecting Zoom Marketplace App",
+          "odkaz": "https://stspg.io/zy0rvr9y53bw",
+          "aktualizovano": "2026-11-30T20:00:09.059-08:00"
+        }
+      ],
       "postizene": [
         "Zoom Phone",
         "Zoom Phone - EMEA"
       ],
-      "zkontrolovano": "2026-12-01T03:03:37.846Z",
+      "zkontrolovano": "2026-12-01T04:03:20.806Z",
       "chyba": null
     },
     {
@@ -39,7 +45,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-01T03:03:37.846Z",
+      "zkontrolovano": "2026-12-01T04:03:20.806Z",
       "chyba": null
     }
   ]
