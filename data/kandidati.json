@@ -2178,6 +2178,40 @@
     }
   },
   {
+    "id": "k-505deaa04bb2083a",
+    "zachyceno": "2026-12-02T00:02:58.538Z",
+    "publikovano": "2026-12-01T22:44:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-domov/kyberutok-na-portal-obcana-umoznil-neaktualizovany-system-roli-hrala-i-lidska_2612012344_dns",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Kyberútok na Portál občana umožnil neaktualizovaný systém. Roli hrála i lidská chyba, uvedl šéf DIA",
+    "titulekPuvodni": "Kyberútok na Portál občana umožnil neaktualizovaný systém. Roli hrála i lidská chyba, uvedl šéf DIA",
+    "shrnuti": "V kybernetickém útoku na web státní správy Portál občana sehrála svoji roli neaktualizace části portálu a lidská chyba v administraci. V pořadu České televize (ČT) Události, komentáře to v úterý večer řekl ředitel Digitální a informační agentury (DIA) Bohdan Urban. Podle něj byla neaktualizovaná red",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberutok",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-02T00:03:02.437Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-7bbb400c37f78207",
     "zachyceno": "2026-12-01T22:33:21.044Z",
     "publikovano": "2026-12-01T22:26:15.000Z",
@@ -10803,42 +10837,6 @@
       "text": "Lithuanian, European troops rehearse potential postwar deployment to Ukraine - LRT\n\r\n\r\nNaujienų srautas\nNews\n9 h ago\nHormuz tensions drive higher electricity and gas prices in Lithuania, regulator says\nNews\n9 h ago\nLithuanian Post makes €115 million bid for Estonia’s Omniva\nNews\n10 h ago\nLithuanian teachers’ strike to continue as union says talks with minister stall\nNews\n10 h ago\nProtesters urge Vilnius University to cut ties with Israeli institutions\nNews\n12 h ago\nLithuania may need to spend at least 5% of GDP on defence until 2040, minister says\nNews\n13 h ago\nRising prices fail to curb Lithuanian shoppers’ Black Friday fever\nNews\n14 h ago\nLatvia, Estonia issue drone warnings overnight amid reported attacks near St Petersburg\nNews\n15 h ago\nLithuanian govt approves revised 2027 budget with higher deficit of 3.9%\nNews\n16 h ago\nLRT English Newsletter: Art, trash and propaganda\nNews\n16 h ago\nLithuanian FM tops popularity ranking amid tussles with China\nNews\n1 d ago\nGrybauskaitė, former EU leaders urge bloc to commit long-term support for Ukraine\nNews\n1 d ago\nVilnius aims to open first tram or metro line by 2040, mayor says\nNews\n1 d ago\nWho are the five Lithuanians suspected of…",
       "stazeno": "2026-11-27T22:37:59.939Z",
       "stav": 200
-    }
-  },
-  {
-    "id": "k-8b6f616ddbb89e13",
-    "zachyceno": "2026-11-27T22:37:56.693Z",
-    "publikovano": "2026-11-27T21:27:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-svet/expert-k-sestreleni-dronu-laserem-ukrajinci-zatim-prototyp-testuji-az-system_2611272227_aru",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Expert k sestřelení dronu laserem: Ukrajinci zatím prototyp testují. Až systém zlevní, bude zajímavější",
-    "titulekPuvodni": "Expert k sestřelení dronu laserem: Ukrajinci zatím prototyp testují. Až systém zlevní, bude zajímavější",
-    "shrnuti": "Ukrajinská armáda zveřejnila záběry ze zásahu, při kterém její bojový laser jako první na světě zničil nepřátelský dron s proudovým pohonem. Laser Blysk společnosti Carmine Sky je součástí protivzdušné obrany. Má výkon čtyři kilowatty a účinný dosah jeden kilometr. „Samotný systém je poměrně dost dr",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "vojsko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sestrel",
-      "dron",
-      "armada"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-11-27T22:38:00.845Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
     }
   }
 ]
