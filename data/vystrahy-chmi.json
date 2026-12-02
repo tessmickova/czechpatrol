@@ -1,30 +1,27 @@
 {
-  "nacteno": "2026-12-02T09:01:21.781Z",
-  "odeslano": "2026-12-01T10:02:45.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261201100245.XOCZ50_OKPR_000426",
+  "nacteno": "2026-12-02T10:31:29.118Z",
+  "odeslano": "2026-12-02T09:52:40.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261202095240.XOCZ50_OKPR_000427",
   "vystrahy": [
     {
-      "id": "chmi:Silný mráz:2026-12-01T19:00:00.000Z:Vysočina,Jihomoravský,Olomoucký,Zlínský,Moravskoslezský",
+      "id": "chmi:Silný mráz:2026-12-02T20:00:00.000Z:Jihomoravský,Zlínský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "kraje",
         "kraje": [
-          "Vysočina",
           "Jihomoravský",
-          "Olomoucký",
-          "Zlínský",
-          "Moravskoslezský"
+          "Zlínský"
         ]
       },
       "titulek": "Silný mráz",
-      "text": "Při déletrvajícím vyjasnění a slabém větru očekáváme minimální teploty pod -12 °C.\n\nMožné komplikace zejména v kolejové dopravě. Počínající deformace kolejnic, zamrzání výhybek v kolejové dopravě. Možné poruchy vodovodních řadů.",
+      "text": "V případě vyjasněné oblohy teplota klesne pod -12 °C.\n\nMožné komplikace zejména v kolejové dopravě. Počínající deformace kolejnic, zamrzání výhybek v kolejové dopravě. Možné poruchy vodovodních řadů.",
       "textJe": "zneni-vydavatele",
       "pokyn": "Prověřit funkčnost všech systémů vytápění a systémů záložních zdrojů energie u citlivých provozů. Pečlivě plánovat cesty a sledovat aktuální situaci v dopravě, u elektromobilů sledovat stav nabití akumulátoru a včas dobíjet.",
-      "vydavatel": "ČHMÚ, Petra Sýkorová",
+      "vydavatel": "ČHMÚ, Miloš Dvořák",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-01T10:02:45.000Z",
-      "platiOd": "2026-12-01T19:00:00.000Z",
-      "platiDo": "2026-12-02T08:00:00.000Z",
+      "vydano": "2026-12-02T09:52:40.000Z",
+      "platiOd": "2026-12-02T20:00:00.000Z",
+      "platiDo": "2026-12-03T07:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
@@ -33,21 +30,21 @@
       "detail": null
     },
     {
-      "id": "chmi:Silný mráz:2026-12-01T19:00:00.000Z:nezname",
+      "id": "chmi:Silný mráz:2026-12-02T20:00:00.000Z:nezname",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "nezname",
-        "popis": "Středočeský kraj (Čáslav, Kutná Hora, Vlašim), Jihočeský kraj (Český Krumlov, Dačice, Jindřichův Hradec, Kaplice, Soběslav, Tábor, Trhové Sviny, Třeboň)"
+        "popis": "Pardubický kraj (Moravská Třebová, Polička, Svitavy), Kraj Vysočina (Bystřice nad Pernštejnem, Jihlava, Moravské Budějovice, Náměšť nad Oslavou, Nové Město na Moravě, Telč, Třebíč, Velké Meziříčí, Žďár nad Sázavou), Olomoucký kraj (Hranice, Konice, Lipník nad Bečvou, Litovel, Mohelnice, Olomouc, Prostějov, Přerov, Šternberk, Šumperk, Uničov, Zábřeh)"
       },
       "titulek": "Silný mráz",
-      "text": "Při déletrvajícím vyjasnění a slabém větru očekáváme minimální teploty pod -12 °C.\n\nMožné komplikace zejména v kolejové dopravě. Počínající deformace kolejnic, zamrzání výhybek v kolejové dopravě. Možné poruchy vodovodních řadů.",
+      "text": "V případě vyjasněné oblohy teplota klesne pod -12 °C.\n\nMožné komplikace zejména v kolejové dopravě. Počínající deformace kolejnic, zamrzání výhybek v kolejové dopravě. Možné poruchy vodovodních řadů.",
       "textJe": "zneni-vydavatele",
       "pokyn": "Prověřit funkčnost všech systémů vytápění a systémů záložních zdrojů energie u citlivých provozů. Pečlivě plánovat cesty a sledovat aktuální situaci v dopravě, u elektromobilů sledovat stav nabití akumulátoru a včas dobíjet.",
-      "vydavatel": "ČHMÚ, Petra Sýkorová",
+      "vydavatel": "ČHMÚ, Miloš Dvořák",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-01T10:02:45.000Z",
-      "platiOd": "2026-12-01T19:00:00.000Z",
-      "platiDo": "2026-12-02T08:00:00.000Z",
+      "vydano": "2026-12-02T09:52:40.000Z",
+      "platiOd": "2026-12-02T20:00:00.000Z",
+      "platiDo": "2026-12-03T07:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
@@ -56,21 +53,44 @@
       "detail": null
     },
     {
-      "id": "chmi:Silná zátěž chladem:2026-12-01T17:00:00.000Z:nezname",
+      "id": "chmi:Silná zátěž chladem:2026-12-02T15:00:00.000Z:nezname",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "nezname",
-        "popis": "Ústecký kraj (Rumburk, Varnsdorf), Liberecký kraj (Jablonec nad Nisou, Liberec, Nový Bor), Královéhradecký kraj (Broumov, Dobruška, Náchod, Nové Město nad Metují, Rychnov nad Kněžnou), Pardubický kraj (Hlinsko, Chrudim, Králíky, Lanškroun, Moravská Třebová, Polička, Svitavy, Žamberk), Kraj Vysočina (Bystřice nad Pernštejnem, Havlíčkův Brod, Chotěboř, Jihlava, Moravské Budějovice, Náměšť nad Oslavou, Nové Město na Moravě, Telč, Třebíč, Velké Meziříčí, Žďár nad Sázavou), Olomoucký kraj (Hranice, Jeseník), Moravskoslezský kraj (Bílovec, Bohumín, Bruntál, Hlučín, Kravaře, Krnov, Nový Jičín, Odry, Opava, Ostrava, Rýmařov, Vítkov)"
+        "popis": "Olomoucký kraj (Hranice), Moravskoslezský kraj (Bílovec, Bruntál, Hlučín, Kopřivnice, Kravaře, Krnov, Nový Jičín, Odry, Opava, Ostrava, Rýmařov, Vítkov)"
       },
       "titulek": "Silná zátěž chladem",
       "text": "Očekáváme silnou zátěž chladem.\n\nRiziko omrzlin, podchlazení. Ztížení venkovních prací. Zvýšená zátěž sociálních služeb (zejména péče o osoby bez domova) a zdravotnického systému (kardiovaskulární problémy u chronických pacientů, zejména s ICHS).",
       "textJe": "zneni-vydavatele",
       "pokyn": "Dbát na vhodné oblečení, omezit venkovní aktivity, zejména v nejchladnější části dne (většinou ráno). Plánovat zvýšenou fyzickou zátěž na teplejší část dne. Sledovat svůj zdravotní stav. Plánovat cesty s ohledem na aktuální situaci v dopravě.",
-      "vydavatel": "ČHMÚ, Petra Sýkorová",
+      "vydavatel": "ČHMÚ, Miloš Dvořák",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-01T10:02:45.000Z",
-      "platiOd": "2026-12-01T17:00:00.000Z",
-      "platiDo": "2026-12-02T08:00:00.000Z",
+      "vydano": "2026-12-02T09:52:40.000Z",
+      "platiOd": "2026-12-02T15:00:00.000Z",
+      "platiDo": "2026-12-03T05:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null
+    },
+    {
+      "id": "chmi:Kluzké povrchy:2026-12-03T13:00:00.000Z:nezname",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "nezname",
+        "popis": "Olomoucký kraj (Hranice), Zlínský kraj (Bystřice pod Hostýnem, Rožnov pod Radhoštěm, Valašské Meziříčí), Moravskoslezský kraj (Bílovec, Bohumín, Český Těšín, Frenštát pod Radhoštěm, Frýdek-Místek, Frýdlant nad Ostravicí, Havířov, Hlučín, Jablunkov, Karviná, Kopřivnice, Kravaře, Nový Jičín, Odry, Opava, Orlová, Ostrava, Třinec, Vítkov)"
+      },
+      "titulek": "Kluzké povrchy",
+      "text": "Kluzké komunikace v důsledku namrznutí.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
+      "vydavatel": "ČHMÚ, Miloš Dvořák",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-02T09:52:40.000Z",
+      "platiOd": "2026-12-03T13:00:00.000Z",
+      "platiDo": "2026-12-03T23:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
