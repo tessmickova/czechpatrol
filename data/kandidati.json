@@ -1,5 +1,86 @@
 [
   {
+    "id": "k-e98d2b4fdd98573d",
+    "zachyceno": "2026-12-02T07:33:26.676Z",
+    "publikovano": "2026-12-02T07:20:29.000Z",
+    "zdroj": {
+      "nazev": "Meduza (anglicky)",
+      "url": "https://meduza.io/en/news/2026/12/02/lithuania-sends-troops-to-its-border-with-russia-s-kaliningrad-exclave-citing-russian-provocations-and-threats",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Lithuania sends troops to its border with Russia’s Kaliningrad exclave, citing Russian provocations and threats",
+    "titulekPuvodni": "Lithuania sends troops to its border with Russia’s Kaliningrad exclave, citing Russian provocations and threats",
+    "shrnuti": "Lithuania will send more forces to its border with Russia’s Kaliningrad region amid increasingly frequent Russian provocations and threats, President Gitanas Nausėda said in an interview with ERR, Estonia’s public broadcaster.",
+    "kodZeme": "LT",
+    "zeme": "Litva",
+    "kategorie": [
+      "hranice",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "border+troops",
+      "border",
+      "russia"
+    ],
+    "naliehave": {
+      "druh": "hranice-nato",
+      "stupen": 2,
+      "proc": "sends+border"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Lithuania sends troops to its border with Russia’s Kaliningrad exclave, citing Russian provocations and threats — Meduza\nSkip to main content\nLithuania sends troops to its border with Russia’s Kaliningrad exclave, citing Russian provocations and threats\nDecember 2, 2026, 7:20 am\nSource: ERR\nLithuania will send more forces to its border with Russia’s Kaliningrad region amid increasingly frequent Russian provocations and threats, President Gitanas Nausėda said in an interview with ERR, Estonia’s public broadcaster.\nRussia has been “constantly putting Lithuania to the test with a range of provocations and hybrid threats,” Nausėda said. He said that has created “a sense of fear and unease” in Lithuania.\n“Sometimes it’s better not to talk but to act, and to tell the public that we’re doing this, we’re doing that, and we’re making the most of our time to prepare for potential provocations. Time and again, we hear about possible provocations on the border with Kaliningrad. We’re moving immediately to step up border security and deploy the necessary military units to the region,” Nausėda said.\nLithuania is also stepping up security at key energy infrastructure sites and plans…",
+      "stazeno": "2026-12-02T07:33:26.793Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-33df4b6659d00159",
+    "zachyceno": "2026-12-02T07:33:23.874Z",
+    "publikovano": "2026-12-02T06:34:00.000Z",
+    "zdroj": {
+      "nazev": "ERR News (Estonsko)",
+      "url": "https://news.err.ee/1610212750/over-30-ukrainian-drones-breached-estonia-s-airspace-in-2026",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Over 30 Ukrainian drones breached Estonia's airspace in 2026",
+    "titulekPuvodni": "Over 30 Ukrainian drones breached Estonia's airspace in 2026",
+    "shrnuti": "More than 30 drones have entered Estonia's airspace this year and six have crashed, data shows. However, Minister of Defense Martin Herem believes there is no evidence to suggest Ukraine is deliberately using the airspace to attack Russia.",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "breach+airspace",
+      "dron+crashed",
+      "dron",
+      "drone",
+      "airspace",
+      "russia"
+    ],
+    "naliehave": {
+      "druh": "vzdusny-prostor-nato",
+      "stupen": 2,
+      "proc": "breached+airspace"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Over 30 Ukrainian drones breached Estonia's airspace in 2026 | News | ERR\n{{noticeUi.heading[langCode]}}\n{{infoLink[langCode].label}}\n{{noticeUi.allowAllLabel[langCode]}}\n{{rewokeLabels[langCode]}}\nX !\nNews\nERR\n{{1796193240000 | amCalendar}}\nshare Facebook X (Twitter) e-mail\nDamaged Auvere power station chimney. Source: Sergei Stepanov/ERR\nNews\nMore than 30 drones have entered Estonia's airspace this year and six have crashed, data shows. However, Minister of Defense Martin Herem believes there is no evidence to suggest Ukraine is deliberately using the airspace to attack Russia.\nUkrainian drones have entered Estonian airspace on 12 days, with a total of 39 drones crossing into Estonia this year, Herem said in a comment posted on Facebook . Six drones have crashed on Estonian territory. On three occasions, no alert was issued.\n\"On March 27 and July 18, drones briefly violated Estonian airspace in the Lake Peipus and Narva Bay areas, with flight directions that meant issuing an alert was not considered necessary. On August 24, the remains of a drone were discovered in the Aakre area. We do not know when it entered Estonian airspace, which is why the Air Force could not issue an…",
+      "stazeno": "2026-12-02T07:33:26.820Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-1a0b83cd77a79099",
     "zachyceno": "2026-12-02T04:33:27.277Z",
     "publikovano": "2026-12-02T04:19:06.000Z",
@@ -2216,6 +2297,147 @@
     }
   },
   {
+    "id": "k-9f8f41d5217f6e90",
+    "zachyceno": "2026-12-02T07:33:24.231Z",
+    "publikovano": "2026-12-02T07:00:26.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "AI-enabled hack appears to spook Andy Burnham into pushing for safeguards",
+    "titulekPuvodni": "AI-enabled hack appears to spook Andy Burnham into pushing for safeguards",
+    "shrnuti": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department for Work and Pensions’",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "hybridni",
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "cyber"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "AI-enabled hack appears to spook Andy Burnham into pushing for safeguards | AI (artificial intelligence) | The Guardian\nSkip to main content Skip to navigation\nBurnham (right) with his AI minister, Kanishka Narayan, in New York in September. Photograph: Toby Melville/Reuters\nView image in fullscreen\nBurnham (right) with his AI minister, Kanishka Narayan, in New York in September. Photograph: Toby Melville/Reuters\nAnalysis\nAI-enabled hack appears to spook Andy Burnham into pushing for safeguards\nRobert Booth UK technology editor\nCyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls\nAndy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks.\nThe AI-enabled hack that brought down the Department for Work and Pensions’ IT systems over the weekend seemed to have rattled the British prime ministerand he was talking with urgency about preventing “potentially significant consequences for harm”.\nHis concern had already been growing. After a Labour party conference speech in which he called for a new global AI code that was “clear-eyed about its risks”, his AI minister, Kanishka…",
+      "stazeno": "2026-12-02T07:33:27.546Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-f396c2309097717a",
+    "zachyceno": "2026-12-02T07:33:26.650Z",
+    "publikovano": "2026-12-02T06:51:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065600/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russia launches over 77 drones against Ukraine, hits recorded at 12 locations",
+    "titulekPuvodni": "Russia launches over 77 drones against Ukraine, hits recorded at 12 locations",
+    "shrnuti": "Russia launched 77 drones against Ukraine overnight. Hits were recorded at 12 locations, and debris crashed at another four.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "dron+crashed",
+      "debris+dron",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukrainian air defences down 57 out of 77 Russian drones in overnight attack | Ukrainska Pravda\nA drone. Stock photo: Getty Images\nThe Russians attacked Ukraine with 77 drones on the night of 1-2 December. Air defence forces have destroyed 57 UAVs, including 34 jet-powered Shaheds.\nSource: Ukraine's Air Force\nQuote: \"Early reports indicated that as of 08:30, [Ukrainian] air defence forces had destroyed or jammed 57 Shaheds (34 jet-powered), Gerberas and drones of other types.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe attack is ongoing, with up to 10 Russian drones still in Ukrainian airspace.\"\nDetails: Hits by drones have been recorded at 12 locations and the fall of downed UAVs (debris) at four locations.\nOn the night of 1-2 December (starting from 18:00 on 1 December), the Russians attacked Ukraine with 77 Shahed (52 jet-powered) and Gerbera attack drones and Parodiya decoy UAVs launched from the Russian cities of Oryol, Millerovo and Bryansk as well as from Hvardiiske in temporarily occupied Crimea.\nAircraft, anti-aircraft missile units, electronic warfare assets, unmanned systems units and mobile fire groups from Ukraine's defence forces have been involved in repelling the attack.\nUkraine's…",
+      "stazeno": "2026-12-02T07:33:27.732Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-b8deb4bd0caca81f",
+    "zachyceno": "2026-12-02T07:33:23.676Z",
+    "publikovano": "2026-12-02T06:26:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/ukrajinsky-dronovy-utok-na-ruskou-brjanskou-oblast-zabil-tri-lidi/2909572?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Ukrajinský dronový útok na ruskou Brjanskou oblast zabil tři lidi",
+    "titulekPuvodni": "Ukrajinský dronový útok na ruskou Brjanskou oblast zabil tři lidi",
+    "shrnuti": "Moskva - Ukrajinský dronový útok na ruskou příhraniční Brjanskou oblast zabil tři lidi, uvedla ráno agentura TASS. Informovala také o tom, že Rusko v noci na dnešek zničilo 852 ukrajinských bezpilotních...",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "utok na",
+      "dron",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukrajinský dronový útok na ruskou Brjanskou oblast zabil tři lidi | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nUkrajinský dronový útok na ruskou Brjanskou oblast zabil tři lidi\n\r\n\r\n\r\n\r\n\r\n\r\nKomerční prezentace Aktual.: 2.12.2026 07:26 \r\nVydáno: 2.12.2026, 07:26 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIlustrační foto - Ukrajinští operátoři připravují dron k útoku na ruské pozice na blíže neurčeném místě v Chersonské oblasti, 4. října 2026. \r\nAP/Uncredited \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMoskva - Ukrajinský dronový útok na ruskou příhraniční Brjanskou oblast zabil tři lidi, uvedla ráno agentura TASS. Informovala také o tom, že Rusko v noci na dnešek zničilo 852 ukrajinských bezpilotních letounů.\n\r\n\r\n\r\n\r\n\r\nReklama…",
+      "stazeno": "2026-12-02T07:33:27.777Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-867342859a23e091",
+    "zachyceno": "2026-12-02T07:33:26.652Z",
+    "publikovano": "2026-12-02T06:25:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065597/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russian attack damages warehouse storing food and chemicals in Odesa",
+    "titulekPuvodni": "Russian attack damages warehouse storing food and chemicals in Odesa",
+    "shrnuti": "Oleh Kiper has reported that a Russian attack on the night of 1-2 December damaged a warehouse holding food and household chemicals, causing a large fire that was extinguished with no casualties.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Overnight Russian attack damages food and chemical warehouse in Odesa | Ukrainska Pravda\nPhoto: Odesa Oblast Military Administration\nA warehouse storing food and household chemicals has been damaged in Odesa as a result of a Russian attack on the night of 1-2 December.\nSource: Oleh Kiper , Head of Odesa Oblast Military Administration\nQuote: \"In Odesa, a warehouse storing food products and household chemicals has been damaged as a result of yet another Russian attack.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: A large fire broke out but has since been extinguished.\nThere are no casualties.\nYour support on Patreon helps us keep the news free and accessible.\nOdesa Oblast\nwar\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nOdesa Oblast\nRussia strikes energy infrastructure in Odesa Oblast again: thousands left without power\nTwo killed and three injured, including child, in Russian attacks on Odesa Oblast – photo\nRussians strike farm and grain warehouses in Odesa Oblast\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
+      "stazeno": "2026-12-02T07:33:28.629Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-f412bc573dddcf14",
     "zachyceno": "2026-12-02T06:03:07.438Z",
     "publikovano": "2026-12-02T06:01:00.000Z",
@@ -2286,6 +2508,43 @@
     "vyrez": {
       "text": "Pro Rusy jsme se stali zápolím válčiště, proto u nás zasahují, říká expert - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nPro Rusy jsme se stali zápolím válčiště, proto u nás zasahují, říká expert\nMartin Jonáš\neBook\nSdílet\nFoto: REUTERS/Ints Kalnins, Reuters\nBetonové „dračí zuby“ a ostnatý drát na čerstvě uzavřeném hraničním přechodu v Narvě.\n5:59\nČlánek\nEstonsko uzavřelo hranici s Ruskem. Vláda pobaltského státu tvrdí, že jde o reakci na ruské provokace a sabotáže. Opatření má trvat nejméně šest měsíců. V podcastu 5:59 nejnovější vývoj rozebíráme s reportérkou, která zjišťovala stav na rusko-estonské hranici. Bezpečnostní kontext pak dodává vojenský analytik.\nCo v této epizodě 5:59 také uslyšíte\nReportážní popis aktuální situace ve městě Narva na estonsko-ruské hranici, kde byl uzavřen hraniční přechod.\nŽe dochází k nárůstu počtu ruských sabotáží v Evropě a také k proměně jejich typu.\nCo se dá vyčíst z ukrajinských útoků na ruské lodě v zahraničí a ruského narušování vzdušného prostoru členských zemí NATO.\nReklama\nEstonsko nejméně na půl roku uzavřelo hranici s Ruskem. Konkrétním impulzem byl podle estonských úřadů zmařený pokus o žhářský útok v areálu estonského výrobce…",
       "stazeno": "2026-12-02T06:03:08.919Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-f1368173e2b67ebc",
+    "zachyceno": "2026-12-02T07:33:26.659Z",
+    "publikovano": "2026-12-02T04:47:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065588/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Drones attack Tambov Gunpowder Plant supplying Russian military",
+    "titulekPuvodni": "Drones attack Tambov Gunpowder Plant supplying Russian military",
+    "shrnuti": "Ukrainian monitoring Telegram channels have reported a drone attack on the Tambov Gunpowder Plant in Kotovsk, a major Russian defence industry facility that supplies the country's military.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Drone attack targets major Russian gunpowder plant in Tambov Oblast | Ukrainska Pravda\nA fire. Photo: Krymsky Veter\nDrones attacked one of Russia's largest gunpowder manufacturing facilities on the night of 1-2 December – the Tambov Gunpowder Plant in the city of Kotovsk in Russia's Tambov Oblast, whose products are used by the Russian military.\nSource: Ukrainian monitoring Telegram channel Exilenova+ ; Krymsky Veter (Crimean Wind), a local Crimean Telegram channel; Tambov Oblast Governor Yevgeny Pervyshov\nQuote from Exilenova+: \"The Tambov Gunpowder Plant in the city of Kotovsk is under attack. It is one of Russia's largest gunpowder manufacturing facilities and a key part of its defence industry.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: Local residents filmed the drone attack during the night.\nIn the morning, Pervyshov confirmed the drone attack on the oblast and claimed that 60 drones had been shot down and civilian infrastructure in Kotovsk had been destroyed as a result of drone strikes.\nThe Tambov plant is part of Rostec and manufactures more than 200 types of products, including gunpowder for small arms, artillery and mortar ammunition. It also produces colloxylin, which is used…",
+      "stazeno": "2026-12-02T07:33:28.664Z",
       "stav": 200
     }
   },
@@ -2385,6 +2644,40 @@
     "vyrez": {
       "text": "The hospital bombed in a ceasefire – podcast | Gaza | The Guardian\nSkip to main content Skip to navigation\n00:00:00 00:00:00\nThe hospital bombed in a ceasefire – podcast\nGeneral director Ahmed al-Fara and volunteer surgeon Goher Rahbour talk about the devastating impact of an Israeli airstrike on Nasser hospital in southern Gaza\nIt was the early hours of 12 November, and Goher Rahbour couldn’t sleep.\nA surgeon from the UK, Goher was volunteering at Nasser hospital in southern Gaza . And that night he was on his phone, surrounded by other volunteer doctors asleep around him.\nAnd then it hit.\n“It was really clear that yes, the hospital’s been hit,” he tells Annie Kelly. “This will be an international incident and you need to gather evidence.”\nIt was an Israeli airstrike, targeted – Israel says – at a senior Hamas operative in the hospital. Six people were killed in what was the seventh attack on the site since October 2023 and the first since last year’s ceasefire.\nThe hospital’s general director, Dr Ahmed al-Fara, talks Annie through the devastating impact of the strike on the staff working there and on the people of Gaza.\nPhotograph: Ramadan Abed/Reuters\nExplore more on these…",
       "stazeno": "2026-12-02T04:33:30.070Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-9d087fc175d81f0d",
+    "zachyceno": "2026-12-02T07:33:23.831Z",
+    "publikovano": "2026-12-02T01:54:24.000Z",
+    "zdroj": {
+      "nazev": "BBC News — Europe",
+      "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+    "titulekPuvodni": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+    "shrnuti": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack - BBC News\nBBC at scene in Kyiv neighbourhood after deadly daytime Russian attack\nBBC at scene in Kyiv neighbourhood after deadly daytime Russian attack Close\nAt least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.\nBBC's Dan Johnson is at the scene in Kyiv's northern Obolon district where hundreds of apartment buildings were damaged, leaving locals without a safe place to live.\nRead more on the story here.\nSubsection\nEurope\nPublished\n5 hours ago\nShare\nclose panel\nShare page\nCopy link\nAbout sharing\nRelated topics\nWar in Ukraine Follow War in Ukraine\nRussia Follow Russia\nUkraine Follow Ukraine\nKyiv Follow Kyiv\nRead description",
+      "stazeno": "2026-12-02T07:33:28.697Z",
       "stav": 200
     }
   },
@@ -10560,288 +10853,6 @@
     "vyrez": {
       "text": "Three days in the dark: How prepared are we for the lights to go out? - France 24\nSkip to main content\nAdvertising\nLong read\nThree days in the dark: How prepared are we for the lights to go out?\nAuthorities are urging households to prepare for 72 hours without power, water or internet access as cyberattacks, infrastructure failures and extreme weather expose France and other countries to national security vulnerabilities. The message is of practical resilience, not alarm: modest preparations can help keep people safe when essential services falter – and recent security breaches are sparking a wider reckoning across Europe, including France's presidential campaigns.\nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search results.\nIssued on: 28/11/2026 - 12:17\n8 min Reading time\nShare\nBy:\nElla ARWYN JONES\nA man with a gas mask protests near the German chancellery against nuclear power in the wake of Japan's Fukushima reactor disaster in Berlin on March 26, 2011. © Markus Schreiber, AP\nFor years, France ’s government-advised kit d’urgence – six litres of bottled water per person, non-perishable food, a wind-up radio, cash, a torch and identity…",
       "stazeno": "2026-11-28T12:03:05.325Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-331c1d38a404c663",
-    "zachyceno": "2026-11-28T12:03:02.557Z",
-    "publikovano": "2026-11-28T10:19:28.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/sikorski-obvinil-weidelovu-z-opakovania-ruskych-lzi-o-revolucii-dostojnosti?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Sikorski obvinil Weidelovú z opakovania ruských lží o revolúcii dôstojnosti",
-    "titulekPuvodni": "Sikorski obvinil Weidelovú z opakovania ruských lží o revolúcii dôstojnosti",
-    "shrnuti": "Masové protesty sa začali v novembri 2013.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "obvin+rusk",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-11-28T12:03:05.366Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-627415a68abe5b02",
-    "zachyceno": "2026-11-28T12:03:04.786Z",
-    "publikovano": "2026-11-28T09:30:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065091/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Three injured and energy infrastructure facility damaged in Russian attack on Kyiv Oblast",
-    "titulekPuvodni": "Three injured and energy infrastructure facility damaged in Russian attack on Kyiv Oblast",
-    "shrnuti": "Three people were injured and an energy infrastructure facility was damaged in a Russian drone attack on Bila Tserkva in Kyiv Oblast on 28 November.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Three injured and energy infrastructure facility damaged in Russian attack on Kyiv Oblast | Ukrainska Pravda\nPhoto: Getty Images\nThree people were injured and an energy infrastructure facility was damaged in a Russian drone attack on Bila Tserkva in Kyiv Oblast on 28 November.\nSource: Kyiv Oblast Military Administration\nDetails: The regional authorities initially reported that one woman had been injured, suffering cuts to her legs from broken glass.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe number injured later rose to three. Another woman sustained cuts and lacerations to her hands from broken glass, and a man suffered a closed head injury.\nAll three were taken to hospital.\nA fire also broke out on the premises of garages in Bila Tserkva, damaging six garages. The blast wave shattered windows in two apartment buildings.\nYour support on Patreon helps us keep the news free and accessible.\nKyiv Oblast\nattack\nenergy\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nБіла Церква\nRussian forces attack energy infrastructure facilities in Kyiv Oblast with jet-powered drones\nWeapon used in Russian attack on Bila Tserkva district being investigated\nDebris from Russian aerial assets falls in Bila Tserkva, fire…",
-      "stazeno": "2026-11-28T12:03:05.398Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-7e64245578d70242",
-    "zachyceno": "2026-11-28T12:03:04.741Z",
-    "publikovano": "2026-11-28T09:24:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4189519-russian-attack-on-bila-tserkva-injures-three-damages-energy-facility.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian attack on Bila Tserkva injures three, damages energy facility",
-    "titulekPuvodni": "Russian attack on Bila Tserkva injures three, damages energy facility",
-    "shrnuti": "Three people were injured in a Russian drone attack on Bila Tserkva, Kyiv region.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack on Bila Tserkva injures three, damages energy facility\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nSaturday, 28 November 2026, 14:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThree people were injured in a Russian drone attack on Bila Tserkva, Kyiv region.\nThe Kyiv Regional Military Administration reported this on Telegram , according to Ukrinform.\n\r\n\r\n\"Another woman sustained cuts and lacerations to her hands from broken glass. A man was also injured, suffering a closed head injury,\" the statement said.\n\r\n\r\nRead also: Enemy attack sparks warehouse fire in Bila Tserkva district \r\n\r\nEarlier, the Kyiv Regional Military Administration reported that a woman had been injured. She sustained cuts to her lower limbs from broken…",
-      "stazeno": "2026-11-28T12:03:05.451Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-d63d64a3edc24f80",
-    "zachyceno": "2026-11-28T12:03:01.195Z",
-    "publikovano": "2026-11-28T08:10:55.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-ukrajina-hlasi-pet-mrtvych-po-ruskych-utocich-v-donecke-a-zaporozske-oblasti-321749",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ukrajina hlásí pět mrtvých po ruských útocích v Doněcké a Záporožské oblasti",
-    "titulekPuvodni": "Ukrajina hlásí pět mrtvých po ruských útocích v Doněcké a Záporožské oblasti",
-    "shrnuti": "Rusko vyslalo na Ukrajinu během nočních útoků podle tamního letectva přes 160 dronů. Cílily mimo jiné na Doněckou a Záporožskou oblast. Ukrajinské úřady hlásí oběti a zraněné.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "letectv+vyslal",
-      "dron",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ukrajina hlásí pět mrtvých po ruských útocích v Doněcké a Záporožské oblasti - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nUkrajina hlásí pět mrtvých po ruských útocích v Doněcké a Záporožské oblasti\nČTK\n1:47\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: x.com/DefenceU\nIlustrační snímek.\n9:10\nRusko vyslalo na Ukrajinu během nočních útoků podle tamního letectva přes 160 dronů. Cílily mimo jiné na Doněckou a Záporožskou oblast. Ukrajinské úřady hlásí oběti a zraněné.\nČlánek\nV důsledku ruských útoků v Doněcké a Záporožské oblasti v noci na sobotu zahynulo pět lidí a další utrpěli zranění. Informovaly o tom ukrajinské úřady.\nPři útocích z pátečního večera zemřeli tři lidé ve Slovjansku a jedna osoba v obci Malotaranivka. Osm lidí bylo zraněno, uvedl v sobotu šéf vojenské správy Doněcké oblasti Vadym Filaškin.\nJednoho mrtvého a pět zraněných po ruských útocích oznámil náčelník správy v Záporožské oblasti Ivan Fedorov.\nPět raněných včetně dítěte hlásí úřady také z Dněpropetrovské oblasti. V tamní metropoli Dnipru byla podle nich poškozena dopravní infrastruktura.\nRusko v noci na sobotu zaútočilo na Ukrajinu 162 drony, z nichž 141 se protivzdušné obraně podařilo…",
-      "stazeno": "2026-11-28T12:03:06.386Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-13640306410aed8e",
-    "zachyceno": "2026-11-28T12:03:04.749Z",
-    "publikovano": "2026-11-28T08:07:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4189499-seven-killed-as-rescue-operation-concludes-after-russian-attack-on-nizhyn.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Seven killed as rescue operation concludes after Russian attack on Nizhyn",
-    "titulekPuvodni": "Seven killed as rescue operation concludes after Russian attack on Nizhyn",
-    "shrnuti": "Seven people were killed in a Russian attack on an enterprise in Nizhyn, Chernihiv region, on November 27.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Seven killed as rescue operation concludes after Russian attack on Nizhyn\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nSaturday, 28 November 2026, 14:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nSeven people were killed in a Russian attack on an enterprise in Nizhyn, Chernihiv region, on November 27.\nAccording to Ukrinform, Ukraine&rsquo;s State Emergency Service (SES) reported this on Facebook .\n\r\n\r\nThe emergency rescue operation at the site of yesterday's strike in Nizhyn has been completed. Rescuers managed to pull one person from under the rubble alive.\n\r\n\r\n\r\n\r\nA total of 55 SES rescuers and 14 pieces of equipment were involved in the response, including two canine search teams with service dogs.\n\r\n\r\nRead also: Russian army attacks…",
-      "stazeno": "2026-11-28T12:03:07.246Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-785599784c3aa880",
-    "zachyceno": "2026-11-28T08:03:17.435Z",
-    "publikovano": "2026-11-28T08:00:00.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/HCaEZZK/cesi-zasnu-nad-ficovym-znasilnovanim-demokracie-tyzden-vo-svetovych-mediach/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Česi žasnú nad Ficovým znásilňovaním demokracie (Týždeň vo svetových médiách)",
-    "titulekPuvodni": "Česi žasnú nad Ficovým znásilňovaním demokracie (Týždeň vo svetových médiách)",
-    "shrnuti": "V tomto prehľade sa okrem témy z titulku dozviete aj o ruskej vojnovej lodi, ktorá rušila GPS signál lietadlám v Británii, či o možnom Trumpovom impeachmente po jeho kšeftoch s akciami Nvidie. No a končiť budeme experimentom policajtov z Lúrd, ktorí sa snažili vylepšiť atmosféru na pracovisku vyháňa",
-    "kodZeme": "GB",
-    "zeme": "Spojené království",
-    "kategorie": [
-      "infrastruktura",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "gps+rusi",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Česi žasnú nad Ficovým znásilňovaním demokracie (Týždeň vo svetových médiách) | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n0 °C -\nBratislava\nsobota 28. 11.\n28. 11.\nHenrieta\nKomentáre dnes 28. Nov 2026 o 09:00\n4 min. čítania\nPridať do Google\nČesi žasnú nad Ficovým znásilňovaním demokracie (Týždeň vo svetových médiách)\n1 fotka v galérii\nRobert Fico Zdroj: reuters\nZolo Mikeš Zahraničnopolitický komentátor\nUložiť článok\nV tomto prehľade sa okrem témy z titulku dozviete aj o ruskej vojnovej lodi, ktorá rušila GPS signál lietadlám v Británii, či o možnom Trumpovom impeachmente po jeho kšeftoch s akciami Nvidie. No a končiť budeme experimentom policajtov z Lúrd, ktorí sa snažili vylepšiť atmosféru na pracovisku vyháňaním zlých duchov miestnou šamankou.\nIrozhlas.cz/Idnes.cz: Zrušenie korešpondenčnej voľby zjednotilo Slovákov v zahraničí\nČeské médiá sa ohľadom Slovenska minulý týždeň venovali najmä zrušeniu korešpondenčnej voľby pre krajanov žijúcich v zahraničí. A neskrývali nad ním údiv. Český rozhlas vo svojom článku s titulkom „Česko korešpondenčnú voľbu zaviedlo, Slovensko ju ruší. Ficova vláda znásilňuje demokraciu, znie z opozície“ kriticky poukazuje…",
-      "stazeno": "2026-11-28T08:03:19.765Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-d3078e096672e1e7",
-    "zachyceno": "2026-11-28T08:03:16.022Z",
-    "publikovano": "2026-11-28T07:54:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusky-konvoj-libye-stredozemni-more-korveta-ukrajina-reuters.A261128_083318_zahranicni_dtt#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Útok na lodě v Libyi Rusy odstrašil, konvoj s vojenskou technikou změnil kurz",
-    "titulekPuvodni": "Útok na lodě v Libyi Rusy odstrašil, konvoj s vojenskou technikou změnil kurz",
-    "shrnuti": "Konvoj ruských lodí převážejících vojenská vozidla do Libye změnil ve Středozemním moři kurz a obrátil se poté, co ukrajinské námořní drony minulý týden potopily ruskou korvetu v přístavu Benghází. Uvádí to agentura Reuters s odvoláním na tři zdroje z vojenských a bezpečnostních složek.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na",
-      "dron",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ruský konvoj po útoku v Libyii změnil kurz - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m zobrazov�ny v r�mci na�ich web�…",
-      "stazeno": "2026-11-28T08:03:21.246Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ca134e7eb17514a5",
-    "zachyceno": "2026-11-28T12:03:04.792Z",
-    "publikovano": "2026-11-28T07:50:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/11/28/8065082/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rescue operation completed in Nizhyn after Russian attack: death toll rises to seven – video",
-    "titulekPuvodni": "Rescue operation completed in Nizhyn after Russian attack: death toll rises to seven – video",
-    "shrnuti": "Seven people were killed and seven injured in a Russian attack on a business in Nizhyn, Chernihiv Oblast. Rescue workers pulled one person from under the rubble.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian strike kills seven at business in Nizhyn | Ukrainska Pravda\nSearch and rescue operations. Photo: State Emergency Service of Ukraine\nSearch and rescue operations at the site of a Russian attack on a business in Nizhyn, Chernihiv Oblast, on 27 November have been completed. The death toll has risen to seven, and another seven people have been injured.\nSource: State Emergency Service of Ukraine\nDetails: Rescue workers managed to pull one person from under the rubble.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nA total of 55 State Emergency Service rescue workers and 14 emergency vehicles were involved in dealing with the aftermath of the attack. Two sniffer dogs and their handlers also took part in the operation.\nBackground: On 27 November, Russian forces attacked a business in Nizhyn . Initial reports said two people had been killed and four injured. Police later updated the death toll to three.\nChernihiv Oblast\nState Emergency Service\nattack\nCasualties\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nChernihiv Oblast\nRussians attack business in Nizhyn: number injured rises to 3 – photos\nSawmill catches fire in Chernihiv Oblast after Russian attack, three men injured\nRussian forces strike business in…",
-      "stazeno": "2026-11-28T12:03:07.560Z",
       "stav": 200
     }
   }

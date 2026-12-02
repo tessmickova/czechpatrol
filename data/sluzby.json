@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-02T06:03:10.034Z",
+  "aktualizovano": "2026-12-02T07:33:28.825Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "Network Performance Issues in Istanbul, Turkey ",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv",
+          "aktualizovano": "2026-12-02T07:32:51.921Z"
+        },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "odkaz": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
@@ -18,7 +23,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-02T06:03:10.034Z",
+      "zkontrolovano": "2026-12-02T07:33:28.825Z",
       "chyba": null
     },
     {
@@ -38,7 +43,7 @@
         "Zoom Phone - APAC",
         "Zoom Phone - EMEA"
       ],
-      "zkontrolovano": "2026-12-02T06:03:10.034Z",
+      "zkontrolovano": "2026-12-02T07:33:28.825Z",
       "chyba": null
     },
     {
@@ -47,7 +52,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-02T06:03:10.034Z",
+      "zkontrolovano": "2026-12-02T07:33:28.825Z",
       "chyba": null
     }
   ]
