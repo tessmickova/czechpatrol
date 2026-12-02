@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-02T00:03:02.864Z",
+  "aktualizovano": "2026-12-02T01:33:15.094Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -9,7 +9,7 @@
         {
           "nazev": "Elevated errors for R2 uploads in Eastern North America",
           "odkaz": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8",
-          "aktualizovano": "2026-12-01T23:54:47.567Z"
+          "aktualizovano": "2026-12-02T01:29:41.180Z"
         },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -23,7 +23,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-02T00:03:02.864Z",
+      "zkontrolovano": "2026-12-02T01:33:15.094Z",
       "chyba": null
     },
     {
@@ -34,7 +34,7 @@
         {
           "nazev": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
           "odkaz": "https://stspg.io/bl75vnhj3bjz",
-          "aktualizovano": "2026-12-01T04:45:29.748-08:00"
+          "aktualizovano": "2026-12-01T16:59:20.697-08:00"
         }
       ],
       "postizene": [
@@ -43,7 +43,7 @@
         "Zoom Phone - APAC",
         "Zoom Phone - EMEA"
       ],
-      "zkontrolovano": "2026-12-02T00:03:02.864Z",
+      "zkontrolovano": "2026-12-02T01:33:15.094Z",
       "chyba": null
     },
     {
@@ -52,7 +52,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-02T00:03:02.864Z",
+      "zkontrolovano": "2026-12-02T01:33:15.094Z",
       "chyba": null
     }
   ]
