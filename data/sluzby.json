@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-02T21:03:39.930Z",
+  "aktualizovano": "2026-12-03T21:03:24.571Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -7,9 +7,9 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
-          "nazev": "Network Performance Issues in Dallas–Fort Worth",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj",
-          "aktualizovano": "2026-12-02T19:48:04.087Z"
+          "nazev": "Network Performance Issues in Dallas and Amsterdam",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
+          "aktualizovano": "2026-12-03T20:34:18.999Z"
         },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -18,32 +18,21 @@
         }
       ],
       "postizene": [
+        "Amsterdam, Netherlands - (AMS)",
         "Cloudflare Sites and Services",
         "Ahmedabad, India - (AMD)",
-        "Albuquerque, United States - (ABQ)",
-        "Arica, Chile - (ARI)"
+        "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-02T21:03:39.930Z",
+      "zkontrolovano": "2026-12-03T21:03:24.571Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "omezeni",
-      "popis": "Partially Degraded Service",
-      "incidenty": [
-        {
-          "nazev": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
-          "odkaz": "https://stspg.io/bl75vnhj3bjz",
-          "aktualizovano": "2026-12-01T16:59:20.697-08:00"
-        }
-      ],
-      "postizene": [
-        "Zoom Phone",
-        "Calling (Inbound/Outbound)",
-        "Zoom Phone - APAC",
-        "Zoom Phone - EMEA"
-      ],
-      "zkontrolovano": "2026-12-02T21:03:39.930Z",
+      "stav": "provoz",
+      "popis": "All Systems Operational",
+      "incidenty": [],
+      "postizene": [],
+      "zkontrolovano": "2026-12-03T21:03:24.571Z",
       "chyba": null
     },
     {
@@ -52,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-02T21:03:39.930Z",
+      "zkontrolovano": "2026-12-03T21:03:24.571Z",
       "chyba": null
     }
   ]
