@@ -2293,6 +2293,41 @@
     }
   },
   {
+    "id": "k-b61851ab86542e38",
+    "zachyceno": "2026-12-03T13:45:57.563Z",
+    "publikovano": "2026-12-03T13:34:48.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/index/c/energetika-ukrajiny-elektrina-plyn-ruske-utoky-makucha?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukrajinu Rusi bombardujú, no elektrinu predáva aj na Slovensko (rozhovor)",
+    "titulekPuvodni": "Ukrajinu Rusi bombardujú, no elektrinu predáva aj na Slovensko (rozhovor)",
+    "shrnuti": "Rusko ničí rozvodne, Ukrajine pritom zostáva prebytok elektriny aj plynu. Expert Volodymyr Makucha vysvetľuje, ako je to možné.",
+    "kodZeme": "SK",
+    "zeme": "Slovensko",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-03T13:45:59.667Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-f53572ab55452ac2",
     "zachyceno": "2026-12-03T13:33:40.205Z",
     "publikovano": "2026-12-03T13:24:24.000Z",
@@ -10827,40 +10862,6 @@
     "vyrez": {
       "text": "Zelenskyj varuje před možným raketovým útokem na Kyjev a další města - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m…",
       "stazeno": "2026-12-01T08:03:23.776Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ded400ab09713abd",
-    "zachyceno": "2026-12-01T10:03:19.351Z",
-    "publikovano": "2026-12-01T07:05:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/01/8065439/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Two people injured, including a child, in Russian strike on Odesa: three houses damaged – photo",
-    "titulekPuvodni": "Two people injured, including a child, in Russian strike on Odesa: three houses damaged – photo",
-    "shrnuti": "Odesa regional and city authorities have reported multiple Russian strikes on 1 December injured two people, including a child, caused fires and damaged three houses, cars and the grounds of a municipal hospital.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "fire+munic",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian morning strikes on Odesa injure child and adult, damage homes and hospital grounds | Ukrainska Pravda\nPhoto: Odesa City Military Administration\nTwo people, including a child, have been injured as Russian forces attacked Odesa several times on the morning of 1 December. The strikes damaged the grounds of one of the city's hospitals, houses and cars.\nSource: Oleh Kiper , Head of Odesa Oblast Military Administration; Serhii Lysak , Head of Odesa City Military Administration\nUpdate: Kiper reported that during a second attack, Russian forces damaged the grounds of houses and a city hospital, as well as some cars. All the teams needed to respond are dealing with the aftermath at the sites of the strikes.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPhoto: Odesa City Military Administration\n\r\n\r\n\r\n\r\nQuote from Kiper: \"Large-scale fires have broken out. Early reports indicate that two people have been injured, including a child.\"\nDetails: During the initial strike, according to Lysak, no one was injured. He initially reported damage to one house, later clarifying that the strike had damaged three residential buildings and outbuildings. A fire broke out at the site of the impact, and the blast…",
-      "stazeno": "2026-12-01T10:03:24.749Z",
       "stav": 200
     }
   }
