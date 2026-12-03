@@ -2293,24 +2293,129 @@
     }
   },
   {
-    "id": "k-89c664cd593f9fa6",
-    "zachyceno": "2026-11-12T07:37:44.840Z",
-    "publikovano": "2026-11-12T06:41:00.000Z",
+    "id": "k-b1e43242bd4ceeb4",
+    "zachyceno": "2026-12-03T07:33:20.471Z",
+    "publikovano": "2026-12-03T07:33:00.000Z",
     "zdroj": {
-      "nazev": "ERR News (Estonsko)",
-      "url": "https://news.err.ee/1610193178/defense-minister-drones-entered-estonian-airspace-from-northeast-and-southeast",
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4191172-russian-nighttime-attack-injures-nine-in-kharkivs-industrial-district.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian night-time attack injures nine in Kharkiv’s Industrial District",
+    "titulekPuvodni": "Russian night-time attack injures nine in Kharkiv’s Industrial District",
+    "shrnuti": "Nine people were injured in Kharkiv’s Industrial District following a Russian attack on the night of 3 December.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian night-time attack injures nine in Kharkiv’s Industrial District\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nThursday, 03 December 2026, 09:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nNine people were injured in Kharkiv&rsquo;s Industrial District following a Russian attack on the night of 3 December.\nAccording to Ukrinform, the mayor of Kharkiv, Ihor Terekhov, reported this on Telegram .\n\r\n\r\n\r\n\r\n\r\n\r\nHe said, &ldquo;Nine people &ndash; eight women and one man &ndash; were injured as a result of the night-time shelling of the Industrial District. Fortunately, all are in a stable condition.&rdquo;\n\r\n\r\n\r\n\r\n\r\n\r\nOvernight, Terekhov reported that a rocket-propelled drone had struck a road in the Industrial District, shattering…",
+      "stazeno": "2026-12-03T07:33:20.668Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-b76a2f352138344e",
+    "zachyceno": "2026-12-03T07:33:18.190Z",
+    "publikovano": "2026-12-03T07:14:51.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/kosovo-vyhostilo-troch-predstavitelov-ruska-a-misie-osn?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Defense minister: Drones entered Estonian airspace from northeast and southeast",
-    "titulekPuvodni": "Defense minister: Drones entered Estonian airspace from northeast and southeast",
-    "shrnuti": "Defense Minister Martin Herem said that NATO aircraft were monitoring the situation and Estonia had not authorized the use of its airspace during Ukraine's Wednesday attack on Ust-Luga in Russia.",
-    "kodZeme": "EE",
-    "zeme": "Estonsko",
+    "titulek": "Kosovo vyhostilo troch predstaviteľov Ruska a misie OSN",
+    "titulekPuvodni": "Kosovo vyhostilo troch predstaviteľov Ruska a misie OSN",
+    "shrnuti": "Obvinilo ich z činností ohrozujúcich národnú bezpečnosť a ústavný poriadok.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vyhost",
+      "obvin+rusk",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-03T07:33:21.143Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-b8825eb2a516447c",
+    "zachyceno": "2026-12-03T07:33:17.615Z",
+    "publikovano": "2026-12-03T07:02:53.000Z",
+    "zdroj": {
+      "nazev": "France 24 (anglicky)",
+      "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships",
+    "titulekPuvodni": "Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships",
+    "shrnuti": "A Russian strike on Ukraine's capital Kyiv killed three people Thursday, the city's Mayor Vitali Litschko said. Russia shot down some 918 drones fired by Ukraine overnight, the country's defence ministry said, adding that it had targeted two cargo ships it alleged were carrying military equipment to",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "shot down",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships - France 24\nSkip to main content\nAdvertising\nUkraine launches hundreds of drones at Russia as Moscow hits Black Sea ships\nA Russian strike on Ukraine's capital Kyiv killed three people Thursday, the city's Mayor Vitali Litschko said. Russia shot down some 918 drones fired by Ukraine overnight, the country's defence ministry said, adding that it had targeted two cargo ships it alleged were carrying military equipment to Odesa. \nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search results.\nIssued on: 03/12/2026 - 08:02 Modified: 03/12/2026 - 08:24\n4 min Reading time\nShare\nBy:\nFRANCE 24\nA building of the German Embassy that was damaged during a Russia drone strike in Kyiv, Ukraine, December 2, 2026. © Gleb Garanich, Reuters\n⁠A ⁠Russian ​strike ​on a ​shopping ‌mall ⁠in Ukraine's ‌ Kyiv ⁠killed ​three ‌people, Mayor ‌Vitali ​Klitschko said on Telegram ​on ​Thursday.\nBoth Ukraine and Russia have stepped up air attacks in recent months as the war that the Kremlin launched in 2022 grinds through its fifth year.\nKyiv launched hundreds of drones towards Russia overnight, a…",
+      "stazeno": "2026-12-03T07:33:21.174Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-d21f3634a28d811f",
+    "zachyceno": "2026-12-03T07:33:17.664Z",
+    "publikovano": "2026-12-03T06:48:00.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/03/ukraine-russian-daytime-drone-attacks-kill-10-and-injure-dozens-in-kyiv-meta-description",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv Meta description",
+    "titulekPuvodni": "Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv Meta description",
+    "shrnuti": "At least 10 people were killed and more than 50 injured in a large-scale Russian daytime drone attack on Kyiv. Emergency crews battled fires and treated casualties across the Ukrainian capital.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
     "kategorie": [
       "hybridni",
       "drony",
-      "nato",
       "rusko"
     ],
     "druhOdhad": "neurceno",
@@ -2320,19 +2425,48 @@
       "attack on",
       "dron",
       "drone",
-      "airspace",
-      "nato",
       "russia"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "entered+airspace"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Defense minister: Drones entered Estonian airspace from northeast and southeast | News | ERR\n{{noticeUi.heading[langCode]}}\n{{infoLink[langCode].label}}\n{{noticeUi.allowAllLabel[langCode]}}\n{{rewokeLabels[langCode]}}\nX !\nNews\nVahur Lauri, Juhan Kilumets\n{{1794465660000 | amCalendar}}\nshare Facebook X (Twitter) e-mail\nMartin Herem. Source: Siim Lõvi/ERR\nNews\nDefense Minister Martin Herem said that NATO aircraft were monitoring the situation and Estonia had not authorized the use of its airspace during Ukraine's Wednesday attack on Ust-Luga in Russia.\nMinister of Defense Martin Herem said Ukraine's attack on Ust-Luga began around midnight and continued until approximately 6 a.m. Wednesday. Most of the drones flew close to Estonia's border but remained in Russian airspace.\nAt around 3:30 a.m., one drone briefly entered Estonian airspace from the direction of Latvia before continuing toward Russia. Several drones that reached Ust-Luga subsequently turned west and circled over the Gulf of Finland in Russian airspace. Some briefly crossed into Estonian airspace over the gulf.\nAt approximately 5:30 a.m., an explosion occurred aboard a Russian Baltic Fleet vessel in the Gulf of Finland.…",
-      "stazeno": "2026-11-12T07:37:47.560Z",
+      "text": "Video. Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv Meta description | Euronews\nLoading the video\nNo Comment\nVideo.\nUkraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv Meta description\nCopy/paste the link below:\nCopy\nCopy/paste the article video embed link below:\nCopy\nUpdated: 3 December 2026 - 7:48 GMT+1\nAt least 10 people were killed and more than 50 injured in a large-scale Russian daytime drone attack on Kyiv. Emergency crews battled fires and treated casualties across the Ukrainian capital.\n&hellip; More\nFootage shows cars engulfed in flames, thick smoke rising above damaged buildings and emergency workers carrying injured people to ambulances. Paramedics were also seen attempting to resuscitate a casualty. The strikes damaged residential buildings and energy infrastructure , while fires broke out near the National Opera House . Among those killed was a 16-year-old girl , while a two-year-old child was among the injured.\nADVERTISEMENT\nADVERTISEMENT\nThe German embassy in Kyiv was also damaged, with windows shattered and its facade hit. German Foreign Minister Johann Wadephul said embassy staff had taken shelter and no one was…",
+      "stazeno": "2026-12-03T07:33:21.229Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-84e0aebf2910d31d",
+    "zachyceno": "2026-12-03T07:33:18.246Z",
+    "publikovano": "2026-12-03T06:21:00.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/IVE4ByN/britska-policia-zadrzala-dvojicu-podozrivu-zo-spoluprace-s-iranskou-tajnou-sluzbou/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Podozrenie zo špionáže pre Irán. Britská polícia zadržala muža a ženu",
+    "titulekPuvodni": "Podozrenie zo špionáže pre Irán. Britská polícia zadržala muža a ženu",
+    "shrnuti": "Muž a žena zostávajú vo väzbe pre podozrenie z porušenia zákona o národnej bezpečnosti. Verejnosti podľa polície bezprostredné nebezpečenstvo nehrozí.",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "zpravodajske",
+      "vojsko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "zadrz+spion",
+      "spionaz",
+      "policie"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Podozrenie zo špionáže pre Irán. Britská polícia zadržala muža a ženu | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-5 °C -\nBratislava\nštvrtok 3. 12.\n3. 12.\nOldrich\nSprávy dnes 03. Dec 2026 o 07:21\n1 min. čítania\nPridať do Google\nPodozrenie zo špionáže pre Irán. Britská polícia zadržala muža a ženu\n1 fotka v galérii\nBritská polícia neďaleko americkej leteckej základne Britského kráľovského letectva (RAF) Fairford zadržala päť mužov. Zdroj: reuters\nTASR\nAktuality.sk\nUložiť článok\nMuž a žena zostávajú vo väzbe pre podozrenie z porušenia zákona o národnej bezpečnosti. Verejnosti podľa polície bezprostredné nebezpečenstvo nehrozí.\nBritská polícia zadržala muža a ženu podozrivých z pomoci iránskej zahraničnej spravodajskej službe. V stredu to oznámila londýnska Metropolitná polícia. TASR o tom informuje na základe správy agentúry AP.\nNemenovaného 45-ročného muža a 28-ročnú ženu zadržali v utorok v meste Borehamwood neďaleko Londýna. Zostávajú vo väzbe pre podozrenie z porušenia zákona o národnej bezpečnosti, ktorý trestá okrem iného pomoc zahraničným tajným službám. Bližšie podrobnosti polícia neuviedla. Verejnosti podľa nej bezprostredné nebezpečenstvo…",
+      "stazeno": "2026-12-03T07:33:21.268Z",
       "stav": 200
     }
   },
@@ -2669,6 +2803,43 @@
       "stazeno": "2026-12-02T22:32:52.115Z",
       "stav": 403,
       "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-f4012bed6f23d88f",
+    "zachyceno": "2026-12-03T07:33:20.516Z",
+    "publikovano": "2026-12-02T21:03:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065753/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "House catches fire after Russian drone strike on Kharkiv, four people injured",
+    "titulekPuvodni": "House catches fire after Russian drone strike on Kharkiv, four people injured",
+    "shrnuti": "Four people have been injured and another four rescued following a Russian attack on Kharkiv's Osnovianskyi district. Firefighters have contained the blaze.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian jet-powered drone strike damages five houses in Kharkiv | Ukrainska Pravda\nA fire. Stock photo: Getty Images\nThe Russians struck a house in the Osnovianskyi district of Kharkiv with a jet-powered drone on the evening of 2 December, causing a fire and injuring four people.\nSource: Kharkiv Mayor Ihor Terekhov ; Oleh Syniehubov , Head of Kharkiv Oblast Military Administration\nDetails: At 22:29, Terekhov reported a jet-powered drone strike on the Osnovianskyi district. He later said that the drone had hit a house.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote from Syniehubov: \"People may be trapped under the rubble.\"\nUpdate: Syniehubov wrote at 22:56 that two people were receiving medical treatment. He initially suggested that people might be trapped under the rubble, but later said this information was not confirmed.\nAccording to updated information from Syniehubov, the number of people injured has risen to four. Another four people have been rescued. The strike damaged five houses. Firefighters have contained the blaze and emergency services are continuing to work at the scene.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than…",
+      "stazeno": "2026-12-03T07:33:22.871Z",
+      "stav": 200
     }
   },
   {
@@ -10693,177 +10864,6 @@
     "vyrez": {
       "text": "Europe Tonight: Political shift in Spain raises questions in EU as security risks grow | Euronews\nAdvertisement\nBy&nbsp Sandra Jabalera &nbsp&&nbsp Karolina Krol &nbsp&&nbsp Felicia Pochhammer\nPublished on\n30 November 2026 - 18:02 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nCopy/paste the article video embed link below:\nCopied\nAs Pedro Sánchez steps down and Spain’s conservatives court the far-right Vox party, Europe also braces for Baltic border closures, renewed US tariff disputes, and urgent calls for a unified European Space Shield.\nIn Spain, an era has come to an end after Pedro Sánchez resigned as leader of the Spanish Socialist Workers' Party (PSOE) following a defeat in a snap election. With the conservative People's Party (PP) emerging victorious, its leadership is now moving to negotiate a governing coalition with the right-wing Vox party. The potential entry of Vox into government has raised immediate questions in Brussels over how much influence the far-right party will hold over Madrid’s future positioning within the European Union.\nADVERTISEMENT\nADVERTISEMENT\nEstonia Prepares to Seal Border After Sabotage…",
       "stazeno": "2026-11-30T23:38:22.180Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-d67994536c57dad2",
-    "zachyceno": "2026-11-30T20:04:03.356Z",
-    "publikovano": "2026-11-30T17:00:00.000Z",
-    "zdroj": {
-      "nazev": "LSM (Lotyšsko, anglicky)",
-      "url": "https://eng.lsm.lv/article/society/crime/30.11.2026-railway-arsonists-get-prison-sentences-in-latvia.a674118/?utm_source=rss&utm_campaign=rss&utm_medium=links",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Railway arsonists get prison sentences in Latvia",
-    "titulekPuvodni": "Railway arsonists get prison sentences in Latvia",
-    "shrnuti": "On November 30, the Rīga City Court sentenced two men to several years’ imprisonment for the malicious arson of railway facilities and for aiding a foreign state in taking action against Latvia, the LETA news agency reported.",
-    "kodZeme": "LV",
-    "zeme": "Lotyšsko",
-    "kategorie": [
-      "sabotaz",
-      "infrastruktura"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "arson",
-      "railway"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Railway arsonists get prison sentences in Latvia / Article\nRailway arsonists get prison sentences in Latvia\nShare\nFollow: Follow LSM on Google\nPhoto: LETA, Zane Bitere\nRīgas pilsētas tiesā izskata krimināllietu par dzelzceļa objektu ļaunprātīgu dedzinā&scaron;anu un palīdzību ārvalstij vērsties pret Latviju.\nYesterday, 19:00\nCrime\nOn November 30, the Rīga City Court sentenced two men to several years’ imprisonment for the malicious arson of railway facilities and for aiding a foreign state in taking action against Latvia, the LETA news agency reported.\nThe court sentenced Jurijs Ļečenkovs to five years and ten months&rsquo; imprisonment and four years&rsquo; probation. The court took into account the time spent in custody and detention, meaning the actual term of imprisonment to be served is five years, five months and 25 days.\nMeanwhile, the court sentenced the defendant Jurijs Luka to five years and four months&rsquo; imprisonment and four years&rsquo; probation. The court took his time in custody and detention into account when determining the sentence; consequently, the term of imprisonment to be served is four years, five months and 21 days.\nCompensation for financial losses…",
-      "stazeno": "2026-11-30T23:38:22.236Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c5132eb841a8384a",
-    "zachyceno": "2026-11-30T20:04:02.726Z",
-    "publikovano": "2026-11-30T16:56:02.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
-    "titulekPuvodni": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
-    "shrnuti": "The British leader wants a global pact on the technology when his country takes over the G20 presidency next year.",
-    "kodZeme": "GB",
-    "zeme": "Spojené království",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "cyberattack",
-      "cyber"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham | Euronews\nAdvertisement\nBy&nbsp Simon Ormiston\nPublished on 30 November 2026 - 17:56 GMT+1 , Updated\n18:57\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nCopy/paste the article video embed link below:\nCopied\nThe British leader wants a global pact on the technology when his country takes over the G20 presidency next year.\nBritish Prime Minister Andy Burnham said on Monday that the world had reached a \"tipping point\" with artificial intelligence, warning that the technology could be a force for good but could also cause \"significant harm\".\nADVERTISEMENT\nADVERTISEMENT\nHe made the warning as he told the UK parliament that a cyberattack last week on the Department for Work and Pensions (DWP), the government ministry responsible for welfare and pensions, had been \"enabled using AI tools\".\nBurnham said so-called frontier AI models were advancing much faster than anyone had expected. He called on countries to work together to confront the \"huge risks\" this brings.\n\"AI can be a major force for good, it truly can change so many things for the better if the…",
-      "stazeno": "2026-11-30T23:38:23.175Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-abc5e0dc23a4e1aa",
-    "zachyceno": "2026-11-30T20:04:04.598Z",
-    "publikovano": "2026-11-30T16:45:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-polytics/4190148-ukraine-not-involved-in-attack-on-rheinmetall-facility-in-kuwait-mfa.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Ukraine not involved in attack on Rheinmetall facility in Kuwait – MFA",
-    "titulekPuvodni": "Ukraine not involved in attack on Rheinmetall facility in Kuwait – MFA",
-    "shrnuti": "Ukraine had nothing to do with the drone attack on a facility of German defense contractor Rheinmetall in Kuwait and categorically rejects any baseless insinuations of its involvement.",
-    "kodZeme": "DE",
-    "zeme": "Německo",
-    "kategorie": [
-      "hybridni",
-      "drony"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ukraine not involved in attack on Rheinmetall facility in Kuwait – MFA\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 01 December 2026, 01:38\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nUkraine had nothing to do with the drone attack on a facility of German defense contractor Rheinmetall in Kuwait and categorically rejects any baseless insinuations of its involvement.\nAccording to Ukrinform, Ukrainian Foreign Ministry spokesperson Heorhii Tykhyi stated this in comments to journalists.\n\r\n\r\nHe pointed to the contradictory nature of statements by the Iranian Foreign Ministry spokesperson, who insists that Tehran should not be blamed for incidents without evidence while simultaneously suggesting, without providing any evidence, that…",
-      "stazeno": "2026-11-30T23:38:23.202Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-e4717c7b50382dd6",
-    "zachyceno": "2026-11-30T20:04:04.601Z",
-    "publikovano": "2026-11-30T16:00:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4190138-russian-drone-attack-on-kharkiv-leaves-five-civilians-injured.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian drone attack on Kharkiv leaves five civilians injured",
-    "titulekPuvodni": "Russian drone attack on Kharkiv leaves five civilians injured",
-    "shrnuti": "Russian forces have carried out another drone strike on Kharkiv, leaving five people injured.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian drone attack on Kharkiv leaves five civilians injured\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 01 December 2026, 01:38\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nRussian forces have carried out another drone strike on Kharkiv, leaving five people injured.\nOleh Syniehubov, Head of the Kharkiv Regional Military Administration, reported this on Telegram , according to Ukrinform.\n\r\n\r\nInitially, two people were reported injured, but the number later rose to five. A 15-year-old boy is among them.\n\r\n\r\nAt around 16:00, Russian forces launched another strike on the Saltivskyi district and shortly afterwards attacked the Shevchenkivskyi district. In particular, in the city center, a drone fell on the Derzhprom building but…",
-      "stazeno": "2026-11-30T23:38:23.504Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-35339d6b4eed98a7",
-    "zachyceno": "2026-11-30T16:03:41.459Z",
-    "publikovano": "2026-11-30T15:45:27.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-    "titulekPuvodni": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-    "shrnuti": "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud UK politics live – latest updates A hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the prime minister has revealed, as he said it was t",
-    "kodZeme": "GB",
-    "zeme": "Spojené království",
-    "kategorie": [
-      "hybridni"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "DWP hack was enabled by AI, Andy Burnham tells MPs | AI (artificial intelligence) | The Guardian\nSkip to main content Skip to navigation\nBurnham has said it is time to ensure humans stay in control of AI technology. Photograph: PRU/AFP/Getty Images\nView image in fullscreen\nBurnham has said it is time to ensure humans stay in control of AI technology. Photograph: PRU/AFP/Getty Images\nDWP hack was enabled by AI, Andy Burnham tells MPs\nPM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud\nUK politics live – latest updates\nA hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the prime minister has revealed, as he said it was time to draw a line in the sand to ensure humans stay in control of the fast-advancing technology.\nAndy Burnham told MPs that last week’s attack on the benefits system, which has left universal credit, pension and personal independence payments claimants locked out for a fourth day running, was “a serious incident”. He has ordered an urgent investigation into its cause, and a rapid cross-government review of all departments’ cyber defences.\nHe cited “the…",
-      "stazeno": "2026-11-30T16:03:44.403Z",
       "stav": 200
     }
   }
