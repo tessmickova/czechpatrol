@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-03T00:03:30.645Z",
+  "aktualizovano": "2026-12-03T01:33:24.703Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -23,27 +23,19 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-03T00:03:30.645Z",
+      "zkontrolovano": "2026-12-03T01:33:24.703Z",
       "chyba": null
     },
     {
       "klic": "zoom",
       "stav": "omezeni",
-      "popis": "Partially Degraded Service",
-      "incidenty": [
-        {
-          "nazev": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
-          "odkaz": "https://stspg.io/bl75vnhj3bjz",
-          "aktualizovano": "2026-12-01T16:59:20.697-08:00"
-        }
-      ],
+      "popis": "Service Under Maintenance",
+      "incidenty": [],
       "postizene": [
         "Zoom Phone",
-        "Calling (Inbound/Outbound)",
-        "Zoom Phone - APAC",
         "Zoom Phone - EMEA"
       ],
-      "zkontrolovano": "2026-12-03T00:03:30.645Z",
+      "zkontrolovano": "2026-12-03T01:33:24.703Z",
       "chyba": null
     },
     {
@@ -52,7 +44,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-03T00:03:30.645Z",
+      "zkontrolovano": "2026-12-03T01:33:24.703Z",
       "chyba": null
     }
   ]
