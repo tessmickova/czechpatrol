@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-03T13:45:59.702Z",
+  "aktualizovano": "2026-12-03T15:03:11.473Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -23,16 +23,22 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-03T13:45:59.702Z",
+      "zkontrolovano": "2026-12-03T15:03:11.473Z",
       "chyba": null
     },
     {
       "klic": "zoom",
       "stav": "provoz",
       "popis": "All Systems Operational",
-      "incidenty": [],
+      "incidenty": [
+        {
+          "nazev": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
+          "odkaz": "https://stspg.io/1p78yn3v4n4q",
+          "aktualizovano": "2026-12-03T06:29:43.432-08:00"
+        }
+      ],
       "postizene": [],
-      "zkontrolovano": "2026-12-03T13:45:59.702Z",
+      "zkontrolovano": "2026-12-03T15:03:11.473Z",
       "chyba": null
     },
     {
@@ -41,7 +47,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-03T13:45:59.702Z",
+      "zkontrolovano": "2026-12-03T15:03:11.473Z",
       "chyba": null
     }
   ]
