@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-03T18:03:07.055Z",
+  "aktualizovano": "2026-12-03T19:33:22.105Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -7,9 +7,9 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
-          "nazev": "Network Performance Issues in Dallas–Fort Worth",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj",
-          "aktualizovano": "2026-12-02T19:48:04.087Z"
+          "nazev": "Network Performance Issues in Dallas and Amsterdam",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
+          "aktualizovano": "2026-12-03T18:25:52.699Z"
         },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -18,12 +18,12 @@
         }
       ],
       "postizene": [
+        "Amsterdam, Netherlands - (AMS)",
         "Cloudflare Sites and Services",
         "Ahmedabad, India - (AMD)",
-        "Albuquerque, United States - (ABQ)",
-        "Arica, Chile - (ARI)"
+        "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-03T18:03:07.055Z",
+      "zkontrolovano": "2026-12-03T19:33:22.105Z",
       "chyba": null
     },
     {
@@ -32,7 +32,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-03T18:03:07.055Z",
+      "zkontrolovano": "2026-12-03T19:33:22.105Z",
       "chyba": null
     },
     {
@@ -41,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-03T18:03:07.055Z",
+      "zkontrolovano": "2026-12-03T19:33:22.105Z",
       "chyba": null
     }
   ]
