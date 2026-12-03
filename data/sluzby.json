@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-03T04:33:34.898Z",
+  "aktualizovano": "2026-12-03T06:02:59.274Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -23,19 +23,16 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-03T04:33:34.898Z",
+      "zkontrolovano": "2026-12-03T06:02:59.274Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "omezeni",
-      "popis": "Service Under Maintenance",
+      "stav": "provoz",
+      "popis": "All Systems Operational",
       "incidenty": [],
-      "postizene": [
-        "Zoom Phone",
-        "Zoom Phone - EMEA"
-      ],
-      "zkontrolovano": "2026-12-03T04:33:34.898Z",
+      "postizene": [],
+      "zkontrolovano": "2026-12-03T06:02:59.274Z",
       "chyba": null
     },
     {
@@ -44,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-03T04:33:34.898Z",
+      "zkontrolovano": "2026-12-03T06:02:59.274Z",
       "chyba": null
     }
   ]
