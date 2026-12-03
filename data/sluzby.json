@@ -1,16 +1,11 @@
 {
-  "aktualizovano": "2026-12-03T12:04:14.478Z",
+  "aktualizovano": "2026-12-03T13:33:42.596Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
-        {
-          "nazev": "Cloudflare Tunnel and Cloudflare One Client Registration Issues",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j",
-          "aktualizovano": "2026-12-03T11:28:54.682Z"
-        },
         {
           "nazev": "Network Performance Issues in Dallas–Fort Worth",
           "odkaz": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj",
@@ -28,7 +23,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-03T12:04:14.478Z",
+      "zkontrolovano": "2026-12-03T13:33:42.596Z",
       "chyba": null
     },
     {
@@ -37,7 +32,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-03T12:04:14.478Z",
+      "zkontrolovano": "2026-12-03T13:33:42.596Z",
       "chyba": null
     },
     {
@@ -46,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-03T12:04:14.478Z",
+      "zkontrolovano": "2026-12-03T13:33:42.596Z",
       "chyba": null
     }
   ]
