@@ -23,6 +23,10 @@
     "2026-W48": {
       "kdy": "2026-11-27T18:31:01.370Z",
       "prehled": "2026-11-27-vecer"
+    },
+    "2026-W49": {
+      "kdy": "2026-12-04T18:30:23.312Z",
+      "prehled": "2026-12-04-vecer"
     }
   },
   "vystrahy": {},
@@ -793,6 +797,11 @@
       "kdy": "2026-12-04T06:30:28.222Z",
       "zaznamu": 0,
       "neodeslan": "nic od 7/10"
+    },
+    "2026-12-04-vecer": {
+      "kdy": "2026-12-04T18:30:23.312Z",
+      "zaznamu": 0,
+      "messageId": 81
     }
   },
   "navrhy": {
@@ -1521,6 +1530,12 @@
       "cesta": "hned",
       "messageId": 75,
       "prehled": "2026-11-24-vecer"
+    },
+    "i-2026-12-03-sarov-vybuch-jaderne-stredisko": {
+      "kdy": "2026-12-04T19:45:24.207Z",
+      "historie": 1,
+      "cesta": "hned",
+      "messageId": 82
     }
   },
   "snimky": {
@@ -1577,6 +1592,12 @@
       "slug": "polsko-lublinsko-alert-rcb-rusky-dron-2026",
       "styl": "kratka",
       "messageId": 75
+    },
+    "i-2026-12-03-sarov-vybuch-jaderne-stredisko": {
+      "kdy": "2026-12-04T19:45:24.207Z",
+      "slug": "rusko-sarov-vybuch-jaderne-stredisko-2026",
+      "styl": "kratka",
+      "messageId": 82
     }
   },
   "kyber": {

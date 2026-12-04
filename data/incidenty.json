@@ -17063,5 +17063,107 @@
     "novy": true,
     "aiZpracovano": true,
     "lidskyOvereno": true
+  },
+  {
+    "id": "i-2026-12-03-sarov-vybuch-jaderne-stredisko",
+    "slug": "rusko-sarov-vybuch-jaderne-stredisko-2026",
+    "titulek": "Rusko: výbuch v jaderném středisku v Sarově zabil pět lidí; podle ruských úřadů šlo o náhodný výbuch prachové nálože v nejaderném provozu, zvýšenou radiaci nikdo nenaměřil",
+    "kratkyTitulek": "Sarov: výbuch v ruském jaderném středisku, pět mrtvých, radiace nezvýšená",
+    "zeme": "Rusko",
+    "kodZeme": "RU",
+    "kategorie": [
+      "rusko"
+    ],
+    "datumUdalosti": "2026-12-03T00:00:00Z",
+    "datumZjisteni": "2026-12-04T00:00:00Z",
+    "aktualizovano": "2026-12-04T19:44:43.594Z",
+    "zavaznost": "Y1",
+    "jistota": "stredni",
+    "stav": "probiha",
+    "atribuce": "neznama",
+    "puvodce": "neznamy",
+    "druh": "pripad",
+    "fakta": [
+      "Ve čtvrtek 3. 12. 2026 večer vybuchla nálož ve Federálním jaderném středisku v Sarově (Nižněnovgorodská oblast, asi 370 km od Moskvy), kde se vyvíjejí ruské jaderné zbraně. Zemřelo pět zaměstnanců.",
+      "Předseda českého Státního úřadu pro jadernou bezpečnost Štěpán Kochánek řekl, že dosavadní informace nenaznačují jadernou havárii a tu by měření zachytilo. Zvýšenou radioaktivitu podle ORF nezaznamenalo ani Německo.",
+      "Středisko uvádí, že se sama vznítila prachová nálož v provozu na výrobu konvenční munice a oheň nezasáhl prostory se štěpným materiálem. Ruské ministerstvo pro mimořádné situace hlásí, že lidem ani okolí nic nehrozí.",
+      "Kancelář ukrajinského prezidenta jakoukoli účast Ukrajiny odmítla a varovala, že Rusko by ji mohlo z incidentu obvinit, aby ospravedlnilo další údery."
+    ],
+    "neznameho": [
+      "Nezávislé informace o příčině výbuchu nejsou; Sarov je uzavřené město a vše, co o události víme, pochází od ruských úřadů.",
+      "Česko z toho podle dosavadních informací nic neohrožuje a české úřady nic nedoporučují. Měření radiace v Česku zveřejňuje SÚJB."
+    ],
+    "vyznam": "",
+    "eskalacniSpousteče": [],
+    "deeskalacniSignaly": [],
+    "zdroje": [
+      {
+        "nazev": "Deník N — K ruským tvrzením musíme být obezřetní, jadernou havárii už bychom ale zachytili, říká šéf bezpečnostního úřadu",
+        "url": "https://denikn.cz/2279331/k-ruskym-tvrzenim-musime-byt-obezretni-jadernou-havarii-uz-bychom-ale-zachytili-rika-sef-bezpecnostniho-uradu/",
+        "typ": "media",
+        "publikovano": "2026-12-04T13:23:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "BBC News — Five killed in explosion at Russian nuclear centre, officials say",
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo",
+        "typ": "media",
+        "publikovano": "2026-12-04T08:49:00Z",
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "The Guardian — Five killed in fire at Russian nuclear research centre",
+        "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+        "typ": "media",
+        "publikovano": "2026-12-04T13:27:00Z",
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "Novinky.cz — Incident v největším ruském jaderném středisku způsobil náhodný výbuch střelného prachu",
+        "url": "https://www.novinky.cz/clanek/zahranicni-incident-v-nejvetsim-ruskem-jadernem-stredisku-zpusobil-nahodny-vybuch-strelneho-prachu-40612112",
+        "typ": "media",
+        "publikovano": "2026-12-04T12:17:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ORF — Rätseln über „Zwischenfall“ in Atominstitut",
+        "url": "https://orf.at/stories/3450127/",
+        "typ": "media",
+        "publikovano": "2026-12-04T17:25:00Z",
+        "primarni": false,
+        "jazyk": "de"
+      },
+      {
+        "nazev": "Ukrainska Pravda — Russia may accuse Ukraine of involvement in nuclear centre explosion to justify escalation",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066125/",
+        "typ": "media",
+        "publikovano": "2026-12-04T18:21:00Z",
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "SÚJB — Radiační monitorovací síť (měření radiace v Česku)",
+        "url": "https://sujb.gov.cz/en/emergency-preparedness/radiation-monitoring-network",
+        "typ": "primary",
+        "publikovano": null,
+        "primarni": true,
+        "jazyk": "en"
+      }
+    ],
+    "souvisejici": [],
+    "historie": [
+      {
+        "kdy": "2026-12-04T19:44:43.594Z",
+        "text": "Ověřeno a zveřejněno na pokyn provozovatelky.",
+        "novySignal": true
+      }
+    ],
+    "novy": true,
+    "aiZpracovano": true,
+    "lidskyOvereno": true
   }
 ]

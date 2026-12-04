@@ -805,6 +805,7 @@ const NAZVY_SIGNALU = {
   "priprava-mobilizace": "přípravy mobilizace v Rusku",
   "vzdusny-prostor-nato": "narušení vzdušného prostoru Aliance",
   "letecky-poplach-nato": "letecký poplach v zemi Aliance",
+  "jaderny-incident": "výbuch nebo havárie v jaderném zařízení",
 };
 
 
