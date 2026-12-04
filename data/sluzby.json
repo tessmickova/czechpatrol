@@ -1,16 +1,11 @@
 {
-  "aktualizovano": "2026-12-04T19:32:49.092Z",
+  "aktualizovano": "2026-12-04T21:03:14.536Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
-        {
-          "nazev": "Elevated R2 latency for North America region",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6",
-          "aktualizovano": "2026-12-04T19:15:19.466Z"
-        },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "odkaz": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
@@ -23,7 +18,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-04T19:32:49.092Z",
+      "zkontrolovano": "2026-12-04T21:03:14.536Z",
       "chyba": null
     },
     {
@@ -35,7 +30,7 @@
         "Zoom Phone",
         "Zoom Phone - APAC"
       ],
-      "zkontrolovano": "2026-12-04T19:32:49.092Z",
+      "zkontrolovano": "2026-12-04T21:03:14.536Z",
       "chyba": null
     },
     {
@@ -44,7 +39,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-04T19:32:49.092Z",
+      "zkontrolovano": "2026-12-04T21:03:14.536Z",
       "chyba": null
     }
   ]

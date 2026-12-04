@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-04T19:30:44.491Z",
+  "kdy": "2026-12-04T21:00:49.416Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -242,6 +242,7 @@
       "ok": true,
       "stav": null,
       "pocetPolozek": 0,
+      "chyba": "lupa: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
     {
