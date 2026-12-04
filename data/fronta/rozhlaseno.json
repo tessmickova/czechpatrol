@@ -1530,6 +1530,12 @@
       "cesta": "hned",
       "messageId": 75,
       "prehled": "2026-11-24-vecer"
+    },
+    "i-2026-12-03-sarov-vybuch-jaderne-stredisko": {
+      "kdy": "2026-12-04T19:45:24.207Z",
+      "historie": 1,
+      "cesta": "hned",
+      "messageId": 82
     }
   },
   "snimky": {
@@ -1586,6 +1592,12 @@
       "slug": "polsko-lublinsko-alert-rcb-rusky-dron-2026",
       "styl": "kratka",
       "messageId": 75
+    },
+    "i-2026-12-03-sarov-vybuch-jaderne-stredisko": {
+      "kdy": "2026-12-04T19:45:24.207Z",
+      "slug": "rusko-sarov-vybuch-jaderne-stredisko-2026",
+      "styl": "kratka",
+      "messageId": 82
     }
   },
   "kyber": {
