@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-04T09:02:46.524Z",
+  "aktualizovano": "2026-12-04T10:32:48.161Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,26 +18,16 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-04T09:02:46.524Z",
+      "zkontrolovano": "2026-12-04T10:32:48.161Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "omezeni",
-      "popis": "Partially Degraded Service",
-      "incidenty": [
-        {
-          "nazev": "Service Degradation Affecting Zoom Billing and Payments Web Pages.",
-          "odkaz": "https://stspg.io/9njbq9flk6d0",
-          "aktualizovano": "2026-12-04T01:00:55.021-08:00"
-        }
-      ],
-      "postizene": [
-        "Web Portal",
-        "Zoom Subscriptions",
-        "Zoom Website"
-      ],
-      "zkontrolovano": "2026-12-04T09:02:46.524Z",
+      "stav": "provoz",
+      "popis": "All Systems Operational",
+      "incidenty": [],
+      "postizene": [],
+      "zkontrolovano": "2026-12-04T10:32:48.161Z",
       "chyba": null
     },
     {
@@ -46,7 +36,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-04T09:02:46.524Z",
+      "zkontrolovano": "2026-12-04T10:32:48.161Z",
       "chyba": null
     }
   ]
