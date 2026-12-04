@@ -52,6 +52,7 @@ const NAZVY_NALEHAVOSTI = {
   "hranice-cr": "hranice ČR",
   "vzdusny-prostor-nato": "vzdušný prostor Aliance",
   "letecky-poplach-nato": "letecký poplach",
+  "jaderny-incident": "jaderné zařízení",
 };
 
 function stav() {

@@ -835,6 +835,7 @@ export type DruhNaliehavosti =
   | "hranice-cr"
   | "vzdusny-prostor-nato"
   | "letecky-poplach-nato"
+  | "jaderny-incident"
   | "hranice-nato";
 
 export interface Naliehavost {
@@ -951,6 +952,25 @@ const SPOUSTECE: {
       "letecky poplach", "leteckeho poplachu", "letecky alarm", "air attack", "air raid", "air-raid"],
     /* Polské RCB je samo o sobě Polsko; titulek často jmenuje jen vojvodství. */
     kontext: [...NATO_STATY, "rcb", "rzadowe centrum bezpieczenstwa", "lubelsk", "podkarpack"],
+  },
+  {
+    /*
+      Výbuch, požár nebo únik v jaderném zařízení kdekoli (4. 12. 2026,
+      provozovatelka: „Proč to tam dávno není? Lidi je třeba usměrnit
+      a uklidnit.“). Výbuch v ruském jaderném středisku Sarov sběr zachytil
+      od 10:44, ale bez značky — na webu se ztratil mezi ostatními zprávami.
+      Stupeň 2: nahoru ve frontě a v rámečku na webu. Do kanálu jde až po
+      ověření člověkem: neověřený titulek o „jaderném výbuchu“ by lidi
+      vystrašil, ne uklidnil.
+    */
+    druh: "jaderny-incident",
+    stupen: 2,
+    sloveso: ["vybuch", "explod", "explosion", "blast", "pozar", "fire", "havari", "accident", "incident", "zwischenfall", "unik", "leak", "unfall", "brand"],
+    predmet: ["jaderne stredisk", "jadernem stredisk", "jaderneho stredisk", "jaderne vyzkumne stredisk", "jadernem vyzkumnem stredisk",
+      "jaderna elektrarn", "jaderne elektrarn", "jaderny reaktor", "jaderneho reaktor", "jaderne zarizen", "jadernem zarizen", "jaderneho zarizen",
+      "nuclear centre", "nuclear center", "nuclear plant", "nuclear power plant", "nuclear facility", "nuclear research", "nuclear reactor",
+      "atomanlage", "atomkraftwerk", "kernkraftwerk", "atomforschungszentrum", "atominstitut", "unik radiace", "radiation leak"],
+    kontext: [],
   },
   {
     /*

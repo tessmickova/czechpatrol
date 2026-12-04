@@ -522,3 +522,23 @@ describe("polský letecký poplach a narušení vzdušného prostoru", () => {
     expect(odhadniTemata(t).kategorie).not.toContain("drony");
   });
 });
+
+/* Sarov 3.–4. 12. 2026: titulky ze sběru, které tehdy přišly bez značky naléhavosti. */
+describe("výbuch nebo havárie v jaderném zařízení", () => {
+  it("je naléhavé (stupeň 2) česky, anglicky i německy", () => {
+    for (const t of [
+      "Five killed in explosion at Russian nuclear centre, officials say",
+      "Incident v největším ruském jaderném středisku způsobil náhodný výbuch střelného prachu",
+      "Ruské jaderné výzkumné středisko hlásí vážný incident s oběťmi",
+      "Rätseln über „Zwischenfall“ in Atominstitut",
+    ]) {
+      expect(naliehavost(t)?.druh, t).toBe("jaderny-incident");
+      expect(naliehavost(t)?.stupen).toBe(2);
+    }
+  });
+  it("běžné zprávy o elektrárnách a jaderných zbraních ne", () => {
+    expect(naliehavost("Jaderná elektrárna Dukovany vyrobila rekordní množství elektřiny")).toBeNull();
+    expect(naliehavost("Rusko pohrozilo Evropě jadernými zbraněmi kvůli Kaliningradu")).toBeNull();
+  });
+});
+

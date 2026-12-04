@@ -1018,3 +1018,14 @@ na Workers Routes (chyba `/zones/…/workers/routes`). Dokud provozovatelka
 tokenu nepřidá Zone · Workers Routes · Edit (a D1 · Edit, Workers Scripts ·
 Edit, jak píše workflow), osobní čas v telefonu ani nový výchozí klid
 u účtů nepoběží. Noční klid kanálu a telefonů na API nezávisí a platí hned.
+
+### Jaderné zařízení ve sběru (doplněno 4. 12. 2026)
+
+Výbuch v ruském jaderném středisku Sarov (3. 12. večer, 5 mrtvých) sběr
+zachytil 4. 12. od 10:44 (iDNES, Novinky, BBC, Guardian, Deník N), ale bez
+značky naléhavosti, takže se na webu ztratil mezi ostatními zprávami;
+záznam a zprávu do kanálu zveřejnila provozovatelka až večer. Nový druh
+`jaderny-incident` (stupeň 2, platí dva dny): výbuch, požár, havárie nebo
+únik v jaderném zařízení — česky, anglicky, německy; zprávy o elektrárnách
+bez nehody a o jaderných zbraních sem nepatří (test). Do kanálu dál jen po
+ověření člověkem: neověřený titulek o „jaderném výbuchu“ by vystrašil.
