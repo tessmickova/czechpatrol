@@ -1,10 +1,10 @@
 {
-  "nacteno": "2026-12-05T07:28:23.103Z",
-  "odeslano": "2026-12-04T09:28:34.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261204092834.XOCZ50_OKPR_000429",
+  "nacteno": "2026-12-05T10:00:44.512Z",
+  "odeslano": "2026-12-05T09:31:02.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261205093102.XOCZ50_OKPR_000430",
   "vystrahy": [
     {
-      "id": "chmi:Kluzké povrchy:2026-12-04T17:00:00.000Z:Hlavní město Praha,Středočeský,Jihočeský,Plzeňský,Karlovarský,Ústecký,Jihomoravský",
+      "id": "chmi:Kluzké povrchy:2026-12-05T09:29:57.000Z:Hlavní město Praha,Středočeský,Jihočeský,Plzeňský,Karlovarský,Ústecký,Liberecký,Vysočina,Jihomoravský,Olomoucký,Zlínský,Královéhradecký,Pardubický,Moravskoslezský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "kraje",
@@ -15,54 +15,11 @@
           "Plzeňský",
           "Karlovarský",
           "Ústecký",
-          "Jihomoravský"
-        ]
-      },
-      "titulek": "Kluzké povrchy",
-      "text": "Kluzké komunikace v důsledku namrznutí.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
-      "textJe": "zneni-vydavatele",
-      "pokyn": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
-      "vydavatel": "ČHMÚ, Marie Odstrčilová",
-      "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-04T09:28:34.000Z",
-      "platiOd": "2026-12-04T17:00:00.000Z",
-      "platiDo": "2026-12-07T09:00:00.000Z",
-      "odvolano": null,
-      "opraveno": null,
-      "coNevime": [],
-      "jistota": "Likely",
-      "puvod": "ČHMÚ, výstražná služba (CAP)",
-      "detail": null
-    },
-    {
-      "id": "chmi:Kluzké povrchy:2026-12-04T17:00:00.000Z:nezname",
-      "typ": "oficialni-pokyn",
-      "uzemi": {
-        "druh": "nezname",
-        "popis": "Liberecký kraj (Česká Lípa, Nový Bor), Kraj Vysočina (Moravské Budějovice, Pacov, Pelhřimov, Telč), Olomoucký kraj (Konice, Prostějov), Zlínský kraj (Kroměříž, Luhačovice, Uherské Hradiště, Uherský Brod, Valašské Klobouky)"
-      },
-      "titulek": "Kluzké povrchy",
-      "text": "Kluzké komunikace v důsledku namrznutí.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
-      "textJe": "zneni-vydavatele",
-      "pokyn": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
-      "vydavatel": "ČHMÚ, Marie Odstrčilová",
-      "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-04T09:28:34.000Z",
-      "platiOd": "2026-12-04T17:00:00.000Z",
-      "platiDo": "2026-12-07T09:00:00.000Z",
-      "odvolano": null,
-      "opraveno": null,
-      "coNevime": [],
-      "jistota": "Likely",
-      "puvod": "ČHMÚ, výstražná služba (CAP)",
-      "detail": null
-    },
-    {
-      "id": "chmi:Kluzké povrchy:2026-12-04T09:26:27.000Z:Královéhradecký,Pardubický,Moravskoslezský",
-      "typ": "oficialni-pokyn",
-      "uzemi": {
-        "druh": "kraje",
-        "kraje": [
+          "Liberecký",
+          "Vysočina",
+          "Jihomoravský",
+          "Olomoucký",
+          "Zlínský",
           "Královéhradecký",
           "Pardubický",
           "Moravskoslezský"
@@ -74,31 +31,8 @@
       "pokyn": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
       "vydavatel": "ČHMÚ, Marie Odstrčilová",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-04T09:28:34.000Z",
-      "platiOd": "2026-12-04T09:26:27.000Z",
-      "platiDo": "2026-12-07T09:00:00.000Z",
-      "odvolano": null,
-      "opraveno": null,
-      "coNevime": [],
-      "jistota": "Likely",
-      "puvod": "ČHMÚ, výstražná služba (CAP)",
-      "detail": null
-    },
-    {
-      "id": "chmi:Kluzké povrchy:2026-12-04T09:26:27.000Z:nezname",
-      "typ": "oficialni-pokyn",
-      "uzemi": {
-        "druh": "nezname",
-        "popis": "Liberecký kraj (Frýdlant, Jablonec nad Nisou, Jilemnice, Liberec, Semily, Tanvald, Turnov, Železný Brod), Kraj Vysočina (Bystřice nad Pernštejnem, Havlíčkův Brod, Humpolec, Chotěboř, Jihlava, Náměšť nad Oslavou, Nové Město na Moravě, Světlá nad Sázavou, Třebíč, Velké Meziříčí, Žďár nad Sázavou), Olomoucký kraj (Hranice, Jeseník, Lipník nad Bečvou, Litovel, Mohelnice, Olomouc, Přerov, Šternberk, Šumperk, Uničov, Zábřeh), Zlínský kraj (Bystřice pod Hostýnem, Holešov, Otrokovice, Rožnov pod Radhoštěm, Valašské Meziříčí, Vizovice, Vsetín, Zlín)"
-      },
-      "titulek": "Kluzké povrchy",
-      "text": "Kluzké komunikace v důsledku namrznutí.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
-      "textJe": "zneni-vydavatele",
-      "pokyn": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
-      "vydavatel": "ČHMÚ, Marie Odstrčilová",
-      "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-04T09:28:34.000Z",
-      "platiOd": "2026-12-04T09:26:27.000Z",
+      "vydano": "2026-12-05T09:31:02.000Z",
+      "platiOd": "2026-12-05T09:29:57.000Z",
       "platiDo": "2026-12-07T09:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
