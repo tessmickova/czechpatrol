@@ -1,16 +1,11 @@
 {
-  "aktualizovano": "2026-12-05T16:32:28.407Z",
+  "aktualizovano": "2026-12-05T18:02:46.907Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
-        {
-          "nazev": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp",
-          "aktualizovano": "2026-12-05T14:50:54.682Z"
-        },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "odkaz": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
@@ -23,7 +18,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-05T16:32:28.407Z",
+      "zkontrolovano": "2026-12-05T18:02:46.907Z",
       "chyba": null
     },
     {
@@ -35,7 +30,7 @@
         "Zoom Phone",
         "Zoom Phone - APAC"
       ],
-      "zkontrolovano": "2026-12-05T16:32:28.407Z",
+      "zkontrolovano": "2026-12-05T18:02:46.907Z",
       "chyba": null
     },
     {
@@ -44,7 +39,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-05T16:32:28.407Z",
+      "zkontrolovano": "2026-12-05T18:02:46.907Z",
       "chyba": null
     }
   ]
