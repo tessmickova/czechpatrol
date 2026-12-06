@@ -1,12 +1,13 @@
 {
-  "kdy": "2026-12-06T13:07:32.834Z",
+  "kdy": "2026-12-06T21:26:56.416Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": 403,
       "pocetPolozek": 0,
-      "vysledek": "obsah"
+      "chyba": "HTTP 403",
+      "vysledek": "chyba"
     },
     {
       "klic": "vlada",
