@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-06T07:30:50.380Z",
+  "kdy": "2026-12-06T10:00:53.579Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -234,14 +234,14 @@
       "klic": "chmi-cap",
       "ok": true,
       "stav": 200,
-      "pocetPolozek": 1,
+      "pocetPolozek": 2,
       "vysledek": "ok"
     },
     {
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 2,
+      "pocetPolozek": 0,
       "vysledek": "ok"
     },
     {

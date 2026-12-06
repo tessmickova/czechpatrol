@@ -1,10 +1,10 @@
 {
-  "nacteno": "2026-12-06T07:30:50.380Z",
-  "odeslano": "2026-12-05T09:31:02.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261205093102.XOCZ50_OKPR_000430",
+  "nacteno": "2026-12-06T10:00:53.579Z",
+  "odeslano": "2026-12-06T09:23:31.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261206092331.XOCZ50_OKPR_000431",
   "vystrahy": [
     {
-      "id": "chmi:Kluzké povrchy:2026-12-05T09:29:57.000Z:Hlavní město Praha,Středočeský,Jihočeský,Plzeňský,Karlovarský,Ústecký,Liberecký,Vysočina,Jihomoravský,Olomoucký,Zlínský,Královéhradecký,Pardubický,Moravskoslezský",
+      "id": "chmi:Kluzké povrchy:2026-12-06T09:21:09.000Z:Hlavní město Praha,Středočeský,Jihočeský,Plzeňský,Karlovarský,Ústecký,Liberecký,Vysočina,Jihomoravský,Olomoucký,Zlínský,Královéhradecký,Pardubický,Moravskoslezský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "kraje",
@@ -31,13 +31,51 @@
       "pokyn": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
       "vydavatel": "ČHMÚ, Marie Odstrčilová",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-05T09:31:02.000Z",
-      "platiOd": "2026-12-05T09:29:57.000Z",
+      "vydano": "2026-12-06T09:23:31.000Z",
+      "platiOd": "2026-12-06T09:21:09.000Z",
       "platiDo": "2026-12-07T09:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
       "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null
+    },
+    {
+      "id": "chmi:Výhled jevů:2026-12-07T23:00:00.000Z:Hlavní město Praha,Středočeský,Jihočeský,Plzeňský,Karlovarský,Ústecký,Liberecký,Královéhradecký,Pardubický,Vysočina,Jihomoravský,Olomoucký,Zlínský,Moravskoslezský",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "kraje",
+        "kraje": [
+          "Hlavní město Praha",
+          "Středočeský",
+          "Jihočeský",
+          "Plzeňský",
+          "Karlovarský",
+          "Ústecký",
+          "Liberecký",
+          "Královéhradecký",
+          "Pardubický",
+          "Vysočina",
+          "Jihomoravský",
+          "Olomoucký",
+          "Zlínský",
+          "Moravskoslezský"
+        ]
+      },
+      "titulek": "Výhled jevů",
+      "text": "Předběžné varování.\n\nV úterý 8. 12. možné komplikace v dopravě kvůli lokálně vznikající ledovce, ve středu 9. 12. hlavně v Čechách tvorba souvislé sněhové pokrývky a možné komplikace v dopravě.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "vydavatel": "ČHMÚ, Marie Odstrčilová",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-06T09:23:31.000Z",
+      "platiOd": "2026-12-07T23:00:00.000Z",
+      "platiDo": "2026-12-09T23:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Unknown",
       "puvod": "ČHMÚ, výstražná služba (CAP)",
       "detail": null
     }
