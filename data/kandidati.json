@@ -2658,6 +2658,217 @@
     }
   },
   {
+    "id": "k-be978e543de7787a",
+    "zachyceno": "2026-12-07T22:03:00.923Z",
+    "publikovano": "2026-12-07T21:34:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/jonas-cipy-od-nvidie-skoncily-i-v-bombach-pro-rusy-slyseni-huanga-miri-na-vyssi_2612072234_aru",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Jonáš: Čipy od Nvidie skončily i v bombách pro Rusy. Slyšení Huanga míří na vyšší šarže, než je on",
+    "titulekPuvodni": "Jonáš: Čipy od Nvidie skončily i v bombách pro Rusy. Slyšení Huanga míří na vyšší šarže, než je on",
+    "shrnuti": "Ve hře je americká bezpečnost, říká o kauze šéfa firmy Nvidia Jensena Huanga česko-americký investor Ondřej Jonáš. Huanga teď vyšetřuje americký Senát kvůli vztahu s údajnou čínskou špionkou a vývozem čipů do Číny. „To veřejné slyšení míří na daleko vyšší šarže a vyšší hlavy než jen na něj samotného",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-07T22:03:04.068Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-ed20fb9c53654212",
+    "zachyceno": "2026-12-07T22:03:02.184Z",
+    "publikovano": "2026-12-07T21:06:55.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/domov/c/ranny-brifing-bombic-je-definitivne-vinny-kova-ik-nic-ine-ako-oslobodenie-neocakava?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ranný brífing: Bombic je definitívne vinný, Kovařík nič iné ako oslobodenie neočakáva",
+    "titulekPuvodni": "Ranný brífing: Bombic je definitívne vinný, Kovařík nič iné ako oslobodenie neočakáva",
+    "shrnuti": "Prečítajte alebo vypočujte si najdôležitejšie správy.",
+    "kodZeme": "NO",
+    "zeme": "Norsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-07T22:03:04.121Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-4b1be4a5388de2b8",
+    "zachyceno": "2026-12-07T22:03:02.186Z",
+    "publikovano": "2026-12-07T21:03:54.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/ako-by-vyzeral-rusky-utok-na-estonsko-vojnova-hra-odhalila-slabiny-obrany-nato-aj-limity-kremla?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ako by vyzeral ruský útok na Estónsko? Vojnová hra odhalila slabiny obrany NATO aj limity Kremľa",
+    "titulekPuvodni": "Ako by vyzeral ruský útok na Estónsko? Vojnová hra odhalila slabiny obrany NATO aj limity Kremľa",
+    "shrnuti": "Aliancia by nemala dosť vojakov na obranu, aj ak by štáty plnili záväzky, ukázala simulácia ruského útoku.",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "hybridni",
+      "nato",
+      "vojsko",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "utok na",
+      "nato",
+      "vojak",
+      "rusk",
+      "kreml"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-07T22:03:04.164Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-37810ebe7beceb37",
+    "zachyceno": "2026-12-07T22:03:01.687Z",
+    "publikovano": "2026-12-07T21:01:51.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+    "titulekPuvodni": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
+    "shrnuti": "President issues ultimatum as lawmakers scramble to extend government funding beyond end of the week Donald Trump on Monday threatened to end aid to Ukraine and withdraw US troops from Nato countries if Congress does not agree to extend government funding beyond Friday. The president’s ultimatum cam",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "nato"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "scrambl",
+      "nato"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown | Donald Trump | The Guardian\nSkip to main content Skip to navigation\nA man sits in front of a damaged residential building following a Russian strike in the Donetsk region of Ukraine on 12 August 2025 Photograph: Genya Savilov/AFP/Getty Images\nView image in fullscreen\nA man sits in front of a damaged residential building following a Russian strike in the Donetsk region of Ukraine on 12 August 2025 Photograph: Genya Savilov/AFP/Getty Images\nTrump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown\nPresident issues ultimatum as lawmakers scramble to extend government funding beyond end of the week\nDonald Trump on Monday threatened to end aid to Ukraine and withdraw US troops from Nato countries if Congress does not agree to extend government funding beyond Friday.\nThe president’s ultimatum came as lawmakers from both parties scramble to avert a shutdown that will begin after the government’s current funding authorization expires on 11 December. It will be one of the last acts of the Republican-controlled Congress before the newly elected Democratic majorities take…",
+      "stazeno": "2026-12-07T22:03:04.224Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-92b6156c3e10f425",
+    "zachyceno": "2026-12-07T22:03:03.909Z",
+    "publikovano": "2026-12-07T19:58:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4192778-more-than-50-russian-troops-attempting-to-cross-border-neutralised-in-kharkiv-region.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "More than 50 Russian troops attempting to cross border neutralised in Kharkiv region",
+    "titulekPuvodni": "More than 50 Russian troops attempting to cross border neutralised in Kharkiv region",
+    "shrnuti": "In the Southern Slobozhanshchyna sector, fighters from the ‘Gart’ Brigade neutralised more than 50 Russian soldiers who were attempting to cross the border.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hranice",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "border+troops",
+      "border",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "More than 50 Russian troops attempting to cross border neutralised in Kharkiv region\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 08 December 2026, 00:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nIn the Southern Slobozhanshchyna sector, fighters from the &lsquo;Gart&rsquo; Brigade neutralised more than 50 Russian soldiers who were attempting to cross the border.\nThis was reported by the State Border Guard Service of Ukraine , as relayed by Ukrinform.\n\r\n\r\n\r\n\r\n\r\n\r\n&ldquo;At the end of last week, taking advantage of the bad weather, the enemy stepped up its activities in the Southern Slobozhanshchyna sector within the &lsquo;Gart&rsquo; Brigade&rsquo;s defence zone. The number of small infantry groups tasked with crossing the…",
+      "stazeno": "2026-12-07T22:03:04.274Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-e786b19c43f57acf",
+    "zachyceno": "2026-12-07T22:03:01.711Z",
+    "publikovano": "2026-12-07T19:49:39.000Z",
+    "zdroj": {
+      "nazev": "France 24 (anglicky)",
+      "url": "https://www.france24.com/en/tv-shows/the-debate/20261207-putting-words-in-their-mouth-how-far-will-russia-go-after-fake-burnham-macron-transcript",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Putting words in their mouth: how far will Russia go after fake Burnham-Macron transcript?",
+    "titulekPuvodni": "Putting words in their mouth: how far will Russia go after fake Burnham-Macron transcript?",
+    "shrnuti": "Russia may be unable to break through on the battlefield but could Moscow still win the information war and convince enough Europeans to drop support for Kyiv? We’ll dive into the brouhaha over last week’s fake transcript of an Andy Burnham-Emmanuel Macron that has pro-Kremlin outlets amplifying cla",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kreml+europ+war",
+      "russia",
+      "kreml",
+      "kremlin"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Putting words in their mouth: how far will Russia go after fake Burnham-Macron transcript? - The Debate - France 24\nSkip to main content\nVideo content\nProgram\nEurope\nPutting words in their mouth: how far will Russia go after fake Burnham-Macron transcript?\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: French Ambassador to Russia Nicolas de Riviere, who was summoned over the transcript of an alleged phone call between British Prime Minister Andy Burnham and French President Emmanuel Macron, arrives at the Russian Foreign Ministry in Moscow, Russia, December 4, 2026. © Yulia Morozova, REUTERS\n44:43\nIssued on: 07/12/2026 - 20:49\n44:43 min\nShare\nPlay (44:43 min)\nFrom the show\nReading time\n1 min\nRussia may be unable to break through on the battlefield but could Moscow still win the information war and convince enough Europeans to drop support for Kyiv? We’ll dive into the brouhaha over last week’s fake transcript of an Andy…",
+      "stazeno": "2026-12-07T22:03:04.843Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-808ba9a52bdd069a",
     "zachyceno": "2026-12-07T20:02:58.089Z",
     "publikovano": "2026-12-07T19:31:24.000Z",
@@ -10548,206 +10759,6 @@
     "vyrez": {
       "text": "Policie navrhla obžalovat desetičlenný gang kvůli nucení cizinek k prostituci | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPolicie navrhla obžalovat desetičlenný gang kvůli nucení cizinek k prostituci\n\r\n\r\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n3.12.2026, 09:01 \r\n● \r\naktualizace 3.12., 9:01 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nProstitutka čeká na zákazníka. Ilustrační foto. \r\nČTK/Andreas Arnold \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - Policisté navrhli obžalovat deset lidí v kauze nucení žen k provozování prostituce. Většina obviněných jsou cizinci z postsovětského prostoru. Gang podle vyšetřovatelů lákal rusky mluvící dívky do Česka pod nepravdivou legendou o nadstandardně placené práci v masážních salonech. ČTK to dnes…",
       "stazeno": "2026-12-03T09:03:06.574Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-6c366db7b1c44c7f",
-    "zachyceno": "2026-12-03T09:03:01.376Z",
-    "publikovano": "2026-12-03T08:00:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065793/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian attack causes power outages in six Ukrainian regions: several energy workers killed",
-    "titulekPuvodni": "Russian attack causes power outages in six Ukrainian regions: several energy workers killed",
-    "shrnuti": "Some consumers in six Ukrainian oblasts remain without electricity due to Russian attacks. Energy workers have also been killed and injured in these attacks.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "infrastruktura",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "power outage",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack causes power outages in six Ukrainian regions: several energy workers killed | Ukrainska Pravda\nStock photo: PM Serhii Koretskyi on Telegram\nSome consumers in six Ukrainian oblasts remain without electricity due to Russian attacks. Energy workers have also been killed and injured in these attacks.\nSource: Artem Nekrasov , First Deputy Energy Minister\nDetails: Power outages have been recorded in Dnipropetrovsk, Donetsk, Zhytomyr, Odesa, Kharkiv and Chernihiv oblasts.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe situation remains difficult in Kyiv and Dnipropetrovsk oblasts, where grid restrictions are in place due to significant damage to energy equipment.\nScheduled power-cut schedules are in place in most regions, while electricity consumption limits apply to industrial consumers.\n\"Sadly, three workers were killed and six others injured in an enemy attack on Kyiv yesterday. We extend our sincere condolences to the families of those killed,\" the Energy Ministry added.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who…",
-      "stazeno": "2026-12-03T09:03:07.264Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-93555ad98b5ea239",
-    "zachyceno": "2026-12-03T09:02:58.902Z",
-    "publikovano": "2026-12-03T07:47:24.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusove-zasahli-kyjevske-nakupni-centrum-na-miste-jsou-mrtvi-40611799",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rusové zasáhli kyjevské nákupní centrum. Na místě jsou mrtví",
-    "titulekPuvodni": "Rusové zasáhli kyjevské nákupní centrum. Na místě jsou mrtví",
-    "shrnuti": "Ranní útok na nákupní centrum v kyjevském Oboloňském rajónu si vyžádal životy čtyř lidí, informoval ve čtvrtek na platformě Telegram starosta Kyjeva Vitalij Kličko. Rusové zasáhli střechu nákupního centra, která posléze vzplála.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Rusové zasáhli kyjevské nákupní centrum. Na místě jsou mrtví - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nRusové zasáhli kyjevské nákupní centrum. Na místě jsou mrtví\nJaromír Moravec\n1:21\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 3. 12., 8:47\nRanní útok na nákupní centrum v kyjevském Oboloňském rajónu si vyžádal životy čtyř lidí, informoval ve čtvrtek na platformě Telegram starosta Kyjeva Vitalij Kličko. Rusové zasáhli střechu nákupního centra, která posléze vzplála.\nFoto: X.com/SPRAVDI\nZ kyjevského nákupního centra po ruském útoku stoupá kouř\nČlánek\nVarování před náletem se v Kyjevě rozeznělo v 7:53 místního času (6:53 SEČ). Právě během tohoto ruského útoku bylo zasaženo nákupní centrum. Kličko nejprve hlásil pouze výbuch „v blízkosti nákupního centra“ a že na místo míří záchranáři, informuje deník The Kyiv Post .\nReklama\nAž později upřesnil, že Rusové ve skutečnosti zasáhli střechu budovy. „Byla nalezena těla tří obětí. Na místě jsou také zranění. Zdravotníci jim poskytují pomoc,“ zveřejnil Kličko, který krátce na to informoval, že počet mrtvých stoupl na čtyři.\nThe moment of the attack on the \"Oasis\" shopping center in Kyiv. At least 4 people have…",
-      "stazeno": "2026-12-03T09:03:07.321Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-2fe4ba6b40aa0c66",
-    "zachyceno": "2026-12-03T09:03:01.378Z",
-    "publikovano": "2026-12-03T07:47:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065790/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Emergency power outages are in effect in Ukraine",
-    "titulekPuvodni": "Emergency power outages are in effect in Ukraine",
-    "shrnuti": "Ukraine's state grid operator Ukrenergo has implemented emergency power outages in Kyiv, Kyiv Oblast and Kharkiv Oblast on 3 December, advising residents to check regional operators for updates as planned schedules are suspended.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "infrastruktura"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "power outage"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Emergency power cuts imposed in Kyiv and two oblasts, hourly schedules paused | Ukrainska Pravda\nStock photo: open sources\nEmergency power outages have been introduced in the city of Kyiv, as well as in Kyiv and Kharkiv oblasts, during which hourly power-cut schedules are not in effect.\nSource: Ukrenergo , Ukraine's state-owned electricity transmission operator\nDetails: A return to scheduled restrictions will occur as soon as the situation in the power system allows.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nUkrenergo added that current outage schedules should be checked on the official pages of regional distribution system operators.\nBackground: It was previously reported that on 3 December, hourly power outage schedules would be applied throughout the day in several oblasts of Ukraine.\nSubscribe on Patreon to back our journalism long-term.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
-      "stazeno": "2026-12-03T09:03:08.071Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-22f2feb5e390f792",
-    "zachyceno": "2026-12-03T09:03:01.402Z",
-    "publikovano": "2026-12-03T07:41:43.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/03/moscow-accuses-u-s-of-obstructing-journalism-after-homeland-security-detained-a-reporter-for-russian-state-tv-s-channel-one",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Moscow accuses U.S. of obstructing journalism after Homeland Security detained a reporter for Russian state TV’s Channel One",
-    "titulekPuvodni": "Moscow accuses U.S. of obstructing journalism after Homeland Security detained a reporter for Russian state TV’s Channel One",
-    "shrnuti": "U.S. Department of Homeland Security officials detained Russian state TV correspondent Mikhail Akinchenko in Washington, the Russian Embassy in the United States said. Akinchenko reports for Channel One.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "detained+russia",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Moscow accuses U.S. of obstructing journalism after Homeland Security detained a reporter for Russian state TV’s Channel One — Meduza\nSkip to main content\nMoscow accuses U.S. of obstructing journalism after Homeland Security detained a reporter for Russian state TV’s Channel One\nDecember 3, 2026, 7:41 am\nSource: https://t.me/EmbUSA/11497\nU.S. Department of Homeland Security officials detained Russian state TV correspondent Mikhail Akinchenko in Washington, the Russian Embassy in the United States said. Akinchenko reports for Channel One.\nThe reason for his detention has not been disclosed. The embassy said it was looking into what happened.\nIn a formal diplomatic note to the State Department, the embassy asked that Akinchenko’s rights as a Russian citizen be respected “in full.” The note also said it was unacceptable to “use force to intimidate journalists or rely on baseless pretexts to interfere with their work.” The embassy demanded Akinchenko’s immediate release.\nAkinchenko previously worked as a correspondent for the TV station STV-3 in Omsk and later lived in St. Petersburg, where he worked at Channel One’s local bureau. In 2015, a Khakassia resident filed a police complaint…",
-      "stazeno": "2026-12-03T09:03:08.221Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-6bc4f8f0150971c9",
-    "zachyceno": "2026-12-03T15:03:05.070Z",
-    "publikovano": "2026-12-03T07:36:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/rusky-utok-na-kyjev-a-okoli-si-vyzadal-sest-obeti/2910117?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Ruský útok na Kyjev a okolí si vyžádal šest obětí",
-    "titulekPuvodni": "Ruský útok na Kyjev a okolí si vyžádal šest obětí",
-    "shrnuti": "Kyjev/Moskva - Počet obětí ruského útoku na nákupní centrum v Kyjevě stoupl ze tří na čtyři, raněných jsou více než dvě desítky, oznámil starosta Vitalij Kličko. Pátek bude v metropoli dnem smutku za...",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ruský útok na Kyjev a okolí si vyžádal šest obětí | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRuský útok na Kyjev a okolí si vyžádal šest obětí\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n3.12.2026, 08:36 \r\n● aktualizace 3.12., 15:07 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPoškozené obchody nákupního centra v Kyjevě po ruském leteckém útoku, 3. prosince 2026. \r\nAP/Efrem Lukatsky \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKyjev/Moskva - Počet obětí ruského útoku na nákupní centrum v Kyjevě stoupl ze tří na čtyři, raněných jsou více než dvě desítky, oznámil starosta Vitalij Kličko. Pátek bude v metropoli dnem smutku za mrtvé, dodal. Další člověk přišel o život a 13 utrpělo zranění při ruských útocích v okolí hlavního města, uvedly vojenské úřady.…",
-      "stazeno": "2026-12-03T15:03:10.892Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-b1e43242bd4ceeb4",
-    "zachyceno": "2026-12-03T07:33:20.471Z",
-    "publikovano": "2026-12-03T07:33:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4191172-russian-nighttime-attack-injures-nine-in-kharkivs-industrial-district.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian night-time attack injures nine in Kharkiv’s Industrial District",
-    "titulekPuvodni": "Russian night-time attack injures nine in Kharkiv’s Industrial District",
-    "shrnuti": "Nine people were injured in Kharkiv’s Industrial District following a Russian attack on the night of 3 December.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian night-time attack injures nine in Kharkiv’s Industrial District\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nThursday, 03 December 2026, 09:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nNine people were injured in Kharkiv&rsquo;s Industrial District following a Russian attack on the night of 3 December.\nAccording to Ukrinform, the mayor of Kharkiv, Ihor Terekhov, reported this on Telegram .\n\r\n\r\n\r\n\r\n\r\n\r\nHe said, &ldquo;Nine people &ndash; eight women and one man &ndash; were injured as a result of the night-time shelling of the Industrial District. Fortunately, all are in a stable condition.&rdquo;\n\r\n\r\n\r\n\r\n\r\n\r\nOvernight, Terekhov reported that a rocket-propelled drone had struck a road in the Industrial District, shattering…",
-      "stazeno": "2026-12-03T07:33:20.668Z",
       "stav": 200
     }
   }
