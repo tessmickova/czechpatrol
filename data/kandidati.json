@@ -2658,24 +2658,89 @@
     }
   },
   {
-    "id": "k-b4b6a6c02fc54cbf",
-    "zachyceno": "2026-11-16T09:03:21.118Z",
-    "publikovano": "2026-11-16T07:47:00.000Z",
+    "id": "k-8b48e795d3152454",
+    "zachyceno": "2026-12-07T14:04:08.836Z",
+    "publikovano": "2026-12-07T13:43:42.000Z",
     "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/11/16/8063038/",
+      "nazev": "ANSA (Itálie, anglicky)",
+      "url": "https://www.ansa.it/english/news/2026/12/07/italian-neo-fascist-franco-freda-dies-aged-85_a8b61635-663d-4df6-8d9c-bec6f1285cef.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Italian Neo-Fascist Franco Freda dies aged 85",
+    "titulekPuvodni": "Italian Neo-Fascist Franco Freda dies aged 85",
+    "shrnuti": "(ANSA) - ROME, 07 DIC - Franco Freda, a prominent Italian Neo-Fascist militant, died on Monday at his home in the southern city of Avellino at the age of 85, sources said. Freda, who was also a writer and publisher, was initially convicted of involvement in the 1969 bombing in Milan's Piazza Fontana",
+    "kodZeme": "IT",
+    "zeme": "Itálie",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Italian Neo-Fascist Franco Freda dies aged 85 - TopNews - Ansa.it\nSe hai scelto di non accettare i cookie di profilazione e tracciamento, puoi aderire all&rsquo;abbonamento \"Consentless\" a un costo molto accessibile, oppure scegliere un altro abbonamento per accedere ad ANSA.it.\nTi invitiamo a leggere le Condizioni Generali di Servizio , la Cookie Policy e l' Informativa Privacy .\nABBONAMENTO CONSENTLESS\nPuoi leggere tutti i titoli di ANSA.it e 10 contenuti ogni 30 giorni a &euro;16,99/anno\nServizio equivalente a quello accessibile prestando il consenso ai cookie di profilazione pubblicitaria e tracciamento\nDurata annuale (senza rinnovo automatico)\nUn pop-up ti avvertir&agrave; che hai raggiunto i contenuti consentiti in 30 giorni (potrai continuare a vedere tutti i titoli del sito, ma per aprire altri contenuti dovrai attendere il successivo periodo di 30 giorni)\nPubblicit&agrave; presente ma non profilata o gestibile mediante il pannello delle preferenze\nIscrizione alle Newsletter tematiche curate dalle redazioni ANSA.\nALTRI ABBONAMENTI\nPer accedere senza limiti a tutti i contenuti di ANSA.it\nScegli il piano di abbonamento pi&ugrave; adatto alle tue esigenze.\nSe hai cambiato…",
+      "stazeno": "2026-12-07T14:04:09.723Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-e3075d9944a1f31c",
+    "zachyceno": "2026-12-07T14:04:06.737Z",
+    "publikovano": "2026-12-07T13:06:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/durynska-rozvedka-varuje-pred-utoky-novicokem-ohrozeni-jsou-dodavatele-zbrani-na_2612071406_adn",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Ukraine: Estonia sends clear message to Russia by closing border crossings",
-    "titulekPuvodni": "Ukraine: Estonia sends clear message to Russia by closing border crossings",
-    "shrnuti": "Ukrainian Foreign Minister Andrii Sybiha has praised Estonian security services for thwarting a Russian-directed attack on drone maker Threod Systems and urges stronger European pressure on Moscow.",
-    "kodZeme": "EE",
-    "zeme": "Estonsko",
+    "titulek": "Durynská rozvědka varuje před útoky novičokem. Ohroženi jsou dodavatelé zbraní na Ukrajinu",
+    "titulekPuvodni": "Durynská rozvědka varuje před útoky novičokem. Ohroženi jsou dodavatelé zbraní na Ukrajinu",
+    "shrnuti": "Tajná služba německé spolkové země Durynsko varuje před rizikem ruských útoků nervově paralytickou látkou novičok v Německu. Ohroženi jsou podle ní zejména představitelé společností dodávajících zbraně na Ukrajinu. V pondělí zveřejněném rozhovoru s deníkem Handelsblatt na takové nebezpečí upozornil ",
+    "kodZeme": "DE",
+    "zeme": "Německo",
     "kategorie": [
       "hybridni",
-      "drony",
-      "hranice",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "varuje pred utok",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-07T14:04:10.059Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-f0b44dfce45381cb",
+    "zachyceno": "2026-12-07T14:04:09.559Z",
+    "publikovano": "2026-12-07T12:58:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4192592-russian-attack-on-zaporizhzhia-injures-three-people.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian attack on Zaporizhzhia injures three people",
+    "titulekPuvodni": "Russian attack on Zaporizhzhia injures three people",
+    "shrnuti": "Russian invaders have attacked the Voznesenivskyi district of Zaporizhzhia. Three people were injured as a result of two attacks.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
       "rusko"
     ],
     "druhOdhad": "neurceno",
@@ -2683,20 +2748,875 @@
     "zeSite": null,
     "shody": [
       "attack on",
-      "dron",
-      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attack on Zaporizhzhia injures three people\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nMonday, 07 December 2026, 16:04\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nRussian invaders have attacked the Voznesenivskyi district of Zaporizhzhia. Three people were injured as a result of two attacks.\nMykhailo Semikin, head of the Zaporizhzhia Regional Military Administration, wrote about this on Telegram, according to Ukrinform.\n\r\n\r\n\r\n\r\n\r\n\r\n&ldquo;A 35-year-old man has been injured in the Voznesenivskyi district of Zaporizhzhia. A car caught fire as a result of the enemy attack,&rdquo; he wrote.\n\r\n\r\n\r\n\r\n\r\n\r\nThe fire was quickly brought under control. However, the enemy launched another strike on the same district. A residential area was…",
+      "stazeno": "2026-12-07T14:04:10.211Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-1a8ef508296ecb98",
+    "zachyceno": "2026-12-07T13:02:03.772Z",
+    "publikovano": "2026-12-07T12:50:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066475/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russia attacks Ukraine's energy infrastructure nearly 150 times in one week",
+    "titulekPuvodni": "Russia attacks Ukraine's energy infrastructure nearly 150 times in one week",
+    "shrnuti": "Russia carried out nearly 150 targeted attacks on Ukraine's energy infrastructure over the past week, with power outages affecting five oblasts.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "infrastruktura",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "power outage",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russia launches nearly 150 attacks on Ukraine's energy infrastructure in a week | Ukrainska Pravda\nStock photo: Getty Images\nRussia carried out nearly 150 targeted attacks on Ukraine's energy infrastructure over the past week.\nSource : Artem Nekrasov , First Deputy Minister of Energy\nDetails : Overall, nearly 300 incidents resulting in damage to energy, oil and gas infrastructure were recorded over the week.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nAs of the morning of 7 December, some consumers in Zaporizhzhia, Kyiv, Sumy, Kharkiv and Chernihiv oblasts remained without power due to Russian attacks and hostilities.\nEnergy workers are working around the clock to restore electricity supplies, but repeated strikes and constant air-raid warnings are complicating repairs and delaying the restoration of power.\nEmergency power cuts are in effect in Kharkiv Oblast due to equipment damage caused by previous attacks and a drop in voltage in the high-voltage grid. Scheduled power cuts will resume once the situation stabilises.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and…",
+      "stazeno": "2026-12-07T13:02:03.960Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-bf97e32facc2d1d1",
+    "zachyceno": "2026-12-07T13:02:00.856Z",
+    "publikovano": "2026-12-07T12:41:43.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Gloom deepens in German car industry as orders slump",
+    "titulekPuvodni": "Gloom deepens in German car industry as orders slump",
+    "shrnuti": "Fall of nearly 8% month on month in October, while Mercedes has just agreed deal to suspend 35-hour week Why are Europe’s carmakers scrambling to scale back their operations? Business live – latest updates Germany’s car manufacturers suffered a steep slump in orders in October, in the latest sign of",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "scrambl"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Gloom deepens in German car industry as orders slump | Automotive industry | The Guardian\nSkip to main content Skip to navigation\nMercedes has agreed a deal with trade union IG Metall to suspend the 35-hour working week. Photograph: Christoph Steitz/Reuters\nView image in fullscreen\nMercedes has agreed a deal with trade union IG Metall to suspend the 35-hour working week. Photograph: Christoph Steitz/Reuters\nGloom deepens in German car industry as orders slump\nFall of nearly 8% month on month in October, while Mercedes has just agreed deal to suspend 35-hour week\nWhy are Europe’s carmakers scrambling to scale back their operations?\nBusiness live – latest updates\nGermany’s car manufacturers suffered a steep slump in orders in October, in the latest sign of gloom for a sector long considered the backbone of the country’s economy.\nAutomotive industry orders fell by 7.9% in October compared with the previous month, according to official data, pulling the wider factory sector down with it, which declined by 3.1% during the same period.\nManufacturers across Europe have struggled since Russia’s invasion of Ukraine sent energy prices spiralling in 2022 – a situation that has been…",
+      "stazeno": "2026-12-07T13:02:03.997Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-f91db145560a5a2d",
+    "zachyceno": "2026-12-07T13:02:01.581Z",
+    "publikovano": "2026-12-07T12:20:46.000Z",
+    "zdroj": {
+      "nazev": "Denník N (Slovensko)",
+      "url": "https://dennikn.sk/5764696/bombic-je-definitivne-vinny-najvyssi-sud-mu-potvrdil-podmienku/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Bombic je definitívne vinný, Najvyšší súd mu potvrdil podmienku",
+    "titulekPuvodni": "Bombic je definitívne vinný, Najvyšší súd mu potvrdil podmienku",
+    "shrnuti": "Najvyšší súd uznal, že Daniel Bombic je vinný z viacerých extrémistických trestných činov. Potvrdil tak rozhodnutie Špecializovaného trestného súdu z marca. Ten ho odsúdil na štvorročnú podmienku. Ak by ju Bombic porušil, išiel by do väzenia na tri roky. O Bombicovom prípade rozhodol senát 2To, ktor",
+    "kodZeme": "NO",
+    "zeme": "Norsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-07T13:02:04.106Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-f4e37c4b3672923b",
+    "zachyceno": "2026-12-07T12:03:29.980Z",
+    "publikovano": null,
+    "zdroj": {
+      "nazev": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russian attacks kill 7, injure 47, across Ukraine over past day, as glide bomb injures 5 children in Izium.",
+    "titulekPuvodni": "Russian attacks kill 7, injure 47, across Ukraine over past day, as glide bomb injures 5 children in Izium.",
+    "shrnuti": "",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attacks kill 7, injure 47, across Ukraine over past day, as glide bomb injures 5 children in Izium\nWar Russian attacks kill 7, injure 47, across Ukraine over past day, as glide bomb injures 5 children in Izium\nDecember 7, 2026 12:12 pm • 2 min read\nPrefer on Google\nby Léopold Rannou\nA destroyed residential building in Kharkiv Oblast after a Russian glide bomb strike on Izium, Ukraine, on Dec. 7, 2026. (State Emergency Service of Ukraine/Telegram)\nRussian attacks killed seven people and injured 47 others, across Ukraine over the past day, local authorities reported on Dec. 6-7.\nIn Kharkiv Oblast , a Russian glide bomb hit a residential area in the city of Izium on Dec. 7. The morning strike killed two people and injured 11 others, including girls aged 14 and 17, and boys aged 1, 3, and 14, Governor Oleh Syniehubov said.\nRussia also targeted the city of Kharkiv and 10 other settlements in the oblast, killing three people and injuring 11 others, including a 4-year-old boy, Syniehubov said. On Dec. 7, a Russian attack injured seven people in the Osnovianskyi district of Kharkiv, Syniehubov later added, bringing the total number of wounded to 29 across the oblast.\nRussian…",
+      "stazeno": "2026-12-07T12:03:32.790Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-35bddcafff26092d",
+    "zachyceno": "2026-12-07T13:02:03.780Z",
+    "publikovano": "2026-12-07T11:57:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066461/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russian attack damages Ada Rybachuk and Volodymyr Melnychenko Museum-Workshop in Kyiv – photos",
+    "titulekPuvodni": "Russian attack damages Ada Rybachuk and Volodymyr Melnychenko Museum-Workshop in Kyiv – photos",
+    "shrnuti": "A Russian attack on Kyiv on 4 December damaged windows and frames at the Ada Rybachuk and Volodymyr Melnychenko Museum-Workshop, with no casualties reported.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attack damages Rybachuk and Melnychenko Museum | Ukrainska Pravda\nThe team was preparing for the opening of a new exhibition during the Russian attack. Photo: ARVM Museum-Workshop\nThe Museum-Workshop of Ukrainian artists Ada Rybachuk and Volodymyr Melnychenko was damaged in a Russian attack on Kyiv on 4 December, with its windows and frames damaged.\nSource: the museum-workshop team\nDetails: During the attack, the team was inside the museum preparing for a new exhibition scheduled to open on 10 December. The blast wave blew out windows and damaged frames in the building. No one was injured.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote: \"At the time, we were hanging artworks and moving sculptures while preparing the new exhibition. Fortunately, neither people nor artworks were harmed.\"\n\r\n\r\n\r\nARVM Museum-Workshop\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nShattered glass at the museum-workshop\n\r\n\r\n\r\nPhoto: ARVM Museum-Workshop\r\n\r\n\r\n\r\nDetails: The ARVM Museum-Workshop is dedicated to the works of painter and graphic artist Ada Rybachuk and artist, sculptor and architect Volodymyr Melnychenko. They created a series of murals for the Kyiv Palace of Children and Youth, the Central Bus Station and the Memory Park at…",
+      "stazeno": "2026-12-07T13:02:04.299Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-658a465d14959916",
+    "zachyceno": "2026-12-07T12:03:30.271Z",
+    "publikovano": "2026-12-07T11:41:45.000Z",
+    "zdroj": {
+      "nazev": "France 24 (anglicky)",
+      "url": "https://www.france24.com/en/video/20261207-civilians-join-nato-for-estonia-exercises-amid-russian-threat",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Civilians join NATO for Estonia exercises amid Russian threat",
+    "titulekPuvodni": "Civilians join NATO for Estonia exercises amid Russian threat",
+    "shrnuti": "Pikne is Estonian for lightning and the name of the annual NATO military exercises the Baltic State leads, whose third edition is currently underway. A thousand soldiers are deployed, in a civilian area, for exercises that continue until 11 December. French and British troops are joined by members o",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "hybridni",
+      "vojsko",
+      "nato",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "putin+baltic+threat",
+      "troops+deployed",
+      "nato",
+      "eastern flank",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Civilians join NATO for Estonia exercises amid Russian threat - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n02:20\nVideo content\nVideo\nCivilians join NATO for Estonia exercises amid Russian threat\nIssued on: 07/12/2026 - 12:41\nShare\nPikne is Estonian for lightning and the name of the annual NATO military exercises the Baltic State leads, whose third edition is currently underway. A thousand soldiers are deployed, in a civilian area, for exercises that continue until 11 December. French and British troops are joined by members of the Estonian Defense League, an organisation made up of nearly 20,000 civilian volunteers. These exercises are about reinforcing NATO's defences on Europe's Eastern flank, but also about preparing for a possible Russian offensive - and sending a message to Vladimir Putin. Elena Volochine reports from Harju county, Estonia.\nRead more\nRead less\nAdd France 24 to your…",
+      "stazeno": "2026-12-07T12:03:33.270Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-7761423c33870a55",
+    "zachyceno": "2026-12-07T12:03:29.888Z",
+    "publikovano": "2026-12-07T11:41:00.000Z",
+    "zdroj": {
+      "nazev": "ERR News (Estonsko)",
+      "url": "https://news.err.ee/1610217604/traffic-from-russia-to-latvia-spikes-after-estonia-closes-border",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Traffic from Russia to Latvia spikes after Estonia closes border",
+    "titulekPuvodni": "Traffic from Russia to Latvia spikes after Estonia closes border",
+    "shrnuti": "When Estonia closed the country's land border with Russia, politicians hoped Latvia would follow suit. Instead, Latvian Prime Minister Andris Kulbergs directed a series of unusually sharp and sarcastic remarks at Estonia.",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "hranice",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "border+closed",
       "border",
       "russia"
     ],
-    "naliehave": {
-      "druh": "hranice-nato",
-      "stupen": 2,
-      "proc": "sends+border"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Kyiv supports Estonia’s 1 December Russian border closure following Threod Systems arson attempt | Ukrainska Pravda\nAndrii Sybiha. Photo: Sybiha's social media\nMinister of Foreign Affairs Andrii Sybiha has said that Ukraine welcomes Estonia's decision to close all crossing points on its border with Russia from 1 December.\nSource: Sybiha on X (Twitter) ; European Pravda\nDetails: Sybiha noted that Ukraine expresses its full solidarity with Estonia in connection with the attempted arson attack on the Estonian defence company Threod Systems.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote: \"By targeting a European defence company, Russia is demonstrating how far it is prepared to go to undermine Europe's security and obstruct military support for Ukraine.\"\nDetails: The minister commended the Estonian security services for their swift and effective response and called for coordinated action to counter Russian sabotage, intensify pressure on Moscow and ensure accountability for such acts.\nQuote: \"Every such attack must carry a real cost for the aggressor. Estonia's decision to close all border crossing points with Russia as of 1 December sends a clear message that hostile actions have concrete…",
-      "stazeno": "2026-11-16T09:03:21.227Z",
+      "text": "Traffic from Russia to Latvia spikes after Estonia closes border | News | ERR\n{{noticeUi.heading[langCode]}}\n{{infoLink[langCode].label}}\n{{noticeUi.allowAllLabel[langCode]}}\n{{rewokeLabels[langCode]}}\nX !\nNews\nRagnar Kond\n{{1796643660000 | amCalendar}}\nshare Facebook X (Twitter) e-mail\nClosing of the Narva border crossing on December 1, 2026. Source: Sergei Stepanov/ERR\nNews\nWhen Estonia closed the country's land border with Russia, politicians hoped Latvia would follow suit. Instead, Latvian Prime Minister Andris Kulbergs directed a series of unusually sharp and sarcastic remarks at Estonia.\nThe number of vehicles waiting to enter Latvia from Russia at the Grebneva border crossing has increased severalfold this week. Drivers say the line could be as long as 10 kilometers. Latvia has pledged to step up inspections of both travelers and cargo, with the government expected to approve the measures next week.\nThere is virtually no line to cross from Latvia into Russia. According to the Latvian Border Guard, the number of cars with Estonian license plates has increased by 50 percent. Sergei, a driver, said Estonians are now traveling via Latvia. \"The line is seven to eight kilometers…",
+      "stazeno": "2026-12-07T12:03:33.477Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-84cb39deca845a9b",
+    "zachyceno": "2026-12-07T13:02:03.785Z",
+    "publikovano": "2026-12-07T10:56:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066441/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Three cultural institutions damaged in Russian attacks on Zaporizhzhia – video, photos",
+    "titulekPuvodni": "Three cultural institutions damaged in Russian attacks on Zaporizhzhia – video, photos",
+    "shrnuti": "Guided bomb and drone strikes on 5-6 December damaged Zaporizhzhia's Centre for Contemporary Art, Dovzhenko Cinema and Yunyi Chytach children's library, forcing closures and evacuating art.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "sabotaz",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Three Zaporizhzhia cultural sites damaged in 5-6 December attacks | Ukrainska Pravda\nDamage of the art-centre gallery. Photo Yuliia Moldovan\nThe Zaporizhzhia Centre for Contemporary Art, the Dovzhenko Cinema and the Yunyi Chytach (Young Reader) Regional Children's Library were damaged as a result of Russian attacks on Zaporizhzhia on 5 and 6 December.\nSource: Zaporizhzhia BIRUCHIY art-centre ; Dovzhenko Cinema ; Yunyi Chytach Regional Children's Library\nDetails: On the evening of 5 December, Russian forces attacked Zaporizhzhia with guided aerial bombs. The attack damaged buildings in the Voznesenskyi district, including the Dovzhenko Cinema and the Zaporizhzhia Centre for Contemporary Art.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDovzhenko Cinema reported that its staff were unharmed, while windows and glass panes in the building were shattered. Due to the damages, all scheduled film screenings and other events on 6 December were cancelled. Staff are currently clearing the premises and repairing the damage, with resumption of operations to be announced separately.\nHead of the gallery Yuliia Moldovan wrote that the space of the Centre for Contemporary Art was also affected, including the…",
+      "stazeno": "2026-12-07T13:02:04.324Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-3cfc67c63cca52bf",
+    "zachyceno": "2026-12-07T12:03:30.819Z",
+    "publikovano": "2026-12-07T10:54:18.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/NtMg8OM/berlin-prekracuje-doterajsiu-hranicu-podpory-kyjeva-zasadna-zmena-pride-uz-v-januari/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Berlín prekračuje doterajšiu hranicu podpory Kyjeva. Zásadná zmena príde už v januári",
+    "titulekPuvodni": "Berlín prekračuje doterajšiu hranicu podpory Kyjeva. Zásadná zmena príde už v januári",
+    "shrnuti": "Berlín plánuje rozšíriť aj priamu spoluprácu nemeckých spravodajcov s ukrajinskými jednotkami. Nové právomoci majú podliehať súhlasu nezávislého kontrolného orgánu.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "hranice"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "hranic+kontrol"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Berlín prekračuje doterajšiu hranicu podpory Kyjeva. Zásadná zmena príde už v januári | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-1 °C -\nBratislava\npondelok 7. 12.\n7. 12.\nAmbróz\nSprávy dnes 07. Dec 2026 o 11:54\n1 min. čítania\nPridať do Google\nBerlín prekračuje doterajšiu hranicu podpory Kyjeva. Zásadná zmena príde už v januári\n1 fotka v galérii\nVolodoymyr Zelenskyj a Fridrich Merz Zdroj: Reuters\nTASR\nAktuality.sk\nUložiť článok\nBerlín plánuje rozšíriť aj priamu spoluprácu nemeckých spravodajcov s ukrajinskými jednotkami. Nové právomoci majú podliehať súhlasu nezávislého kontrolného orgánu.\nOd 1. januára 2027 nadobudne účinnosť nový zákon o Spolkovej spravodajskej službe (BND), ktorý jej umožní poskytovať Ukrajine súradnice cieľov na území Ruska. Spravodajský web Meduza o tom informuje na základe verejnoprávnej rozhlasovej a televíznej spoločnosti WDR, píše TASR.\nZákon rozširujúci operačné právomoci BND schválil minulý mesiac Spolkový snem. Web pripomína, že po nadobudnutí platnosti zákona sa BND stane „plnohodnotnou spravodajskou službou s operačnými právomocami“, ktorá bude môcť aktívne pôsobiť proti Rusku. V rámci štruktúry spravodajskej služby už…",
+      "stazeno": "2026-12-07T12:03:34.086Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-2b231e3206aa4fe7",
+    "zachyceno": "2026-12-07T12:03:30.785Z",
+    "publikovano": "2026-12-07T10:45:27.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/ziak-v-polsku-planoval-utok-na-spoluziaka-a-hrozil-vybuchom-skoly?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Žiak v Poľsku plánoval útok na spolužiaka a hrozil výbuchom školy",
+    "titulekPuvodni": "Žiak v Poľsku plánoval útok na spolužiaka a hrozil výbuchom školy",
+    "shrnuti": "Žiaka zadržali počas vyučovania.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "sabotaz",
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch",
+      "utok na"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-07T12:03:35.518Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-eb0964c8bbef3b03",
+    "zachyceno": "2026-12-07T12:03:32.220Z",
+    "publikovano": "2026-12-07T10:23:07.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/ue/putin-va-veni-din-nou-zelenski-vrea-ucraina-sub-umbrela-nucleara-britanica-pentru-a-preveni-o-alta-invazie-4068503",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "„Putin va veni din nou”. Zelenski vrea Ucraina sub umbrela nucleară britanică pentru a preveni o altă invazie",
+    "titulekPuvodni": "„Putin va veni din nou”. Zelenski vrea Ucraina sub umbrela nucleară britanică pentru a preveni o altă invazie",
+    "shrnuti": "Ucraina trebuie să se afle sub protecția armelor nucleare ale Marii Britanii, a declarat președintele țării, Volodimir Zelenski. Liderul ucrainean a făcut această afirmație într-un interviu acordat ziarului The Telegraph, răspunzând la întrebarea dacă garanțiile de securitate pentru Kiev ar trebui s",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "hybridni",
+      "nato"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "putin+nato+nuclear",
+      "nato"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "„Putin va veni din nou”. Zelenski vrea Ucraina sub umbrela nucleară britanică pentru a preveni o altă invazie | Digi24\nHOME\nȘtiri\nExterne\nEuropa\n„Putin va veni din nou”. Zelenski vrea Ucraina sub umbrela nucleară britanică pentru a preveni o altă invazie\n„Putin va veni din nou”. Zelenski vrea Ucraina sub umbrela nucleară britanică pentru a preveni o altă invazie\nData publicării: 07.12.2026 12:23\nImagine cu caracter ilustrativ. Foto: Shutterstock Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nUcraina trebuie să se afle sub protecția armelor nucleare ale Marii Britanii, a declarat președintele țării, Volodimir Zelenski. Liderul ucrainean a făcut această afirmație într-un interviu acordat ziarului The Telegraph , răspunzând la întrebarea dacă garanțiile de securitate pentru Kiev ar trebui să includă extinderea asupra sa a „umbrelei nucleare” britanice — după modelul mecanismului aplicabil țărilor NATO.\n„Nimeni din Ucraina nu mai crede acum în hârtii. De aceea spunem: da, umbrela nucleară este un lucru bun. Este important”, a subliniat Zelenski. El a adăugat că, fără un factor concret de descurajare, „Putin va veni din nou”.\nMarea Britanie și Franța…",
+      "stazeno": "2026-12-07T12:03:35.613Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-0172ffad85a71079",
+    "zachyceno": "2026-12-07T12:03:32.652Z",
+    "publikovano": "2026-12-07T10:00:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066425/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Two people injured in Russian attack on Rivne Oblast – photos",
+    "titulekPuvodni": "Two people injured in Russian attack on Rivne Oblast – photos",
+    "shrnuti": "Russian forces have attacked Rivne Oblast, injuring two people and damaging residential buildings and an outbuilding.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Two people injured in Russian attack on Rivne Oblast – photos | Ukrainska Pravda\nA house destroyed in a Russian attack. Photo: State Emergency Service of Ukraine\nRussian forces have attacked Rivne Oblast, injuring two people and damaging residential buildings and an outbuilding.\nSource: State Emergency Service of Ukraine\nQuote: \"Two people have been injured as a result of the Russian attack in Rivne Oblast: residential buildings and an outbuilding damaged.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nA house destroyed in a Russian attack\n\r\n\r\n\r\nPhoto: State Emergency Service of Ukraine\r\n\r\n\r\n\r\nDetails: Rescue workers alongside other emergency services were dealing with the aftermath of the attack at the impact sites.\n\r\n\r\n\r\nA house destroyed in a Russian attack\n\r\n\r\n\r\nPhoto: State Emergency Service of Ukraine\r\n\r\n\r\n\r\nBackground: On the morning of 7 December, Russian forces dropped a guided aerial bomb on a residential area in Izium, Kharkiv Oblast, killing two people and injuring 17 others .\nSubscribe on Patreon to back our journalism long-term.\nRivne Oblast\nState Emergency Service\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRivne Oblast\nThirteen injured as Russians attack Rivne Oblast throughout the…",
+      "stazeno": "2026-12-07T12:03:37.056Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-ee033a5ed0830621",
+    "zachyceno": "2026-12-07T10:03:07.075Z",
+    "publikovano": "2026-12-07T09:54:00.000Z",
+    "zdroj": {
+      "nazev": "ČT24 — hlavní zprávy",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/dva-cesi-pujdou-k-soudu-kvuli-vybuchu-v-chorvatsku-zemrelo-pri-nem-dite-380266",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Dva Češi půjdou k soudu kvůli výbuchu v Chorvatsku. Zemřelo při něm dítě",
+    "titulekPuvodni": "Dva Češi půjdou k soudu kvůli výbuchu v Chorvatsku. Zemřelo při něm dítě",
+    "shrnuti": "Státní zástupce obžaloval dva Čechy kvůli výbuchu u města Obrovac v Chorvatsku, který v červnu 2024 usmrtil dítě a další tři lidi zranil. ČT to sdělil mluvčí Městského státního zastupitelství v Praze Aleš Cimbala. Podle dřívějších informací policie kriminalisté vyšetřovali muže, který dopustil, aby ",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "sabotaz",
+      "zpravodajske",
+      "vojsko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch",
+      "obzalov+vybusn",
+      "policie"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Dva Češi půjdou k soudu kvůli výbuchu v Chorvatsku. Zemřelo při něm dítě — ČT24 — Česká televize\nŽivé vysílání\nTV program\nPočasí\nTeletext\nE-shop\nVše o ČT\nTV poplatky\nKontakty\nSpravovat účet\nOblíbené pořady\nRozkoukaná videa\nPřihlásit se do TV\nOdhlásit se\nDva Češi půjdou k soudu kvůli výbuchu v Chorvatsku. Zemřelo při něm dítě\nMikuláš František Pikhart\n, jch\npřed 9 m minutami | Zdroj: ČT24\nIlustrační snímek\nZdroj: Pexels/Sora Shimazaki\nStátní zástupce obžaloval dva Čechy kvůli výbuchu u města Obrovac v Chorvatsku, který v červnu 2024 usmrtil dítě a další tři lidi zranil. ČT to sdělil mluvčí Městského státního zastupitelství v Praze Aleš Cimbala. Podle dřívějších informací policie kriminalisté vyšetřovali muže, který dopustil, aby si devítiletý chlapec z označeného vojenského cvičiště odnesl výbušné zařízení do auta. Při následné zastávce kvůli poruše vozidla zařízení explodovalo. V případě uznání viny hrozí oběma obžalovaným až deset let vězení.\n„Státní zástupce podal dne 4. prosince 2026 obžalobu na dvě fyzické osoby pro jednání, které bylo na základě důkazů zajištěných a provedených v přípravném řízení kvalifikováno jako přečin obecného ohrožení z nedbalosti,“ uvedl…",
+      "stazeno": "2026-12-07T10:03:09.734Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-50446edadf1ac154",
+    "zachyceno": "2026-12-07T10:03:08.131Z",
+    "publikovano": "2026-12-07T09:44:08.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/AN7OGoc/vybuch-v-bytovke-v-budapesti-zranil-dvoch-ludi-jedneho-museli-vyslobodzovat-spod-trosiek/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Výbuch v bytovke v Budapešti zranil dvoch ľudí. Jedného museli vyslobodzovať spod trosiek",
+    "titulekPuvodni": "Výbuch v bytovke v Budapešti zranil dvoch ľudí. Jedného museli vyslobodzovať spod trosiek",
+    "shrnuti": "Výbuch v budapeštianskom bytovom dome si vyžiadal dvoch zranených. Jeden z nich utrpel ťažké zranenia, ďalší obyvatelia museli opustiť svoje byty.",
+    "kodZeme": "HU",
+    "zeme": "Maďarsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Výbuch v bytovke v Budapešti zranil dvoch ľudí. Jedného museli vyslobodzovať spod trosiek | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-3 °C -\nBratislava\npondelok 7. 12.\n7. 12.\nAmbróz\nSprávy dnes 07. Dec 2026 o 10:44\n1 min. čítania\nPridať do Google\nVýbuch v bytovke v Budapešti zranil dvoch ľudí. Jedného museli vyslobodzovať spod trosiek\n1 fotka v galérii\nMaďarsko, polícia, ilustračná foto. Zdroj: reuters\nTASR\nAktuality.sk\nUložiť článok\nVýbuch v budapeštianskom bytovom dome si vyžiadal dvoch zranených. Jeden z nich utrpel ťažké zranenia, ďalší obyvatelia museli opustiť svoje byty.\nDve osoby utrpeli zranenia pri pondelňajšom výbuchu v bytovke v XIX. budapeštianskom obvode. Záchranári previezli do nemocnice 40-ročného muža s ťažkými zraneniami a 20-ročnú ženu na pozorovanie a ďalšie vyšetrenia. S odvolaním sa na agentúru MTI o tom informuje spravodajca TASR v Budapešti.\nJedného človeka museli hasiči vyslobodiť spod trosiek. Úrad civilnej ochrany pôvodne informoval, že k explózii došlo v rodinnom dome, neskôr správu spresnil s tým, že budova na ulici Kisviola má päť bytov.\nŠkody a presuny obyvateľov\nPo výbuchu sa zrútila bočná stena susedného bytu, ktorý…",
+      "stazeno": "2026-12-07T10:03:10.768Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-0288ec2eefee6dae",
+    "zachyceno": "2026-12-07T10:03:09.543Z",
+    "publikovano": "2026-12-07T09:33:08.000Z",
+    "zdroj": {
+      "nazev": "G4Media (Rumunsko)",
+      "url": "https://www.g4media.ro/mesaje-de-amenintare-cu-bomba-transmise-pe-email-mai-multor-institutii-publice-politia-face-cercetari-ministrul-sanatatii-fac-apel-la-calm-la-responsabilitate-si-la-evitarea-raspandirii.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Mesaje de amenințare cu bombă transmise pe email mai multor instituții publice / Poliția face cercetări / Ministrul Sănătății: „Fac apel la calm, la responsabilitate și la evitarea răspândirii informațiilor neverificate”",
+    "titulekPuvodni": "Mesaje de amenințare cu bombă transmise pe email mai multor instituții publice / Poliția face cercetări / Ministrul Sănătății: „Fac apel la calm, la responsabilitate și la evitarea răspândirii informațiilor neverificate”",
+    "shrnuti": "Duminică și luni au fost transmise mai multe mesaje de amenințare cu bombă unor instituții publice din România. Poliția a stabilit că amenințările nu sunt reale și face cercetări pentru a stabili cine se află în spatele emailurilor de amenințare transmise mai multor instituții. „Atât ieri, 6 decembr",
+    "kodZeme": "RO",
+    "zeme": "Rumunsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Mesaje de amenințare cu bombă transmise pe email mai multor instituții publice\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Articole » Mesaje de amenințare cu bombă transmise pe email mai multor instituții publice / Poliția face cercetări / Ministrul Sănătății: „Fac apel la calm, la responsabilitate și la evitarea răspândirii informațiilor neverificate”\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMesaje de amenințare cu bombă transmise pe email mai multor instituții publice / Poliția face cercetări / Ministrul Sănătății: „Fac apel la calm, la responsabilitate și la evitarea răspândirii informațiilor neverificate”\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n07 dec. 2026 \r\n\r\n\r\n\r\n\r\nDamian Matei &bull; Rareș Constantin\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSursa Foto: Facebook/ Pollitia Romana\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\nUrmărește-ne in Discover\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nDuminică și luni au fost transmise mai multe mesaje de amenințare cu bombă unor instituții publice din România. Poliția a stabilit că amenințările nu sunt reale și face cercetări pentru a stabili cine se află în spatele emailurilor de amenințare transmise mai multor…",
+      "stazeno": "2026-12-07T10:03:12.046Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-c319498842bb49a7",
+    "zachyceno": "2026-12-07T10:03:09.276Z",
+    "publikovano": "2026-12-07T09:04:11.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/actualitate/social/alerta-cu-bomba-la-mai-multe-institutii-medicale-din-romania-precizarile-ministrului-sanatatii-4068343",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Alertă cu bombă la mai multe instituții medicale din România. Precizările ministrului Sănătății",
+    "titulekPuvodni": "Alertă cu bombă la mai multe instituții medicale din România. Precizările ministrului Sănătății",
+    "shrnuti": "Mai multe instituții din România, printre care Ministerul Sănătății și unități medicale, au primit duminică și luni mesaje de amenințare pe adresele oficiale de e-mail. Poliția Română anunță că, în urma verificărilor preliminare efectuate în coordonare cu Serviciul Român de Informații (SRI), nu exis",
+    "kodZeme": "RO",
+    "zeme": "Rumunsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Alertă cu bombă la mai multe instituții medicale din România. Precizările ministrului Sănătății | Digi24\nHOME\nȘtiri\nActualitate\nSocial\nAlertă cu bombă la mai multe instituții medicale din România. Precizările ministrului Sănătății\nAlertă cu bombă la mai multe instituții medicale din România. Precizările ministrului Sănătății\nData actualizării: 07.12.2026 11:04 Data publicării: 07.12.2026 10:59\nAlexandru Rogobete. Foto: Inquam Photos / Octav Ganea Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nMai multe instituții din România, printre care Ministerul Sănătății și unități medicale, au primit duminică și luni mesaje de amenințare pe adresele oficiale de e-mail. Poliția Română anunță că, în urma verificărilor preliminare efectuate în coordonare cu Serviciul Român de Informații (SRI), nu există indicii care să confirme că amenințarea ar fi reală. Ministrul Sănătății, Alexandru Rogobete, a anunțat că autoritățile competente au fost informate și a făcut apel la calm și responsabilitate.\nACTUALIZARE 11:01 „Atât ieri, 6 decembrie, cât şi astăzi, 7 decembrie, Poliţia Română a fost sesizată cu privire la faptul că mai multe instituţii au primit, pe adresele…",
+      "stazeno": "2026-12-07T10:03:13.046Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-735ab920a476f95f",
+    "zachyceno": "2026-12-07T10:03:07.054Z",
+    "publikovano": "2026-12-07T08:35:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-domov/garaz-ktera-spadla-z-nakladniho-auta-komplikuje-dopravu-na-jizni-spojce-na-misto_2612070935_raf",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Garáž, která spadla z nákladního auta, komplikuje dopravu na Jižní spojce. Na místo dorazil jeřáb",
+    "titulekPuvodni": "Garáž, která spadla z nákladního auta, komplikuje dopravu na Jižní spojce. Na místo dorazil jeřáb",
+    "shrnuti": "Dopravu na Jižní spojce v Praze za Lanovým mostem ve směru na Černý most v pondělí komplikuje garáž, která spadla z nákladního auta na vozovku. Tvoří se kolony. Na místo dorazil jeřáb, který garáž naloží. Policie o tom informovala na síti X.",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "sabotaz",
+      "vojsko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "naloz",
+      "policie"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-07T10:03:13.796Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-e4aa70dcf6934721",
+    "zachyceno": "2026-12-07T10:03:08.356Z",
+    "publikovano": "2026-12-07T08:23:56.000Z",
+    "zdroj": {
+      "nazev": "LSM (Lotyšsko, anglicky)",
+      "url": "https://eng.lsm.lv/article/society/society/07.12.2026-two-children-die-in-fire-in-sigulda-municipality-latvia.a675006/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Two children die in fire in Sigulda municipality, Latvia",
+    "titulekPuvodni": "Two children die in fire in Sigulda municipality, Latvia",
+    "shrnuti": "Two children died in a fire in Sigulda Municipality on Monday night, according to the State Fire and Rescue Service (VUGD).",
+    "kodZeme": "LV",
+    "zeme": "Lotyšsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "fire+munic"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Two children die in fire in Sigulda municipality, Latvia / Article\nTwo children die in fire in Sigulda municipality, Latvia\nShare\nFollow: Follow LSM on Google\nPhoto: LETA, Evija Trifanova\nVUGD ugunsdzēsējs\nToday, 10:23\nSociety\nAuthors:\nLSM English (Latvian Public Media)\nTwo children died in a fire in Sigulda Municipality on Monday night, according to the State Fire and Rescue Service (VUGD).\nA call was received at 00.57 regarding a fire in which a two-storey residential house, a car and a minibus were ablaze, covering an area of 140 m&sup2;.\nBefore the VUGD arrived, three people who had been injured in the incident evacuated the building and were handed over to paramedics from the Emergency Medical Service.\nWhen the firefighters and rescue workers arrived at the scene, the building was already ablaze with open flames and the second-floor ceiling had partially collapsed.\nUpon searching the building, two deceased minors were found beneath the collapsed structures.\nVolunteer firefighters from Inčukalns also took part in the fire-fighting operations. At 5.09 am, operations at the scene were concluded.\nSeen a mistake?\nSelect text and press Ctrl+Enter to send a suggested correction to…",
+      "stazeno": "2026-12-07T10:03:13.871Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-7028ba12d8130786",
+    "zachyceno": "2026-12-07T10:03:09.615Z",
+    "publikovano": "2026-12-07T08:16:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066399/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russians drop aerial bomb on residential area in Izium, killing two and injuring three children among others – photos",
+    "titulekPuvodni": "Russians drop aerial bomb on residential area in Izium, killing two and injuring three children among others – photos",
+    "shrnuti": "Russian forces dropped a guided aerial bomb on a residential area of Izium in Kharkiv Oblast on the morning of 7 December, killing two people and injuring at least eight others, including three children.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russians drop aerial bomb on residential area in Izium, killing two and injuring three children among others – photos | Ukrainska Pravda\nPhoto: Kharkiv Oblast Military Administration\nRussian forces dropped a guided aerial bomb on a residential area of Izium in Kharkiv Oblast on the morning of 7 December, killing two people and injuring at least eight others, including three children.\nSource : Oleh Syniehubov , Head of Kharkiv Oblast Military Administration\nQuote from Syniehubov : \"Two people are currently confirmed dead.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPhoto: Kharkiv Oblast Military Administration\n\r\n\r\n\r\n\r\nDetails : Syniehubov said at least eight other people had been injured, including three children.\nAll the emergency services are working at the scene, with operations stepped up.\n\r\n\r\n\r\nPhoto: Kharkiv Oblast Military Administration\n\r\n\r\n\r\n\r\nBackground : Also on the morning of 7 December, Russian forces struck an office building in Kharkiv's Osnovianskyi district with a jet-powered Shahed drone, injuring nine people .\nYour support on Patreon helps us keep the news free and accessible.\nKharkiv Oblast\ncivilian casualties\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKharkiv Oblast\nRussian…",
+      "stazeno": "2026-12-07T10:03:14.949Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-7e8cc1c03f3f57fb",
+    "zachyceno": "2026-12-07T08:04:05.457Z",
+    "publikovano": "2026-12-07T07:56:40.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/3PpOkij/nemecko-vyzyva-cinu-aby-zatlacila-na-putina-wadephul-chce-s-pekingom-hladat-cestu-k-mieru/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nemecko vyzýva Čínu, aby zatlačila na Putina. Wadephul chce s Pekingom hľadať cestu k mieru",
+    "titulekPuvodni": "Nemecko vyzýva Čínu, aby zatlačila na Putina. Wadephul chce s Pekingom hľadať cestu k mieru",
+    "shrnuti": "Peking má podľa Berlína dostatočný vplyv na Moskvu, aby prispel k ukončeniu vojny na Ukrajine. Nemecko chce s Čínou zároveň hľadať diplomatické riešenia konfliktu s Iránom.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "putin+nemeck+konflikt"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Nemecko vyzýva Čínu, aby zatlačila na Putina. Wadephul chce s Pekingom hľadať cestu k mieru | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-3 °C -\nBratislava\npondelok 7. 12.\n7. 12.\nAmbróz\nSprávy dnes 07. Dec 2026 o 08:56\n1 min. čítania\nPridať do Google\nNemecko vyzýva Čínu, aby zatlačila na Putina. Wadephul chce s Pekingom hľadať cestu k mieru\n1 fotka v galérii\nNemecký minister zahraničných vecí Johann Wadephul. Zdroj: reuters\nTASR\nAktuality.sk\nUložiť článok\nPeking má podľa Berlína dostatočný vplyv na Moskvu, aby prispel k ukončeniu vojny na Ukrajine. Nemecko chce s Čínou zároveň hľadať diplomatické riešenia konfliktu s Iránom.\nNemecký minister zahraničných vecí Johann Wadephul v pondelok vyzval na užšiu spoluprácu s Čínou s cieľom nájsť diplomatické riešenia vojen na Ukrajine a v Iráne. Peking by podľa neho mal využiť svoj vplyv na Moskvu a prispieť k ukončeniu bojov. TASR o tom informuje podľa agentúry DPA.\n„Medzinárodná situácia si vyžaduje, aby sme veľmi úzko spolupracovali, vymieňali si informácie a zhodnotili, v akej situácii sa nachádzame,“ povedal Wadephul v Pekingu počas rokovaní s Li-ou Chaj-singom, vedúcim oddelenia pre medzinárodné vzťahy…",
+      "stazeno": "2026-12-07T08:04:07.278Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-7444ade517e53ea4",
+    "zachyceno": "2026-12-07T10:03:09.620Z",
+    "publikovano": "2026-12-07T07:16:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066388/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russians attack Bila Tserkva, damaging hospital, school and residential buildings",
+    "titulekPuvodni": "Russians attack Bila Tserkva, damaging hospital, school and residential buildings",
+    "shrnuti": "Emergency services are documenting damage and dealing with the aftermath of a Russian attack on Bila Tserkva on 7 December. No casualties have been reported.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attack damages civilian and critical infrastructure facilities in Bila Tserkva, Kyiv Oblast | Ukrainska Pravda\nStock photo: Getty Images\nThe Russians attacked the city of Bila Tserkva in Kyiv Oblast on the morning of 7 December, causing damage to civilian infrastructure, including a healthcare facility, an educational institution, residential buildings and a critical infrastructure site.\nSource: Tymur Tkachenko, Head of Kyiv Oblast Military Administration, on Telegram\nQuote: \"The enemy continues to attack Kyiv Oblast. This morning's attack on Bila Tserkva damaged civilian infrastructure, including a medical facility, an educational institution, retail and commercial premises, a house and an apartment block, as well as a critical infrastructure facility.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: Tkachenko said windows in the buildings had been shattered.\nEmergency services are working at the affected sites, documenting the damage and dealing with the aftermath of the attack. No one has been killed or injured.\nYour support on Patreon helps us keep the news free and accessible.\nKyiv Oblast\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKyiv Oblast\nRussians damage Carmelite Sisters' convent…",
+      "stazeno": "2026-12-07T10:03:15.110Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-ec0fd12c9e3a8989",
+    "zachyceno": "2026-12-07T08:04:04.273Z",
+    "publikovano": "2026-12-07T06:30:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/estonsko-uzavrelo-hranice-lotyssko-ne-provoz-do-ruska-a-beloruska-bude-zaviset_2612070800_tez",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Estonsko uzavřelo hranice, Lotyšsko ne. Provoz do Ruska a Běloruska bude záviset na hrozbách",
+    "titulekPuvodni": "Estonsko uzavřelo hranice, Lotyšsko ne. Provoz do Ruska a Běloruska bude záviset na hrozbách",
+    "shrnuti": "Před týdnem Estonsko úplně uzavřelo hranice s Ruskem, a to nejméně na půl roku. Tallinn to zdůvodňuje ruskou agresí a sabotážními útoky, za kterými údajně stojí ruská rozvědka. Hraniční přechody s Ruskem už tak zůstávají otevřené jen v Lotyšsku. I na nich už ale platí zpřísněná bezpečnostní opatření",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "sabotaz",
+      "hranice",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotaz",
+      "hranic+uzavr",
+      "hranice",
+      "hranicni prechod",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-07T08:04:09.108Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-416e259b983f47a4",
+    "zachyceno": "2026-12-07T08:04:07.137Z",
+    "publikovano": "2026-12-07T06:09:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066383/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukraine's air defences down 88 out of 114 Russian drones: strikes recorded at 19 locations, debris falls at six",
+    "titulekPuvodni": "Ukraine's air defences down 88 out of 114 Russian drones: strikes recorded at 19 locations, debris falls at six",
+    "shrnuti": "Russia launched 114 drones against Ukraine. Several attack drones remain airborne, and the attack is ongoing.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "debris+dron",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukraine's air defences destroy 88 Russian drones in overnight attack | Ukrainska Pravda\nInfographic: Ukraine's Air Force\nThe Russians attacked Ukraine with 114 drones on the night of 6-7 December. Early reports have indicated that Ukrainian air defences have shot down 88 UAVs, including 56 jet-powered Shahed drones.\nSource: Ukraine's Air Force\nDetails: The Russians began the attack at 18:00 on 6 December. They used Shahed (78 jet-powered) and Gerbera attack drones, S-8000 Banderol/Dan-T drone- and air-launched cruise missiles and Parodiya decoy UAVs.  The drones were launched from the Russian cities of Oryol and Primorsko-Akhtarsk as well as from Donetsk and Hvardiiske in temporarily occupied Crimea.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nAircraft, anti-aircraft missile units, electronic warfare assets, unmanned systems units and mobile fire groups from Ukraine's defence forces have been involved in repelling the attack.\nQuote: \"As of 08:00, [Ukrainian] air defence forces had destroyed or jammed 88 Shaheds (56 jet-powered), Gerberas and drones of other types. The attack is ongoing, with several Russian drones still in Ukrainian airspace.\nHits by drones have been recorded at 19 locations and the…",
+      "stazeno": "2026-12-07T08:04:09.239Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-45f260d478d7fd68",
+    "zachyceno": "2026-12-07T06:03:19.408Z",
+    "publikovano": "2026-12-07T05:35:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4192419-ukrainian-paratroopers-shoot-down-russian-ajax-v300-reconnaissance-drone-for-first-time.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Ukrainian paratroopers shoot down Russian Ajax V300 reconnaissance drone for first time",
+    "titulekPuvodni": "Ukrainian paratroopers shoot down Russian Ajax V300 reconnaissance drone for first time",
+    "shrnuti": "During Operation Whale in the Oleksandrivka sector, servicemen of the 82nd Bukovyna Air Assault Brigade detected and shot down a Russian Ajax V300 reconnaissance drone for the first time.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "shot down",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukrainian paratroopers shoot down Russian Ajax V300 reconnaissance drone for first time\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nMonday, 07 December 2026, 08:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nDuring Operation Whale in the Oleksandrivka sector, servicemen of the 82nd Bukovyna Air Assault Brigade detected and shot down a Russian Ajax V300 reconnaissance drone for the first time.\nThe brigade reported this on Facebook , according to Ukrinform.\n\r\n\r\n\r\n\r\n&ldquo;During the offensive Operation Whale in the Oleksandrivka sector, warriors of the SUNSTRIKE unmanned systems unit of the 82nd Bukovyna Air Assault Brigade detected and shot down a Russian Ajax V300 reconnaissance UAV for the first time,&rdquo; the statement said.\n\r\n\r\nThe…",
+      "stazeno": "2026-12-07T06:03:19.587Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-40e17efb6e27b617",
+    "zachyceno": "2026-12-07T04:03:04.654Z",
+    "publikovano": "2026-12-07T03:27:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-polytics/4192332-sybiha-sees-shift-in-allies-positions-on-shooting-down-russian-missiles-and-drones-over-ukraine.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Sybiha sees shift in allies' positions on shooting down Russian missiles and drones over Ukraine",
+    "titulekPuvodni": "Sybiha sees shift in allies' positions on shooting down Russian missiles and drones over Ukraine",
+    "shrnuti": "There is a shift in allies' positions on the possibility of shooting down Russian missiles and drones over Ukrainian territory, partly due to Russia's violations of the airspace of EU and NATO countries.",
+    "kodZeme": "EU",
+    "zeme": "EU",
+    "kategorie": [
+      "drony",
+      "nato",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "violat+airspace",
+      "dron",
+      "drone",
+      "airspace",
+      "nato",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Sybiha sees shift in allies' positions on shooting down Russian missiles and drones over Ukraine\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nMonday, 07 December 2026, 06:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThere is a shift in allies' positions on the possibility of shooting down Russian missiles and drones over Ukrainian territory, partly due to Russia's violations of the airspace of EU and NATO countries.\nUkrainian Foreign Minister Andrii Sybiha said this while speaking to journalists on the sidelines of the Charity Fair 2026, Ukrinform's correspondent reports.\n\r\n\r\nHe noted that, within NATO, where decisions are made by consensus, not all member states currently have sufficient political will and resolve to make the relevant…",
+      "stazeno": "2026-12-07T04:03:04.864Z",
       "stav": 200
     }
   },
@@ -9826,954 +10746,6 @@
     "vyrez": {
       "text": "BTA :: Drone Attack on Odesa Leaves One Injured, City Military Administration Head Says\nWorld\nnews.images\nBalkans\nEconomy\nnews.videos\nCulture\nSport\nBG World\nnews.images\nExchange rates\nForeign exchange rate of BNB 03.12.2026\n1 EUR = 1.9558 BGN\n1 USD = 0.9236 EUR\n1 CHF = 1.0885 EUR\n1 GBP = 1.1990 EUR\nBulgarian News Agency\nMy BTA\nLogin\nHave no account?\nsite.bta Drone Attack on Odesa Leaves One Injured, City Military Administration Head Says\nDiana Dukovska , BTA correspondent Svetlana Dragneva\nA shelter sign in Odesa, October 27, 2024 (BTA Photo/Vladimir Shokov)\nOdesa, Ukraine,\n03.12.2026 18:11\n(BTA)\nTags\n#Ukraine\nOne person was injured in a drone attack on Odesa on Thursday evening, Serhiy Lysak, head of the Odesa City Military Administration, said on his Telegram channel. \"The Russians have attacked Odesa once again,\" he said.\nLysak said the strike had damaged warehouses, residential buildings and outbuildings.\nMore than 150,000 ethnic Bulgarians live in Odesa Region, making them the third-largest ethnic group there, according to Ukraine's latest official census. Around 50,000-60,000 Bulgarians live in the city of Odesa itself. The largest compact Bulgarian communities are…",
       "stazeno": "2026-12-03T16:33:36.662Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-6af22672e472de0d",
-    "zachyceno": "2026-12-03T12:03:59.885Z",
-    "publikovano": "2026-12-03T00:00:00.000Z",
-    "zdroj": {
-      "nazev": "The Kyiv Independent",
-      "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russia strikes shopping center in morning attack on Kyiv, killing at least 4 in second day of terror.",
-    "titulekPuvodni": "Russia strikes shopping center in morning attack on Kyiv, killing at least 4 in second day of terror.",
-    "shrnuti": "",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russia strikes shopping center in morning attack on Kyiv, killing at least 4 in second day of terror\nWar Russia strikes shopping center in morning attack on Kyiv, killing at least 4 in second day of terror\nDecember 3, 2026 10:39 am  (Updated:  December 3, 2026 1:54 pm )\n• 2 min read\nPrefer on Google\nby Léopold Rannou\nEmergency workers take an elevator inside a shopping center hit by a Russian strike in Kyiv's Obolonskyi District on Dec. 3, 2026. (State Emergency Service / Telegram)\nEditor's note: This story is ongoing and will be updated regularly.\nRussia struck a shopping center in Kyiv’s Obolonskyi District on Dec. 3, killing at least four people and injuring 29 others, Kyiv Mayor Vitali Klitschko said.\nThe strike comes after two consecutive days of Russian daytime attacks on Kyiv that killed at least 15 people and injured over 120 others. The strikes damaged the British ambassador's residence and the German embassy located in the city center.\nAt around 8:50 a.m. local time, Klitschko reported an explosion in the Obolonskyi District. Klitschko later confirmed the roof of a shopping center was hit.\nThe shopping mall is located directly above the Heroiv Dnipra metro station. The…",
-      "stazeno": "2026-12-03T12:04:11.789Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-98d2eabf3e2a1a9e",
-    "zachyceno": "2026-12-03T00:03:24.170Z",
-    "publikovano": "2026-12-02T22:56:58.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Syrian ex-general accused over chemical weapons use held in France",
-    "titulekPuvodni": "Syrian ex-general accused over chemical weapons use held in France",
-    "shrnuti": "Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebanon, French anti-terror prosecutors said. ",
-    "kodZeme": "FR",
-    "zeme": "Francie",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "arrested+terror"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Syrian ex-general accused over chemical weapons use held in France | Chemical weapons | The Guardian\nSkip to main content Skip to navigation\nA photograph taken in a suburb of Damascus, Syria, in August 2013 purporting to show a UN weapons inspector collecting samples after an alleged chemical attack. Photograph: Local Commitee Of Arbeen/EPA\nView image in fullscreen\nA photograph taken in a suburb of Damascus, Syria, in August 2013 purporting to show a UN weapons inspector collecting samples after an alleged chemical attack. Photograph: Local Commitee Of Arbeen/EPA\nSyrian ex-general accused over chemical weapons use held in France\nBassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say\nSyrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebanon, French anti-terror prosecutors said.\nAl-Hassan was arrested in Beirut on 18 November after an international arrest warrant was issued by France and circulated by Interpol .\n“In execution of the extradition request” from French anti-terror prosecutors, al-Hassan was “handed over today [Wednesday] ……",
-      "stazeno": "2026-12-03T00:03:27.237Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-34ac2f28c6f2c83d",
-    "zachyceno": "2026-12-03T06:02:57.694Z",
-    "publikovano": "2026-12-02T22:50:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065764/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Number of people injured in Russian attack on Kyiv rises to 59, including two-year-old child",
-    "titulekPuvodni": "Number of people injured in Russian attack on Kyiv rises to 59, including two-year-old child",
-    "shrnuti": "A 16-year-old girl is among those killed in Russian attacks on Kyiv on 2 December, while 22 injured people remain in hospital. Damage has been recorded in seven districts of the capital.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attacks on Kyiv leave 10 dead and 59 injured, including toddler | Ukrainska Pravda\nThe effects of a Russian attack on Kyiv on 2 December. Photo: State Emergency Service of Ukraine in Kyiv\nThe number of people injured in Russian attacks on Kyiv on 2 December has risen to 59, including a child. Hits and falling debris have been recorded in seven districts of the city, with damage to residential buildings, infrastructure facilities and cars.\nSource: Kyiv Mayor Vitali Klitschko ; Kyiv City State Administration\nQuote from Klitschko: \"A total of 59 people have been injured in an enemy attack on the capital on 2 December, including a two-year-old child.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: Twenty-two people remain in hospitals across the city.\nKlitschko also said that a 16-year-old girl was among the 10 people killed in Russian attacks on the capital throughout 2 December.\nHits and falling debris were recorded in various districts of Kyiv. Residential buildings, infrastructure facilities, non-residential premises and cars were damaged.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is…",
-      "stazeno": "2026-12-03T06:02:59.207Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-148606bb3b4ddb33",
-    "zachyceno": "2026-12-02T22:32:50.029Z",
-    "publikovano": "2026-12-02T22:17:33.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Pedro Sánchez denies role in alleged plot targeting corruption investigations",
-    "titulekPuvodni": "Pedro Sánchez denies role in alleged plot targeting corruption investigations",
-    "shrnuti": "Outgoing PM says accusations ‘absolutely false’ after Spanish police ask judge to open investigation into him Pedro Sánchez has denied claims he was involved in an alleged plot to sabotage investigations into government corruption after Spanish police asked a national court judge to open an investig",
-    "kodZeme": "ES",
-    "zeme": "Španělsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotage"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Pedro Sánchez denies role in alleged plot targeting corruption investigations | Spain | The Guardian\nSkip to main content Skip to navigation\nThe Guardia Civil’s report claims Sánchez had a ‘relevant role and responsibility’ in the alleged plot. Photograph: Alejandro Martinez/Europa Press/AP\nView image in fullscreen\nThe Guardia Civil’s report claims Sánchez had a ‘relevant role and responsibility’ in the alleged plot. Photograph: Alejandro Martinez/Europa Press/AP\nPedro Sánchez denies role in alleged plot targeting corruption investigations\nOutgoing PM says accusations ‘absolutely false’ after Spanish police ask judge to open investigation into him\nPedro Sánchez has denied claims he was involved in an alleged plot to sabotage investigations into government corruption after Spanish police asked a national court judge to open an investigation into him.\nThe Guardia Civil’s report claims Sánchez, the outgoing prime minister of Spain , had a “relevant role and responsibility” in the alleged plot by a suspected criminal network that sought compromising material on judges, prosecutors and police to “erode” their credibility.\nSánchez said the accusations were “absolutely false”. “I have…",
-      "stazeno": "2026-12-02T22:32:51.995Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-b4797de70aed3875",
-    "zachyceno": "2026-12-02T22:32:50.461Z",
-    "publikovano": "2026-12-02T21:23:29.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/britska-policia-zadrzala-dvoch-ludi-podozrivych-zo-spionaze-pre-iran?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Britská polícia zadržala dvoch ľudí podozrivých zo špionáže pre Irán",
-    "titulekPuvodni": "Britská polícia zadržala dvoch ľudí podozrivých zo špionáže pre Irán",
-    "shrnuti": "Verejnosti bezprostredné nebezpečenstvo nehrozí.",
-    "kodZeme": "GB",
-    "zeme": "Spojené království",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "zadrz+spion",
-      "spionaz"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-02T22:32:52.115Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-f4012bed6f23d88f",
-    "zachyceno": "2026-12-03T07:33:20.516Z",
-    "publikovano": "2026-12-02T21:03:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065753/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "House catches fire after Russian drone strike on Kharkiv, four people injured",
-    "titulekPuvodni": "House catches fire after Russian drone strike on Kharkiv, four people injured",
-    "shrnuti": "Four people have been injured and another four rescued following a Russian attack on Kharkiv's Osnovianskyi district. Firefighters have contained the blaze.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian jet-powered drone strike damages five houses in Kharkiv | Ukrainska Pravda\nA fire. Stock photo: Getty Images\nThe Russians struck a house in the Osnovianskyi district of Kharkiv with a jet-powered drone on the evening of 2 December, causing a fire and injuring four people.\nSource: Kharkiv Mayor Ihor Terekhov ; Oleh Syniehubov , Head of Kharkiv Oblast Military Administration\nDetails: At 22:29, Terekhov reported a jet-powered drone strike on the Osnovianskyi district. He later said that the drone had hit a house.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote from Syniehubov: \"People may be trapped under the rubble.\"\nUpdate: Syniehubov wrote at 22:56 that two people were receiving medical treatment. He initially suggested that people might be trapped under the rubble, but later said this information was not confirmed.\nAccording to updated information from Syniehubov, the number of people injured has risen to four. Another four people have been rescued. The strike damaged five houses. Firefighters have contained the blaze and emergency services are continuing to work at the scene.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than…",
-      "stazeno": "2026-12-03T07:33:22.871Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-54312a3e9a045bc1",
-    "zachyceno": "2026-12-02T21:03:32.857Z",
-    "publikovano": "2026-12-02T20:44:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/estonsko-drony-threod-systems-policie.A261202_204050_zahranicni_jhr#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Estonsko zavřelo hranice, výrobce dronů se ale opět stal terčem pokusu o sabotáž",
-    "titulekPuvodni": "Estonsko zavřelo hranice, výrobce dronů se ale opět stal terčem pokusu o sabotáž",
-    "shrnuti": "Neznámý člověk se pokusil rozbít okno v sídle estonské firmy Threod Systems, která vyrábí drony a dodává je na Ukrajinu. Společnost se v listopadu stala terčem neúspěšné sabotáže, za kterou podle Tallinnu stála Moskva. Estonsko kvůli tomu v úterý nejméně na půl roku uzavřelo hraniční přechody s Rusk",
-    "kodZeme": "EE",
-    "zeme": "Estonsko",
-    "kategorie": [
-      "sabotaz",
-      "hranice",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotaz",
-      "hranic+uzavr",
-      "dron",
-      "hranice",
-      "hranicni prechod",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Estonský výrobce dronů se znovu stal terčem pokusu o sabotáž - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m zobrazov�ny v…",
-      "stazeno": "2026-12-02T21:03:35.542Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-78efe9ff5f826ea1",
-    "zachyceno": "2026-12-02T21:03:35.401Z",
-    "publikovano": "2026-12-02T20:32:03.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4191110-wadephul-germany-will-not-be-intimidated-by-russian-attack-on-embassy-in-kyiv.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Wadephul: Germany will not be intimidated by Russian attack on embassy in Kyiv",
-    "titulekPuvodni": "Wadephul: Germany will not be intimidated by Russian attack on embassy in Kyiv",
-    "shrnuti": "German Foreign Minister Johann Wadephul has vowed that Germany will not be intimidated by Russia and will continue to support Ukraine after a Russian drone damaged the German embassy in Kyiv.",
-    "kodZeme": "DE",
-    "zeme": "Německo",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Wadephul: Germany will not be intimidated by Russian attack on embassy in Kyiv\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 02 December 2026, 23:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nGerman Foreign Minister Johann Wadephul has vowed that Germany will not be intimidated by Russia and will continue to support Ukraine after a Russian drone damaged the German embassy in Kyiv.\nWadephul made the remarks after a meeting of NATO foreign ministers in Brussels, before heading to Lugano, Switzerland, for the OSCE Ministerial Council meeting, Ukrinform reports, citing Tagesspiegel .\n\r\n\r\n&ldquo;We will not allow ourselves to be intimidated or forced to abandon our continued support for Ukraine,&rdquo; Wadephul said.\n\r\n\r\nA Russian…",
-      "stazeno": "2026-12-02T21:03:38.367Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-b3e517b622e2259f",
-    "zachyceno": "2026-12-03T06:02:57.701Z",
-    "publikovano": "2026-12-02T20:05:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065747/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russia strikes Zaporizhzhia again: man killed under rubble, two others injured – photo",
-    "titulekPuvodni": "Russia strikes Zaporizhzhia again: man killed under rubble, two others injured – photo",
-    "shrnuti": "A man has been killed after being trapped under the rubble of a building following a Russian attack on Zaporizhzhia's Oleksandrivskyi district. The strike destroyed houses and damaged outbuildings.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian strike on residential area in Zaporizhzhia kills one person and injures two | Ukrainska Pravda\nDamage caused by Russia. Photo: Zaporizhzhia Oblast Military Administration\nOne person was killed and two injured in a Russian strike on a residential area in the Oleksandrivskyi district of Zaporizhzhia on 2 December.\nSource: Mykhailo Semikin , acting head of Zaporizhzhia Oblast Military Administration; Ivan Fedorov , co-chair of Zaporizhzhia Oblast Defence Council\nQuote from Semikin: \"The enemy attacked a residential area in the Oleksandrivskyi district of Zaporizhzhia.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: Fedorov said the Russian strike had destroyed houses and suggested that someone might be trapped under the rubble. Semikin confirmed that one person was trapped under the rubble. He said the strike had also damaged outbuildings.\nQuote from Semikin: \"Two people – a woman and a man – have been injured. Another person is trapped under the rubble. Rescue workers are trying to free them.\"\n\r\n\r\n\r\nDamage caused by Russia\n\r\n\r\n\r\nPhoto: Ivan Fedorov\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda…",
-      "stazeno": "2026-12-03T06:02:59.238Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-169ba1e0cdce5f69",
-    "zachyceno": "2026-12-02T21:03:35.457Z",
-    "publikovano": "2026-12-02T19:59:24.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/02/russian-court-gives-three-teenage-girls-7-to-nearly-10-years-for-torturing-and-sexually-assaulting-a-14-year-old-cellmate",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian court gives three teenage girls 7 to nearly 10 years for torturing and sexually assaulting a 14-year-old cellmate",
-    "titulekPuvodni": "Russian court gives three teenage girls 7 to nearly 10 years for torturing and sexually assaulting a 14-year-old cellmate",
-    "shrnuti": "The Dmitrov City Court in the Moscow region convicted three teenage girls of sexually assaulting and torturing Anna Zhuravleva, a student held in a pretrial detention center near Moscow, the news outlet Ostorozhno, Novosti reported. The sexual assault convictions were under Part 3 of Article 132 of ",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "convicted+russia",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian court gives three teenage girls 7 to nearly 10 years for torturing and sexually assaulting a 14-year-old cellmate — Meduza\nSkip to main content\nRussian court gives three teenage girls 7 to nearly 10 years for torturing and sexually assaulting a 14-year-old cellmate\nDecember 2, 2026, 7:59 pm\nSource: Ostorozhno Novosti\nThe Dmitrov City Court in the Moscow region convicted three teenage girls of sexually assaulting and torturing Anna Zhuravleva, a student held in a pretrial detention center near Moscow, the news outlet Ostorozhno, Novosti reported. The sexual assault convictions were under Part 3 of Article 132 of the Russian Criminal Code, and the torture convictions were under Part 2 of Article 117.\nYelizaveta Potapova was sentenced to nine years and 11 months in prison and Polina Chelenkova to seven years. The third defendant, a minor identified as Sofia Sh., received nine and a half years in a juvenile correctional facility.\nThe trial was held behind closed doors because Zhuravleva and the defendants were all minors at the time of the abuse and the case concerned sexual offenses against Zhuravleva. At sentencing, the judge said the defendants had already been sentenced…",
-      "stazeno": "2026-12-02T21:03:39.232Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-5f6f6a70a88bb01e",
-    "zachyceno": "2026-12-02T21:03:35.404Z",
-    "publikovano": "2026-12-02T19:48:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4191101-russian-attack-on-kyiv-kills-national-opera-artist-oleksandr-melnyk-injures-several-staff-members.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian attack on Kyiv kills National Opera artist Oleksandr Melnyk, injures several staff members",
-    "titulekPuvodni": "Russian attack on Kyiv kills National Opera artist Oleksandr Melnyk, injures several staff members",
-    "shrnuti": "Honored Artist of Ukraine Oleksandr Melnyk was killed in Russia’s attack on Kyiv on December 2.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack on Kyiv kills National Opera artist Oleksandr Melnyk, injures several staff members\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 02 December 2026, 23:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nHonored Artist of Ukraine Oleksandr Melnyk was killed in Russia&rsquo;s attack on Kyiv on December 2.\nAnatolii Solovianenko, artistic director of the National Opera of Ukraine, announced this on Facebook , Ukrinform reports.\n\r\n\r\n&ldquo;Sadly, today&rsquo;s attack claimed the life of our wonderful longtime colleague, Honored Artist of Ukraine Oleksandr Yosypovych Melnyk. Several other colleagues were injured,&rdquo; he said.\n\r\n\r\n\r\n\r\nOleksandr Melnyk / Photo: National Opera of Ukraine named after T. H.…",
-      "stazeno": "2026-12-02T21:03:39.313Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-01e5faf47910eeec",
-    "zachyceno": "2026-12-02T21:03:35.431Z",
-    "publikovano": "2026-12-02T19:46:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065744/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "One person killed and five injured in Russian attack on Kyiv Oblast – photos",
-    "titulekPuvodni": "One person killed and five injured in Russian attack on Kyiv Oblast – photos",
-    "shrnuti": "One person was killed and five others injured in a Russian attack on Kyiv Oblast on 2 December, with fires extinguished in three districts.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian strike on Kyiv Oblast kills one and injures five | Ukrainska Pravda\nPhoto: State Emergency Service of Ukraine\nOne person has been killed and four injured in Sofiivska Borshchahivka in Kyiv Oblast as a result of a Russian attack on 2 December . A nother person was injured in the Brovary district.\nSource: State Emergency Service of Ukraine\nQuote: \"Kyiv Oblast. One person has been killed and five injured as a result of a Russian attack on the oblast.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPhoto: State Emergency Service of Ukraine\n\r\n\r\n\r\n\r\nDetails: Rescue workers have dealt with the aftermath of strikes in three districts in the oblast. In Sofiivska Borshchahivka in the Bucha district, where one person was killed and four injured, firefighters extinguished fires in three cars.\nIn Vyshneve in the same district, firefighters put out a fire on the sixth floor of a nine-storey apartment building and evacuated 73 residents. Psychologists from the State Emergency Service provided support to 16 people, including six children.\n\r\n\r\n\r\nPhoto: State Emergency Service of Ukraine\n\r\n\r\n\r\n\r\nIn Chabany in the Fastiv district, firefighters rescued one person as they were extinguishing a fire on the 23th…",
-      "stazeno": "2026-12-02T21:03:39.553Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-83caa903133d070e",
-    "zachyceno": "2026-12-02T21:03:35.406Z",
-    "publikovano": "2026-12-02T19:35:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4191097-russian-attack-on-kyiv-region-leaves-one-dead-five-injured.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian attack on Kyiv region leaves one dead, five injured",
-    "titulekPuvodni": "Russian attack on Kyiv region leaves one dead, five injured",
-    "shrnuti": "A Russian attack on the Kyiv region killed one person and injured five others.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack on Kyiv region leaves one dead, five injured\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 02 December 2026, 23:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nA Russian attack on the Kyiv region killed one person and injured five others.\nThe State Emergency Service of Ukraine reported the casualties on Facebook, Ukrinform reports.\n\r\n\r\n&ldquo;Russian forces attacked settlements in the Kyiv region. Emergency crews extinguished fires, rescued and evacuated residents in three districts,&rdquo; the statement said.\n\r\n\r\nIn Vyshneve, Bucha district, a fire broke out on the seventh floor of a nine-story residential building. Rescuers extinguished the blaze and evacuated 73 residents. Emergency service psychologists…",
-      "stazeno": "2026-12-02T21:03:39.597Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-b3a2e0a457d0eb0c",
-    "zachyceno": "2026-12-02T19:33:25.608Z",
-    "publikovano": "2026-12-02T19:23:09.000Z",
-    "zdroj": {
-      "nazev": "Politico Europe",
-      "url": "https://www.politico.eu/article/russian-strike-damages-german-embassy-kyiv/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "German embassy damaged as Russia bombards Kyiv yet again",
-    "titulekPuvodni": "German embassy damaged as Russia bombards Kyiv yet again",
-    "shrnuti": "German Foreign Minister Johann Wadephul said the attack would not deter his country from supporting Ukraine.",
-    "kodZeme": "DE",
-    "zeme": "Německo",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "German embassy damaged as Russia bombards Kyiv yet again – POLITICO\nSkip to main content\nAdvertisement\nA wave of Russian drone and missile attacks launched on Kyiv and Kharkiv Wednesday killed 15 people and damaged the German embassy.\n“All day today, the Russians have been terrorizing Kyiv and the region with Shahed drones,” Ukrainian President Volodymyr Zelenskyy wrote on social media.\nIn Kyiv, Russian drones struck residential buildings and energy infrastructure, with multiple residential buildings catching fire. The Kyiv City Military Administration estimated the death toll at nine by Wednesday evening.\nAdvertisement\nIn Kharkiv, a Russian attack hit the city’s main bus station , killing six people. Kharkiv regional governor Oleh Syniehubov called it “another brutal strike by the Russian army on civilian infrastructure and innocent people who were simply waiting for transport.”\nThe bombardment of Kyiv continued in the afternoon near the National Opera, with a drone hitting “right by the entrance of the German embassy,” the Ukrainian Defense Ministry reported .\nDebris fell onto the road, and vehicles in a nearby parking area caught fire, Kyiv Mayor Vitali Klitschko added .…",
-      "stazeno": "2026-12-02T19:33:28.658Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-376797994cdf291d",
-    "zachyceno": "2026-12-02T19:33:24.710Z",
-    "publikovano": "2026-12-02T19:20:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-svet/na-provokace-nasazuje-rusko-levne-rakety-a-drony-pro-nato-je-sestrelovani-drazsi_2612022020_adn",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Na provokace nasazuje Rusko levné rakety a drony. Pro NATO je sestřelování dražší, říká Smetana",
-    "titulekPuvodni": "Na provokace nasazuje Rusko levné rakety a drony. Pro NATO je sestřelování dražší, říká Smetana",
-    "shrnuti": "Spojené státy nebudou mít námitky, pokud by se Polsko jako partner v NATO rozhodlo sestřelovat ruské rakety nad Ukrajinou, řekl ve středu novinářům americký ministr zahraničí Marco Rubio na schůzce ministrů zahraničí Aliance. „Je to signalizace toho, že pokud je to evropská záležitost, evropské stát",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "drony",
-      "nato",
-      "rusko",
-      "cr"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sestrel",
-      "dron",
-      "nato",
-      "aliance",
-      "rusk",
-      "radiozurnal"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-02T19:33:28.727Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-d4175826b5ce7827",
-    "zachyceno": "2026-12-02T21:03:35.434Z",
-    "publikovano": "2026-12-02T19:18:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065740/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Council of Europe secretary general expresses solidarity with Ukraine after Russian strikes on Kyiv",
-    "titulekPuvodni": "Council of Europe secretary general expresses solidarity with Ukraine after Russian strikes on Kyiv",
-    "shrnuti": "Council of Europe Secretary General Alain Berset has said he is deeply disturbed by Russia's 2 December attack on Kyiv that killed at least 10 people.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Council of Europe condemns deadly Russian strike on Kyiv | Ukrainska Pravda\nAlain Berset. Photo: Getty Images\nAlain Berset, Secretary General of the Council of Europe, has said he is \" deeply disturbed \" by the large-scale Russian strike on Kyiv on 2 December which killed at least 10 people.\nSource: Berset on X (Twitter) , as reported by European Pravda\nDetails: Berset sent his condolences to those affected by the Russian attacks and the families of those killed.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\" Deeply disturbed to see Kyiv struck at its heart as another Russian attack claims at least eight lives and leaves many more wounded. My thoughts are with the victims, their families and all those affected ,\" he wrote.\nBerset declared that the Council of Europe will continue working to hold those responsible to account and expressed the Council's support for Ukraine.\nBackground:\nAt least 10 people have been killed as a result of Russian attacks on Kyiv on 2 December, and the number of people injured has risen to more than 50.\nOn 2 December, a Russian drone strike on Kyiv damaged the facade and windows of the German Embassy building . No embassy staff were injured.\nEuropean Commission President…",
-      "stazeno": "2026-12-02T21:03:39.802Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-1840a6878820842c",
-    "zachyceno": "2026-12-02T19:33:28.527Z",
-    "publikovano": "2026-12-02T19:15:03.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/02/latvia-won-t-follow-estonia-in-closing-its-russian-border-for-now",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Latvia won’t follow Estonia in closing its Russian border — for now",
-    "titulekPuvodni": "Latvia won’t follow Estonia in closing its Russian border — for now",
-    "shrnuti": "For now, Latvia won’t follow Estonia’s lead in closing its border with Russia. Latvia’s National Security Council made the decision at a meeting this week. Latvia will, however, tighten border controls. The Interior Ministry is to propose specific steps.",
-    "kodZeme": "LV",
-    "zeme": "Lotyšsko",
-    "kategorie": [
-      "hranice",
-      "diplomacie",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "border controls",
-      "national security council",
-      "border",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Latvia won’t follow Estonia in closing its Russian border — for now — Meduza\nSkip to main content\nLatvia won’t follow Estonia in closing its Russian border — for now\nDecember 2, 2026, 7:15 pm\nSource: President of Latvia\nFor now, Latvia won’t follow Estonia’s lead in closing its border with Russia. Latvia’s National Security Council made the decision at a meeting this week. Latvia will, however, tighten border controls. The Interior Ministry is to propose specific steps.\nThe National Security Council also said that “further restrictive measures” could be introduced if border security worsens.\nOn December 1, Estonia fully closed its border with Russia for at least six months. An act of sabotage at the defense company Threod Systems prompted the closure. But Estonian Foreign Minister Margus Tsahkna said “increasing pressure” on Russia was the real aim of the closure.\nBaltic states and the border with Russia\nEstonia is closing its border with Russia after an alleged sabotage attempt — and preparing to move government services to the cloud in case of invasion\nnews\n16 days ago\n‘Let’s stop feeding the bear’  In Latvia’s easternmost region, ordinary people navigate growing militarization…",
-      "stazeno": "2026-12-02T19:33:28.781Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-186bb6ea23e32d1b",
-    "zachyceno": "2026-12-02T19:33:28.530Z",
-    "publikovano": "2026-12-02T19:10:12.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/02/france-expels-two-russians-who-flew-a-drone-over-les-invalides-in-paris-home-to-military-and-government-institutions",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "France expels two Russians who flew a drone over Les Invalides in Paris, home to military and government institutions",
-    "titulekPuvodni": "France expels two Russians who flew a drone over Les Invalides in Paris, home to military and government institutions",
-    "shrnuti": "French authorities detained and then expelled two Russian citizens who flew a drone over Les Invalides in Paris, AFP and La Tribune reported, citing sources.",
-    "kodZeme": "FR",
-    "zeme": "Francie",
-    "kategorie": [
-      "zpravodajske",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "detained+russia",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "France expels two Russians who flew a drone over Les Invalides in Paris, home to military and government institutions — Meduza\nSkip to main content\nFrance expels two Russians who flew a drone over Les Invalides in Paris, home to military and government institutions\nDecember 2, 2026, 7:10 pm\nSource: Le Figaro\nFrench authorities detained and then expelled two Russian citizens who flew a drone over Les Invalides in Paris, AFP and La Tribune reported, citing sources.\nA local police surveillance system spotted the drone. The drone was confiscated, and its operators were detained nearby shortly afterward. Their names have not been released. The only detail given about their names is that they share a last name. They are likely related. Why they flew the drone is unknown.\nThe reports did not specify when the incident occurred.\nLes Invalides is an architectural landmark. Besides museums and a military burial site, the complex houses two major security agencies: the General Secretariat for Defense and National Security and France’s National Agency for Information Systems Security.\nThe Paris incident comes as reports of drone flights over military sites and factories in Europe have grown…",
-      "stazeno": "2026-12-02T19:33:28.830Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-474940852f5c69ac",
-    "zachyceno": "2026-12-02T21:03:33.348Z",
-    "publikovano": "2026-12-02T19:10:08.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/fashion/2026/dec/02/chanels-love-letter-to-italy-delivers-colour-movement-and-joy",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Chanel’s love letter to Italy delivers colour, movement – and joy",
-    "titulekPuvodni": "Chanel’s love letter to Italy delivers colour, movement – and joy",
-    "shrnuti": "Matthieu Blazy’s playful tribute to Roman culture features farfalle -shaped tweed and cherubic putti frolicking on Italian silks To a soundtrack of high heels click-clacking across a cobbled piazza, Chanel’s show in Rome opened with a voluptuous model in 1950s flicked eyeliner sashaying the catwalk ",
-    "kodZeme": "IT",
-    "zeme": "Itálie",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Chanel’s love letter to Italy delivers colour, movement – and joy | Chanel | The Guardian\nSkip to main content Skip to navigation\nIn the two years since Matthieu Blazy took over Chanel, he has made the house stand for joy. Photograph: Stéphane Cardinale/Corbis/Getty Images\nView image in fullscreen\nIn the two years since Matthieu Blazy took over Chanel, he has made the house stand for joy. Photograph: Stéphane Cardinale/Corbis/Getty Images\nChanel’s love letter to Italy delivers colour, movement – and joy\nMatthieu Blazy’s playful tribute to Roman culture features farfalle -shaped tweed and cherubic putti frolicking on Italian silks\nTo a soundtrack of high heels click-clacking across a cobbled piazza, Chanel’s show in Rome opened with a voluptuous model in 1950s flicked eyeliner sashaying the catwalk in a bombshell black dress. It was as if Anita Ekberg had walked straight out of the Trevi fountain in Fellini’s La Dolce Vita and on to the catwalk. For this “love letter to Italy”, staged in the marble halls of the Palazzo Farnese, Chanel turned on the charm with playful winks to Roman culture: there was boucle tweed woven in the butterfly shape of farfalle pasta, Sophia Loren cat’s…",
-      "stazeno": "2026-12-02T21:03:39.836Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ef405c91ede1ed1d",
-    "zachyceno": "2026-12-02T19:33:28.534Z",
-    "publikovano": "2026-12-02T18:59:52.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/02/journalists-identify-one-of-the-pilots-killed-in-ukraine-s-drone-attack-on-the-port-of-ust-luga-outside-st-petersburg-russia-has-not-officially-acknowledged-any-losses",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Journalists identify one of the pilots killed in Ukraine’s drone attack on the port of Ust-Luga outside St. Petersburg. (Russia has not officially acknowledged any losses.)",
-    "titulekPuvodni": "Journalists identify one of the pilots killed in Ukraine’s drone attack on the port of Ust-Luga outside St. Petersburg. (Russia has not officially acknowledged any losses.)",
-    "shrnuti": "Roman Togachev, 31, was one of seven pilots killed in an attack on Ust-Luga in the Leningrad region on the night of November 10-11. The St. Petersburg news outlet Bumaga reported that his brother announced his death in a social media post.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Journalists identify one of the pilots killed in Ukraine’s drone attack on the port of Ust-Luga outside St. Petersburg. (Russia has not officially acknowledged any losses.) — Meduza\nSkip to main content\nJournalists identify one of the pilots killed in Ukraine’s drone attack on the port of Ust-Luga outside St. Petersburg. (Russia has not officially acknowledged any losses.)\nDecember 2, 2026, 6:59 pm\nSource: Bumaga\nRoman Togachev, 31, was one of seven pilots killed in an attack on Ust-Luga in the Leningrad region on the night of November 10-11. The St. Petersburg news outlet Bumaga reported that his brother announced his death in a social media post.\nBumaga / Telegram\nTogachev’s wife initially confirmed to reporters that her husband had been killed on November 11 over the Leningrad region. She later said he had died “somewhere else” — “not in St. Petersburg, but nearby.” She declined to say exactly where.\nTogachev was born in the village of Azovy, near Salekhard. In 2013, he enrolled at the Syzran Higher Military Aviation School, and just a year later he signed a contract to serve in the military, Bumaga reported.\nAccording to his brother’s post, Togachev rose to the rank of guards…",
-      "stazeno": "2026-12-02T19:33:29.049Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-97e0fea31ff6a801",
-    "zachyceno": "2026-12-02T19:33:26.234Z",
-    "publikovano": "2026-12-02T18:58:46.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/jR35T0c/volydymyr-zelenskyj-nasi-vojaci-velmi-statocne-brania-liniu-pri-stepnohirsku-a-lukianivskom/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ukrajinská armáda bráni Záporožie pred ruským útokom a získava späť územie",
-    "titulekPuvodni": "Ukrajinská armáda bráni Záporožie pred ruským útokom a získava späť územie",
-    "shrnuti": "Ukrajinské jednotky pri Záporoží podľa Zelenského nielen bránia líniu ale aj zostreľujú ruské drony, kĺzavé bomby a lietadlá. Hlásia výrazné územné zisky.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "drony",
-      "vojsko",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "dron",
-      "armada",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ukrajinská armáda bráni Záporožie pred ruským útokom a získava späť územie | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-6 °C -\nBratislava\nstreda 2. 12.\n2. 12.\nBibiána\nSvet dnes 02. Dec 2026 o 19:58\n1 min. čítania\nPridať do Google\nUkrajinská armáda bráni Záporožie pred ruským útokom a získava späť územie\n1 fotka v galérii\nUkrajinský prezident Volodymyr Zelenskyj v Londýne. Zdroj: HENRY NICHOLLS/Pool via REUTERS\nTASR\nAktuality.sk\nUložiť článok\nUkrajinské jednotky pri Záporoží podľa Zelenského nielen bránia líniu ale aj zostreľujú ruské drony, kĺzavé bomby a lietadlá. Hlásia výrazné územné zisky.\nUkrajinské sily zastavili ruský postup smerom k mestu Záporožie a v tomto roku znovu získali stovky štvorcových kilometrov územia, vyhlásil ukrajinský prezident Volodymyr Zelenskyj v stredu počas návštevy na fronte. Upozornila na to agentúra Reuters, píše TASR.\nUkrajinské sily zastavili ruský postup k mestu Záporožie.\nPrezident Zelenskyj navštívil obrancov v oblasti Stepnohirsk.\nBrigáda bráni Záporožie pred dronmi a kĺzavými bombami.\nUkrajina znova získala 875 štvorcových kilometrov územia.\nRuský postup na fronte sa podľa analytikov spomalil.\nPrezident na…",
-      "stazeno": "2026-12-02T19:33:29.401Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-7a6debb1f97a7801",
-    "zachyceno": "2026-12-02T19:33:24.805Z",
-    "publikovano": "2026-12-02T18:50:41.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/zahranicni-ruske-dronove-utoky-v-kyjeve-a-okoli-zabily-osm-lidi-oznamil-zelenskyj-poskodily-take-nemecke-velvyslanectvi-40611756",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ruské dronové útoky v Kyjevě a okolí zabily osm lidí, oznámil Zelenskyj. Poškodily také německé velvyslanectví",
-    "titulekPuvodni": "Ruské dronové útoky v Kyjevě a okolí zabily osm lidí, oznámil Zelenskyj. Poškodily také německé velvyslanectví",
-    "shrnuti": "Nejméně deset lidí zahynulo a desítky dalších byly zraněny ve středu během ruských dronových útoků na Kyjev a jeho okolí. Podle ukrajinského prezidenta Volodymyra Zelenského jeden z bezpilotních letounů zasáhl historické centrum metropole nedaleko Národní opery Ukrajiny a poškozeno bylo také německé",
-    "kodZeme": "DE",
-    "zeme": "Německo",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "dron+zasahl",
-      "dron",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ruské dronové útoky v Kyjevě a okolí zabily deset lidí, oznámil Zelenskyj. Poškodily také německé velvyslanectví - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nRuské dronové útoky v Kyjevě a okolí zabily deset lidí, oznámil Zelenskyj. Poškodily také německé velvyslanectví\nTaťána Voců\n2:53\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 2. 12., 19:50 Aktualizováno dnes 19:57\nNejméně deset lidí zahynulo a desítky dalších byly zraněny ve středu během ruských dronových útoků na Kyjev a jeho okolí. Podle ukrajinského prezidenta Volodymyra Zelenského jeden z bezpilotních letounů zasáhl historické centrum metropole nedaleko Národní opery Ukrajiny a poškozeno bylo také německé velvyslanectví. Berlín v reakci prohlásil, že se nenechá zastrašit a bude Ukrajině dál pomáhat.\nNásledky ruského útoku na centrum Kyjeva Video: Volodymyr Zelenskyy/X\nČlánek\n„Rusové dnes (ve středu) po celý den terorizují Kyjev a jeho okolí drony typu Šáhid. Zasáhli historické centrum města, nedaleko Národní opery Ukrajiny. Poškozeno bylo také německé velvyslanectví,“ uvedl Zelenskyj na síti X .\nReklama\nPodle něj od středečního rána ruské drony útočily na obytné domy a energetickou infrastrukturu.…",
-      "stazeno": "2026-12-02T19:33:31.021Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-4fb060cfd7e56adb",
-    "zachyceno": "2026-12-02T19:33:24.984Z",
-    "publikovano": "2026-12-02T18:49:05.000Z",
-    "zdroj": {
-      "nazev": "Deník N",
-      "url": "https://denikn.cz/2276752/vyvoj-boju-1742-den-rusove-znicili-prvni-most-pres-dnipro-v-cerkasech-ho-zasahly-strely-ze-strategickych-bombarderu-tu-160/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Vývoj bojů (1742. den): Rusové zničili první most přes Dnipro, v Čerkasech ho zasáhly střely ze strategických bombardérů Tu-160",
-    "titulekPuvodni": "Vývoj bojů (1742. den): Rusové zničili první most přes Dnipro, v Čerkasech ho zasáhly střely ze strategických bombardérů Tu-160",
-    "shrnuti": "Informace v textu jsou shrnutím událostí za úterý 1. prosince. V tuto chvíli už situace na některých místech může být jiná. „Sen celé vlastenecké komunity se splnil – ruské ozbrojené síly poprvé zničily ukrajinský most přes Dnipro,“ napsal v úterý večer nejznámější hlas ruské „vlastenecké komunity“,",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Vývoj bojů (1742. den): Rusové zničili první most přes Dnipro, v Čerkasech ho zasáhly střely ze strategických bombardérů Tu-160 &mdash; Deník N\nTu-160 ruského letectva. Foto: ruské ministerstvo obrany, Wikimedia Commons, CC BY 4.0\nVíce o poslechu Deníku N\nPřidat Deník N mezi oblíbené zdroje\nJak došlo ke zničení mostu v Čerkasech a co přesně ho zasáhlo.\nCo to znamená pro zásobování levého břehu Ukrajiny.\nJak probíhá bitva o Záporoží a proč Rusové neútočí nejkratší cestou.\nRusové zabili na autobusovém nádraží v Charkově nejméně šest lidí – řidiče i cestující.\nMapy dne: Záporoží; jak vypadá objížďka po zničení mostu v Čerkasech a kde se nachází.\nVidea dne: jednání protikorupčního soudu během války – dron zasáhl budovu; jak trénují ukrajinští hokejisté; bunkr v éře dronové války; Kramatorsk se postupně vylidňuje – reportáž Rádia Svoboda.\nInformace v textu jsou shrnutím událostí za úterý 1. prosince. V tuto chvíli už situace na některých místech může být jiná.\n„Sen celé vlastenecké komunity se splnil – ruské ozbrojené síly poprvé zničily ukrajinský most přes Dnipro,“ napsal v úterý večer nejznámější hlas ruské „vlastenecké komunity“, kterým je telegramový kanál Rybar.\nNepřehání.…",
-      "stazeno": "2026-12-02T19:33:31.931Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-7b7165cc92f888d2",
-    "zachyceno": "2026-12-02T19:33:28.460Z",
-    "publikovano": "2026-12-02T18:49:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4191073-kyiv-attack-death-toll-rises-to-10.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Kyiv attack death toll rises to 10",
-    "titulekPuvodni": "Kyiv attack death toll rises to 10",
-    "shrnuti": "The death toll from Russia’s attack on Kyiv has risen to 10, with more than 50 people injured.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Kyiv attack death toll rises to 10\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 02 December 2026, 21:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThe death toll from Russia&rsquo;s attack on Kyiv has risen to 10, with more than 50 people injured.\nThe Kyiv office of the State Emergency Service of Ukraine reported the updated figures on Facebook , Ukrinform reports.\n\r\n\r\n&ldquo;All fires caused by enemy shelling have been extinguished. The Russians targeted civilian infrastructure, including Kyiv&rsquo;s historic center ,&rdquo; the statement said.\n\r\n\r\nфото Aftermath of the attack on Kyiv / Photo: Kyrylo Chubotin, Ukrinform\n\r\n\r\nRussian forces have been attacking Kyiv and the surrounding region with strike drones throughout the…",
-      "stazeno": "2026-12-02T19:33:33.104Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-9279916a96b0f09f",
-    "zachyceno": "2026-12-02T21:03:35.436Z",
-    "publikovano": "2026-12-02T18:45:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065735/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "National Opera musician Oleksandr Melnyk killed in Russian attack on Kyiv",
-    "titulekPuvodni": "National Opera musician Oleksandr Melnyk killed in Russian attack on Kyiv",
-    "shrnuti": "Double bassist and Honoured Artist of Ukraine Oleksandr Melnyk, 80, was killed in a Russian attack on Kyiv on 2 December, the National Opera reports.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian strike on Kyiv kills National Opera musician, 80 | Ukrainska Pravda\nOleksandr Melnyk. Photo: Taras Shevchenko National Opera of Ukraine on Facebook\nOleksandr Melnyk, a double bassist with the National Opera of Ukraine and an Honoured Artist of Ukraine, was killed in Russia's attack on Kyiv on 2 December. He was 80.\nSource: Anatolii Solovianenko, Artistic Director of the National Opera of Ukraine, on Facebook\nQuote: \"Sadly, our wonderful long-standing colleague, Honoured Artist of Ukraine Oleksandr Yosypovych Melnyk, was killed in today's attack, and several colleagues were injured.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: The National Opera is temporarily suspending performances.\nAccording to the Encyclopedia of Modern Ukraine , Oleksandr Melnyk was born on 11 August 1946 in the village of Zavadivka in Cherkasy Oblast. He graduated from the Kyiv Conservatory in 1969.\nHe played in the Operetta Theatre Orchestra, the chamber orchestra, and the State Variety-Symphony Orchestra.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by…",
-      "stazeno": "2026-12-02T21:03:39.882Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-4fb01035f09aec00",
-    "zachyceno": "2026-12-02T18:03:11.458Z",
-    "publikovano": "2026-12-02T17:42:17.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/02/russia-s-gasoline-output-fell-by-a-quarter-in-november-as-ukrainian-drone-attacks-bring-back-fuel-shortages-reuters-reports",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russia’s gasoline output fell by a quarter in November as Ukrainian drone attacks bring back fuel shortages, Reuters reports",
-    "titulekPuvodni": "Russia’s gasoline output fell by a quarter in November as Ukrainian drone attacks bring back fuel shortages, Reuters reports",
-    "shrnuti": "Russia’s average daily gasoline output fell 24% in November compared with October as Ukraine stepped up drone attacks on oil refineries, Reuters reported, citing industry sources.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "dron+fell",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russia’s gasoline output fell by a quarter in November as Ukrainian drone attacks bring back fuel shortages, Reuters reports — Meduza\nSkip to main content\nRussia’s gasoline output fell by a quarter in November as Ukrainian drone attacks bring back fuel shortages, Reuters reports\nDecember 2, 2026, 5:42 pm\nSource: Reuters\nRussia’s average daily gasoline output fell 24% in November compared with October as Ukraine stepped up drone attacks on oil refineries, Reuters reported, citing industry sources.\nBy Reuters’ count, Ukrainian drones attacked 16 major Russian refineries between October 30 and November 25. By mid-November, the volume of crude oil processed at refineries had fallen 45% from late-October levels. Russia produced 2.5 million metric tons of gasoline in November, down from 3.4 million metric tons in October.\nA strike on an oil refinery in Moscow, fall 2026\nReuters / Scanpix / LETA\nOne of Reuters’ sources said November gasoline output was about 20% short of domestic demand, which usually does not exceed 3.1 million metric tons that month.\nRussian authorities tried to head off major fuel supply disruptions by increasing imports and tapping additional refining capacity.…",
-      "stazeno": "2026-12-02T18:03:11.574Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-a1fc52284202792f",
-    "zachyceno": "2026-12-02T18:03:09.573Z",
-    "publikovano": "2026-12-02T17:37:16.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/9ec5oIt/lotyssko-sprisni-kontroly-na-hraniciach-s-ruskom-a-bieloruskom-napriek-utokom-zostanu-otvorene/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Lotyšsko sprísni kontroly na hraniciach s Ruskom a Bieloruskom. Napriek útokom zostanú otvorené",
-    "titulekPuvodni": "Lotyšsko sprísni kontroly na hraniciach s Ruskom a Bieloruskom. Napriek útokom zostanú otvorené",
-    "shrnuti": "Hraničné priechody Lotyšska s Ruskom a Bieloruskom zostanú v prevádzke. Štát však zavádza tvrdšie kontroly aj nové bezpečnostné opatrenia na celej východnej hranici.",
-    "kodZeme": "LV",
-    "zeme": "Lotyšsko",
-    "kategorie": [
-      "hranice",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kontroly na hranici",
-      "hranic+kontrol",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Lotyšsko sprísni kontroly na hraniciach s Ruskom a Bieloruskom. Napriek útokom zostanú otvorené | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-5 °C -\nBratislava\nstreda 2. 12.\n2. 12.\nBibiána\nSvet dnes 02. Dec 2026 o 18:37\n1 min. čítania\nPridať do Google\nLotyšsko sprísni kontroly na hraniciach s Ruskom a Bieloruskom. Napriek útokom zostanú otvorené\n1 fotka v galérii\nVlajka Lotyšska, ilustračné foto. Zdroj: IMAGO IMAGES via REUTERS\nTASR\nAktuality.sk\nUložiť článok\nHraničné priechody Lotyšska s Ruskom a Bieloruskom zostanú v prevádzke. Štát však zavádza tvrdšie kontroly aj nové bezpečnostné opatrenia na celej východnej hranici.\nLotyšsko ponechá hraničné priechody s Ruskom a Bieloruskom otvorené, no sprísni na nich kontroly a bezpečnostné opatrenia. Uviedol v stredu lotyšský prezident Edgars Rinkevičs po tom, čo susedné Estónsko tento týždeň uzavrelo s Ruskom svoje hranice, píše TASR na základe správy agentúry EFE.\n„Veľmi podrobne sme sa venovali aspektom regionálnej bezpečnosti, aspektom národnej bezpečnosti vrátane kontúr situácie a myslíme si, že najrozumnejšie, najprimeranejšie a najdôležitejšie je zabezpečiť, aby hraničné priechody pozdĺž celej…",
-      "stazeno": "2026-12-02T18:03:11.659Z",
       "stav": 200
     }
   }

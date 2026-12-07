@@ -1,6 +1,25 @@
 {
-  "aktualizovano": "2026-12-07T02:48:51.052Z",
-  "nacteno": "2026-12-07T02:48:51.052Z",
+  "aktualizovano": "2026-12-07T14:01:25.973Z",
+  "nacteno": "2026-12-07T14:01:25.973Z",
   "stav": "klid",
-  "zpravy": []
+  "zpravy": [
+    {
+      "id": "alzu-trapi-opakovane-vypadky-webu",
+      "druh": "vypadek",
+      "titulek": "Alzu trápí opakované výpadky webu",
+      "vydavatel": "Novinky.cz",
+      "odkaz": "https://www.novinky.cz/clanek/internet-a-pc-alza-cz-ma-problemy-40612485",
+      "kdy": "2026-12-07T13:43:07.000Z",
+      "uredni": false
+    },
+    {
+      "id": "i-pri-vanocnich-nakupech-je-potreba-opatrnost-policie-varuje",
+      "druh": "podvod",
+      "titulek": "I při vánočních nákupech je potřeba opatrnost. Policie varuje před falešnými e-shopy i zloději na trzích",
+      "vydavatel": "iROZHLAS",
+      "odkaz": "https://www.irozhlas.cz/zpravy-domov/i-pri-vanocnich-nakupech-je-potreba-opatrnost-policie-varuje-pred-falesnymi-e_2612071255_raf",
+      "kdy": "2026-12-07T11:55:00.000Z",
+      "uredni": false
+    }
+  ]
 }
