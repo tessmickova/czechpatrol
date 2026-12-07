@@ -2658,23 +2658,54 @@
     }
   },
   {
-    "id": "k-b4b6a6c02fc54cbf",
-    "zachyceno": "2026-11-16T09:03:21.118Z",
-    "publikovano": "2026-11-16T07:47:00.000Z",
+    "id": "k-7e8cc1c03f3f57fb",
+    "zachyceno": "2026-12-07T08:04:05.457Z",
+    "publikovano": "2026-12-07T07:56:40.000Z",
     "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/11/16/8063038/",
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/3PpOkij/nemecko-vyzyva-cinu-aby-zatlacila-na-putina-wadephul-chce-s-pekingom-hladat-cestu-k-mieru/",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Ukraine: Estonia sends clear message to Russia by closing border crossings",
-    "titulekPuvodni": "Ukraine: Estonia sends clear message to Russia by closing border crossings",
-    "shrnuti": "Ukrainian Foreign Minister Andrii Sybiha has praised Estonian security services for thwarting a Russian-directed attack on drone maker Threod Systems and urges stronger European pressure on Moscow.",
+    "titulek": "Nemecko vyzýva Čínu, aby zatlačila na Putina. Wadephul chce s Pekingom hľadať cestu k mieru",
+    "titulekPuvodni": "Nemecko vyzýva Čínu, aby zatlačila na Putina. Wadephul chce s Pekingom hľadať cestu k mieru",
+    "shrnuti": "Peking má podľa Berlína dostatočný vplyv na Moskvu, aby prispel k ukončeniu vojny na Ukrajine. Nemecko chce s Čínou zároveň hľadať diplomatické riešenia konfliktu s Iránom.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "putin+nemeck+konflikt"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Nemecko vyzýva Čínu, aby zatlačila na Putina. Wadephul chce s Pekingom hľadať cestu k mieru | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-3 °C -\nBratislava\npondelok 7. 12.\n7. 12.\nAmbróz\nSprávy dnes 07. Dec 2026 o 08:56\n1 min. čítania\nPridať do Google\nNemecko vyzýva Čínu, aby zatlačila na Putina. Wadephul chce s Pekingom hľadať cestu k mieru\n1 fotka v galérii\nNemecký minister zahraničných vecí Johann Wadephul. Zdroj: reuters\nTASR\nAktuality.sk\nUložiť článok\nPeking má podľa Berlína dostatočný vplyv na Moskvu, aby prispel k ukončeniu vojny na Ukrajine. Nemecko chce s Čínou zároveň hľadať diplomatické riešenia konfliktu s Iránom.\nNemecký minister zahraničných vecí Johann Wadephul v pondelok vyzval na užšiu spoluprácu s Čínou s cieľom nájsť diplomatické riešenia vojen na Ukrajine a v Iráne. Peking by podľa neho mal využiť svoj vplyv na Moskvu a prispieť k ukončeniu bojov. TASR o tom informuje podľa agentúry DPA.\n„Medzinárodná situácia si vyžaduje, aby sme veľmi úzko spolupracovali, vymieňali si informácie a zhodnotili, v akej situácii sa nachádzame,“ povedal Wadephul v Pekingu počas rokovaní s Li-ou Chaj-singom, vedúcim oddelenia pre medzinárodné vzťahy…",
+      "stazeno": "2026-12-07T08:04:07.278Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-ec0fd12c9e3a8989",
+    "zachyceno": "2026-12-07T08:04:04.273Z",
+    "publikovano": "2026-12-07T06:30:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/estonsko-uzavrelo-hranice-lotyssko-ne-provoz-do-ruska-a-beloruska-bude-zaviset_2612070800_tez",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Estonsko uzavřelo hranice, Lotyšsko ne. Provoz do Ruska a Běloruska bude záviset na hrozbách",
+    "titulekPuvodni": "Estonsko uzavřelo hranice, Lotyšsko ne. Provoz do Ruska a Běloruska bude záviset na hrozbách",
+    "shrnuti": "Před týdnem Estonsko úplně uzavřelo hranice s Ruskem, a to nejméně na půl roku. Tallinn to zdůvodňuje ruskou agresí a sabotážními útoky, za kterými údajně stojí ruská rozvědka. Hraniční přechody s Ruskem už tak zůstávají otevřené jen v Lotyšsku. I na nich už ale platí zpřísněná bezpečnostní opatření",
     "kodZeme": "EE",
     "zeme": "Estonsko",
     "kategorie": [
-      "hybridni",
-      "drony",
+      "sabotaz",
       "hranice",
       "rusko"
     ],
@@ -2682,21 +2713,54 @@
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "border",
-      "russia"
+      "sabotaz",
+      "hranic+uzavr",
+      "hranice",
+      "hranicni prechod",
+      "rusk"
     ],
-    "naliehave": {
-      "druh": "hranice-nato",
-      "stupen": 2,
-      "proc": "sends+border"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Kyiv supports Estonia’s 1 December Russian border closure following Threod Systems arson attempt | Ukrainska Pravda\nAndrii Sybiha. Photo: Sybiha's social media\nMinister of Foreign Affairs Andrii Sybiha has said that Ukraine welcomes Estonia's decision to close all crossing points on its border with Russia from 1 December.\nSource: Sybiha on X (Twitter) ; European Pravda\nDetails: Sybiha noted that Ukraine expresses its full solidarity with Estonia in connection with the attempted arson attack on the Estonian defence company Threod Systems.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote: \"By targeting a European defence company, Russia is demonstrating how far it is prepared to go to undermine Europe's security and obstruct military support for Ukraine.\"\nDetails: The minister commended the Estonian security services for their swift and effective response and called for coordinated action to counter Russian sabotage, intensify pressure on Moscow and ensure accountability for such acts.\nQuote: \"Every such attack must carry a real cost for the aggressor. Estonia's decision to close all border crossing points with Russia as of 1 December sends a clear message that hostile actions have concrete…",
-      "stazeno": "2026-11-16T09:03:21.227Z",
+      "text": "",
+      "stazeno": "2026-12-07T08:04:09.108Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-416e259b983f47a4",
+    "zachyceno": "2026-12-07T08:04:07.137Z",
+    "publikovano": "2026-12-07T06:09:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066383/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukraine's air defences down 88 out of 114 Russian drones: strikes recorded at 19 locations, debris falls at six",
+    "titulekPuvodni": "Ukraine's air defences down 88 out of 114 Russian drones: strikes recorded at 19 locations, debris falls at six",
+    "shrnuti": "Russia launched 114 drones against Ukraine. Several attack drones remain airborne, and the attack is ongoing.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "debris+dron",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukraine's air defences destroy 88 Russian drones in overnight attack | Ukrainska Pravda\nInfographic: Ukraine's Air Force\nThe Russians attacked Ukraine with 114 drones on the night of 6-7 December. Early reports have indicated that Ukrainian air defences have shot down 88 UAVs, including 56 jet-powered Shahed drones.\nSource: Ukraine's Air Force\nDetails: The Russians began the attack at 18:00 on 6 December. They used Shahed (78 jet-powered) and Gerbera attack drones, S-8000 Banderol/Dan-T drone- and air-launched cruise missiles and Parodiya decoy UAVs.  The drones were launched from the Russian cities of Oryol and Primorsko-Akhtarsk as well as from Donetsk and Hvardiiske in temporarily occupied Crimea.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nAircraft, anti-aircraft missile units, electronic warfare assets, unmanned systems units and mobile fire groups from Ukraine's defence forces have been involved in repelling the attack.\nQuote: \"As of 08:00, [Ukrainian] air defence forces had destroyed or jammed 88 Shaheds (56 jet-powered), Gerberas and drones of other types. The attack is ongoing, with several Russian drones still in Ukrainian airspace.\nHits by drones have been recorded at 19 locations and the…",
+      "stazeno": "2026-12-07T08:04:09.239Z",
       "stav": 200
     }
   },
@@ -10710,74 +10774,6 @@
     "vyrez": {
       "text": "Vývoj bojů (1742. den): Rusové zničili první most přes Dnipro, v Čerkasech ho zasáhly střely ze strategických bombardérů Tu-160 &mdash; Deník N\nTu-160 ruského letectva. Foto: ruské ministerstvo obrany, Wikimedia Commons, CC BY 4.0\nVíce o poslechu Deníku N\nPřidat Deník N mezi oblíbené zdroje\nJak došlo ke zničení mostu v Čerkasech a co přesně ho zasáhlo.\nCo to znamená pro zásobování levého břehu Ukrajiny.\nJak probíhá bitva o Záporoží a proč Rusové neútočí nejkratší cestou.\nRusové zabili na autobusovém nádraží v Charkově nejméně šest lidí – řidiče i cestující.\nMapy dne: Záporoží; jak vypadá objížďka po zničení mostu v Čerkasech a kde se nachází.\nVidea dne: jednání protikorupčního soudu během války – dron zasáhl budovu; jak trénují ukrajinští hokejisté; bunkr v éře dronové války; Kramatorsk se postupně vylidňuje – reportáž Rádia Svoboda.\nInformace v textu jsou shrnutím událostí za úterý 1. prosince. V tuto chvíli už situace na některých místech může být jiná.\n„Sen celé vlastenecké komunity se splnil – ruské ozbrojené síly poprvé zničily ukrajinský most přes Dnipro,“ napsal v úterý večer nejznámější hlas ruské „vlastenecké komunity“, kterým je telegramový kanál Rybar.\nNepřehání.…",
       "stazeno": "2026-12-02T19:33:31.931Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-7b7165cc92f888d2",
-    "zachyceno": "2026-12-02T19:33:28.460Z",
-    "publikovano": "2026-12-02T18:49:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4191073-kyiv-attack-death-toll-rises-to-10.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Kyiv attack death toll rises to 10",
-    "titulekPuvodni": "Kyiv attack death toll rises to 10",
-    "shrnuti": "The death toll from Russia’s attack on Kyiv has risen to 10, with more than 50 people injured.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Kyiv attack death toll rises to 10\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 02 December 2026, 21:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThe death toll from Russia&rsquo;s attack on Kyiv has risen to 10, with more than 50 people injured.\nThe Kyiv office of the State Emergency Service of Ukraine reported the updated figures on Facebook , Ukrinform reports.\n\r\n\r\n&ldquo;All fires caused by enemy shelling have been extinguished. The Russians targeted civilian infrastructure, including Kyiv&rsquo;s historic center ,&rdquo; the statement said.\n\r\n\r\nфото Aftermath of the attack on Kyiv / Photo: Kyrylo Chubotin, Ukrinform\n\r\n\r\nRussian forces have been attacking Kyiv and the surrounding region with strike drones throughout the…",
-      "stazeno": "2026-12-02T19:33:33.104Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-9279916a96b0f09f",
-    "zachyceno": "2026-12-02T21:03:35.436Z",
-    "publikovano": "2026-12-02T18:45:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/02/8065735/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "National Opera musician Oleksandr Melnyk killed in Russian attack on Kyiv",
-    "titulekPuvodni": "National Opera musician Oleksandr Melnyk killed in Russian attack on Kyiv",
-    "shrnuti": "Double bassist and Honoured Artist of Ukraine Oleksandr Melnyk, 80, was killed in a Russian attack on Kyiv on 2 December, the National Opera reports.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian strike on Kyiv kills National Opera musician, 80 | Ukrainska Pravda\nOleksandr Melnyk. Photo: Taras Shevchenko National Opera of Ukraine on Facebook\nOleksandr Melnyk, a double bassist with the National Opera of Ukraine and an Honoured Artist of Ukraine, was killed in Russia's attack on Kyiv on 2 December. He was 80.\nSource: Anatolii Solovianenko, Artistic Director of the National Opera of Ukraine, on Facebook\nQuote: \"Sadly, our wonderful long-standing colleague, Honoured Artist of Ukraine Oleksandr Yosypovych Melnyk, was killed in today's attack, and several colleagues were injured.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: The National Opera is temporarily suspending performances.\nAccording to the Encyclopedia of Modern Ukraine , Oleksandr Melnyk was born on 11 August 1946 in the village of Zavadivka in Cherkasy Oblast. He graduated from the Kyiv Conservatory in 1969.\nHe played in the Operetta Theatre Orchestra, the chamber orchestra, and the State Variety-Symphony Orchestra.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by…",
-      "stazeno": "2026-12-02T21:03:39.882Z",
       "stav": 200
     }
   }
