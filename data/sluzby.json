@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-07T14:04:11.078Z",
+  "aktualizovano": "2026-12-08T04:33:10.298Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -14,23 +14,20 @@
       ],
       "postizene": [
         "Cloudflare Sites and Services",
-        "Ahmedabad, India - (AMD)",
         "Albuquerque, United States - (ABQ)",
-        "Arica, Chile - (ARI)"
+        "Hagatna, Guam - (GUM)",
+        "Harare, Zimbabwe - (HRE)"
       ],
-      "zkontrolovano": "2026-12-07T14:04:11.078Z",
+      "zkontrolovano": "2026-12-08T04:33:10.298Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "omezeni",
-      "popis": "Service Under Maintenance",
+      "stav": "provoz",
+      "popis": "All Systems Operational",
       "incidenty": [],
-      "postizene": [
-        "Zoom Phone",
-        "Zoom Phone - APAC"
-      ],
-      "zkontrolovano": "2026-12-07T14:04:11.078Z",
+      "postizene": [],
+      "zkontrolovano": "2026-12-08T04:33:10.298Z",
       "chyba": null
     },
     {
@@ -39,7 +36,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-07T14:04:11.078Z",
+      "zkontrolovano": "2026-12-08T04:33:10.298Z",
       "chyba": null
     }
   ]

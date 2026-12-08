@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-07T14:01:25.973Z",
+  "kdy": "2026-12-08T04:31:15.355Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -196,18 +196,17 @@
     },
     {
       "klic": "bundespolizei",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "bmi-de",
       "ok": false,
-      "stav": 400,
+      "stav": null,
       "pocetPolozek": 0,
-      "chyba": "HTTP 400",
+      "chyba": "fetch failed",
       "vysledek": "chyba"
     },
     {
@@ -242,7 +241,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 2,
+      "pocetPolozek": 0,
       "vysledek": "ok"
     },
     {
