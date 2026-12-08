@@ -1,20 +1,114 @@
 {
-  "nacteno": "2026-12-08T04:31:15.355Z",
-  "odeslano": "2026-12-07T09:04:50.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261207090450.XOCZ50_OKPR_000432",
+  "nacteno": "2026-12-08T18:01:13.955Z",
+  "odeslano": "2026-12-08T10:35:22.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261208103522.XOCZ50_OKPR_000433",
   "vystrahy": [
     {
-      "id": "chmi:Kluzké povrchy:2026-12-07T09:02:28.000Z:Hlavní město Praha,Středočeský,Jihočeský,Plzeňský,Karlovarský,Ústecký,Liberecký,Královéhradecký,Pardubický,Vysočina,Jihomoravský,Olomoucký,Zlínský,Moravskoslezský",
+      "id": "chmi:Rizikové sněhové jevy:2026-12-09T08:00:00.000Z:Královéhradecký",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "kraje",
         "kraje": [
-          "Hlavní město Praha",
-          "Středočeský",
+          "Královéhradecký"
+        ]
+      },
+      "titulek": "Rizikové sněhové jevy",
+      "text": "Sněžení s tvorbou sněhové pokrývky o výšce 5 až 15 cm. \n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, Štefan Handžák",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-08T10:35:22.000Z",
+      "platiOd": "2026-12-09T08:00:00.000Z",
+      "platiDo": "2026-12-09T21:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null
+    },
+    {
+      "id": "chmi:Rizikové sněhové jevy:2026-12-09T08:00:00.000Z:nezname",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "nezname",
+        "popis": "Středočeský kraj (Benešov, Čáslav, Kolín, Kutná Hora, Mladá Boleslav, Mnichovo Hradiště, Nymburk, Poděbrady, Říčany, Vlašim, Votice), Jihočeský kraj (Jindřichův Hradec, Soběslav, Tábor, Třeboň), Ústecký kraj (Rumburk, Varnsdorf), Liberecký kraj (Frýdlant, Jablonec nad Nisou, Jilemnice, Liberec, Semily, Tanvald, Turnov, Železný Brod), Pardubický kraj (Česká Třebová, Hlinsko, Holice, Chrudim, Lanškroun, Litomyšl, Pardubice, Polička, Přelouč, Svitavy, Ústí nad Orlicí, Vysoké Mýto, Žamberk), Kraj Vysočina (Bystřice nad Pernštejnem, Havlíčkův Brod, Humpolec, Chotěboř, Jihlava, Nové Město na Moravě, Pacov, Pelhřimov, Světlá nad Sázavou, Telč, Žďár nad Sázavou)"
+      },
+      "titulek": "Rizikové sněhové jevy",
+      "text": "Sněžení s tvorbou sněhové pokrývky o výšce 5 až 15 cm. \n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, Štefan Handžák",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-08T10:35:22.000Z",
+      "platiOd": "2026-12-09T08:00:00.000Z",
+      "platiDo": "2026-12-09T21:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null
+    },
+    {
+      "id": "chmi:Rizikové sněhové jevy:2026-12-09T05:00:00.000Z:Plzeňský,Karlovarský",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "kraje",
+        "kraje": [
+          "Plzeňský",
+          "Karlovarský"
+        ]
+      },
+      "titulek": "Rizikové sněhové jevy",
+      "text": "Sněžení s tvorbou sněhové pokrývky o výšce 5 až 15 cm. \n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, Štefan Handžák",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-08T10:35:22.000Z",
+      "platiOd": "2026-12-09T05:00:00.000Z",
+      "platiDo": "2026-12-09T17:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null
+    },
+    {
+      "id": "chmi:Rizikové sněhové jevy:2026-12-09T05:00:00.000Z:nezname",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "nezname",
+        "popis": "Středočeský kraj (Dobříš, Hořovice, Příbram, Sedlčany)"
+      },
+      "titulek": "Rizikové sněhové jevy",
+      "text": "Sněžení s tvorbou sněhové pokrývky o výšce 5 až 15 cm. \n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, Štefan Handžák",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-08T10:35:22.000Z",
+      "platiOd": "2026-12-09T05:00:00.000Z",
+      "platiDo": "2026-12-09T17:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null
+    },
+    {
+      "id": "chmi:Kluzké povrchy:2026-12-08T10:31:13.000Z:Jihočeský,Plzeňský,Karlovarský,Liberecký,Královéhradecký,Pardubický,Vysočina,Jihomoravský,Olomoucký,Zlínský,Moravskoslezský",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "kraje",
+        "kraje": [
           "Jihočeský",
           "Plzeňský",
           "Karlovarský",
-          "Ústecký",
           "Liberecký",
           "Královéhradecký",
           "Pardubický",
@@ -26,14 +120,14 @@
         ]
       },
       "titulek": "Kluzké povrchy",
-      "text": "Kluzké komunikace v důsledku namrznutí.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "text": "Kluzké komunikace v důsledku tvorby ledovky, v noci na středu a ještě dopoledne ve středu kvůli tvorbě náledí a zmrazků.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
       "textJe": "zneni-vydavatele",
       "pokyn": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
       "vydavatel": "ČHMÚ, Štefan Handžák",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-07T09:04:50.000Z",
-      "platiOd": "2026-12-07T09:02:28.000Z",
-      "platiDo": "2026-12-08T23:00:00.000Z",
+      "vydano": "2026-12-08T10:35:22.000Z",
+      "platiOd": "2026-12-08T10:31:13.000Z",
+      "platiDo": "2026-12-09T08:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
@@ -42,40 +136,25 @@
       "detail": null
     },
     {
-      "id": "chmi:Výhled jevů:2026-12-08T23:00:00.000Z:Hlavní město Praha,Středočeský,Jihočeský,Plzeňský,Karlovarský,Ústecký,Liberecký,Královéhradecký,Pardubický,Vysočina,Jihomoravský,Olomoucký,Zlínský,Moravskoslezský",
+      "id": "chmi:Kluzké povrchy:2026-12-08T10:31:13.000Z:nezname",
       "typ": "oficialni-pokyn",
       "uzemi": {
-        "druh": "kraje",
-        "kraje": [
-          "Hlavní město Praha",
-          "Středočeský",
-          "Jihočeský",
-          "Plzeňský",
-          "Karlovarský",
-          "Ústecký",
-          "Liberecký",
-          "Královéhradecký",
-          "Pardubický",
-          "Vysočina",
-          "Jihomoravský",
-          "Olomoucký",
-          "Zlínský",
-          "Moravskoslezský"
-        ]
+        "druh": "nezname",
+        "popis": "Středočeský kraj (Benešov, Beroun, Čáslav, Dobříš, Hořovice, Kolín, Kutná Hora, Mladá Boleslav, Mnichovo Hradiště, Nymburk, Poděbrady, Příbram, Rakovník, Říčany, Sedlčany, Vlašim, Votice), Ústecký kraj (Bílina, Děčín, Chomutov, Kadaň, Litoměřice, Litvínov, Louny, Lovosice, Most, Podbořany, Rumburk, Teplice, Ústí nad Labem, Varnsdorf, Žatec)"
       },
-      "titulek": "Výhled jevů",
-      "text": "Předběžné varování.\n\nVe středu 9. 12. hlavně v Čechách tvorba souvislé sněhové pokrývky a možné komplikace v dopravě.",
+      "titulek": "Kluzké povrchy",
+      "text": "Kluzké komunikace v důsledku tvorby ledovky, v noci na středu a ještě dopoledne ve středu kvůli tvorbě náledí a zmrazků.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
       "textJe": "zneni-vydavatele",
-      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "pokyn": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
       "vydavatel": "ČHMÚ, Štefan Handžák",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-07T09:04:50.000Z",
-      "platiOd": "2026-12-08T23:00:00.000Z",
-      "platiDo": "2026-12-09T23:00:00.000Z",
+      "vydano": "2026-12-08T10:35:22.000Z",
+      "platiOd": "2026-12-08T10:31:13.000Z",
+      "platiDo": "2026-12-09T08:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
-      "jistota": "Unknown",
+      "jistota": "Likely",
       "puvod": "ČHMÚ, výstražná služba (CAP)",
       "detail": null
     }
