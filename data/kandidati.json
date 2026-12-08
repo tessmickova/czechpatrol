@@ -1,5 +1,44 @@
 [
   {
+    "id": "k-f49480b4510bb110",
+    "zachyceno": "2026-12-08T07:33:30.785Z",
+    "publikovano": "2026-12-08T07:10:00.000Z",
+    "zdroj": {
+      "nazev": "ERR News (Estonsko)",
+      "url": "https://news.err.ee/1610218327/estonia-deports-russian-citizen-for-first-time-since-border-closure",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Estonia deports Russian citizen for first time since border closure",
+    "titulekPuvodni": "Estonia deports Russian citizen for first time since border closure",
+    "shrnuti": "The Police and Border Guard Board (PPA) deported a Russian citizen to Russia last Friday after he completed a prison sentence in Estonia.",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "hranice",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "border closure",
+      "border",
+      "russia"
+    ],
+    "naliehave": {
+      "druh": "hranice-nato",
+      "stupen": 2,
+      "proc": "sent+border"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Estonia deports Russian citizen for first time since border closure | News | ERR\n{{noticeUi.heading[langCode]}}\n{{infoLink[langCode].label}}\n{{noticeUi.allowAllLabel[langCode]}}\n{{rewokeLabels[langCode]}}\nX !\nNews\nERR\n{{1796713800000 | amCalendar}}\nshare Facebook X (Twitter) e-mail\nScreenshot from a deportation video circulating on social media. Source: Social media screenshot\nNews\nThe Police and Border Guard Board (PPA) deported a Russian citizen to Russia last Friday after he completed a prison sentence in Estonia.\n\"On December 4, a Russian citizen was expelled to the Russian Federation immediately after being released from Viru Prison, where he had served the sentence imposed on him. His long-term residence permit had already been revoked in 2023,\" a PPA spokesperson told ERR.\n\"Since the man had no legal basis for remaining in Estonia, he was issued an order upon release from prison to leave Estonia and the Schengen area immediately. He was then taken to a border crossing point to cross the state border, from where he departed to Russia,\" the spokesperson added.\nAccording to the PPA, he is the first and so far the only person to have been deported to Russia in this manner since…",
+      "stazeno": "2026-12-08T07:33:34.246Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-24f9aaba4255745b",
     "zachyceno": "2026-12-06T13:09:17.888Z",
     "publikovano": "2026-12-06T12:24:18.000Z",
@@ -2658,6 +2697,77 @@
     }
   },
   {
+    "id": "k-b124685360cbd52e",
+    "zachyceno": "2026-12-08T07:33:34.021Z",
+    "publikovano": "2026-12-08T07:33:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4192808-russian-attack-on-zaporizhzhia-injures-two-people.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian attack on Zaporizhzhia injures two people",
+    "titulekPuvodni": "Russian attack on Zaporizhzhia injures two people",
+    "shrnuti": "Two people have been injured and residential buildings destroyed as a result of an attack by Russian forces in the Kosmichny district of Zaporizhzhia.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-08T07:33:34.777Z",
+      "stav": 404,
+      "chyba": "HTTP 404"
+    }
+  },
+  {
+    "id": "k-afe80bfa9c3dd1b2",
+    "zachyceno": "2026-12-08T07:33:30.300Z",
+    "publikovano": "2026-12-08T06:00:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/pokud-putin-podepise-mirovou-dohodu-budeme-snizovat-sankce-dohodli-evropsti_2612080700_vdv",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Pokud Putin podepíše mírovou dohodu, budeme snižovat sankce, dohodli evropští lídři",
+    "titulekPuvodni": "Pokud Putin podepíše mírovou dohodu, budeme snižovat sankce, dohodli evropští lídři",
+    "shrnuti": "Evropské země na úrovni bezpečnostních poradců jsou v kontaktu s Američany a chystají kroky pro budoucí jednání s Ruskem o míru na Ukrajině. Součástí plánů je i postupné uvolňování sankcí na Rusko, pokud podepíše mírovou dohodu, informoval web Politico s odvoláním na čtyři nejmenované diplomaty blíz",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "putin+evrop+valk",
+      "rusk",
+      "kreml"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-08T07:33:36.143Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-973aa5e19d918837",
     "zachyceno": "2026-12-08T06:03:19.646Z",
     "publikovano": "2026-12-08T05:37:02.000Z",
@@ -2688,6 +2798,44 @@
     "vyrez": {
       "text": "Zo zaslania zásielky s výbušninou do kasární vo Veľkej Británii je podozrivá militantná skupina Nová írska republikánska armáda | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-1 °C -\nBratislava\nutorok 8. 12.\n8. 12.\nMarína\nSprávy dnes 08. Dec 2026 o 06:37\n1 min. čítania\nPridať do Google\nZo zaslania zásielky s výbušninou do kasární vo Veľkej Británii je podozrivá militantná skupina Nová írska republikánska armáda\n1 fotka v galérii\nPohľad na kasárne Vauxhall v Oxfordshire Zdroj: Reuters/via REUTERS\nTASR\nAktuality.sk\nUložiť článok\nZariadenie pripomína nedávne listové bomby zo severoírskeho Londonderry. Hoci výbušninu bezpečnostné zdroje opisujú ako primitívnu, dokáže spôsobiť zranenia\nZo zaslania zásielky s výbušninou do vojenských kasární v anglickom meste Didcot je podozrivá militantná skupina Nová írska republikánska armáda (Nová IRA). Informovala o tom v pondelok televízia BBC, píše TASR.\nMilitantná skupina Nová IRA je podozrivá zo zaslania zásielky s výbušninou do kasární.\nVýbušné zariadenia sú primitívne, no dokážu spôsobiť zranenia.\nÚrady očakávajú ďalšie incidenty a vojakom nariadili zvýšenú ostražitosť.\nNová IRA je malá, nebezpečná skupina…",
       "stazeno": "2026-12-08T06:03:21.906Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-19f77cf0d1f50ccd",
+    "zachyceno": "2026-12-08T07:33:30.433Z",
+    "publikovano": "2026-12-08T04:58:00.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-putin-uz-musi-pocitit-bolest-rekl-novinkam-byvaly-sef-nizozemskeho-generalniho-stabu-40612555",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Putin musí pocítit bolest. Někdejší šéf nizozemské armády si nebere servítky",
+    "titulekPuvodni": "Putin musí pocítit bolest. Někdejší šéf nizozemské armády si nebere servítky",
+    "shrnuti": "Ruský vůdce Vladimir Putin musí pocítit bolest za to, že pokračuje v hybridních útocích na Evropu. Musí také pocítit, že pokud s tím nepřestane, nakonec tím ublíží i Rusku, prohlásil v exkluzivním rozhovoru pro Novinky Dick Berlijn, generál Nizozemského královského letectva ve výslužbě a bývalý náče",
+    "kodZeme": "NL",
+    "zeme": "Nizozemsko",
+    "kategorie": [
+      "drony",
+      "hybridni",
+      "nato",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sestrel",
+      "hybridni",
+      "nato",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Putin musí pocítit bolest. Někdejší šéf nizozemské armády si nebere servítky - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nPutin musí pocítit bolest. Někdejší šéf nizozemské armády si nebere servítky\nVojtěch Bauer\n9:17\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 8. 12., 5:58\nRuský vůdce Vladimir Putin musí pocítit bolest za to, že pokračuje v hybridních útocích na Evropu. Musí také pocítit, že pokud s tím nepřestane, nakonec tím ublíží i Rusku, prohlásil v exkluzivním rozhovoru pro Novinky Dick Berlijn, generál Nizozemského královského letectva ve výslužbě a bývalý náčelník nizozemského generálního štábu. Podle něj musí Evropa proti Moskvě přitvrdit a zmínil i možnost, že by NATO sestřelovalo nad západní Ukrajinou ruské letecké cíle.\nFoto: Profimedia.cz\nBývalý náčelník nizozemského generálního štábu Dick Berlijn\nČlánek\nAmeričtí vyjednavači v posledních měsících opět zintenzivnili svoji snahu zprostředkovat mír mezi Ukrajinou a Ruskem. Jak jejich diplomatické úsilí hodnotíte?\nPostoj Američanů se změnil. Zatímco Bidenova administrativa vnímala válku na Ukrajině jako důsledek ruské agrese, Trumpova administrativa zaujala zcela odlišný postoj a má, řekněme,…",
+      "stazeno": "2026-12-08T07:33:36.221Z",
       "stav": 200
     }
   },
@@ -2762,6 +2910,40 @@
     }
   },
   {
+    "id": "k-d572e1fe25f2b51f",
+    "zachyceno": "2026-12-08T07:33:34.079Z",
+    "publikovano": "2026-12-08T01:33:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066569/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russians attack Zaporizhzhia, damaging medical facility – photos",
+    "titulekPuvodni": "Russians attack Zaporizhzhia, damaging medical facility – photos",
+    "shrnuti": "A Russian attack on Zaporizhzhia's Voznesenivskyi district on the night of 7-8 December has damaged a medical building, with no casualties reported.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Overnight Russian strike damages medical facility in Zaporizhzhia | Ukrainska Pravda\nA damaged building. Photo: Zaporizhzhia Oblast Military Administration\nThe Russians damaged a medical facility in the city of Zaporizhzhia on the night of 7-8 December. No casualties have been recorded.\nSource: Mykhailo Semikin, acting Head of Zaporizhzhia Oblast Military Administration, on Telegram\n\r\n\r\n\r\nA damaged building\n\r\n\r\n\r\nPhoto: Zaporizhzhia Oblast Military Administration\r\n\r\n\r\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\nQuote: \"A building housing a medical facility has been damaged in an enemy attack on the Voznesenivskyi district of Zaporizhzhia.\"\nDetails: There have been no reports of casualties so far.\n\r\n\r\n\r\nA damaged building\n\r\n\r\n\r\nPhoto: Zaporizhzhia Oblast Military Administration\r\n\r\n\r\n\r\nBackground: Russia attacked the Kosmichnyi district of Zaporizhzhia on the evening of 7 December, injuring two people.\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nZaporizhzhia\nattack\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nZaporizhzhia\nThree cultural institutions damaged in Russian attacks on Zaporizhzhia – video, photos\nRussians continue attacks on Zaporizhzhia: fuel tanker catches fire, people…",
+      "stazeno": "2026-12-08T07:33:37.170Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-df29d8cc50843fa6",
     "zachyceno": "2026-12-08T02:03:31.119Z",
     "publikovano": "2026-12-08T00:48:33.000Z",
@@ -2791,6 +2973,38 @@
     "vyrez": {
       "text": "Erneut Hackerangriffe auf große Unternehmen | tagesschau.de\nHauptnavigation\nNebennavigation\nInhalt\nFußzeile\nMunich RE betroffen\nErneut Hackerangriffe auf große Unternehmen\nStand: 08.12.2026 • 01:48 Uhr\nDer Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.\nDer Münchener Rückversicherer Munich Re ist Opfer eines Cyberangriffs geworden. Der Konzern nahm alle über das Internet erreichbaren Systeme vom Netz. Das betreffe ebenso die Konzernsparten Ergo und MEAG.\nEin kontrollierter Neustart sei geplant. Die Dienste würden vorsichtig und schrittweise wieder in Betrieb genommen. Es könne einige Zeit dauern, bis alle Systeme wieder reibungslos funktionierten. \"Wir untersuchen den Vorfall und stehen in engem Kontakt mit den zuständigen Behörden\", so der Rückversicherer weiter.\n07.12.2026\nCyberangriff\nLG stoppt weltweite Batterieproduktion\nEin Cyberangriff legt den Batteriehersteller LG Energy Solution weltweit lahm.\nmehr\nAuch Nestlé untersucht Hinweise auf Attacke\nAuch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke…",
       "stazeno": "2026-12-08T02:03:33.782Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-ba8f0df3ef454fe1",
+    "zachyceno": "2026-12-08T07:33:30.704Z",
+    "publikovano": "2026-12-08T00:18:36.000Z",
+    "zdroj": {
+      "nazev": "BBC News — Europe",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Germany facing watershed as far-right AfD nears real power for first time",
+    "titulekPuvodni": "Germany facing watershed as far-right AfD nears real power for first time",
+    "shrnuti": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "scrambl"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Germany’s far-right AfD nears real power for first time - BBC News\nImage source, Reuters\nImage caption, Ulrich Siegmund could become the AfD's first ever state premier\nBy Jessica Parker Berlin correspondent\nPublished\n7 hours ago\nGermany's Alternative für Deutschland party (AfD) is hoping to form its first regional government, in what could be a watershed moment for the country.\nLawmakers in the eastern state of Saxony-Anhalt meet to elect a new state premier on Tuesday morning.\nThe AfD - which won a decisive victory in September's state elections - sees this as a crucial staging post in its ambition to govern nationally.\nBut political opponents are scrambling to stop a party that they warn is extremist.\nSeptember's election in Saxony-Anhalt saw the AfD win nearly 44% of the vote - a result that the party hailed as \"historic\".\nIt left them just three seats short of an overall majority, meaning they will need at least tacit support from other lawmakers to elect their candidate.\nSpeculation has been rife as to how the AfD's local frontman Ulrich Siegmund – a charismatic, 36-year-old former air freshener salesman – might find the votes.\nIf he does, it would be the first time a…",
+      "stazeno": "2026-12-08T07:33:37.222Z",
       "stav": 200
     }
   },
@@ -10544,212 +10758,6 @@
     "vyrez": {
       "text": "REPLAY: NATO Secretary General Mark Rutte holds press conference - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n30:31\nVideo content\nVideo\nREPLAY: NATO Secretary General Mark Rutte holds press conference\nIssued on: 03/12/2026 - 10:55 Modified: 03/12/2026 - 10:55\nShare\nAfter the NATO foreign ministers’ meeting in Brussels, Secretary General Mark Rutte held a press conference, warning of increasingly dangerous Russian actions, including airspace violations. He said NATO must be prepared to respond to these threats and continue supporting Ukraine. “We have to face the fact that we are facing these increasingly dangerous actions by Russia, including airspace violations,” Rutte said during the press conference. Watch our replay.\nRead more\nRead less\nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search results.\nEisenkot's minority coalition and challenges…",
       "stazeno": "2026-12-03T10:33:28.203Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-5f3f08bf0b994994",
-    "zachyceno": "2026-12-03T10:33:25.967Z",
-    "publikovano": "2026-12-03T09:55:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4191247-four-killed-26-injured-in-russian-strikes-on-kyiv.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Four killed, 26 injured in Russian strikes on Kyiv",
-    "titulekPuvodni": "Four killed, 26 injured in Russian strikes on Kyiv",
-    "shrnuti": "The number of people injured in Russia's drone attack on Kyiv on December 3 has risen to 26.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Four killed, 26 injured in Russian strikes on Kyiv\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nThursday, 03 December 2026, 12:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThe number of people injured in Russia's drone attack on Kyiv on December 3 has risen to 26.\nAccording to Ukrinform, the Kyiv City Military Administration reported this on Telegram .\n\r\n\r\n\"As of 11:15, the number of people injured in the enemy attack has risen to 26,\" the statement said.\n\r\n\r\nRead also: Another shopping mall damaged in Russian attack on Kyiv's Obolonskyi district &ndash; mayor \r\n\r\nEarlier, Kyiv Mayor Vitali Klitschko reported on Telegram that 23 people had been injured in the capital.\n\r\n\r\nSeventeen injured people are being treated in city…",
-      "stazeno": "2026-12-03T10:33:28.306Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-4a5f0f0a3c8ab334",
-    "zachyceno": "2026-12-03T10:33:26.062Z",
-    "publikovano": "2026-12-03T09:47:36.000Z",
-    "zdroj": {
-      "nazev": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/03/russian-state-tv-journalist-detained-in-united-states-embassy-says-a812438",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian State TV Journalist Detained in United States, Embassy Says",
-    "titulekPuvodni": "Russian State TV Journalist Detained in United States, Embassy Says",
-    "shrnuti": "U.S. law enforcement officials have not yet commented on the reported detention of Channel One correspondent Mikhail Akinchenko.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "detained+russia",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian State TV Journalist Detained in United States, Embassy Says — The Moscow Times Skip to the article\nMikhail Akinchenko, Channel One's correspondent.\nChannel One\nU.S. law enforcement authorities have detained a Washington-based correspondent for Russian state broadcaster Channel One, the Russian Embassy in Washington said Wednesday evening.\nMikhail Akinchenko has reported for Channel One from the United States since at least August 2022, covering diplomatic summits, international meetings and American domestic news.\nThe Russian Embassy said agents from the Department of Homeland Security detained Akinchenko on Dec. 2 and that it sent an official diplomatic letter to the U.S. State Department.\n“We demand the immediate release of [the] Channel One correspondent,” the embassy said in a statement, adding that it had contacted Akinchenko’s relatives and was investigating the circumstances of his detention.\nThe embassy said that it “strongly emphasizes the need to fully respect the rights of Russian citizens and points out that the use of coercive measures and far-fetched charges to obstruct journalistic activities is unacceptable.”\nRead more United States Charges 5 People in…",
-      "stazeno": "2026-12-03T10:33:29.684Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-e939d2cb29466ef2",
-    "zachyceno": "2026-12-03T10:33:25.970Z",
-    "publikovano": "2026-12-03T09:41:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4191236-another-shopping-mall-damaged-in-russian-attack-on-kyivs-obolonskyi-district-mayor.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Another shopping mall damaged in Russian attack on Kyiv's Obolonskyi district – mayor",
-    "titulekPuvodni": "Another shopping mall damaged in Russian attack on Kyiv's Obolonskyi district – mayor",
-    "shrnuti": "A non-residential building was damaged in a Russian attack on Kyiv's Obolonskyi district. According to the city's mayor, a strike occurred behind another shopping mall.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Another shopping mall damaged in Russian attack on Kyiv's Obolonskyi district – mayor\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nThursday, 03 December 2026, 12:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nA non-residential building was damaged in a Russian attack on Kyiv's Obolonskyi district. According to the city's mayor, a strike occurred behind another shopping mall.\nAccording to Ukrinform, the Kyiv City Military Administration reported this on Telegram .\n\r\n\r\n\"According to preliminary information, a non-residential building in the Obolonskyi district was damaged in an enemy attack,\" the statement said.\n\r\n\r\nRead also: Russian attack damages Kyiv shopping centre, killing four and injuring others \r\n\r\nKyiv Mayor Vitali Klitschko said…",
-      "stazeno": "2026-12-03T10:33:29.915Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-d8b868face0f4fd4",
-    "zachyceno": "2026-12-03T10:33:24.073Z",
-    "publikovano": "2026-12-03T09:38:07.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/iKNChzN/rusky-utok-zasiahol-nakupne-centrum-v-kyjeve-hlasia-mrtvych-aj-zranenych/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ruský útok zasiahol nákupné centrum v Kyjeve. Hlásia mŕtvych aj zranených",
-    "titulekPuvodni": "Ruský útok zasiahol nákupné centrum v Kyjeve. Hlásia mŕtvych aj zranených",
-    "shrnuti": "Ruský útok na Kyjev zasiahol nákupné centrum Oazis. Zahynuli štyria ľudia a ďalší utrpeli zranenia.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ruský útok zasiahol nákupné centrum v Kyjeve. Hlásia mŕtvych aj zranených | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-4 °C -\nBratislava\nštvrtok 3. 12.\n3. 12.\nOldrich\nSprávy dnes 03. Dec 2026 o 10:38\n1 min. čítania\nPridať do Google\nRuský útok zasiahol nákupné centrum v Kyjeve. Hlásia mŕtvych aj zranených\n1 fotka v galérii\nRuské útoky v Kyjeve Zdroj: reuters\nTASR\nAktuality.sk\nUložiť článok\nRuský útok na Kyjev zasiahol nákupné centrum Oazis. Zahynuli štyria ľudia a ďalší utrpeli zranenia.\nRuská armáda vo štvrtok pri útoku na Kyjev zasiahla aj nákupné centrum Oazis v severnej časti mesta. O život prišli štyria ľudia a ďalších najmenej sedem osôb je zranených, informoval na platforme Telegram starosta mesta Vitalij Kličko.\nPodľa ukrajinskej redakcie BBC sa zasiahnuté obchodné centrum nachádza neďaleko stanice metra Hrdinov Dnepra (Herojiv Dnipra). Útok sa odohral počas rannej dopravnej špičky. Stanicu metra po útoku pre verejnosť uzavreli.\nKyiv. Pure hell.\nAnother russian strike has destroyed the sixth floor of a residential building. People are trapped under the rubble. https://t.co/ty4yphmv9b\n— UAVoyager🇺🇦 (@CrimeanVoyager) December 3, 2026\nÚtok…",
-      "stazeno": "2026-12-03T10:33:30.242Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-3b7c5731c008e62b",
-    "zachyceno": "2026-12-03T10:33:23.589Z",
-    "publikovano": "2026-12-03T09:31:07.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/12/03/thousands-of-eu-commission-officials-unable-to-work-as-internal-system-shuts-down",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Thousands of EU Commission officials unable to work as internal system shuts down",
-    "titulekPuvodni": "Thousands of EU Commission officials unable to work as internal system shuts down",
-    "shrnuti": "The European Commission's internal IT systems have been largely down since Thursday morning, leaving thousands of staff unable to work. It is still unclear whether it is due to an internal problem or a preventive move to stop the cyberattack that began in October from spreading.",
-    "kodZeme": "EU",
-    "zeme": "EU",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "cyberattack",
-      "cyber"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Thousands of EU Commission officials unable to work as internal system shuts down | Euronews\nAdvertisement\nBy&nbsp Luca Bertuzzi\nPublished on 3 December 2026 - 10:31 GMT+1 , Updated\n10:34\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nThe European Commission's internal IT systems have been largely down since Thursday morning, leaving thousands of staff unable to work. It is still unclear whether it is due to an internal problem or a preventive move to stop the cyberattack that began in October from spreading.\nThe European Commission's core internal IT systems are down, leaving thousands of civil servants unable to work, four EU officials told Euronews under the condition of anonymity.\nADVERTISEMENT\nADVERTISEMENT\nIt is not yet confirmed whether the outage is due to internal maintenance or is the latest in a string of disruptions linked to a large-scale cyberattack that began in late October and that EU IT experts are struggling to contain.\nThe corporate virtual private network (VPN), which lets staff access internal networks, apps and data, has been down since Thursday morning. The move might be a precaution to stop hackers from…",
-      "stazeno": "2026-12-03T10:33:31.743Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c1f83cc14a11e5ae",
-    "zachyceno": "2026-12-03T09:02:59.397Z",
-    "publikovano": "2026-12-03T08:35:13.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
-    "titulekPuvodni": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live",
-    "shrnuti": "Germany confirmed damage to the building’s facade and windows in Ukraine’s capital Germany has summoned the Russian ambassador to Berlin to protest against Wednesday’s air attacks on Kyiv that caused damage to the German embassy in the Ukrainian capital, foreign minister Johann Wadephul said. The mi",
-    "kodZeme": "DE",
-    "zeme": "Německo",
-    "kategorie": [
-      "diplomacie",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "summoned+security",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Germany summons Russian ambassador after damage to embassy in Kyiv – Europe live | Europe | The Guardian\nSkip to main content Skip to navigation\nSkip to key events\nEurope live Europe\nGermany summons Russian ambassador after damage to embassy in Kyiv – Europe live\nGermany confirmed damage to the building’s facade and windows in Ukraine’s capital\nLIVE  Updated  5m ago\nThu 3 Dec 2026 03.57 EST First published on Thu 3 Dec 2026 03.35 EST\nShare\nKey events\n27m ago\nMorning opening: Germany summons Russian ambassador over strike on Kyiv city centre\nAftermath of a Russia drone attack in Kyiv. Photograph: Gleb Garanich/Reuters\nView image in fullscreen\nAftermath of a Russia drone attack in Kyiv. Photograph: Gleb Garanich/Reuters\nKey events\n27m ago\nMorning opening: Germany summons Russian ambassador over strike on Kyiv city centre\nHere is a quick summary of all you need to know about the situation in Ukraine this morning, in our daily Ukraine briefing:\nUkraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US\nRead more\nGermany has summoned the Russian ambassador to Berlin to protest against Wednesday’s air attacks on Kyiv that caused damage to the…",
-      "stazeno": "2026-12-03T09:03:01.487Z",
       "stav": 200
     }
   }
