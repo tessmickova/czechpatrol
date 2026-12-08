@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-07T22:01:10.298Z",
+  "kdy": "2026-12-08T00:01:27.682Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -242,6 +242,7 @@
       "ok": true,
       "stav": null,
       "pocetPolozek": 0,
+      "chyba": "idnes: fetch failed",
       "vysledek": "ok"
     },
     {
@@ -252,5 +253,5 @@
       "vysledek": "ok"
     }
   ],
-  "novychVeFronte": 0
+  "novychVeFronte": 3
 }
