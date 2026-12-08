@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-07T18:03:24.122Z",
+  "aktualizovano": "2026-12-08T06:03:25.427Z",
   "zdroj": {
     "nazev": "Český statistický úřad — průměrné spotřebitelské ceny pohonných hmot (týdenní šetření)",
     "url": "https://vdb.czso.cz/pll/eweb/cenyphm.data",
@@ -9,12 +9,6 @@
   "poznamka": "Řadu plní sběr běžící na GitHub Actions; v sandboxu rutiny jsou úřední domény nedostupné. Dokud řada není naplněná, na webu se o ceně nepíše nic — prázdná řada není nula.",
   "chyba": null,
   "rada": [
-    {
-      "tyden": "2018-W49",
-      "konec": "2018-12-09",
-      "nafta": 33,
-      "benzin95": 32.36
-    },
     {
       "tyden": "2018-W50",
       "konec": "2018-12-16",
@@ -2426,5 +2420,5 @@
     "tyden": "2026-W49",
     "text": "Skokový pohyb ceny pohonných hmot\n\nNafta 41,74 Kč/l · za týden −1,67 Kč.\nBenzin 95 37,18 Kč/l · za týden −1,17 Kč.\n\nPrůměrné spotřebitelské ceny za týden do 6. 12. 2026 podle týdenního šetření Českého statistického úřadu.\nJe to změřený údaj za uplynulý týden, ne předpověď. Kam ceny půjdou dál, nevíme a netvrdíme to."
   },
-  "pokus": "2026-12-07T18:03:24.122Z"
+  "pokus": "2026-12-08T06:03:25.427Z"
 }
