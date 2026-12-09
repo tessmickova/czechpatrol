@@ -2652,80 +2652,253 @@
     }
   },
   {
-    "id": "k-ed2cd71b9c6f4838",
-    "zachyceno": "2026-11-18T15:03:24.529Z",
-    "publikovano": "2026-11-18T10:48:00.000Z",
+    "id": "k-1a921304f31d9e57",
+    "zachyceno": "2026-12-09T12:03:50.261Z",
+    "publikovano": "2026-12-09T11:45:11.000Z",
     "zdroj": {
-      "nazev": "ERR News (Estonsko)",
-      "url": "https://news.err.ee/1610199070/seto-leaders-people-want-compensation-if-russian-border-closed",
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Seto leaders: People want compensation if Russian border closed",
-    "titulekPuvodni": "Seto leaders: People want compensation if Russian border closed",
-    "shrnuti": "The Seto Congress has sent an appeal to the PM, urging the government to introduce compensation measures to support Setomaa, which would be adversely affected by Estonia closing its land border with Russia.",
-    "kodZeme": "EE",
-    "zeme": "Estonsko",
+    "titulek": "Iran ‘highly likely’ behind cyber-attack on UK company, says security minister",
+    "titulekPuvodni": "Iran ‘highly likely’ behind cyber-attack on UK company, says security minister",
+    "shrnuti": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant UK politics live – latest updates Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industrial devices”, the Bri",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
     "kategorie": [
-      "hranice",
-      "rusko"
+      "hybridni",
+      "kyber",
+      "infrastruktura"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "border+closed",
-      "border",
-      "russia"
+      "attack on",
+      "cyber",
+      "power plant"
     ],
-    "naliehave": {
-      "druh": "hranice-nato",
-      "stupen": 2,
-      "proc": "sent+border"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Seto leaders: People want compensation if Russian border closed | News | ERR\n{{noticeUi.heading[langCode]}}\n{{infoLink[langCode].label}}\n{{noticeUi.allowAllLabel[langCode]}}\n{{rewokeLabels[langCode]}}\nX !\nNews\nERR\n{{1794998880000 | amCalendar}}\nshare Facebook X (Twitter) e-mail\nKoidula border checkpoint in Setomaa, Southeastern Estonia. Source: Aili Vahtla/ERR\nNews\nThe Seto Congress has sent an appeal to the PM, urging the government to introduce compensation measures to support Setomaa, which would be adversely affected by Estonia closing its land border with Russia.\n\"The closure of border crossing points will have a direct economic impact on businesses operating in Setomaa Municipality as it will reduce economic activity throughout the region, people's purchasing power and the municipality's ability to provide essential services to residents,\" the Council of Elders of the Seto Congress (SKVK) said in its appeal. \"This, in turn, will lead to a deterioration in living conditions for Setomaa residents and could cause people to leave the area, further increasing security risks for Estonia,\" Seto leaders said in the appeal sent Tuesday.\n\"We believe that if security risks make it…",
-      "stazeno": "2026-11-18T15:03:27.443Z",
+      "text": "Iran ‘highly likely’ behind cyber-attack on UK company, says security minister | Hacking | The Guardian\nSkip to main content Skip to navigation\nSecurity minister Dan Jarvis at the launch of the national cyber action plan in London said the UK government was alert to the threat posed by Iran. Photograph: Alishia Abodunde/PA\nView image in fullscreen\nSecurity minister Dan Jarvis at the launch of the national cyber action plan in London said the UK government was alert to the threat posed by Iran. Photograph: Alishia Abodunde/PA\nIran ‘highly likely’ behind cyber-attack on UK company, says security minister\nDan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant\nUK politics live – latest updates\nIran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industrial devices”, the British government has confirmed.\nDan Jarvis, the UK security minister, said it was “highly likely” that the Iranian state carried out attacks against the equipment and that a British business was affected.\n“I can reveal that in July of this year, Iranian state actors highly likely carried…",
+      "stazeno": "2026-12-09T12:03:53.628Z",
       "stav": 200
     }
   },
   {
-    "id": "k-7aba2a3a27f4b446",
-    "zachyceno": "2026-11-18T12:03:23.765Z",
-    "publikovano": "2026-11-18T10:48:00.000Z",
+    "id": "k-034c0c50bd82b4c8",
+    "zachyceno": "2026-12-09T12:03:50.993Z",
+    "publikovano": "2026-12-09T11:13:17.000Z",
     "zdroj": {
-      "nazev": "ERR News (Estonsko)",
-      "url": "https://news.err.ee/1610199070/leaders-of-the-seto-people-after-compensation-if-russian-border-closed",
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/s8OQhQt/lotysska-tajna-sluzba-navrhla-obzalovat-dvojicu-obcanov-z-udajnej-spionaze-pre-rusko/",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Leaders of the Seto people after compensation if Russian border closed",
-    "titulekPuvodni": "Leaders of the Seto people after compensation if Russian border closed",
-    "shrnuti": "The Seto Congress has sent an appeal to the PM, urging the government to introduce compensation measures to support Setomaa, which would be adversely affected by Estonia closing its land border with Russia.",
-    "kodZeme": "EE",
-    "zeme": "Estonsko",
+    "titulek": "Lotyšská tajná služba navrhla obžalovať dvojicu občanov z údajnej špionáže pre Rusko",
+    "titulekPuvodni": "Lotyšská tajná služba navrhla obžalovať dvojicu občanov z údajnej špionáže pre Rusko",
+    "shrnuti": "Lotyšská bezpečnostná služba navrhla trestné stíhanie dvojice občanov podozrivých zo špionáže pre ruskú vojenskú rozviedku GRU.",
+    "kodZeme": "LV",
+    "zeme": "Lotyšsko",
     "kategorie": [
-      "hranice",
+      "zpravodajske",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "border+closed",
-      "border",
-      "russia"
+      "obzalov+spion",
+      "spionaz",
+      "gru",
+      "rusk"
     ],
-    "naliehave": {
-      "druh": "hranice-nato",
-      "stupen": 2,
-      "proc": "sent+border"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Leaders of the Seto people after compensation if Russian border closed | News | ERR\n{{noticeUi.heading[langCode]}}\n{{infoLink[langCode].label}}\n{{noticeUi.allowAllLabel[langCode]}}\n{{rewokeLabels[langCode]}}\nX !\nNews\nERR\n{{1794998880000 | amCalendar}}\nshare Facebook X (Twitter) e-mail\nKoidula border checkpoint in Setomaa, Southeastern Estonia. Source: Aili Vahtla/ERR\nNews\nThe Seto Congress has sent an appeal to the PM, urging the government to introduce compensation measures to support Setomaa, which would be adversely affected by Estonia closing its land border with Russia.\n\"The closure of border crossing points will have a direct economic impact on businesses operating in Setomaa Municipality as it will reduce economic activity throughout the region, people's purchasing power and the municipality's ability to provide essential services to residents,\" the Council of Elders of the Seto Congress (SKVK) said in its appeal. \"This, in turn, will lead to a deterioration in living conditions for Setomaa residents and could cause people to leave the area, further increasing security risks for Estonia,\" Seto leaders said in the appeal sent Tuesday.\n\"We believe that if security risks make…",
-      "stazeno": "2026-11-18T12:03:26.743Z",
+      "text": "Lotyšská tajná služba navrhla obžalovať dvojicu občanov z údajnej špionáže pre Rusko | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-1 °C -\nBratislava\nstreda 9. 12.\n9. 12.\nIzabela\nSprávy dnes 09. Dec 2026 o 12:13\n1 min. čítania\nPridať do Google\nLotyšská tajná služba navrhla obžalovať dvojicu občanov z údajnej špionáže pre Rusko\n1 fotka v galérii\nVlajka Lotyšska, ilustračné foto. Zdroj: IMAGO IMAGES via REUTERS\nTASR\nAktuality.sk\nUložiť článok\nLotyšská bezpečnostná služba navrhla trestné stíhanie dvojice občanov podozrivých zo špionáže pre ruskú vojenskú rozviedku GRU.\nLotyšská Služba štátnej bezpečnosti (VDD) navrhla trestne stíhať dvojicu lotyšských občanov pre podozrenie zo špionáže v prospech ruskej vojenskej spravodajskej služby GRU. VDD to oznámila v stredu. TASR o tom informuje na základe správy agentúry Reuters.\nMuža a ženu zadržali v júni. Podľa VDD sú podozriví z nezákonného zhromažďovania informácií o lotyšskom obrannom sektore, o činnosti síl NATO a o podpore Rigy Ukrajine. Muž mal okrem iného sledovať vojenskú základňu a na jej fotografovanie zo vzduchu využíval súkromné lietadlo. Na základe získaných informácií by podľa VDD bolo možné…",
+      "stazeno": "2026-12-09T12:03:53.647Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-5bbda2ce2850c9d5",
+    "zachyceno": "2026-12-09T12:03:49.470Z",
+    "publikovano": "2026-12-09T11:10:00.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-nato-by-se-proti-ruskym-vzdusnym-utokum-zvladlo-branit-maximalne-tyden-varuje-estonsko-40612857",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "NATO by se proti ruským vzdušným útokům zvládlo bránit maximálně týden, varuje Estonsko",
+    "titulekPuvodni": "NATO by se proti ruským vzdušným útokům zvládlo bránit maximálně týden, varuje Estonsko",
+    "shrnuti": "Estonský ministr obrany Martin Herem tento týden prohlásil, že Severoatlantická aliance se vydrží bránit ruskému bombardování a dronovým útokům v takové intenzitě, jaká je k vidění na Ukrajině, maximálně týden. Pak jí dojdou prostředky protivzdušné obrany. Informoval o tom list The Financial Times (",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "sabotaz",
+      "drony",
+      "nato",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "dron",
+      "nato",
+      "aliance",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "NATO by se proti ruským vzdušným útokům zvládlo bránit maximálně týden, varuje Estonsko - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nNATO by se proti ruským vzdušným útokům zvládlo bránit maximálně týden, varuje Estonsko\nVojtěch Bauer\n2:14\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 9. 12., 12:10\nEstonský ministr obrany Martin Herem tento týden prohlásil, že Severoatlantická aliance se vydrží bránit ruskému bombardování a dronovým útokům v takové intenzitě, jaká je k vidění na Ukrajině, maximálně týden. Pak jí dojdou prostředky protivzdušné obrany. Informoval o tom list The Financial Times (FT).\nFoto: Profimedia.cz\nEstonský ministr obrany Martin Herem\nČlánek\n„V případě ruského vpádu určitě použijí letecké údery. Dvě stě útočných dronů denně. Dvě stě. Myslím, že v Evropě není žádná země, která by to zvládla déle než jeden týden. Patnáct set dronů Geraň plus řízené střely plus všechno ostatní,“ uvedl podle listu The Financial Times .\nReklama\nHerem uvedl, že v hypotetické válce mezi NATO a Ruskem, k níž by podle něj mohlo dojít už v roce 2028, musí evropské armády naléhavě vyvinout levnější alternativy ke konvenčním systémům protivzdušné obrany a stíhacím…",
+      "stazeno": "2026-12-09T12:03:54.617Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-8ce8625e87949cef",
+    "zachyceno": "2026-12-09T12:03:49.579Z",
+    "publikovano": "2026-12-09T11:02:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-ukrajina-valka-ropna-stanice.A261209_112831_zahranicni_dtt#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Rudé plameny až do nebes. Ukrajinské drony zapálily ropný sklad v Rusku",
+    "titulekPuvodni": "Rudé plameny až do nebes. Ukrajinské drony zapálily ropný sklad v Rusku",
+    "shrnuti": "Ukrajinské drony v noci na středu zasáhly ropný sklad ve stanici Dinskaja v ruském Krasnodarském kraji, kde následně vypukl požár. Ruské útoky mezitím zabily v ukrajinské Záporožské oblasti jednoho člověka a dalších sedm zranily. Ruské ministerstvo obrany uvedlo, že v Záporoží zasáhlo hutnický závod",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "dron+zasahl",
+      "dron",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "VIDEO: Rudé plameny až do nebes. Ukrajinské drony zapálily ropný sklad v Rusku - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou…",
+      "stazeno": "2026-12-09T12:03:55.298Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-b518065266669ae5",
+    "zachyceno": "2026-12-09T12:03:49.500Z",
+    "publikovano": "2026-12-09T10:34:18.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-ruska-stihacka-se-zritila-do-azovskeho-more-40612860",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ruská stíhačka se zřítila do Azovského moře",
+    "titulekPuvodni": "Ruská stíhačka se zřítila do Azovského moře",
+    "shrnuti": "Do Azovského moře se zřítila ruská stíhačka Su-30SM i s posádkou, hlásí ruské i ukrajinské telegramové kanály. Z dosavadních zpráv přitom není jasné, zda byl stroj sestřelen, nebo zda šlo o technický problém. Ruské úřady zatím údajný incident nijak nekomentovaly.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sestrel",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ruská stíhačka se zřítila do Azovského moře - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nRuská stíhačka se zřítila do Azovského moře\nMartin Dohnal\n2:11\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 9. 12., 11:34\nDo Azovského moře se zřítila ruská stíhačka Su-30SM i s posádkou, hlásí ruské i ukrajinské telegramové kanály. Z dosavadních zpráv přitom není jasné, zda byl stroj sestřelen, nebo zda šlo o technický problém. Ruské úřady zatím údajný incident nijak nekomentovaly.\nFoto: Profimedia.cz\nRuský letoun Su-30SM na archivním snímku\nČlánek\n„Rusové přišli o Su-30SM ve vodách Azovského moře. Posádka teď krmí ryby na mořském dně,“ napsal ukrajinský telegramový kanál eRadar .\nReklama\nOznámení, že Rusko přišlo o vojenský letoun i s posádkou, zveřejnil i kanál Ukraine context , který je považován za blízký vedoucímu ukrajinské prezidentské kanceláře Kyrylu Budanovovi, podotkla agentura Unian .\nRuské úřady o hlášeném incidentu oficiálně nezveřejnily nic, ruský prokremelský kanál Fighterbomber nicméně informoval, že po ztrátě letounu probíhá pátrací akce s cílem zjistit, co se stalo s posádkou.\nStíhačka se zřítila do obytného domu v Rusku\nZahraniční\n„Nic…",
+      "stazeno": "2026-12-09T12:03:57.843Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-584da355e3f82285",
+    "zachyceno": "2026-12-09T12:03:53.463Z",
+    "publikovano": "2026-12-09T10:14:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066847/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Dinskaya oil depot in Russia's Krasnodar Krai was hit by Ukrainian Security Service drones – video",
+    "titulekPuvodni": "Dinskaya oil depot in Russia's Krasnodar Krai was hit by Ukrainian Security Service drones – video",
+    "shrnuti": "The Security Service of Ukraine (SSU) has reported that its Special Operations Centre Alpha carried out a drone attack on Rosneft-Kubannefteprodukt's Dinskaya oil depot in Russia's Krasnodar Krai on 8 December.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Dinskaya oil depot in Russia's Krasnodar Krai was hit by Ukrainian Security Service drones – video | Ukrainska Pravda\nPhoto: Exilenova+\nThe Security Service of Ukraine (SSU) has reported that its Special Operations Centre Alpha carried out a drone attack on Rosneft-Kubannefteprodukt's Dinskaya oil depot in Russia's Krasnodar Krai on 8 December.\nSource: SSU press service\nDetails: A series of explosions at the facility sparked a huge fire at the tank farm and adjacent infrastructure.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nRosneft-Kubannefteprodukt is a major fuel supplier in southern Russia, and the oil depot in Dinskaya is part of its regional petroleum product distribution network.\nBackground: On the evening of 8 December, drones struck the oil depot in Dinskaya, causing a large fire.\nYour support on Patreon helps us keep the news free and accessible.\noil\nRussia\nState Security Service of Ukraine\nRussia-Ukraine war\ndrones\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\noil\nKremlin offers Ghana oil-for-gold deal – FT\nThe Kremlin's African foothold: How Russia is using Libya in its war against Ukraine\nRussia doubles oil discounts to avoid losing Indian market to Saudi Arabia\nLatest…",
+      "stazeno": "2026-12-09T12:03:58.039Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-fe7279df672dbcbd",
+    "zachyceno": "2026-12-09T12:03:53.421Z",
+    "publikovano": "2026-12-09T10:01:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-economy/4193304-russian-attacks-hit-energy-infrastructure-power-outages-affect-seven-regions.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian attacks hit energy infrastructure, power outages affect seven regions",
+    "titulekPuvodni": "Russian attacks hit energy infrastructure, power outages affect seven regions",
+    "shrnuti": "Consumers remained without electricity in seven regions as of the morning of December 9 following Russian attacks on energy infrastructure, while emergency power outages were in effect in four regions.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "infrastruktura",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "power outage",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attacks hit energy infrastructure, power outages affect seven regions\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 09 December 2026, 14:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nConsumers remained without electricity in seven regions as of the morning of December 9 following Russian attacks on energy infrastructure, while emergency power outages were in effect in four regions.\nAccording to Ukrinform, Ukrenergo, Ukraine's state power grid operator, provided the update in a Facebook post.\n\r\n\r\n\"Daily enemy attacks on energy infrastructure facilities continue. As a result of shelling, some consumers in the Dnipropetrovsk, Donetsk, Zaporizhzhia, Rivne, Sumy, Kharkiv and Chernivtsi regions remained without electricity…",
+      "stazeno": "2026-12-09T12:03:58.098Z",
       "stav": 200
     }
   },
@@ -2867,6 +3040,43 @@
     }
   },
   {
+    "id": "k-e5df019986de52d6",
+    "zachyceno": "2026-12-09T12:03:53.470Z",
+    "publikovano": "2026-12-09T09:09:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066834/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Group linked to Russian secret services claims responsibility for attack on Estonian defence company",
+    "titulekPuvodni": "Group linked to Russian secret services claims responsibility for attack on Estonian defence company",
+    "shrnuti": "Estonian media outlets have received an ultimatum from GCAW1984, which claimed responsibility for attacks on drone maker Threod Systems, while KAPO called it an info op.",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "hybridni",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Group linked to Russian intel claims attack on Estonia's Threod | Ukrainska Pravda\nStock photo: Getty Images\nGlobal Citizens Against War 1984 (GCAW1984), a group that Estonia's Internal Security Service (KAPO) says is controlled by Russian intelligence services, has written a letter to major Estonian media outlets to claim responsibility for a recent attack on Estonian drone manufacturer Threod Systems.\nSource: Estonian media outlet ERR , as reported by European Pravda\nDetails: One video sent by GCAW1984 shows a car driving past the Threod building. Another consists of bodycam footage of a security guard chasing a suspected attacker away from the premises.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nIn the letter, GCAW1984 claimed responsibility for the attack and demanded that Threod stop its current activities and switch to civilian production. It also threatened to carry out further attacks until the company ceases operations.\nKAPO believes the threats are a Russian intelligence operation intended to intimidate Estonian society.\n\" The group Global Citizens Against War 1984 (GCAW1984), which is linked to Russian special services, is attempting to reuse the failed attack on Threod Systems in the…",
+      "stazeno": "2026-12-09T12:03:58.898Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-4f2c9e9f755fb10e",
     "zachyceno": "2026-12-09T10:03:24.941Z",
     "publikovano": "2026-12-09T09:01:49.000Z",
@@ -2897,6 +3107,38 @@
     "vyrez": {
       "text": "Disney Executive Jailed in Russia Asks Putin for Pardon — The Moscow Times Skip to the article\nA Walt Disney Company manager serving a prison sentence in Russia on drug charges has asked President Vladimir Putin to be pardoned, his lawyer told the RTVI broadcaster on Tuesday.\nJugal Daterao, an Indian citizen with U.S. permanent residency, was detained at Moscow’s Sheremetyevo International Airport in January after customs officers found THC-infused gummy candies in his luggage. In May, he was sentenced to 2.5 years in prison.\nOn his LinkedIn page, Daterao describes himself as a New York-based tech executive and program director who has been employed by The Walt Disney Company since 2019.\nDaterao’s legal representative in Russia, Balthazar Shaldenbrand, told RTVI that he is seeking a pardon so that he can be reunited with his 15-year-old daughter, who is a U.S. citizen.\nDaterao risks losing his U.S. permanent residency if he does not re-enter the country by Jan. 22, 2027.\nHis relatives said they plan to submit letters to Russia’s consulates in New York and Mumbai asking for an official pardon commission to be established in the central republic of Mordovia, where he is…",
       "stazeno": "2026-12-09T10:03:28.527Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-d245a712902dc107",
+    "zachyceno": "2026-12-09T12:03:50.364Z",
+    "publikovano": "2026-12-09T08:55:07.000Z",
+    "zdroj": {
+      "nazev": "France 24 (anglicky)",
+      "url": "https://www.france24.com/en/europe/20261209-iranian-british-man-charged-with-carrying-out-surveillance-for-tehran",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Iranian-British man charged with carrying out surveillance for Tehran",
+    "titulekPuvodni": "Iranian-British man charged with carrying out surveillance for Tehran",
+    "shrnuti": "Siavash Rastinifard, a British-Iranian dual national, will appear in a London court on Wednesday after UK prosecutors charged him with conducting surveillance for Tehran. Police arrested the 45-year-old on December 2 as part of an investigation by counter-terrorism police. ​​​​​​",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "arrested+terror"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Iranian-British man charged with carrying out surveillance for Tehran - France 24\nSkip to main content\nAdvertising\nIranian-British man charged with carrying out surveillance for Tehran\nSiavash Rastinifard, a British-Iranian dual national, will appear in a London court on Wednesday after UK prosecutors charged him with conducting surveillance for Tehran. Police arrested the 45-year-old on December 2 as part of an investigation by counter-terrorism police.  ​​​​​​ \nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search results.\nIssued on: 09/12/2026 - 09:55\n1 min Reading time\nShare\nBy:\nFRANCE 24\nA file photo of UK police in London's political district on June 7, 2022. © Rasid Necati Aslim, Anadolu via AFP\nBritish prosecutors say a British-Iranian dual national will appear in a London court on Wednesday to face charges that he carried out surveillance on staff at the Foreign, Commonwealth and Development Office.\nThe Crown Prosecution Service says Siavash Rastinifard, 45, has been charged with assisting a foreign intelligence agency. London’s Metropolitan Police say the charges relate to Iran .\n“I am appalled by the allegations of an individual…",
+      "stazeno": "2026-12-09T12:03:58.928Z",
       "stav": 200
     }
   },
@@ -3271,7 +3513,12 @@
       "bomb"
     ],
     "naliehave": null,
-    "stav": "ceka"
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Who were the people killed in the bombing of this Ukraine village? - BBC News\nWho were the people killed in the bombing of this Ukraine village?\nWho were the people killed in the bombing of this Ukraine village? Close\nMore on this story.\nSubsection\nEurope\nPublished\n5 hours ago\nShare\nclose panel\nShare page\nCopy link\nAbout sharing\nRelated topics\nUkraine Follow Ukraine\nWar in Ukraine Follow War in Ukraine\nRead description",
+      "stazeno": "2026-12-09T12:03:59.220Z",
+      "stav": 200
+    }
   },
   {
     "id": "k-a72341f42f33b21b",
@@ -10485,248 +10732,6 @@
     "vyrez": {
       "text": "Witkoff and Kushner hold talks with the national security advisers of Britain, Germany, and France on ending the war in Ukraine — Meduza\nSkip to main content\nWitkoff and Kushner hold talks with the national security advisers of Britain, Germany, and France on ending the war in Ukraine\nDecember 4, 2026, 8:17 am\nSource: Steve Witkoff\nPresident Donald Trump’s special envoys Steve Witkoff and Jared Kushner met in Washington with the national security advisers from the United Kingdom, Germany, and France.\nWitkoff called the talks “productive.” The envoys continue to work with their partners “to bring an end to the war in Ukraine” and secure a durable, lasting peace, he  wrote on X.\nKushner called the meeting with the European advisers “ constructive ”:\nWe continue to make meaningful progress toward our shared objectives of a sovereign, secure and prosperous Ukraine, a stronger European security architecture and the foundations for a lasting peace.\nTrump’s envoys did not specify what they discussed at the meeting.\nWitkoff and Kushner’s meeting with the British, German, and French national security advisers came as Russian officials were saying it was impossible to negotiate with French…",
       "stazeno": "2026-12-04T08:31:44.464Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-69f7671174981622",
-    "zachyceno": "2026-12-04T08:31:44.352Z",
-    "publikovano": "2026-12-04T07:24:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066017/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Morning Russian attack on Kropyvnytskyi damages civilian infrastructure",
-    "titulekPuvodni": "Morning Russian attack on Kropyvnytskyi damages civilian infrastructure",
-    "shrnuti": "A Russian attack on Kropyvnytskyi on the morning of 4 December damaged several civilian facilities and local businesses, with no casualties reported.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack on Kropyvnytskyi damages civilian sites | Ukrainska Pravda\nPhoto: State Emergency Service of Ukraine\nCivilian facilities and businesses in Kropyvnytskyi have been damaged in a Russian attack on the morning of 4 December.\nSource: Andrii Raikovych , Head of Kirovohrad Oblast Military Administration, on Facebook\nQuote: \"Several civilian facilities and local businesses in Kropyvnytskyi have been damaged as a result of a morning enemy attack.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: No one was killed or injured in the attack.\nRaikovych added that all teams needed to respond are working at the sites of the strikes and some of the aftermath has already been dealt with.\nBackground: The city of Dnipro and the Dnipro and Samar districts of Dnipropetrovsk Oblast have been left without electricity due to a fault in the power system.\nYour support on Patreon helps us keep the news free and accessible.\nKropyvnytskyi\nattack\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKropyvnytskyi\nRussia destroys Epicentr home improvement hypermarket in Kropyvnytskyi\nRussian drone attack damages philharmonic hall, university and fire station in Kropyvnytskyi – photos\nRussians attack Kropyvnytskyi with UAVs:…",
-      "stazeno": "2026-12-04T08:31:44.507Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-719af034ba63500a",
-    "zachyceno": "2026-12-04T10:32:42.230Z",
-    "publikovano": "2026-12-04T06:50:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/v-sutinach-domu-v-rymarove-by-mohli-byt-dva-az-tri-lide-svedci-slyseli-vybuchy/2910613?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "V sutinách domu v Rýmařově by mohli být dva až tři lidé, svědci slyšeli výbuchy",
-    "titulekPuvodni": "V sutinách domu v Rýmařově by mohli být dva až tři lidé, svědci slyšeli výbuchy",
-    "shrnuti": "Ostrava - Na místě požáru soukromého bytového domu pro seniory v Rýmařově na Bruntálsku byly podle svědků slyšet dva výbuchy. Novinářům to dopoledne řekl náměstek policejního ředitele Martin Lichý. Jeden...",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "V sutinách domu v Rýmařově by mohli být dva až tři lidé, svědci slyšeli výbuchy | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nV sutinách domu v Rýmařově by mohli být dva až tři lidé, svědci slyšeli výbuchy\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n4.12.2026, 07:50 \r\n● aktualizace 4.12., 11:31 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHasiči zasahují u požáru soukromého bytového domu pro seniory, 4. prosince 2026, Rýmařov (Bruntálsko). Část objektu se při ranním požáru zřítila. Jeden z obyvatel domu při neštěstí zemřel, čtyři osoby byly zachráněny. Po dalších lidech hasiči pátrají, na místo už dorazili kynologové, míří tam i těžká technika. \r\nČTK/Ožana Jaroslav \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nOstrava - Na místě požáru soukromého…",
-      "stazeno": "2026-12-04T10:32:47.304Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-8024d7566d4142bb",
-    "zachyceno": "2026-12-04T07:32:28.129Z",
-    "publikovano": "2026-12-04T06:08:00.000Z",
-    "zdroj": {
-      "nazev": "ERR News (Estonsko)",
-      "url": "https://news.err.ee/1610214271/at-least-60-narva-residents-need-home-help-after-russian-border-closure",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "At least 60 Narva residents need home help after Russian border closure",
-    "titulekPuvodni": "At least 60 Narva residents need home help after Russian border closure",
-    "shrnuti": "Narva City Government is looking to fill the elderly social care gap left by the closure of the border with Russia. Previously, some residents were supported by family who lived across the border.",
-    "kodZeme": "EE",
-    "zeme": "Estonsko",
-    "kategorie": [
-      "hranice",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "border closure",
-      "border",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "At least 60 Narva residents need home help after Russian border closure | News | ERR\n{{noticeUi.heading[langCode]}}\n{{infoLink[langCode].label}}\n{{noticeUi.allowAllLabel[langCode]}}\n{{rewokeLabels[langCode]}}\nX !\nNews\nERR\n{{1796364480000 | amCalendar}}\nshare Facebook X (Twitter) e-mail\nEstonian border in Narva. Source: Sergei Stepanov/ERR\nNews\nNarva City Government is looking to fill the elderly social care gap left by the closure of the border with Russia. Previously, some residents were supported by family who lived across the border.\nMore than 60 people who have been left without home help need assistance from the local government, but city authorities estimate the number could reach a couple of hundred.\n\"Many of our elderly people today &ndash; and I emphasize that these are Estonian citizens in Narva &ndash; have children and grandchildren on the other side of the border who would come to care for them once, twice or, in some cases, three times, depending on how difficult the situation at home was,\" Narva Mayor Jaan Toots said.\n\"If they can no longer come, we will have to place these elderly people in care homes or find carers for them, which will have to be paid for. I'll be…",
-      "stazeno": "2026-12-04T07:32:31.750Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-12d7a56a3627943c",
-    "zachyceno": "2026-12-04T07:32:30.093Z",
-    "publikovano": "2026-12-04T06:04:12.000Z",
-    "zdroj": {
-      "nazev": "NRK (Norsko)",
-      "url": "https://www.nrk.no/sapmi/sametingsrad-jon-christer-mudenia-beklager-alkoholhendelse-pa-klimatoppmotet-1.18092997",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Sametingsråd fikk «blackout» under klima­toppmøtet",
-    "titulekPuvodni": "Sametingsråd fikk «blackout» under klima­toppmøtet",
-    "shrnuti": "Sametingsråd Jon-Christer Mudenia måtte beklage overfor både hotellet og den norske ambassaden etter en kveld med alkohol under FNs klimatoppmøte. Nå mener sametingspresidenten at han bør få sjansen til å gjenvinne tilliten.",
-    "kodZeme": "NO",
-    "zeme": "Norsko",
-    "kategorie": [
-      "infrastruktura"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "blackout"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Sametingsråd Jon-Christer Mudenia beklager alkoholhendelse på klimatoppmøtet – NRK Sápmi - samiske nyheter, kultur og underholdning\nJon-Christer Mudenia (NSR) har ansvaret for klima, miljø og areal i sametingsrådet, og deltok som en del av den norske delegasjonen i Tyrkia.\nFoto: Torgeir Varsi / NRK\nMona Solbakk\n– Journalist\nJournalist\nPublisert\n04.12.2026, kl. 07.04\nUnder FNs klimatoppmøte COP31<!--TgQPHd|||kB0Yic|[[[\"/g/11yq177p2s\",\"UN Climate Change Conference 2026 in Antalya, Turkey on 2026-11-09\",0,\"EqIICuIHQUREYldlWTBEaHlVdFRiLWFSX1plWG53bnNhOGJrRGMzNHp5M3FpcUFTdm5pWWZwM3U0cVRBWElTZHVsYTNrVXpSVWRMRVh1NWZ1ZkZLdzFuTTRXbngzZWRIY3ZvdF9EYU1uYUtFc2RnN0ViUmh2TURRckdLRGEtYXBpS21PR0c1bWFocjlaLTNDY1NVaVdWd3M5UHI2Ni02aElxQWMtclE1bDAxYW1BMHY5d2RvWUtFdEdYeXR4ZHhaem15RDF5dERrVGR2bnlaVVh2dTV0eURfVWhuMFdFQ2h2RzMzUkRsT0FrZ3czbDhyOTEyOE55NzJPdmVaVWtVLWpSZmlRN205dGhtY3lMdjZ4b3Yza3ExRVV1MXgyc3pJMkdzci1vcmJFZFRBN2hXdmt0WmNadk5TeDZNYVNHTFhHRXdBTDRkYUtSOXlsS2dINDZiMDh5U3hGVUNPWFVadU1vY2h2THpRamtaU3RuSF9KR1cxaFE0MjQxQ3BWc1JRQm1MM0dtTEJXVHJQNGFId3U4S0otM1luakx3T2Y0NHFReGMtUnBEemdqTXZIMFJDZFlmRkFBc1B3X3pOWDVkN20yOXJmRzk3QjFBeTVzaklLdWFBNTNYOU91ZUdCYlQxV3lxdmtzUDVFdllmZjBDV3FaWFRCNUV0eXNlQ2RIZ0pha2tKVmt",
-      "stazeno": "2026-12-04T07:32:32.201Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-b58e0fe2f4eda38a",
-    "zachyceno": "2026-12-04T07:32:29.252Z",
-    "publikovano": "2026-12-04T06:00:00.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/hAsfOUY/kyberutoky-cielia-v-ere-ai-aj-na-male-firmy/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Kyberútoky cielia v ére AI aj na malé firmy",
-    "titulekPuvodni": "Kyberútoky cielia v ére AI aj na malé firmy",
-    "shrnuti": "Kybernetický incident zažila každá štvrtá slovenská firma. ESET sprístupňuje nepretržitý dohľad svojich expertov pre firmy už od desiatich zariadení.",
-    "kodZeme": "SK",
-    "zeme": "Slovensko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberutok",
-      "kybernetick"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Kyberútoky cielia v ére AI aj na malé firmy | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-3 °C -\nBratislava\npiatok 4. 12.\n4. 12.\nBarbara\nBarbora\nPR články dnes 04. Dec 2026 o 07:00\n3 min. čítania\nPridať do Google\nKyberútoky cielia v ére AI aj na malé firmy\n1 fotka v galérii\nIlustračné foto Zdroj: Eset\nPR článok\nUložiť článok\nKybernetický incident zažila každá štvrtá slovenská firma. ESET sprístupňuje nepretržitý dohľad svojich expertov pre firmy už od desiatich zariadení.\nUmelá inteligencia sa rýchlo stáva bežnou súčasťou podnikania. Firmám pomáha analyzovať dáta, pripravovať obsah, programovať, komunikovať so zákazníkmi či automatizovať rutinné úlohy. Rovnaké možnosti však využívajú aj útočníci. Dokážu vytvárať presvedčivejšie podvody, automatizovať hľadanie zraniteľností a útočiť rýchlejšie a vo väčšom rozsahu.\nKybernetická bezpečnosť sa preto mení z technickej témy na jednu z podmienok kontinuity podnikania. Incident môže v priebehu niekoľkých hodín zastaviť výrobu, narušiť dodávky, zneprístupniť objednávkové systémy alebo poškodiť dôveru zákazníkov. Kým veľké podniky si môžu budovať vlastné bezpečnostné tímy, menšie firmy často ponechávajú túto…",
-      "stazeno": "2026-12-04T07:32:32.425Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-f01d56466f23220e",
-    "zachyceno": "2026-12-04T06:02:41.588Z",
-    "publikovano": "2026-12-04T05:10:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066001/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Drones attack port used to supply Crimea in Russia's Krasnodar Krai – photo, videos",
-    "titulekPuvodni": "Drones attack port used to supply Crimea in Russia's Krasnodar Krai – photo, videos",
-    "shrnuti": "Explosions have been recorded near the port of Temryuk in Russia's Krasnodar Krai following an overnight drone attack. An anchored cargo ship may also have been damaged",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "sabotaz",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explosion",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Drone attack targets Temryuk port used to supply Russian-occupied Crimea | Ukrainska Pravda\nA fire. Photo: Exilenova+\nDrones attacked the port of Temryuk in Russia's Krasnodar Krai, which is used to deliver supplies to temporarily occupied Crimea, on the night of 3-4 December.\nSource: Ukrainian monitoring Telegram channels Exilenova+ and Supernova+ ; Russian media outlet Astra\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote from Astra: \"The port of Temryuk in Krasnodar Krai, which is used to supply annexed Crimea, has likely come under attack, according to Astra's OSINT analysis...\nAn Astra OSINT analyst has examined footage posted by the Exilenova+ Telegram channel and confirmed explosions near the port. The Krasnodar Krai authorities have not reported the consequences of the attack.\"\n\r\n\r\n\r\nCollage: Astra\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.\n\r\nSupport our work on Patreon \r\n\r\n\r\n\r\n\r\n\r\nYour support helps us keep reporting from Ukraine and making stories like this one accessible…",
-      "stazeno": "2026-12-04T06:02:41.740Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-e4b3bdf439432f48",
-    "zachyceno": "2026-12-04T06:02:41.595Z",
-    "publikovano": "2026-12-04T01:50:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8065995/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Drones hit plant belonging to one of Russia's largest explosives manufacturers – photos, videos",
-    "titulekPuvodni": "Drones hit plant belonging to one of Russia's largest explosives manufacturers – photos, videos",
-    "shrnuti": "Explosions and a large fire have been reported in Dzerzhinsk following an overnight drone attack on a major Russian defence industry facility producing explosives.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "sabotaz",
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explosion",
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ukrainian drones strike Sverdlov explosives plant in Russia's Nizhny Novgorod Oblast | Ukrainska Pravda\nA fire. Photo: Supernova+\nDrones attacked the Ya. M. Sverdlov Plant in the city of Dzerzhinsk in Russia's Nizhny Novgorod Oblast on the night of 3-4 December. The plant is one of the largest manufacturers of explosives for Russia's defence industry and the country's only producer of HMX and RDX.\nSource: Ukrainian monitoring Telegram channels Exilenova+ , Dnipro Osint and Supernova+ ; Russian media outlet Astra\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote from Dnipro Osint: \"The city is under attack by Ukrainian drones. Early reports indicate that the Sverdlov Plant has been hit.\"\n\r\n\r\n\r\nPhoto: Dnipro Osint Telegram channel\n\r\n\r\n\r\n\r\nDetails: Dnipro Osint later said additional footage showing fires on the plant's premises confirmed that it had been successfully hit by drones operated by Ukraine's defence forces.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.\n\r\nSupport our work on Patreon…",
-      "stazeno": "2026-12-04T06:02:41.767Z",
       "stav": 200
     }
   }
