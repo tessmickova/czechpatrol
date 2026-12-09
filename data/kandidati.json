@@ -1,5 +1,41 @@
 [
   {
+    "id": "k-815220294c26d5a1",
+    "zachyceno": "2026-12-09T10:03:22.461Z",
+    "publikovano": "2026-12-09T09:42:00.000Z",
+    "zdroj": {
+      "nazev": "Rzeczpospolita (Polsko)",
+      "url": "https://www.rp.pl/kraj/art45610851-koniec-alertu-dla-zamoscia-chelma-i-okolic-syreny-zawyly-w-11-powiatach",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Koniec alertu dla Zamościa, Chełma i okolic. Syreny zawyły w 11 powiatach",
+    "titulekPuvodni": "Koniec alertu dla Zamościa, Chełma i okolic. Syreny zawyły w 11 powiatach",
+    "shrnuti": "„UWAGA! UWAGA! UWAGA! Zagrożenie atakiem z powietrza. Znajdź bezpieczne miejsce\" - taki alert RCB trafił w środę po godz. 10. na telefony komórkowe mieszkańców części województwa lubelskiego. Ok. 10.55 alert została odwołany.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "atakiem z powietrza"
+    ],
+    "naliehave": {
+      "druh": "letecky-poplach-nato",
+      "stupen": 2,
+      "proc": "alert+atakiem z powietrza"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Koniec alertu dla Zamościa, Chełma i okolic. Syreny zawyły w 11 powiatach - rp.pl\nReklama\nWydarzenia\nKraj\nKoniec alertu dla Zamościa, Chełma i okolic. Syreny zawyły w 11 powiatach\n„UWAGA! UWAGA! UWAGA! Zagrożenie atakiem z powietrza. Znajdź bezpieczne miejsce\" - taki alert RCB trafił w środę po godz. 10. na telefony komórkowe mieszkańców części województwa lubelskiego. Ok. 10.55 alert została odwołany.\nAktualizacja:\n09.12.2026 11:02\nPublikacja:\n09.12.2026 10:42\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nAlert RCB to system SMS-owego powiadamiania ludności o zagrożeniach i sytuacjach nadzwyczajnych.\nFoto: shutterstock.com\nReklama\nReklama\nReklama\nDorota Gajos-Kaniewska\nAlert RCB został wysłany do odbiorców na terenie części województwa lubelskiego - powiaty: włodawski, łęczyński, świdnicki, Chełm, chełmski, krasnostawski, hrubieszowski, Zamość, zamojski, tomaszowski, biłgorajski.\nReklama\nReklama\nDowództwo Operacyjne RSZ przekazało, że w związku z uderzeniami Federacji Rosyjskiej na cele na terytorium Ukrainy uruchomiono niezbędne siły i środki systemu obrony powietrznej. Natomiast Polska Agencja Żeglugi Powietrznej przekazała, że lotnisko w Lublinie…",
+      "stazeno": "2026-12-09T10:03:25.036Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-529b68c66ac03c8e",
     "zachyceno": "2026-12-08T10:03:25.819Z",
     "publikovano": "2026-12-08T09:19:58.000Z",
@@ -2694,44 +2730,340 @@
     }
   },
   {
-    "id": "k-85fdc9b357e93507",
-    "zachyceno": "2026-11-18T10:38:29.028Z",
-    "publikovano": "2026-11-18T09:26:01.000Z",
+    "id": "k-dbf274950e8797fc",
+    "zachyceno": "2026-12-09T10:03:22.375Z",
+    "publikovano": "2026-12-09T10:00:30.000Z",
     "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/11/18/russia-planned-false-flag-operation-with-mass-casualties-on-polish-territory-rzeczpospolita-reports",
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/britania-si-predvolala-velvyslanca-iranu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Russia planned ‘false flag’ operation with mass casualties on Polish territory, Rzeczpospolita reports",
-    "titulekPuvodni": "Russia planned ‘false flag’ operation with mass casualties on Polish territory, Rzeczpospolita reports",
-    "shrnuti": "Russian intelligence services planned a sabotage operation on Polish territory for late October or early November, senior sources told the Polish newspaper Rzeczpospolita. The plan could have involved crossing the border and staging an attack on a target inside Poland.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "Británia si predvolala veľvyslanca Iránu",
+    "titulekPuvodni": "Británia si predvolala veľvyslanca Iránu",
+    "shrnuti": "Britská polícia obvinila muža s dvojitým občianstvom z napomáhania iránskej špionáži.",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
     "kategorie": [
-      "sabotaz",
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "obvin+spion",
+      "spionaz"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-09T10:03:25.311Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-68cdc594849d731d",
+    "zachyceno": "2026-12-09T10:03:21.758Z",
+    "publikovano": "2026-12-09T09:39:09.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "‘Highly likely’ Iran behind summer cyberattack on UK firm, says security minister – politics live",
+    "titulekPuvodni": "‘Highly likely’ Iran behind summer cyberattack on UK firm, says security minister – politics live",
+    "shrnuti": "Dan Jarvis details moves to ‘confront the UK’s adversaries’ as part of more than 40 measures in government’s cyber plan Jarvis says the National Cyber Action Plan is not the last word. It will have to be revised continously, he says. I’m reminded of something Sir Alex Younger, the late chief of MI6,",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberattack",
+      "ransomware",
+      "cyber"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "‘Highly likely’ Iran behind summer cyberattack on UK firm, says security minister – politics live | Politics | The Guardian\nSkip to main content Skip to navigation\nSkip to key events\nPolitics live with Andrew Sparrow Politics\n‘Highly likely’ Iran behind summer cyberattack on UK firm, says security minister – politics live\nDan Jarvis details moves to ‘confront the UK’s adversaries’ as part of more than 40 measures in government’s cyber plan\nLIVE  Updated  24m ago\nAndrew Sparrow\nWed 9 Dec 2026 04.39 EST First published on Wed 9 Dec 2026 03.47 EST\nShare\nKey events\n27m ago\nJarvis says use of ransomware 'one of the most heinous cybercrimes'\n31m ago\nJarvis says UK firm disrupted in July by cyber-attack 'highly likely' to come from Iran\n34m ago\nJarvis says cybercriminals are 'hollowing out our economy', costing UK organisations almost £15bn per year\n42m ago\nSecurity minister says UK at moment of 'national reckoning' due to threat from cybercrime\n1h ago\nPublic sector to be banned from paying ransoms to hackers as National Cyber Action Plan published\nSecurity minister Dan Jarvis making a speech during the National Cyber Action Plan launch event in London on Wednesday Photograph: Alishia…",
+      "stazeno": "2026-12-09T10:03:25.340Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-19b4ea9c33eee696",
+    "zachyceno": "2026-12-09T10:03:20.900Z",
+    "publikovano": "2026-12-09T09:29:13.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-fico-strasil-slovaky-prevratem-policie-nic-nezjistila-40612829",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Fico strašil Slováky převratem. Policie nic nezjistila",
+    "titulekPuvodni": "Fico strašil Slováky převratem. Policie nic nezjistila",
+    "shrnuti": "Slovenská policie neodhalila pokus o státní převrat v zemi, ze kterého premiér Robert Fico loni opakovaně obvinil opozici a skupinu lidí z ciziny. S odvoláním na vyjádření prokuratury a policie to ve středu napsal zpravodajský web Aktuality.sk. Ani Fico, ani prezident Peter Pellegrini, kteří tehdy p",
+    "kodZeme": "SK",
+    "zeme": "Slovensko",
+    "kategorie": [
+      "zpravodajske",
+      "vojsko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "obvin+zpravodajsk",
+      "policie"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Fico strašil Slováky převratem. Policie nic nezjistila - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nFico strašil Slováky převratem. Policie nic nezjistila\nNatália Jabůrková , ČTK\nvybrat autory ke sledování\n2:58\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 9. 12., 10:29 Bratislava\nSlovenská policie neodhalila pokus o státní převrat v zemi, ze kterého premiér Robert Fico loni opakovaně obvinil opozici a skupinu lidí z ciziny. S odvoláním na vyjádření prokuratury a policie to ve středu napsal zpravodajský web Aktuality.sk. Ani Fico, ani prezident Peter Pellegrini, kteří tehdy před údajným pučem varovali, o nynějším závěru policie veřejnost neinformovali.\nFoto: Úřad vlády SR, Novinky\nRobert Fico, předseda vlády SR\nČlánek\nS tvrzením, že se na Slovensku chystá převrat, přišel Fico 23. ledna 2025. Pellegrini následně dokonce svolal i zasedání bezpečnostní rady státu.\nReklama\nSlovenská Generální prokuratura nyní serveru Aktuality.sk potvrdila, že se protizločinecká jednotka úřadu boje proti organizované kriminalitě případem zabývala a už na konci loňského srpna došla k závěru, že k žádnému puči se neschyluje.\n„Nebyly zjištěny kriminalisticky relevantní informace…",
+      "stazeno": "2026-12-09T10:03:25.357Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-d596fbc7e00c2ecc",
+    "zachyceno": "2026-12-09T10:03:21.012Z",
+    "publikovano": "2026-12-09T09:15:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/rusko-valka-ukrajina-statisice-mrtvych-evropa-rozpocty-jiri-just-rozstrel.A261208_123456_zahranicni_vov#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Putinovi stačí oslabovat Ukrajinu a vysávat evropské rozpočty, říká novinář z Moskvy",
+    "titulekPuvodni": "Putinovi stačí oslabovat Ukrajinu a vysávat evropské rozpočty, říká novinář z Moskvy",
+    "shrnuti": "Rusko nemusí dosahovat výrazných územních zisků, aby válku na Ukrajině považovalo za úspěšnou. Podle novináře Jiřího Justa, který už devatenáct let žije v Moskvě, je pro Kreml vítězstvím i samotná destrukce Ukrajiny a rostoucí finanční zátěž Evropy. V Rozstřelu na iDNES.cz popsal také postupné chudn",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
       "hybridni",
-      "hranice",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "sabotage",
-      "attack on",
-      "border",
-      "russia"
+      "putin+evrop+valk",
+      "rusk",
+      "kreml"
     ],
-    "naliehave": {
-      "druh": "hranice-nato",
-      "stupen": 2,
-      "proc": "operation+border"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Russia planned ‘false flag’ operation with mass casualties on Polish territory, Rzeczpospolita reports — Meduza\nSkip to main content\nRussia planned ‘false flag’ operation with mass casualties on Polish territory, Rzeczpospolita reports\nNovember 18, 2026, 9:26 am\nSource: Rzeczpospolita\nRussian intelligence services planned a sabotage operation on Polish territory for late October or early November, senior sources told the Polish newspaper Rzeczpospolita. The plan could have involved crossing the border and staging an attack on a target inside Poland.\nThey said the sabotage could have been staged as a “false flag” operation meant to pin the blame on Kyiv.\nThe warning about the planned sabotage came from intelligence services in partner countries, though analysts at Polish intelligence agencies also raised the possibility of a provocation, the newspaper’s sources said. Rzeczpospolita reported that similar warnings were sent to intelligence services in the Baltic states: Estonia, Latvia, and Lithuania.\n“We had information about specific sites where the attack was supposed to take place. The Russians were counting on a large number of casualties,” one of the newspaper’s sources…",
-      "stazeno": "2026-11-18T10:38:29.169Z",
+      "text": "Putinovi stačí oslabovat Ukrajinu a vysávat evropské rozpočty, říká novinář z Moskvy - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy),…",
+      "stazeno": "2026-12-09T10:03:26.035Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-4f2c9e9f755fb10e",
+    "zachyceno": "2026-12-09T10:03:24.941Z",
+    "publikovano": "2026-12-09T09:01:49.000Z",
+    "zdroj": {
+      "nazev": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/09/disney-executive-jailed-in-russia-asks-putin-for-pardon-a812481",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Disney Executive Jailed in Russia Asks Putin for Pardon",
+    "titulekPuvodni": "Disney Executive Jailed in Russia Asks Putin for Pardon",
+    "shrnuti": "Jugal Daterao, an Indian citizen with U.S. permanent residency, was detained in Moscow in January after customs officers found THC-infused gummy candies in his luggage.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "detained+russia",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Disney Executive Jailed in Russia Asks Putin for Pardon — The Moscow Times Skip to the article\nA Walt Disney Company manager serving a prison sentence in Russia on drug charges has asked President Vladimir Putin to be pardoned, his lawyer told the RTVI broadcaster on Tuesday.\nJugal Daterao, an Indian citizen with U.S. permanent residency, was detained at Moscow’s Sheremetyevo International Airport in January after customs officers found THC-infused gummy candies in his luggage. In May, he was sentenced to 2.5 years in prison.\nOn his LinkedIn page, Daterao describes himself as a New York-based tech executive and program director who has been employed by The Walt Disney Company since 2019.\nDaterao’s legal representative in Russia, Balthazar Shaldenbrand, told RTVI that he is seeking a pardon so that he can be reunited with his 15-year-old daughter, who is a U.S. citizen.\nDaterao risks losing his U.S. permanent residency if he does not re-enter the country by Jan. 22, 2027.\nHis relatives said they plan to submit letters to Russia’s consulates in New York and Mumbai asking for an official pardon commission to be established in the central republic of Mordovia, where he is…",
+      "stazeno": "2026-12-09T10:03:28.527Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-9416de6f86bb79b2",
+    "zachyceno": "2026-12-09T10:03:21.826Z",
+    "publikovano": "2026-12-09T08:43:08.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/09/uk-police-charge-iranian-british-man-with-spying-on-foreign-office-staff-for-iran",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "UK police charge Iranian-British man with spying on Foreign Office staff for Iran",
+    "titulekPuvodni": "UK police charge Iranian-British man with spying on Foreign Office staff for Iran",
+    "shrnuti": "The UK has recently linked Iran to a series of incidents including arson attacks and in November two Iranian men were found guilty of spying for Iran's intelligence service.",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "arson"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "UK police charge Iranian-British man with spying on Foreign Office staff for Iran | Euronews\nAdvertisement\nBy&nbsp Gavin Blackburn\nPublished on 9 December 2026 - 9:43 GMT+1 , Updated\n10:12\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nThe UK has recently linked Iran to a series of incidents including arson attacks and in November two Iranian men were found guilty of spying for Iran's intelligence service.\nBritish police said on Wednesday they had charged an Iranian-British man with a national security offence after he allegedly spied on foreign ministry staff for Iran.\nADVERTISEMENT\nADVERTISEMENT\nForeign minister Ed Miliband responded by summoning the Iranian ambassador, saying he was \"appalled by the allegations of an individual conducting surveillance of FCDO (Foreign, Commonwealth and Development Office) staff in the UK to assist Iran's intelligence services\".\nPolice said a 45-year-old man, named as Siavash Rastinifard, was arrested a week ago after allegedly carrying out surveillance on ministry staff between May 2025 and March this year.\nThe man from Borehamwood, a town just north of London, has been charged with…",
+      "stazeno": "2026-12-09T10:03:28.686Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-538c8cb50dbd6028",
+    "zachyceno": "2026-12-09T10:03:20.935Z",
+    "publikovano": "2026-12-09T08:28:26.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-nemecko-zvysuje-miru-sveho-zapojeni-do-konfliktu-na-ukrajine-varoval-peskov-40612704",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Německo zvyšuje míru svého zapojení do konfliktu na Ukrajině, varoval Peskov",
+    "titulekPuvodni": "Německo zvyšuje míru svého zapojení do konfliktu na Ukrajině, varoval Peskov",
+    "shrnuti": "Kremelský mluvčí Dmitrij Peskov kritizoval v úterý Německo kvůli plánům sdílet s Ukrajinou zpravodajské informace o cílech na ruském území. Uvedl, že Berlín tím zvyšuje míru svého přímého zapojení do konfliktu.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "peskov+nemeck+konflikt",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Německo zvyšuje míru svého zapojení do konfliktu na Ukrajině, varoval Peskov - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nNěmecko zvyšuje míru svého zapojení do konfliktu na Ukrajině, varoval Peskov\nTaťána Voců\n2:24\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 9. 12., 9:28\nKremelský mluvčí Dmitrij Peskov kritizoval v úterý Německo kvůli plánům sdílet s Ukrajinou zpravodajské informace o cílech na ruském území. Uvedl, že Berlín tím zvyšuje míru svého přímého zapojení do konfliktu.\nFoto: Reuters\nMluvčí ruského prezidenta Dmitrij Peskov\nČlánek\n„Německo zvyšuje míru svého přímého zapojení do konfliktu kolem Ukrajiny, se všemi důsledky, které z toho vyplývají,“ varoval Peskov podle agentury RIA-Novosti v reakci na záměr Berlína poskytovat Kyjevu zpravodajské informace o vojenských cílech na ruském území a vyslat na Ukrajinu německé specialisty, kteří by působili v rámci tamních kybernetických sil.\nReklama\nV komentáři k vyjádření generálního tajemníka NATO Marka Rutteho, že Aliance nehodlá stáhnout své jednotky ze zemí východní Evropy, Peskov uvedl, že takový postoj výrazně komplikuje vyhlídky na mírové řešení konfliktu.\nMluvčí Kremlu zopakoval stanovisko Moskvy,…",
+      "stazeno": "2026-12-09T10:03:28.700Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-7bc9dc006ff3e538",
+    "zachyceno": "2026-12-09T10:03:20.943Z",
+    "publikovano": "2026-12-09T08:16:52.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-zabery-jak-z-katastrofickeho-filmu-v-rusku-hori-ropny-sklad-a-cerpaci-stanice-40612816",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "V Rusku hoří ropný sklad a čerpací stanice",
+    "titulekPuvodni": "V Rusku hoří ropný sklad a čerpací stanice",
+    "shrnuti": "Ropný sklad a čerpací stanici v Dinskaja v ruském Krasnodarském kraji vzplály poté, co je v úterý v noci zasáhly ukrajinské drony. S odvoláním na regionální telegramové kanály a dostupná videa o tom píší ukrajinská média. O požáru informovaly také ruské úřady s tím, že bylo zraněno nejméně šest lidí",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "dron+zasahl",
+      "dron",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Záběry jak z katastrofického filmu. V Rusku hoří ropný sklad a čerpací stanice - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nZáběry jak z katastrofického filmu. V Rusku hoří ropný sklad a čerpací stanice\nMartin Dohnal\n2:12\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 9. 12., 9:16 Dinskaja\nRopný sklad a čerpací stanici v Dinskaja v ruském Krasnodarském kraji vzplály poté, co je v úterý v noci zasáhly ukrajinské drony. S odvoláním na regionální telegramové kanály a dostupná videa o tom píší ukrajinská média. O požáru informovaly také ruské úřady s tím, že bylo zraněno nejméně šest lidí.\nV Rusku hoří ropný sklad Rosněftu. Video: X/Nexta\nČlánek\n„Ve stanici Dinskaja v Krasnodarském kraji Ruské federace byla kromě ropného skladu zasažena také čerpací stanice,“ napsal telegramový kanál Krymskyj věter s odvoláním na satelitní snímky. Dvě ohniska požáru potvrzují také zveřejněná videa.\nReklama\n„V ruském Krasnodarském kraji právě hoří ropný sklad společnosti Rosněfť. Záběry vypadají jako vystřižené z katastrofického filmu,“ okomentovala je televize Nexta .\n„Ropný sklad Rosněfť-Kubaněftěprodukt začal hořet včera přibližně ve 22:00. V jeho areálu se nacházejí zásobníky…",
+      "stazeno": "2026-12-09T10:03:28.873Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-c0f50153ef65d29c",
+    "zachyceno": "2026-12-09T10:03:21.769Z",
+    "publikovano": "2026-12-09T08:16:52.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Man charged with spying on UK Foreign Office staff for Iran",
+    "titulekPuvodni": "Man charged with spying on UK Foreign Office staff for Iran",
+    "shrnuti": "Dual British-Iranian national Siavash Rastinifard to appear in court charged with offences under National Security Act A man has been charged with spying for Iran, the Metropolitan police said. Siavash Rastinifard, 45, a dual British-Iranian national from Borehamwood, Hertfordshire is accused of eng",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "charged with+spy"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Man charged with spying on UK Foreign Office staff for Iran | UK news | The Guardian\nSkip to main content Skip to navigation\nThe suspect is alleged to have carried out surveillance on Foreign, Commonwealth and Development Office staff. Photograph: Dinendra Haria/SOPA Images/Shutterstock\nView image in fullscreen\nThe suspect is alleged to have carried out surveillance on Foreign, Commonwealth and Development Office staff. Photograph: Dinendra Haria/SOPA Images/Shutterstock\nMan charged with spying on UK Foreign Office staff for Iran\nDual British-Iranian national Siavash Rastinifard to appear in court charged with offences under National Security Act\nA man has been charged with spying for Iran, the Metropolitan police said.\nSiavash Rastinifard, 45, a dual British-Iranian national from Borehamwood, Hertfordshire is accused of engaging in conduct that is likely to assist a foreign intelligence service between May 1 2025 and March 31 2026, under the National Security Act.\nIt is alleged that he carried out surveillance on Foreign, Commonwealth and Development Office staff in the UK.\nHe will appear at Westminster magistrates court on Wednesday.\nRastinifard was arrested on 2 December, along…",
+      "stazeno": "2026-12-09T10:03:29.035Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-83b4b7bb46470d01",
+    "zachyceno": "2026-12-09T10:03:24.817Z",
+    "publikovano": "2026-12-09T07:57:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4193242-russian-forces-strike-civilian-infrastructure-in-kropyvnytskyi-again-two-injured.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian forces strike civilian infrastructure in Kropyvnytskyi again, two injured",
+    "titulekPuvodni": "Russian forces strike civilian infrastructure in Kropyvnytskyi again, two injured",
+    "shrnuti": "Two people were injured in a Russian attack on the city of Kropyvnytskyi.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian forces strike civilian infrastructure in Kropyvnytskyi again, two injured\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 09 December 2026, 12:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nTwo people were injured in a Russian attack on the city of Kropyvnytskyi.\nAccording to Ukrinform, the State Emergency Service of Ukraine reported this on Facebook .\n\r\n\r\n\"Late in the evening, the enemy launched a second attack on civilian infrastructure in Kropyvnytskyi. The strike sparked a fire in an outbuilding and damaged nearby residential buildings,\" the statement said.\n\r\n\r\nRead also: Russian forces strike central Kropyvnytskyi in evening attack \r\n\r\nRescuers extinguished the fire. SES psychologists provided assistance to residents…",
+      "stazeno": "2026-12-09T10:03:29.043Z",
       "stav": 200
     }
   },
@@ -2845,6 +3177,42 @@
     }
   },
   {
+    "id": "k-2b51459e1cd4bc7a",
+    "zachyceno": "2026-12-09T10:03:20.793Z",
+    "publikovano": "2026-12-09T06:28:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/online-sedm-ranenych-po-utoku-rusu-na-zaporozi-kreml-hlasi-masivni-zasah_2612090728_jho",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "ONLINE: Ruský útok na Záporoží má jednu oběť, dalších sedm lidí zranil. Kreml hlásí masivní zásah",
+    "titulekPuvodni": "ONLINE: Ruský útok na Záporoží má jednu oběť, dalších sedm lidí zranil. Kreml hlásí masivní zásah",
+    "shrnuti": "Ruské síly v noci na středu zaútočily na město Záporoží na jihovýchodě Ukrajiny, úder si vyžádal jednu oběť a sedm lidí zranil. Na platformě Telegram to oznámil šéf oblastní správy Mychajlo Semikin. Ruské ministerstvo obrany mezitím podle agentury Reuters informovalo o masivním nočním útoku, který z",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "utok na",
+      "rusk",
+      "kreml"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-09T10:03:30.188Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-2505711c691df7f2",
     "zachyceno": "2026-12-09T08:03:03.255Z",
     "publikovano": "2026-12-09T06:27:00.000Z",
@@ -2877,6 +3245,33 @@
       "stazeno": "2026-12-09T08:03:03.912Z",
       "stav": 200
     }
+  },
+  {
+    "id": "k-aab72079f1d4f37d",
+    "zachyceno": "2026-12-09T10:03:21.267Z",
+    "publikovano": "2026-12-09T06:09:33.000Z",
+    "zdroj": {
+      "nazev": "BBC News — Europe",
+      "url": "https://www.bbc.co.uk/news/videos/crz9d2k9z839o?at_medium=RSS&at_campaign=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Who were the people killed in the bombing of this Ukraine village?",
+    "titulekPuvodni": "Who were the people killed in the bombing of this Ukraine village?",
+    "shrnuti": "A month on from the strikes in Komyshuvakha, the BBC has traced friends and relatives of the dead.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka"
   },
   {
     "id": "k-a72341f42f33b21b",
@@ -10332,425 +10727,6 @@
     "vyrez": {
       "text": "Ukrainian drones strike Sverdlov explosives plant in Russia's Nizhny Novgorod Oblast | Ukrainska Pravda\nA fire. Photo: Supernova+\nDrones attacked the Ya. M. Sverdlov Plant in the city of Dzerzhinsk in Russia's Nizhny Novgorod Oblast on the night of 3-4 December. The plant is one of the largest manufacturers of explosives for Russia's defence industry and the country's only producer of HMX and RDX.\nSource: Ukrainian monitoring Telegram channels Exilenova+ , Dnipro Osint and Supernova+ ; Russian media outlet Astra\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote from Dnipro Osint: \"The city is under attack by Ukrainian drones. Early reports indicate that the Sverdlov Plant has been hit.\"\n\r\n\r\n\r\nPhoto: Dnipro Osint Telegram channel\n\r\n\r\n\r\n\r\nDetails: Dnipro Osint later said additional footage showing fires on the plant's premises confirmed that it had been successfully hit by drones operated by Ukraine's defence forces.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.\n\r\nSupport our work on Patreon…",
       "stazeno": "2026-12-04T06:02:41.767Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-07373ab555cb2583",
-    "zachyceno": "2026-12-04T01:32:19.183Z",
-    "publikovano": null,
-    "zdroj": {
-      "nazev": "The Kyiv Independent",
-      "url": "https://kyivindependent.com/explosions-reported-at-temryuk-port-amid-ukrainian-drone-attack/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Explosions reported at Temryuk port amid Ukrainian drone attack.",
-    "titulekPuvodni": "Explosions reported at Temryuk port amid Ukrainian drone attack.",
-    "shrnuti": "",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "drony"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explosion",
-      "dron",
-      "drone"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Explosions reported at Temryuk port amid Ukrainian drone attack\nWar Explosions reported at Temryuk port amid Ukrainian drone attack\nDecember 4, 2026 2:54 am • 2 min read\nPrefer on Google\nby Lachlan Hyatt\nAn eyewitness photo from Temryuk amid a reported Ukrainian attack on Dec. 4, 2026. (Exilenova_plus / Telegram)\nEditor's note: This is an ongoing story and is being updated.\nExplosions were reported around the coastal Russian city of Temryuk amid an apparent attack by Ukrainian forces on Dec. 4.\nThe attack comes as Ukraine continues to target oil and energy infrastructure sites across Russia that power Moscow's war against Ukraine.\nAccording to Ukrainian monitoring channel Exilenova+ , explosions rocked Temryuk just after midnight local time.\n0:00 /\n1×\nEyewitness footage from the Russian city of Temryuk amid a reported Ukrainian attack on Dec. 4, 2026. (Exilenova_plus / Telegram) Eyewitness footage from the scene shows a series of explosions lighting up the night sky in quick succession. The targets of the attack and the extent of damage could not be independently verified by the Kyiv Independent at the time of publication.\nTemryuk, in the Krasnodar Krai region of southern Russia,…",
-      "stazeno": "2026-12-04T01:32:22.666Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-f79b519ab990e50d",
-    "zachyceno": "2026-12-04T00:02:46.774Z",
-    "publikovano": null,
-    "zdroj": {
-      "nazev": "The Kyiv Independent",
-      "url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine.",
-    "titulekPuvodni": "Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine.",
-    "shrnuti": "",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kreml+poland+threat",
-      "russia",
-      "kreml",
-      "kremlin"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine\nWar Kremlin threatens 'symmetrical actions' if Poland shoots down Russian missiles over Ukraine\nDecember 4, 2026 1:39 am • 3 min read\nPrefer on Google\nby Lachlan Hyatt, The Kyiv Independent news desk\nKremlin spokesman Dmitry Peskov attends a press conference of Russia's President after a trilateral meeting with US President and China's President on the sidelines of the Asia-Pacific Economic Cooperation (APEC) Summit in Shenzhen, in China's southern Guangdong Province, on Nov. 19, 2026. (Vladimir SMIRNOV / POOL / AFP via Getty Images)\nIf Poland shoots down Russian missiles heading towards NATO nations while flying over Ukraine, Russia will respond in kind, Kremlin spokesperson Dmitry Peskov said on Dec. 3.\nPeskov's comments come a week after Polish officials proposed shooting down Russian missiles flying over Ukraine and towards NATO countries in response to repeated Russian airspace violations.\n\"It's clear that this would be a very confrontational step, a confrontational decision,\" Peskov told reporters of the Russian outlet Interfax. \"This would, of course, force Russia to take symmetrical…",
-      "stazeno": "2026-12-04T00:02:49.586Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0b1f608d70020b93",
-    "zachyceno": "2026-12-04T07:32:31.595Z",
-    "publikovano": "2026-12-03T23:29:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8065994/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Trump's envoys discuss end to war in Ukraine with UK, France and Germany",
-    "titulekPuvodni": "Trump's envoys discuss end to war in Ukraine with UK, France and Germany",
-    "shrnuti": "Steve Witkoff and Jared Kushner have described talks with British, French and German national security advisers in Washington as productive, highlighting progress towards a lasting peace in Ukraine.",
-    "kodZeme": "GB",
-    "zeme": "Spojené království",
-    "kategorie": [
-      "diplomacie"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "national security adviser"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Witkoff and Kushner hold talks with European security advisers on an end to Russia's war against Ukraine | Ukrainska Pravda\nPhoto: Witkoff and Kushner on X (Twitter)\nUS President Donald Trump's envoys Jared Kushner and Steve Witkoff have met with the national security advisers of the UK, France and Germany in Washington to discuss an end to the war in Ukraine.\nSource: Witkoff and Kushner on X (Twitter)\nQuote from Witkoff: \"We continue to work together with our E5, EU, and NATO partners to bring an end to the war in Ukraine and secure a durable and lasting peace.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: Witkoff posted this following a meeting with the national security advisers of the UK, France and Germany. He thanked them for their partnership and described the meeting as productive.\n\"We continue to make meaningful progress toward our shared objectives of a sovereign, secure and prosperous Ukraine, a stronger European security architecture and the foundations for a lasting peace,\" Kushner added.\nHe also noted that the US is working with both Ukraine and Russia, in close coordination with its European partners, \"to bring an end to this horrible war\" .\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with…",
-      "stazeno": "2026-12-04T07:32:33.564Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-146f66c9d9ff2308",
-    "zachyceno": "2026-12-04T18:02:41.582Z",
-    "publikovano": "2026-12-03T23:18:18.000Z",
-    "zdroj": {
-      "nazev": "la Repubblica (Itálie)",
-      "url": "https://www.repubblica.it/esteri/2026/12/04/diretta/guerra_ucraina_russia_news_oggi-425770668/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Guerra Ucraina - Russia, news. Cremlino: “Putin non andrà al G20 di Miami, ci sarà Lavrov”",
-    "titulekPuvodni": "Guerra Ucraina - Russia, news. Cremlino: “Putin non andrà al G20 di Miami, ci sarà Lavrov”",
-    "shrnuti": "Mosca: “No agli europei ai negoziati”. A Kiev 1,8 miliardi Ue. Attacco con droni ucraini su un hotel a Kherson, quattro morti. Grave incidente in laboratorio a Sarov, cinque vittime tra dipendenti dell’impianto dove si testano e sviluppano anche armi nucleari",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "putin+europ+nuclear",
-      "dron",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Guerra Ucraina - Russia, le news di oggi - la Repubblica\n\r\n\r\n\r\nAbbonati\nScarica l'app\nMenu\nRicerca\nNotifiche\nAbbonati\nAbbonati\nEdicola\nRedazione\nScriveteci\nMorta Camilla, la quattordicenne malata di tumore che era entrata al Foro Italico con Sinner\n04 Dicembre 2026\nAggiornato alle 18:36\n1 minuti di lettura\nIl presidente russo Vladimir Putin non parteciperà al vertice del G20, che si terrà il 14 e 15 dicembre a Miami. \"Su indicazione del presidente russo, Vladimir Putin, il ministro degli Esteri Serghei Lavrov guiderà la delegazione russa al vertice del G20 negli Stati Uniti\", ha dichiarato il portavoce del Cremlino.\nLe incursioni russe in territorio europeo aumentano e la Polonia si appella alla Nato: le difese aeree sono insufficienti, servono più risorse. Nel frattempo Witkoff e Kushner, gli uomini scelti da Trump per portare avanti i negoziati con Mosca e Kiev, hanno incontrato i rappresentanti della sicurezza di Germania, Francia e Regno Unito per un colloquio definito “produttivo”\nLa guerra in Ucraina, gli approfondimenti\nLa Polonia divide la Nato, Rutte frena la richiesta di Varsavia\nPutin senza benzina, gli ucraini paralizzano le raffinerie\nLa serie video: Il ritorno dei…",
-      "stazeno": "2026-12-04T18:02:44.608Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-1dde6e3ce8fd81ab",
-    "zachyceno": "2026-12-04T07:32:31.599Z",
-    "publikovano": "2026-12-03T22:45:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8065991/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russians attack residential buildings and businesses in Odesa Oblast, injuring two people – photos, video",
-    "titulekPuvodni": "Russians attack residential buildings and businesses in Odesa Oblast, injuring two people – photos, video",
-    "shrnuti": "Two people have been injured and fires have broken out following a large-scale Russian attack on civilian infrastructure in Odesa Oblast on the evening of 3 December.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack on Odesa Oblast damages houses and food packaging facilities | Ukrainska Pravda\nA fire. Photo: Odesa Oblast Military Administration\nThe Russians attacked residential buildings as well as facilities belonging to food industry businesses in Odesa Oblast on the evening of 3 December, causing fires and injuring two people.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSource: State Emergency Service of Ukraine in Odesa Oblast ; Oleh Kiper , Head of Odesa Oblast Military Administration; Serhii Lysak , Head of Odesa City Military Administration\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nA firefighter working\n\r\n\r\n\r\nPhoto: State Emergency Service of Ukraine in Odesa Oblast\r\n\r\n\r\n\r\nQuote from Kiper: \"A large-scale enemy attack on civilian infrastructure in Odesa Oblast damaged houses along with warehouses belonging to two food packaging companies. Fires broke out at the sites.\"\n\r\n\r\n\r\nA firefighter working\n\r\n\r\n\r\nPhoto: State Emergency Service of Ukraine in Odesa Oblast\r\n\r\n\r\n\r\nDetails: Early reports indicate that two people have been injured.\n\r\n\r\n\r\nDamage caused by Russia\n\r\n\r\n\r\nPhoto: State Emergency Service of Ukraine in Odesa Oblast\r\n\r\n\r\n\r\nTwo houses were damaged in the attack.\n\r\n\r\n\r\nA fire\n\r\n\r\n\r\nPhoto: State…",
-      "stazeno": "2026-12-04T07:32:33.600Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-13ded79b2d7e524e",
-    "zachyceno": "2026-12-03T22:33:22.929Z",
-    "publikovano": "2026-12-03T21:47:10.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/04/u-s-secretary-of-state-rubio-privately-told-nato-allies-he-doubts-putin-wants-to-end-the-war-wsj-reports",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "U.S. Secretary of State Rubio privately told NATO allies he doubts Putin wants to end the war, WSJ reports",
-    "titulekPuvodni": "U.S. Secretary of State Rubio privately told NATO allies he doubts Putin wants to end the war, WSJ reports",
-    "shrnuti": "At a closed-door meeting with NATO foreign ministers in Brussels, U.S. Secretary of State Marco Rubio cast doubt on whether Russia is willing to negotiate an end to its war against Ukraine, The Wall Street Journal reported, citing sources familiar with the discussions.",
-    "kodZeme": "BE",
-    "zeme": "Belgie",
-    "kategorie": [
-      "hybridni",
-      "nato",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "putin+nato+war",
-      "nato",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "U.S. Secretary of State Rubio privately told NATO allies he doubts Putin wants to end the war, WSJ reports — Meduza\nSkip to main content\nU.S. Secretary of State Rubio privately told NATO allies he doubts Putin wants to end the war, WSJ reports\nDecember 3, 2026, 9:47 pm\nSource: The Wall Street Journal\nAt a closed-door meeting with NATO foreign ministers in Brussels, U.S. Secretary of State Marco Rubio cast doubt on whether Russia is willing to negotiate an end to its war against Ukraine, The Wall Street Journal reported, citing sources familiar with the discussions.\nRubio assured the ministers that the United States would continue to take part in the peace talks. But he questioned whether Russian President Vladimir Putin was approaching the talks in good faith.\nRubio called Russia’s decision to start the war a strategic mistake and urged European leaders to give Ukraine more support. Ukraine’s negotiating position depends directly on its military capabilities, he said.\nRubio’s view of Russia’s intentions in the talks contradicts that of the U.S. negotiators — President Donald Trump’s envoys Steve Witkoff and Jared Kushner. The two had previously told Congress that Putin wants…",
-      "stazeno": "2026-12-03T22:33:23.057Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-e197d6a92c70e80f",
-    "zachyceno": "2026-12-03T22:33:22.933Z",
-    "publikovano": "2026-12-03T21:45:37.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/04/u-s-moves-to-deport-mikhail-akinchenko-the-detained-correspondent-for-russia-s-state-controlled-channel-one-calling-him-an-illegal-immigrant-with-a-criminal-history",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "U.S. moves to deport Mikhail Akinchenko, the detained correspondent for Russia’s state-controlled Channel One, calling him ‘an illegal immigrant with a criminal history’",
-    "titulekPuvodni": "U.S. moves to deport Mikhail Akinchenko, the detained correspondent for Russia’s state-controlled Channel One, calling him ‘an illegal immigrant with a criminal history’",
-    "shrnuti": "Mikhail Akinchenko, a detained correspondent for Russia’s state-run Channel One, faces deportation proceedings, the U.S. Department of Homeland Security told BBC News Russian.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "detained+russia",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "U.S. moves to deport Mikhail Akinchenko, the detained correspondent for Russia’s state-controlled Channel One, calling him ‘an illegal immigrant with a criminal history’ — Meduza\nSkip to main content\nU.S. moves to deport Mikhail Akinchenko, the detained correspondent for Russia’s state-controlled Channel One, calling him ‘an illegal immigrant with a criminal history’\nDecember 3, 2026, 9:45 pm\nSource: BBC Russia\nMikhail Akinchenko, a detained correspondent for Russia’s state-run Channel One, faces deportation proceedings, the U.S. Department of Homeland Security told BBC News Russian.\nOfficers from Homeland Security Investigations, the department’s investigative arm, detained Akinchenko on December 2 in Arlington, Virginia, with help from the FBI. He will remain in the custody of U.S. Immigration and Customs Enforcement until the proceedings are over.\nThe department called Akinchenko “an illegal immigrant with a criminal history.” It said police arrested him in February 2024 on charges of domestic violence against his wife and young daughter. The department did not say whether he was convicted.\nIn addition, Akinchenko works for Channel One, which is under U.S. sanctions. According…",
-      "stazeno": "2026-12-03T22:33:23.210Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-152027b8e1045452",
-    "zachyceno": "2026-12-03T21:03:18.986Z",
-    "publikovano": "2026-12-03T20:03:20.000Z",
-    "zdroj": {
-      "nazev": "Denník N (Slovensko)",
-      "url": "https://dennikn.sk/5724515/starosta-ukrajinskeho-slavutyca-na-zaciatku-vojny-ma-rusi-zajali-ked-zistili-kto-som-vojak-so-samopalom-si-chcel-urobit-spolocnu-fotku/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Starosta ukrajinského Slavutyča: Na začiatku vojny ma Rusi zajali. Keď zistili, kto som, vojak so samopalom si chcel urobiť spoločnú fotku",
-    "titulekPuvodni": "Starosta ukrajinského Slavutyča: Na začiatku vojny ma Rusi zajali. Keď zistili, kto som, vojak so samopalom si chcel urobiť spoločnú fotku",
-    "shrnuti": "Na začiatku ruskej invázie sa stal 25-tisícový Slavutyč jedným zo symbolov ukrajinského odporu. Mesto na úplnom severe Ukrajiny prežilo prvé týždne vojny v izolácii, počas ktorej sa doň potraviny dostávali len cez prísne stráženú lesnú cestičku. Koncom marca sa k nemu priblížili ruskí vojaci, ktorí ",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "zpravodajske",
-      "vojsko",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "zadrz+rusk",
-      "vojak",
-      "vojaci",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-03T21:03:21.430Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-c21ce689d200483b",
-    "zachyceno": "2026-12-03T21:03:18.966Z",
-    "publikovano": "2026-12-03T19:41:22.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/rusko-prichadza-o-nenahraditelne-bombardery-cina-udajne-vyskusala-vesmirnu-zbran?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rusko prichádza o nenahraditeľné bombardéry, Čína údajne vyskúšala vesmírnu zbraň",
-    "titulekPuvodni": "Rusko prichádza o nenahraditeľné bombardéry, Čína údajne vyskúšala vesmírnu zbraň",
-    "shrnuti": "Glóbus - týždeň v globálnej bezpečnosti.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-03T21:03:21.630Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-94e3dfde2ef2cb4a",
-    "zachyceno": "2026-12-03T21:03:17.596Z",
-    "publikovano": "2026-12-03T19:41:21.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-v-parizi-obvinili-asadova-generala-z-valecnych-zlocinu-kvuli-chemickym-utokum-322168",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "V Paříži obvinili Asadova generála z válečných zločinů kvůli chemickým útokům",
-    "titulekPuvodni": "V Paříži obvinili Asadova generála z válečných zločinů kvůli chemickým útokům",
-    "shrnuti": "Bassáma Hasana, který v roce 2013 za prezidenta Bašára Asada dohlížel na syrský program chemických zbraní, obvinila francouzská prokuratura ze spoluúčasti na válečných zločinech a zločinech proti lidskosti.",
-    "kodZeme": "FR",
-    "zeme": "Francie",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "obvin+zbran"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "V Paříži obvinili Asadova generála z válečných zločinů kvůli chemickým útokům - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nV Paříži obvinili Asadova generála z válečných zločinů kvůli chemickým útokům\nČTK\n2:50\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Shutterstock.com\nIlustrační snímek.\n20:41\nBassáma Hasana, který v roce 2013 za prezidenta Bašára Asada dohlížel na syrský program chemických zbraní, obvinila francouzská prokuratura ze spoluúčasti na válečných zločinech a zločinech proti lidskosti.\nČlánek\nFrancouzská prokuratura v Paříži obvinila někdejšího syrského generála Bassáma Hasana kvůli útokům chemickými zbraněmi během občanské války v roce 2013 ze spoluúčasti při spáchání válečných zločinů a zločinů proti lidskosti. Libanonské úřady Hasana zadržely 18. listopadu v Bejrútu, odkud byl ve středu vydán do Paříže . Nyní je podle agentury AFP na žádost Národní protiteroristické prokuratury (PNAT) ve vazbě.\nReklama\nHasan byl bezpečnostním a vojenským poradcem prezidenta Bašára Asada a dohlížel na syrský program chemických zbraní, které Asadův režim během občanské války použil opakovaně. Vývojem a výrobou biologických a chemických zbraní se zabývalo…",
-      "stazeno": "2026-12-03T21:03:21.701Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c0ed3f91cd03dc9d",
-    "zachyceno": "2026-12-03T21:03:21.256Z",
-    "publikovano": "2026-12-03T19:37:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-polytics/4191510-national-security-advisors-from-three-european-countries-arrive-in-us-for-ukraine-talks-axios.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "National security advisors from three European countries arrive in US for Ukraine talks – Axios",
-    "titulekPuvodni": "National security advisors from three European countries arrive in US for Ukraine talks – Axios",
-    "shrnuti": "The national security advisors of France, Germany and the United Kingdom have arrived in Washington for talks on Ukraine and the security architecture governing relations between Europe and Russia.",
-    "kodZeme": "DE",
-    "zeme": "Německo",
-    "kategorie": [
-      "diplomacie",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "national security advisor",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "National security advisors from three European countries arrive in US for Ukraine talks – Axios\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nThursday, 03 December 2026, 23:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThe national security advisors of France, Germany and the United Kingdom have arrived in Washington for talks on Ukraine and the security architecture governing relations between Europe and Russia.\nThat is according to Axios journalist Barak Ravid , citing three sources familiar with the matter, Ukrinform reports.\n\r\n\r\nAccording to Ravid, the European officials will meet on Thursday with U.S. President Donald Trump's special envoys Jared Kushner and Steve Witkoff, as well as several members of Congress.\n\r\n\r\nOn Friday, they…",
-      "stazeno": "2026-12-03T21:03:22.502Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-7331ad9a159d3fda",
-    "zachyceno": "2026-12-03T19:33:16.050Z",
-    "publikovano": null,
-    "zdroj": {
-      "nazev": "The Kyiv Independent",
-      "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ukraine war latest: Russia bombards Kyiv Oblast with drones on third day of terror, kills 6 people and injures over 50.",
-    "titulekPuvodni": "Ukraine war latest: Russia bombards Kyiv Oblast with drones on third day of terror, kills 6 people and injures over 50.",
-    "shrnuti": "",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ukraine war latest: Russia bombards Kyiv Oblast with drones on third day of terror, kills 6 people and injures over 50\nWar Ukraine war latest: Russia bombards Kyiv Oblast with drones on third day of terror, kills 6 people and injures over 50\nDecember 3, 2026 9:11 pm • 6 min read\nPrefer on Google\nby The Kyiv Independent news desk\nChrsitmas decorations at the scene of Russian drone strike on a mall in Kyiv, Ukraine, Dec. 3, 2026 (Chris Occhicone/Kyiv Independent)\nKey developments on Dec. 3:\nRussia bombards Kyiv Oblast with drones on third day of terror, kills 6 people and injures over 50\nUkraine strikes major Russian oil refinery in Tatarstan, General Staff says\nGerman defense minister rebukes Putin in Russian over damaged Kyiv embassy\nUkraine helps 12 children, teenagers return from Russian-occupied territories, Lubinets says\nRussia claims Ukraine attacked ships from Albanian ports, summons ambassadors\nAt least six people have been killed and 53 injured after multiple Russian drones struck Kyiv and the surrounding oblast on Dec. 3, including a deadly attack on a shopping center in the Obolonskyi District, Kyiv Mayor Vitali Klitschko and Governor Tymur Tkachenko said .\nThe strikes…",
-      "stazeno": "2026-12-03T19:33:18.261Z",
       "stav": 200
     }
   }
