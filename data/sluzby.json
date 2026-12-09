@@ -1,16 +1,11 @@
 {
-  "aktualizovano": "2026-12-09T20:03:13.757Z",
+  "aktualizovano": "2026-12-09T22:03:44.515Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
-        {
-          "nazev": "Cloudflare Dashboard issues",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0",
-          "aktualizovano": "2026-12-09T19:24:57.583Z"
-        },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "odkaz": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
@@ -23,16 +18,27 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-09T20:03:13.757Z",
+      "zkontrolovano": "2026-12-09T22:03:44.515Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
-      "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-09T20:03:13.757Z",
+      "stav": "omezeni",
+      "popis": "Partially Degraded Service",
+      "incidenty": [
+        {
+          "nazev": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+          "odkaz": "https://stspg.io/dcdbh3ms7rfc",
+          "aktualizovano": "2026-12-09T13:43:42.051-08:00"
+        }
+      ],
+      "postizene": [
+        "Zoom Phone",
+        "Zoom Contact Center",
+        "Zoom CX - NORTH AMERICA",
+        "Zoom Phone - NORTH AMERICA"
+      ],
+      "zkontrolovano": "2026-12-09T22:03:44.515Z",
       "chyba": null
     },
     {
@@ -41,7 +47,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-09T20:03:13.757Z",
+      "zkontrolovano": "2026-12-09T22:03:44.515Z",
       "chyba": null
     }
   ]
