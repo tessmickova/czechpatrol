@@ -1,5 +1,43 @@
 [
   {
+    "id": "k-69cd13edca26b254",
+    "zachyceno": "2026-12-09T20:03:09.458Z",
+    "publikovano": "2026-12-09T19:24:15.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/09/austria-extends-compulsory-military-service-amid-russia-ukraine-war",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Austria extends compulsory military service amid Russia-Ukraine war",
+    "titulekPuvodni": "Austria extends compulsory military service amid Russia-Ukraine war",
+    "shrnuti": "Austria’s parliament has voted to extend compulsory military service from six to nine months in the country’s most significant overhaul of its conscription system in two decades, amid growing concerns over European security.",
+    "kodZeme": "AT",
+    "zeme": "Rakousko",
+    "kategorie": [
+      "pravo",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "conscription+extends",
+      "russia"
+    ],
+    "naliehave": {
+      "druh": "priprava-mobilizace",
+      "stupen": 2,
+      "proc": "extends+conscription"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Austria extends compulsory military service amid Russia-Ukraine war | Euronews\nAdvertisement\nBy&nbsp Nela Heidner\nPublished on\n9 December 2026 - 20:24 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nAustria’s parliament has voted to extend compulsory military service from six to nine months in the country’s most significant overhaul of its conscription system in two decades, amid growing concerns over European security.\nThe reform, approved by Austria’s lower house today, comes amid security concerns over the war in Ukraine, hybrid threats and renewed debate over the country’s longstanding neutrality policy.\nADVERTISEMENT\nADVERTISEMENT\n“War has returned to Europe,” Austrian Chancellor Christian Stocker said in a video posted on X following the vote, warning that the country’s freedom could no longer be taken for granted.\n“The world has changed. Old certainties no longer hold true,” he added.\nRelated\nNo Comment Ukraine: Russian strikes damage Austrian and Dutch embassies in Kyiv\nWhen presenting the reform in July, Stocker cited an increase in hybrid warfare, cyberattacks and attacks on critical infrastructure across Europe…",
+      "stazeno": "2026-12-09T20:03:12.377Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-4b9c402c179e48a7",
     "zachyceno": "2026-12-09T16:03:23.499Z",
     "publikovano": "2026-12-09T15:45:07.000Z",
@@ -2609,45 +2647,72 @@
     }
   },
   {
-    "id": "k-9811d50743ce8103",
-    "zachyceno": "2026-11-18T21:03:33.487Z",
-    "publikovano": "2026-11-18T19:00:00.000Z",
+    "id": "k-33147391f142a45e",
+    "zachyceno": "2026-12-09T20:03:10.010Z",
+    "publikovano": "2026-12-09T18:44:56.000Z",
     "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/11/18/8063521/",
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/moskva-predlzila-vazbu-japonskemu-novinarovi-obvinenemu-zo-spionaze?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Poland was aware of Russian border sabotage plot and took action – Polish Defence Ministry",
-    "titulekPuvodni": "Poland was aware of Russian border sabotage plot and took action – Polish Defence Ministry",
-    "shrnuti": "Poland's defence minister says the security services have foiled a suspected Russian false-flag scheme and proposed extending an operation to deploy armed forces to protect railways and critical infrastructure.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "Moskva predĺžila väzbu japonskému novinárovi obvinenému zo špionáže",
+    "titulekPuvodni": "Moskva predĺžila väzbu japonskému novinárovi obvinenému zo špionáže",
+    "shrnuti": "Japonsko označilo rozhodnutie súdu za mimoriadne poľutovaniahodné a žiada jeho prepustenie.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
     "kategorie": [
-      "sabotaz",
-      "infrastruktura",
-      "hranice",
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "obvin+spion",
+      "spionaz"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-09T20:03:12.396Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-5b997c39e0a9cce4",
+    "zachyceno": "2026-12-09T20:03:08.648Z",
+    "publikovano": "2026-12-09T18:14:18.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-v-moskve-zadrzeli-madarskeho-podnikatele-podezreleho-z-mnohamilionoveho-podvodu-40613021",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "V Moskvě zadrželi maďarského podnikatele podezřelého z mnohamilionového podvodu",
+    "titulekPuvodni": "V Moskvě zadrželi maďarského podnikatele podezřelého z mnohamilionového podvodu",
+    "shrnuti": "Na základě mezinárodního zatykače zadržela ve středu ruská policie čtyřiatřicetiletého maďarského podnikatele Györgye Stofu, který je podezřelý ze spáchání mnohamilionového podvodu. O jeho případném vydání do Maďarska se rozhodne později.",
+    "kodZeme": "HU",
+    "zeme": "Maďarsko",
+    "kategorie": [
+      "zpravodajske",
+      "vojsko",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "sabotage",
-      "railway",
-      "critical infrastructure",
-      "border",
-      "russia"
+      "zadrz+rusk",
+      "policie",
+      "rusk"
     ],
-    "naliehave": {
-      "druh": "hranice-nato",
-      "stupen": 2,
-      "proc": "operation+border"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Warsaw plans to extend Operation Horizon amid Russian hybrid threats near Kaliningrad | Ukrainska Pravda\nStock photo: Getty Images\nPolish Minister of National Defence Władysław Kosiniak-Kamysz has commented on media reports that Russian intelligence services planned to carry out a sabotage operation on Polish territory near the border with Russia's Kaliningrad Oblast in late October and early November which they intended to be blamed on Ukraine.\nSource: European Pravda, citing Polish radio station RMF24\nDetails: Kosiniak-Kamysz stressed that the Polish intelligence services had been aware of the plans and taken appropriate measures.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nHe also announced that a request would be submitted to the prime minister that day, and subsequently to the president, to extend Operation Horizon – which aims, among other things, to protect critical infrastructure – and to deploy armed forces to protect railway infrastructure.\nKosiniak-Kamysz believes that Russia is stepping up activities aimed at undermining the security of European countries.\nIn particular, he pointed to airspace violations, attempts to blow up trains, arson attacks, sabotage against arms factories and…",
-      "stazeno": "2026-11-18T21:03:33.664Z",
+      "text": "V Moskvě zadrželi maďarského podnikatele podezřelého z mnohamilionového podvodu - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nV Moskvě zadrželi maďarského podnikatele podezřelého z mnohamilionového podvodu\nIvan Vilček\n2:13\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 9. 12., 19:14\nNa základě mezinárodního zatykače zadržela ve středu ruská policie čtyřiatřicetiletého maďarského podnikatele Györgye Stofu, který je podezřelý ze spáchání mnohamilionového podvodu. O jeho případném vydání do Maďarska se rozhodne později.\nFoto: Police.hu\nGyörgy Stofa\nČlánek\nMaďarská policie na webu police.hu potvrdila, že Stofa byl zadržen v rámci vyšetřování mnohamilionového podvodu, kterého se měl dopustit společně s bývalým guvernérem Maďarské národní banky Györgyem Matolcsym (70) a jeho synem Ádámem (40). Matolcsy starší je ve vazbě v Maďarsku a jeho syn se má zdržovat rovněž v Moskvě.\nReklama\nStofu vypátrala maďarská policie ve spolupráci s Interpolem a ruské úřady ho vzápětí zadržely. „Ruský Interpol si zaslouží uznání za rychlou reakci, profesionální nasazení a konstruktivní spolupráci. O vydání zadrženého do Maďarska rozhodnou justiční orgány,“ konstatoval web…",
+      "stazeno": "2026-12-09T20:03:12.483Z",
       "stav": 200
     }
   },
@@ -2896,6 +2961,40 @@
     }
   },
   {
+    "id": "k-ec812a08dcec7cf1",
+    "zachyceno": "2026-12-09T20:03:08.757Z",
+    "publikovano": "2026-12-09T16:36:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/ukrajinsky-utok-na-rusky-taganrog-zabil-osm-lidi-dalsich-78-bylo-zraneno/2913135?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Ukrajinský útok na ruský Taganrog zabil osm lidí, dalších 78 bylo zraněno",
+    "titulekPuvodni": "Ukrajinský útok na ruský Taganrog zabil osm lidí, dalších 78 bylo zraněno",
+    "shrnuti": "Kyjev/Moskva - Po dnešním raketovém útoku ukrajinské armády na město Taganrog v ruské Rostovské oblasti zahynulo osm lidí, informoval gubernátor regionu Jurij Sljusar. Dalších 78 podle něj vyhledalo lékařskou...",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "utok na",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukrajinský útok na ruský Taganrog zabil osm lidí, dalších 78 bylo zraněno | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nUkrajinský útok na ruský Taganrog zabil osm lidí, dalších 78 bylo zraněno\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n9.12.2026, 17:36 \r\n● aktualizace 9.12., 19:43 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIlustrační foto - Následky výbuchu rakety v ruském městě Taganrog, 28. července 2023. \r\nČTK/AP/neuveden \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKyjev/Moskva - Po dnešním raketovém útoku ukrajinské armády na město Taganrog v ruské Rostovské oblasti zahynulo osm lidí, informoval gubernátor regionu Jurij Sljusar. Dalších 78 podle něj vyhledalo lékařskou pomoc. O útoku informoval již dříve, nyní však upřesnil počty obětí a…",
+      "stazeno": "2026-12-09T20:03:13.093Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-b48c029a1b73dfd0",
     "zachyceno": "2026-12-09T18:03:12.163Z",
     "publikovano": "2026-12-09T16:12:00.000Z",
@@ -2958,6 +3057,40 @@
     "vyrez": {
       "text": "Ukraine's General Staff 'thanks' Gerasimov for misleading Putin and 'conscientious sabotage'\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 09 December 2026, 20:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThe General Staff of the Armed Forces of Ukraine has \"thanked\" Chief of the General Staff of the Russian Armed Forces Valery Gerasimov for systematically misleading Russia's supreme commander-in-chief, issuing fake reports of victories and exaggerating battlefield results.\nAccording to Ukrinform, the Ukrainian General Staff published the statement on Facebook .\n\r\n\r\n\"The General Staff of the Armed Forces of Ukraine expresses its gratitude to Chief of the General Staff of the Russian Armed Forces, Army General Valery…",
       "stazeno": "2026-12-09T18:03:23.421Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-f5785669973dccf5",
+    "zachyceno": "2026-12-09T20:03:12.238Z",
+    "publikovano": "2026-12-09T15:58:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066948/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Drone wreckage found on Polish beach",
+    "titulekPuvodni": "Drone wreckage found on Polish beach",
+    "shrnuti": "Wreckage of a large drone was found on a beach in Krynica Morska, Poland, on 9 December, with military police and emergency services working at the scene.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "wreckage+dron",
+      "dron",
+      "drone"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Large drone wreckage found on Polish beach in Pomerania | Ukrainska Pravda\nPolish flag. Stock photo: Pixabay\nThe wreckage of a drone was found in a town in Poland's Pomeranian Voivodeship on Wednesday 9 December.\nSource: Polish radio station RMF24 , as reported by European Pravda\nDetails: The wreckage of a \"large drone\" was discovered on a beach in Krynica Morska.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nMilitary police, police and the fire service are currently working at the scene.\nThe Polish radio station added that the details, the origin of the unmanned aerial vehicle and the nature of the discovered wreckage will be established by the relevant authorities.\nBackground:\nEarlier on 9 December, the wreckage of a Russian drone was found in Moldova, with police determining that it is likely a Russian Geran drone.\nAlso on 9 December, Lublin Airport in Poland suspended operations amid Russian jet-powered drone attacks on Ukraine.\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nPoland\ndrones\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPoland\nPoland can give Ukraine no more military aid, says senior MP\nUkrainian man who set himself on fire outside Warsaw Presidential Palace dies in…",
+      "stazeno": "2026-12-09T20:03:13.701Z",
       "stav": 200
     }
   },
@@ -10590,141 +10723,6 @@
     "vyrez": {
       "text": "Drone debris falls near pharmacy in central Kyiv during evening strike | Ukrainska Pravda\nPhoto: Ukrainska Pravda\nDrone debris crashed in an open area, with possible casualties, as a result of a Russian attack on central Kyiv on the evening of 4 December.\nSource: Kyiv Mayor Vitali Klitschko\nQuote: \"In the Shevchenkivskyi district, in the city centre of the capital, UAV debris fell in an open area near a pharmacy.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPhoto: Ukrainska Pravda\r\n\r\n\r\n\r\nUpdate: Klitschko later reported that windows in a nearby office building were damaged in the Shevchenkivskyi district as a result of burning UAV debris crashing onto the road.\n\r\n\r\n\r\n\r\n\r\nPhoto: Ukrainska Pravda\r\n\r\n\r\n\r\nOne person was injured and is receiving medical treatment.\nYour support on Patreon helps us keep the news free and accessible.\nKyiv\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKyiv\nRussian drone hits car park near shopping centre in Kyiv's Obolonskyi district – photos\nPatrol Police show footage after Russian strikes on Kyiv – videos\nFive staff injured, 91 windows shattered and dressing rooms damaged at National Opera of Ukraine\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
       "stazeno": "2026-12-04T19:32:46.091Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-6caf61805cc11529",
-    "zachyceno": "2026-12-04T19:32:40.022Z",
-    "publikovano": "2026-12-04T17:34:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/domaci/cesko-prezident-petr-pavel-evropa-polsko.A261204_180159_domaci_pluh#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Je jen otázkou času, kdy ruské rakety zasáhnou i Česko, naznačil prezident Pavel",
-    "titulekPuvodni": "Je jen otázkou času, kdy ruské rakety zasáhnou i Česko, naznačil prezident Pavel",
-    "shrnuti": "Prezident Petr Pavel v pátečních telefonátech s předsedkyní Evropské komise Ursulou von der Leyenovou a polským premiérem Donaldem Tuskem odsoudil hybridní útoky na území evropských států i nedávnou ruskou provokaci v Polsku. Na síti X to uvedla prezidentská kancelář. Útoky i provokace podle Hradu j",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "zpravodajske",
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "odsoud+rusk",
-      "hybridni",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Pavel jednal s von der Leyenovou a Tuskem. Kritizoval Rusko - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m zobrazov�ny v…",
-      "stazeno": "2026-12-04T19:32:46.137Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0514f086f734b3f0",
-    "zachyceno": "2026-12-04T18:02:39.589Z",
-    "publikovano": "2026-12-04T17:17:33.000Z",
-    "zdroj": {
-      "nazev": "Tagesschau (Německo)",
-      "url": "https://www.tagesschau.de/video/video-1695246.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ulrich Kühn, Institut für Friedensforschung und Sicherheitspolitik Universität Hamburg, zur Explosion in russischer Atomanlage Sarow",
-    "titulekPuvodni": "Ulrich Kühn, Institut für Friedensforschung und Sicherheitspolitik Universität Hamburg, zur Explosion in russischer Atomanlage Sarow",
-    "shrnuti": "Ulrich Kühn, Institut für Friedensforschung und Sicherheitspolitik Universität Hamburg, zur Explosion in russischer Atomanlage Sarow",
-    "kodZeme": "DE",
-    "zeme": "Německo",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explosion"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ulrich Kühn, Institut für Friedensforschung und Sicherheitspolitik Universität Hamburg, zur Explosion in russischer Atomanlage Sarow | tagesschau.de\nHauptnavigation\nNebennavigation\nInhalt\nFußzeile\nVideo\nUlrich Kühn, Institut für Friedensforschung und Sicherheitspolitik Universität Hamburg, zur Explosion in russischer Atomanlage Sarow\nStand: 04.12.2026 • 18:17 Uhr\ntagesschau24, 04.12.2026 • 17:00 Uhr\nschnell informiert\nExplosion\nBrand\nRussland\nAtomanlage\nZur Startseite\n© ARD-aktuell / tagesschau.de",
-      "stazeno": "2026-12-04T18:02:44.040Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-9fe54dac7d1a5d92",
-    "zachyceno": "2026-12-04T17:20:58.898Z",
-    "publikovano": "2026-12-04T17:00:13.000Z",
-    "zdroj": {
-      "nazev": "Denník N (Slovensko)",
-      "url": "https://dennikn.sk/5733485/dubeci-madarska-aliancia-je-sucastou-opozicie/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Dubéci: Maďarská aliancia je súčasťou opozície",
-    "titulekPuvodni": "Dubéci: Maďarská aliancia je súčasťou opozície",
-    "shrnuti": "Cieľom zbližovania s Maďarskou alianciou bolo opäť začleniť maďarskú politiku do hlavného prúdu slovenskej demokratickej opozície, hovorí Martin Dubéci, podpredseda Národnej rady za PS. Podľa neho sa to podarilo a teraz je na Maďarskej aliancii, ako s touto situáciou naloží. PS a Maďarská aliancia p",
-    "kodZeme": "HU",
-    "zeme": "Maďarsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "naloz"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-04T17:21:01.403Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-bbc2836d69c1fe69",
-    "zachyceno": "2026-12-04T17:21:01.244Z",
-    "publikovano": "2026-12-04T16:59:48.000Z",
-    "zdroj": {
-      "nazev": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/04/burger-king-russia-s-viral-kino-collaboration-has-fans-worldwide-scrambling-for-a812457",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Burger King Russia’s Viral Kino Collaboration Has Fans Worldwide Scrambling for the Merch",
-    "titulekPuvodni": "Burger King Russia’s Viral Kino Collaboration Has Fans Worldwide Scrambling for the Merch",
-    "shrnuti": "The fast-food chain is paying tribute to the Soviet rock legends with items like a tape deck playing the band's songs and “Tsoi sauce.”",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "scrambl",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Burger King Russia’s Viral Kino Collaboration Has Fans Worldwide Scrambling for the Merch — The Moscow Times Skip to the article\nBurger King’s Kino meal combo.\nburgerkingrus.ru\nWhen Burger King’s Russian franchise launched a collaboration with the legendary Soviet rock band Kino, they may not have expected it to go viral outside the country.\nFrom the United States to Japan, people outside of Russia have taken to social media to find out how to get their hands on the promotion: a meal box shaped like a Khrushchevka apartment block, collectable bracelets and cassette player keyrings that play snippets of the band's hits.\nTwo such fans, Ahn Seo-hyun from South Korea and Wataru from Japan, quickly realized that their quest would prove more challenging than a simple online transaction.\nWhile it isn’t impossible to ship goods from Russia to their countries, buying them from secondary marketplaces or directly from fellow fans has been complicated since Russia was cut off from the SWIFT global payment system.\nEven then, high shipping costs can render the collectables, which cost between $8.50 and $12 depending on the meal’s size, unreasonably expensive. Wataru, who declined to give his…",
-      "stazeno": "2026-12-04T17:21:01.540Z",
       "stav": 200
     }
   }
