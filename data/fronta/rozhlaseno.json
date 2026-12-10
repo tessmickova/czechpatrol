@@ -856,6 +856,11 @@
       "kdy": "2026-12-09T18:31:06.311Z",
       "zaznamu": 0,
       "neodeslan": "nic nového"
+    },
+    "2026-12-10-rano": {
+      "kdy": "2026-12-10T06:31:06.595Z",
+      "zaznamu": 0,
+      "neodeslan": "nic od 7/10"
     }
   },
   "navrhy": {
@@ -1655,7 +1660,7 @@
     }
   },
   "kyber": {
-    "stav": "klid",
+    "stav": "pozor",
     "posledni": "2026-11-19T09:04:34.389Z",
     "varovani": [
       "ceska-republika-podporila-mezinarodni-ramec-pro-boj-s-ransom"

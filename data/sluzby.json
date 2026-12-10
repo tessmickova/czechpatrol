@@ -1,16 +1,11 @@
 {
-  "aktualizovano": "2026-12-09T20:03:13.757Z",
+  "aktualizovano": "2026-12-10T10:03:55.208Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
-        {
-          "nazev": "Cloudflare Dashboard issues",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0",
-          "aktualizovano": "2026-12-09T19:24:57.583Z"
-        },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "odkaz": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
@@ -23,7 +18,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-09T20:03:13.757Z",
+      "zkontrolovano": "2026-12-10T10:03:55.208Z",
       "chyba": null
     },
     {
@@ -32,7 +27,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-09T20:03:13.757Z",
+      "zkontrolovano": "2026-12-10T10:03:55.208Z",
       "chyba": null
     },
     {
@@ -41,7 +36,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-09T20:03:13.757Z",
+      "zkontrolovano": "2026-12-10T10:03:55.208Z",
       "chyba": null
     }
   ]
