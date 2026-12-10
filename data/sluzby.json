@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-10T20:04:11.871Z",
+  "aktualizovano": "2026-12-10T22:03:07.198Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -7,14 +7,9 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
-          "nazev": "Delayed Domain Registration",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3",
-          "aktualizovano": "2026-12-10T19:39:53.248Z"
-        },
-        {
           "nazev": "Increased HTTP Errors in a few locations in the Middle East and Africa",
           "odkaz": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
-          "aktualizovano": "2026-12-10T18:07:37.418Z"
+          "aktualizovano": "2026-12-10T21:49:14.727Z"
         },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -24,11 +19,11 @@
       ],
       "postizene": [
         "Cloudflare Sites and Services",
+        "Amman, Jordan - (AMM)",
         "Ahmedabad, India - (AMD)",
-        "Albuquerque, United States - (ABQ)",
-        "Auckland, New Zealand - (AKL)"
+        "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-10T20:04:11.871Z",
+      "zkontrolovano": "2026-12-10T22:03:07.198Z",
       "chyba": null
     },
     {
@@ -37,7 +32,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-10T20:04:11.871Z",
+      "zkontrolovano": "2026-12-10T22:03:07.198Z",
       "chyba": null
     },
     {
@@ -46,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-10T20:04:11.871Z",
+      "zkontrolovano": "2026-12-10T22:03:07.198Z",
       "chyba": null
     }
   ]
