@@ -1,8 +1,44 @@
 {
-  "aktualizovano": "2026-12-10T16:01:26.704Z",
-  "nacteno": "2026-12-10T16:01:26.704Z",
+  "aktualizovano": "2026-12-10T18:01:28.626Z",
+  "nacteno": "2026-12-10T18:01:28.626Z",
   "stav": "pozor",
   "zpravy": [
+    {
+      "id": "kyberneticky-utok-na-cesko-vnitro-policie-i-hasici-hlasi-vyp",
+      "druh": "vypadek",
+      "titulek": "Kybernetický útok na Česko. Vnitro, policie i hasiči hlásí výpadek webů",
+      "vydavatel": "iDNES.cz",
+      "odkaz": "https://www.idnes.cz/zpravy/domaci/na-weby-ministerstva-vnitra-nekdo-zautocil-ministerstvo-docasne-odpojilo-sve-systemy-uvedlo-nedostup.A261210_181247_domaci_remy#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "kdy": "2026-12-10T17:57:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "kvuli-utoku-na-weby-vnitra-jsou-nedostupne-i-stranky-policie",
+      "druh": "vypadek",
+      "titulek": "Kvůli útoku na weby vnitra jsou nedostupné i stránky policie a hasičů",
+      "vydavatel": "ČT24",
+      "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382",
+      "kdy": "2026-12-10T17:15:39.000Z",
+      "uredni": false
+    },
+    {
+      "id": "stranky-ministerstva-vnitra-celi-kybernetickemu-utoku-nefung",
+      "druh": "vypadek",
+      "titulek": "Stránky ministerstva vnitra čelí kybernetickému útoku. Nefungují ani weby policie a hasičů",
+      "vydavatel": "iROZHLAS",
+      "odkaz": "https://www.irozhlas.cz/zpravy-domov/stranky-ministerstva-vnitra-celi-kybernetickemu-utoku-nefunguji-ani-weby-policie_2612101812_bod",
+      "kdy": "2026-12-10T17:12:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "cesko-pod-palbou-hackeru-mimo-provoz-jsou-weby-statu-policie",
+      "druh": "utok",
+      "titulek": "Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
+      "vydavatel": "Novinky.cz",
+      "odkaz": "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258",
+      "kdy": "2026-12-10T17:11:20.000Z",
+      "uredni": false
+    },
     {
       "id": "podvodne-sms-zpravy-nechodi-pouze-z-neznamych-cisel-utocnici",
       "druh": "podvod",
@@ -10,15 +46,6 @@
       "vydavatel": "iROZHLAS",
       "odkaz": "https://www.irozhlas.cz/zpravy-domov/podvodne-sms-zpravy-nechodi-pouze-z-neznamych-cisel-utocnici-se-umi-vydavat-za_2612101531_kvr",
       "kdy": "2026-12-10T14:31:00.000Z",
-      "uredni": false
-    },
-    {
-      "id": "co-noveho-ve-whatsapp-aplikace-upozorni-na-podvodnou-zpravu-",
-      "druh": "podvod",
-      "titulek": "Co nového ve WhatsApp. Aplikace upozorní na podvodnou zprávu, výstrahu si ale nejdřív musíte zapnout",
-      "vydavatel": "Živě.cz",
-      "odkaz": "https://mobilmania.zive.cz/clanky/co-noveho-v-aplikaci-whatsapp-aktualizace-a-pridane-funkce-202612/sc-3-a-1365870/default.aspx",
-      "kdy": "2026-12-08T16:45:00.000Z",
       "uredni": false
     }
   ]

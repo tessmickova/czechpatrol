@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-10T16:03:50.329Z",
+  "aktualizovano": "2026-12-10T18:04:08.793Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -7,14 +7,9 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
-          "nazev": "Increased HTTP Errors in Beirut, Lebanon",
+          "nazev": "Increased HTTP Errors in a few locations in the Middle East and Africa",
           "odkaz": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
-          "aktualizovano": "2026-12-10T15:56:07.000Z"
-        },
-        {
-          "nazev": "SSL Certificate Provisioning Delays",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
-          "aktualizovano": "2026-12-10T12:42:43.909Z"
+          "aktualizovano": "2026-12-10T16:48:03.356Z"
         },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -28,7 +23,7 @@
         "Albuquerque, United States - (ABQ)",
         "Auckland, New Zealand - (AKL)"
       ],
-      "zkontrolovano": "2026-12-10T16:03:50.329Z",
+      "zkontrolovano": "2026-12-10T18:04:08.793Z",
       "chyba": null
     },
     {
@@ -37,7 +32,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-10T16:03:50.329Z",
+      "zkontrolovano": "2026-12-10T18:04:08.793Z",
       "chyba": null
     },
     {
@@ -46,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-10T16:03:50.329Z",
+      "zkontrolovano": "2026-12-10T18:04:08.793Z",
       "chyba": null
     }
   ]
