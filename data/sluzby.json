@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-10T10:03:55.208Z",
+  "aktualizovano": "2026-12-10T12:03:40.709Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "SSL Certificate Provisioning Delays",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
+          "aktualizovano": "2026-12-10T11:53:04.238Z"
+        },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "odkaz": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
@@ -16,18 +21,27 @@
         "Cloudflare Sites and Services",
         "Ahmedabad, India - (AMD)",
         "Albuquerque, United States - (ABQ)",
-        "Arica, Chile - (ARI)"
+        "Auckland, New Zealand - (AKL)"
       ],
-      "zkontrolovano": "2026-12-10T10:03:55.208Z",
+      "zkontrolovano": "2026-12-10T12:03:40.709Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
-      "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-10T10:03:55.208Z",
+      "stav": "omezeni",
+      "popis": "Partially Degraded Service",
+      "incidenty": [
+        {
+          "nazev": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
+          "odkaz": "https://stspg.io/qt9645svhttv",
+          "aktualizovano": "2026-12-10T02:40:41.289-08:00"
+        }
+      ],
+      "postizene": [
+        "Zoom Chat",
+        "File Transfers: File, Video, Pictures, Voice"
+      ],
+      "zkontrolovano": "2026-12-10T12:03:40.709Z",
       "chyba": null
     },
     {
@@ -36,7 +50,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-10T10:03:55.208Z",
+      "zkontrolovano": "2026-12-10T12:03:40.709Z",
       "chyba": null
     }
   ]
