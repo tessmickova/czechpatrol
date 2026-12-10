@@ -1,12 +1,13 @@
 {
-  "kdy": "2026-12-10T14:01:37.528Z",
+  "kdy": "2026-12-10T16:01:26.704Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "obsah"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "vlada",
@@ -39,10 +40,11 @@
     },
     {
       "klic": "mvcr",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "mzv",
@@ -124,10 +126,11 @@
     },
     {
       "klic": "hzs",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "dopravni-info",
@@ -139,10 +142,11 @@
     },
     {
       "klic": "policie",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "md",
@@ -204,9 +208,9 @@
     {
       "klic": "bmi-de",
       "ok": false,
-      "stav": null,
+      "stav": 400,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
+      "chyba": "HTTP 400",
       "vysledek": "chyba"
     },
     {
@@ -241,7 +245,8 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 1,
+      "pocetPolozek": 2,
+      "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
     {
@@ -252,5 +257,5 @@
       "vysledek": "ok"
     }
   ],
-  "novychVeFronte": 4
+  "novychVeFronte": 0
 }

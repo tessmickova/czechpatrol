@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-10T14:03:50.268Z",
+  "aktualizovano": "2026-12-10T16:03:50.329Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "Increased HTTP Errors in Beirut, Lebanon",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
+          "aktualizovano": "2026-12-10T15:56:07.000Z"
+        },
         {
           "nazev": "SSL Certificate Provisioning Delays",
           "odkaz": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
@@ -23,25 +28,16 @@
         "Albuquerque, United States - (ABQ)",
         "Auckland, New Zealand - (AKL)"
       ],
-      "zkontrolovano": "2026-12-10T14:03:50.268Z",
+      "zkontrolovano": "2026-12-10T16:03:50.329Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "omezeni",
-      "popis": "Partially Degraded Service",
-      "incidenty": [
-        {
-          "nazev": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
-          "odkaz": "https://stspg.io/qt9645svhttv",
-          "aktualizovano": "2026-12-10T06:03:32.405-08:00"
-        }
-      ],
-      "postizene": [
-        "Zoom Chat",
-        "File Transfers: File, Video, Pictures, Voice"
-      ],
-      "zkontrolovano": "2026-12-10T14:03:50.268Z",
+      "stav": "provoz",
+      "popis": "All Systems Operational",
+      "incidenty": [],
+      "postizene": [],
+      "zkontrolovano": "2026-12-10T16:03:50.329Z",
       "chyba": null
     },
     {
@@ -50,7 +46,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-10T14:03:50.268Z",
+      "zkontrolovano": "2026-12-10T16:03:50.329Z",
       "chyba": null
     }
   ]

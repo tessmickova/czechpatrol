@@ -1,5 +1,43 @@
 [
   {
+    "id": "k-89cf65c919de39a1",
+    "zachyceno": "2026-12-10T16:03:43.606Z",
+    "publikovano": "2026-12-10T14:47:42.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-pri-vybuchu-v-ruskem-sarove-zemreli-dva-elitni-vyvojari-experimentalnich-zbrani-40613227",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Při výbuchu v ruském Sarově zemřeli dva elitní vývojáři experimentálních zbraní",
+    "titulekPuvodni": "Při výbuchu v ruském Sarově zemřeli dva elitní vývojáři experimentálních zbraní",
+    "shrnuti": "Dvě z obětí exploze v ruském jaderném zařízení v Sarově pracovaly na projektu experimentálních zbraní pro ruskou armádu. Podle listu Independent šlo o Dmitrije Gorkajeva (49) a Ilju Gaina (47). Na projektu pro ruské ministerstvo obrany pracovali od roku 2022. Podle nekrologů se počet obětí výbuchu z",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch",
+      "rusk"
+    ],
+    "naliehave": {
+      "druh": "jaderny-incident",
+      "stupen": 2,
+      "proc": "vybuch+jadernem zarizen"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Při výbuchu v ruském Sarově zemřeli dva elitní vývojáři experimentálních zbraní - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nPři výbuchu v ruském Sarově zemřeli dva elitní vývojáři experimentálních zbraní\nTaťána Voců\n3:11\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 10. 12., 15:47 Aktualizováno dnes 16:55\nDvě z obětí exploze v ruském jaderném zařízení v Sarově pracovaly na projektu experimentálních zbraní pro ruskou armádu. Podle listu Independent šlo o Dmitrije Gorkajeva (49) a Ilju Gaina (47). Na projektu pro ruské ministerstvo obrany pracovali od roku 2022. Podle nekrologů se počet obětí výbuchu zvýšil z pěti na šest, uvedl deník.\nFoto: X/Nexta\nRuské federální jaderné centrum v Sarovu v Nižněnovgorodské oblasti\nČlánek\nPři výbuchu v Ruském federálním jaderném centru v Sarovu v Nižněnovgorodské oblasti 3. prosince zahynulo šest lidí. Podle listu The Independent to vyplývá z nekrologů a parte, které naznačují vyšší počet obětí, než jaký uvedli ruští oficiální představitelé.\nReklama\nRuské úřady dosud nezveřejnily oficiální totožnost obětí v Sarovu, jež se nachází 400 km jižně od Moskvy.\nVedení centra však u vchodu do jedné z budov vyvěsilo papíry…",
+      "stazeno": "2026-12-10T16:03:47.551Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-9ca95a8d07eb0d9c",
     "zachyceno": "2026-12-10T12:03:32.337Z",
     "publikovano": "2026-12-10T11:45:00.000Z",
@@ -2685,43 +2723,213 @@
     }
   },
   {
-    "id": "k-bbfff8098e92621e",
-    "zachyceno": "2026-11-19T15:03:36.898Z",
-    "publikovano": "2026-11-19T14:32:30.000Z",
+    "id": "k-0436e2d05ba1db16",
+    "zachyceno": "2026-12-10T16:03:44.451Z",
+    "publikovano": "2026-12-10T16:00:55.000Z",
     "zdroj": {
-      "nazev": "Postimees (Estonsko, anglicky)",
-      "url": "https://pmo.ee/8586568",
+      "nazev": "France 24 (anglicky)",
+      "url": "https://www.france24.com/en/video/20261210-putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "INTERVIEW ⟩ Will Latvia and Lithuania also close the border with Russia? Taro: I would say the probability is 50-60",
-    "titulekPuvodni": "INTERVIEW ⟩ Will Latvia and Lithuania also close the border with Russia? Taro: I would say the probability is 50-60",
-    "shrnuti": "The Council of Elders of the Seto Congress sent a letter to the government asking for a compensation package to be put together for border municipalities in connection with the closure of the eastern border. Minister of the Interior Igor Taro (Eesti 200) supports this, while according to Minister of",
-    "kodZeme": "LV",
-    "zeme": "Lotyšsko",
+    "titulek": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+    "titulekPuvodni": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+    "shrnuti": "President Vladimir Putin boasted at a nationally televised news conference Thursday that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the nearly five-year conflict takes an increasing toll on the Russian economy. The 74-year-ol",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
     "kategorie": [
-      "hranice",
+      "hybridni",
+      "nato",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "border closure",
-      "border",
+      "putin+nato+nuclear",
+      "nato",
       "russia"
     ],
-    "naliehave": {
-      "druh": "hranice-nato",
-      "stupen": 2,
-      "proc": "sent+border"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
       "text": "",
-      "stazeno": "2026-11-19T15:03:39.112Z",
-      "stav": 999,
-      "chyba": "robots.txt stahování nepovoluje"
+      "stazeno": "2026-12-10T16:03:48.223Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-de212e54b4011e39",
+    "zachyceno": "2026-12-10T16:03:47.413Z",
+    "publikovano": "2026-12-10T15:52:51.000Z",
+    "zdroj": {
+      "nazev": "Meduza (anglicky)",
+      "url": "https://meduza.io/en/feature/2026/12/10/ukraine-launches-its-largest-attack-on-russia-s-taganrog-since-the-start-of-the-full-scale-war-likely-targeting-a-drone-factory-russia-strikes-ukrainian-cities-hitting-a-shopping-mall-in-chernihiv",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukraine launches its largest attack on Russia’s Taganrog since the start of the full-scale war, likely targeting a drone factory. Russia strikes Ukrainian cities, hitting a shopping mall in Chernihiv.",
+    "titulekPuvodni": "Ukraine launches its largest attack on Russia’s Taganrog since the start of the full-scale war, likely targeting a drone factory. Russia strikes Ukrainian cities, hitting a shopping mall in Chernihiv.",
+    "shrnuti": "Taganrog came under its largest Ukrainian attack since the start of the full-scale war. Rostov Governor Yuri Slyusar said nine people were killed. Another 78 people were injured, 60 of them hospitalized — eight in serious condition and 52 in moderate condition. According to Slyusar, the damage hit “",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukraine launches its largest attack on Russia’s Taganrog since the start of the full-scale war, likely targeting a drone factory. Russia strikes Ukrainian cities, hitting a shopping mall in Chernihiv. — Meduza\nSkip to main content\nnews\nUkraine launches its largest attack on Russia’s Taganrog since the start of the full-scale war, likely targeting a drone factory. Russia strikes Ukrainian cities, hitting a shopping mall in Chernihiv.\nDecember 10, 2026, 3:52 pm\nSource: Meduza\nnews\nUkraine launches its largest attack on Russia’s Taganrog since the start of the full-scale war, likely targeting a drone factory. Russia strikes Ukrainian cities, hitting a shopping mall in Chernihiv.\nDecember 10, 2026, 3:52 pm\nSource: Meduza\nWhat’s happening, in brief\nTaganrog came under its largest Ukrainian attack since the start of the full-scale war. Rostov Governor Yuri Slyusar said nine people were killed. Another 78 people were injured, 60 of them hospitalized — eight in serious condition and 52 in moderate condition. According to Slyusar, the damage hit “a workshop at a commercial equipment plant.” He did not say which company.\nThe attack on Taganrog may have targeted the Atlant Aero drone plant,…",
+      "stazeno": "2026-12-10T16:03:48.278Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-a80585e976731ddc",
+    "zachyceno": "2026-12-10T16:03:44.378Z",
+    "publikovano": "2026-12-10T15:37:31.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+    "titulekPuvodni": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+    "shrnuti": "Russian president claims Moscow is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation Europe live – latest updates Vladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kalinin",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "putin+baltic+threat",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference | Vladimir Putin | The Guardian\nSkip to main content Skip to navigation\nVladimir Putin used his carefully choreographed annual televised press conference to reaffirm his territorial ambitions. Photograph: Pavel Bednyakov/AP\nView image in fullscreen\nVladimir Putin used his carefully choreographed annual televised press conference to reaffirm his territorial ambitions. Photograph: Pavel Bednyakov/AP\nPutin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference\nRussian president claims Moscow is winning on battlefield and challenges UK and French leaders to publicly deny fake phone conversation\nEurope live – latest updates\nVladimir Putin has vowed to press ahead with the war in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kaliningrad , using his annual televised press conference to reaffirm his territorial ambitions.\nThe Russian president said Moscow held the “strategic initiative” on the battlefield, while offering no timeline for ending the war and leaving open the prospect of further territorial conquests.\n“I believe the full…",
+      "stazeno": "2026-12-10T16:03:48.520Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-0d8c31948781fd32",
+    "zachyceno": "2026-12-10T16:03:43.628Z",
+    "publikovano": "2026-12-10T14:40:51.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-politico-zelenskyj-je-nejvlivnejsi-osobnosti-evropske-politiky-pro-rok-2027-40613102",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Politico: Zelenskyj je nejvlivnější osobností evropské politiky pro rok 2027",
+    "titulekPuvodni": "Politico: Zelenskyj je nejvlivnější osobností evropské politiky pro rok 2027",
+    "shrnuti": "List Politico označil ukrajinského prezidenta Volodymyra Zelenského jako vůbec nejvlivnější osobnost, která bude v následujícím roce utvářet evropskou politiku. Druhé místo obsadil papež Lev XIV. a třetí krajně pravicová francouzská politička Marine Le Penová. Ruský vůdce Vladimir Putin, který před ",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "utok na",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Politico: Zelenskyj je nejvlivnější osobností evropské politiky pro rok 2027 - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nPolitico: Zelenskyj je nejvlivnější osobností evropské politiky pro rok 2027\nVojtěch Bauer\n3:07\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 10. 12., 15:40\nList Politico označil ukrajinského prezidenta Volodymyra Zelenského jako vůbec nejvlivnější osobnost, která bude v následujícím roce utvářet evropskou politiku. Druhé místo obsadil papež Lev XIV. a třetí krajně pravicová francouzská politička Marine Le Penová. Ruský vůdce Vladimir Putin, který před téměř pěti lety nařídil útok na Ukrajinu, se umístil na šestém místě. Z českých politiků či osobností se do osmadvacetičlenného žebříčku nedostal nikdo.\nFoto: Valentyn Ogirenko, Reuters\nUkrajinský prezident Volodymyr Zelenskyj na tiskové konferenci v Kyjevě, 12. března 2025\nČlánek\n„Žádný lídr nebude mít větší vliv na budoucnost kontinentu než Volodymyr Zelenskyj. Rozhodnutí ukrajinského prezidenta o tom, jak vést válku s Ruskem – nebo za jakých podmínek ji ukončit – určují finanční, politické a vojenské priority Evropy,“ konstatuje list .\nReklama\nPodle něj to dává Zelenskému mimořádný vliv…",
+      "stazeno": "2026-12-10T16:03:48.538Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-00effac3ae9c501c",
+    "zachyceno": "2026-12-10T16:03:45.203Z",
+    "publikovano": "2026-12-10T14:09:00.000Z",
+    "zdroj": {
+      "nazev": "Rzeczpospolita (Polsko)",
+      "url": "https://www.rp.pl/sluzby/art45619271-szczatki-drona-na-plazy-w-helu-na-miejscu-zandarmeria-wojskowa",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Szczątki drona na plaży w Helu. Na miejscu Żandarmeria Wojskowa",
+    "titulekPuvodni": "Szczątki drona na plaży w Helu. Na miejscu Żandarmeria Wojskowa",
+    "shrnuti": "Kolejne szczątki drona znaleziono na polskim wybrzeżu. Tym razem metalowe fragmenty maszyny odkryto na plaży w Helu, na Półwyspie Helskim. Wstępne ustalenia wskazują, że może to być część skrzydła bezzałogowca polskiej produkcji.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "dron+znalezion",
+      "fragment+dron",
+      "dron"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Kolejny fragment drona znaleziony nad Bałtykiem. Wojsko zbada szczątki - rp.pl\nReklama\nWydarzenia\nKraj\nSłużby\nSzczątki drona na plaży w Helu. Na miejscu Żandarmeria Wojskowa\nKolejne szczątki drona znaleziono na polskim wybrzeżu. Tym razem metalowe fragmenty maszyny odkryto na plaży w Helu, na Półwyspie Helskim. Wstępne ustalenia wskazują, że może to być część skrzydła bezzałogowca polskiej produkcji.\nAktualizacja:\n10.12.2026 16:45\nPublikacja:\n10.12.2026 15:09\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nPółwysep Helski\nFoto: Stock Adobe\nReklama\nReklama\nReklama\nAgnieszka Kazimierczuk\nO znalezisku policję zawiadomił świadek. Teren zabezpieczyli funkcjonariusze, a na miejsce wezwano również Żandarmerię Wojskową. Szczątki zostały przejęte przez wojsko i poddane dalszym badaniom. Służby zapewniają, że nie stanowią zagrożenia dla mieszkańców ani spacerowiczów.\nReklama\nReklama\nTo kolejne takie znalezisko w ostatnich dniach. W środę fragment skrzydła ćwiczebnego drona polskiej produkcji odnaleziono w Krynicy Morskiej. Żandarmeria Wojskowa informowała, że maszyna była testowana we wrześniu 2026 roku w przybrzeżnej strefie Bałtyku.\nWiceszef MON Cezary Tomczyk…",
+      "stazeno": "2026-12-10T16:03:48.989Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-55893cd9413557bd",
+    "zachyceno": "2026-12-10T16:03:47.346Z",
+    "publikovano": "2026-12-10T14:06:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4193820-air-assault-officer-explains-why-not-all-russian-aerial-targets-shot-down-on-front-line.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Air assault officer explains why not all Russian aerial targets shot down on front line",
+    "titulekPuvodni": "Air assault officer explains why not all Russian aerial targets shot down on front line",
+    "shrnuti": "When a frontline unit does not shoot down a single aerial target throughout the day, this may indicate that it is well camouflaged and that neighboring units are effectively engaging enemy targets.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "shot down",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Air assault officer explains why not all Russian aerial targets shot down on front line\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nThursday, 10 December 2026, 18:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nWhen a frontline unit does not shoot down a single aerial target throughout the day, this may indicate that it is well camouflaged and that neighboring units are effectively engaging enemy targets.\nThis was explained in an interview with Ukrinform by Major Serhii Khomchyn, Chief of Staff of the Special Detachment of the 199th Training Center of the Ukrainian Air Assault Forces.\n\r\n\r\n&ldquo;There are days when a unit shoots down dozens of targets, and there are also days when it does not engage a single one. Some may see the first…",
+      "stazeno": "2026-12-10T16:03:49.414Z",
+      "stav": 200
     }
   },
   {
@@ -2821,6 +3029,40 @@
       "stazeno": "2026-12-10T14:03:48.069Z",
       "stav": 403,
       "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-3d8193a85a71f926",
+    "zachyceno": "2026-12-10T16:03:47.403Z",
+    "publikovano": "2026-12-10T12:16:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067100/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Crimea reports insufficient electricity to maintain power outage schedules",
+    "titulekPuvodni": "Crimea reports insufficient electricity to maintain power outage schedules",
+    "shrnuti": "Russian-occupied Crimea is experiencing widespread electricity shortages; power cuts last up to six hours in several areas and Sevastopol is unable to stick to its outage schedule.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "infrastruktura",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "power outage",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Crimea reports power cuts of up to eight hours amid electricity shortage | Ukrainska Pravda\nPhoto: ua.krymr.com\nLarge-scale power cuts continue in Russian-occupied Crimea, and authorities in Sevastopol say they cannot stick to the outage schedule.\nSource: Krym.Realii , a Crimean project of Radio Free Europe/Radio Liberty's Ukrainian service\nDetails: According to the Russian-run company Krymenergo, electricity supply restrictions have affected eight districts of Crimea. Outages have also been reported in Simferopol, Feodosiia, Dzhankoi, Armiansk, Krasnoperekopsk and Yalta. The cuts last between three and six hours.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nMeanwhile, Russian energy officials in Sevastopol have once again admitted that the city is not receiving enough electricity even to maintain the established outage schedules.\n\"The electricity being supplied to the city is insufficient to distribute it according to the schedules,\" Sevastopolenergo said.\nThe city's electricity capacity limit has been reduced again. The estimated duration of power cuts is between six and eight hours.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery…",
+      "stazeno": "2026-12-10T16:03:50.251Z",
+      "stav": 200
     }
   },
   {
@@ -10465,252 +10707,6 @@
     "vyrez": {
       "text": "Baltic states and France agree to boost cooperation against hybrid threats | News | ERR\n{{noticeUi.heading[langCode]}}\n{{infoLink[langCode].label}}\n{{noticeUi.allowAllLabel[langCode]}}\n{{rewokeLabels[langCode]}}\nX !\nNews\nERR News\n{{1796483280000 | amCalendar}}\nshare Facebook X (Twitter) e-mail\nThe Ministry of Foreign Affairs building in Central Tallinn. Source: Ministry of Foreign Affairs/Flickr\nNews\nEstonia, Latvia, Lithuania and France have pledged closer cooperation against hostile hybrid threats targeting Europe, including sabotage, cyberattacks and disinformation.\nThe four countries adopted a joint declaration on Friday, reaffirming their commitment to deepen cooperation in identifying, deterring and countering hostile hybrid activities.\n\"Sabotage, arson, cyberattacks, and disinformation campaigns are becoming an increasingly prominent component of hostile non-military activities directed against Western countries,\" Foreign Minister Margus Tsahkna (Eesti 200) said.\nThe aim, he noted, is to spread fear, sow uncertainty and divide societies, undermining democracy and weakening NATO and EU unity.\nTsahkna identified Russia as a primary source of such threats, citing several…",
       "stazeno": "2026-12-05T16:32:25.191Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-75fe18d6b1b8e4a6",
-    "zachyceno": "2026-12-05T16:32:18.950Z",
-    "publikovano": "2026-12-05T15:04:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rusky-dron-zranil-lidi-vcetne-deti-u-stromku-v-zaporozi-oznamil-zelenskyj.A261205_143552_zahranicni_lupr#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ruský dron zasáhl lidi stojící u vánočního stromu. Zelenskyj ukázal záběry",
-    "titulekPuvodni": "Ruský dron zasáhl lidi stojící u vánočního stromu. Zelenskyj ukázal záběry",
-    "shrnuti": "Rusko v sobotu opět udeřilo na hlavní město Ukrajiny, drony útočily i v dalších oblastech. Nejméně pět lidí, včetně dvou malých dětí, zasáhl a zranil ruský dron na náměstí s vánočním stromkem v Záporoží na jihovýchodě země. Ukrajinský prezident Volodymyr Zelenskyj ruský útok označil za záměrný, odpo",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "dron+zasahl",
-      "dron",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ruský dron zasáhl lidi stojící u vánočního stromu, ukazují záběry - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m zobrazov�ny…",
-      "stazeno": "2026-12-05T16:32:25.582Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-8a4441350b93f7c6",
-    "zachyceno": "2026-12-05T16:32:22.514Z",
-    "publikovano": "2026-12-05T15:00:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4192057-civilian-killed-another-injured-in-russian-attack-on-rivne.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Civilian killed, another injured in Russian attack on Rivne",
-    "titulekPuvodni": "Civilian killed, another injured in Russian attack on Rivne",
-    "shrnuti": "One person was killed and another injured in a Russian attack on a service center in Rivne.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Civilian killed, another injured in Russian attack on Rivne\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nSaturday, 05 December 2026, 18:32\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nOne person was killed and another injured in a Russian attack on a service center in Rivne.\nHead of the Rivne Regional Military Administration Oleksandr Koval reported this on Telegram , Ukrinform says.\n\r\n\r\n&ldquo;One person was killed and another, according to preliminary information, was injured in yet another attack on the Rivne region. The enemy targeted a service center in Rivne. All services are already working at the scene,&rdquo; Koval wrote.\n\r\n\r\nHe expressed his condolences to the family of the deceased.\n\r\n\r\nRead also: Fire at critical…",
-      "stazeno": "2026-12-05T16:32:27.926Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-f69f95778ee05b3c",
-    "zachyceno": "2026-12-05T16:32:22.548Z",
-    "publikovano": "2026-12-05T15:00:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066220/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russians attack energy infrastructure in Khmelnytskyi Oblast, causing power outages",
-    "titulekPuvodni": "Russians attack energy infrastructure in Khmelnytskyi Oblast, causing power outages",
-    "shrnuti": "Energy equipment was damaged and consumers lost power in Khmelnytskyi Oblast due to yet another Russian attack on 5 December, the authorities report.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "infrastruktura",
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "power outage",
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack damages energy grid in Khmelnytskyi Oblast | Ukrainska Pravda\nStock Photo\nYet another Russian attack has damaged energy equipment and left some consumers without power in Khmelnytskyi Oblast.\nSource: Serhii Tiurin , Head of Khmelnytskyi Oblast Military Administration\nDetails: Power engineers are working to deal with the aftermath of the attack and restore the power supply.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nTiurin did not specify how many consumers have been left without electricity.\nBackground:\nOvernight and on the morning of 5 December, Russia attacked Ukraine with missiles and drones, causing damage across 13 oblasts.\nRussian forces also carried out a large-scale attack on facilities belonging to the Naftogaz Group, Ukraine's state-owned oil and gas company, in three oblasts.\nSubscribe on Patreon to back our journalism long-term.\nKhmelnytskyi Oblast\nattack\npower\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKhmelnytskyi Oblast\nWoman killed in Russian strike on house in Khmelnytskyi Oblast\nRussian attack on Khmelnytskyi Oblast damages business premises, injures man\nPeople injured and houses damaged in Russian attack on Khmelnytskyi Oblast\nLatest…",
-      "stazeno": "2026-12-05T16:32:28.323Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ac51a3a354aa4416",
-    "zachyceno": "2026-12-05T16:32:22.552Z",
-    "publikovano": "2026-12-05T14:54:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066219/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Woman injured in Russian attack on infrastructure facility in Ivano-Frankivsk",
-    "titulekPuvodni": "Woman injured in Russian attack on infrastructure facility in Ivano-Frankivsk",
-    "shrnuti": "An infrastructure facility was hit and a woman was injured in a Russian attack on Ivano-Frankivsk on Saturday 5 December, the authorities report.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian strike hits Ivano-Frankivsk infrastructure facility | Ukrainska Pravda\nStock photo: State Emergency Service of Ukraine\nA woman has been injured and an infrastructure facility damaged in a Russian attack on Ivano-Frankivsk on Saturday 5 December.\nSource: Svitlana Onyshchuk , Head of Ivano-Frankivsk Oblast Military Administration\nQuote: \"A woman has been injured in an enemy attack on Ivano-Frankivsk. She has been taken to hospital. Her condition is moderate.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nAn infrastructure facility was also hit, and a fire broke out. The teams needed to respond are working at the scene, and efforts are ongoing to deal with the aftermath of the attack.\"\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nIvano-Frankivsk\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIvano-Frankivsk\nGuard killed in Russian Shahed drone attack on Ivano-Frankivsk\nRussia attacks Ivano-Frankivsk, mayor predicts more strikes on Ukraine's west\nRussians hit apartment building in Ivano-Frankivsk, injuring people – video\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
-      "stazeno": "2026-12-05T16:32:28.354Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c8c5ce035a7cd7c5",
-    "zachyceno": "2026-12-05T15:02:30.023Z",
-    "publikovano": "2026-12-05T14:48:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-svet/online-rusky-dron-zranil-nejmene-pet-lidi-vcetne-dvou-deti-u-stromku-v-zaporozi_2612051548_jor",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "ONLINE: Ruský dron zranil nejméně pět lidí, včetně dvou dětí, u stromku v Záporoží, oznámil Zelenskyj",
-    "titulekPuvodni": "ONLINE: Ruský dron zranil nejméně pět lidí, včetně dvou dětí, u stromku v Záporoží, oznámil Zelenskyj",
-    "shrnuti": "Nejméně pět lidí, včetně dvou malých dětí, zranil ruský dron, který zasáhl lidi na náměstí s vánočním stromkem v Záporoží na jihovýchodě země, oznámil v sobotu ukrajinský prezident Volodymyr Zelenskyj. Na jiném místě Záporoží při ruském útoku zahynuli čtyři lidé, informoval náčelník oblastní správy ",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "dron+zasahl",
-      "dron",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-05T15:02:32.941Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-141db83dc58a0519",
-    "zachyceno": "2026-12-05T15:02:32.818Z",
-    "publikovano": "2026-12-05T14:17:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/05/8066212/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russians attack service centre in Rivne: one killed, one injured",
-    "titulekPuvodni": "Russians attack service centre in Rivne: one killed, one injured",
-    "shrnuti": "One person was killed and another injured in a Russian attack on a service centre in Rivne on 5 December, Rivne Oblast Military Administration reports.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack hits service centre in Rivne: one killed | Ukrainska Pravda\nStock photo: Getty Images\nOne person has been killed and another injured in a Russian attack on a service centre in the city of Rivne.\nSource: Oleksandr Koval , Head of Rivne Oblast Military Administration\nQuote: \"Early reports indicate that one person has been killed and one injured in yet another attack on Rivne Oblast.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe enemy targeted a service centre in Rivne.\nAll the teams needed to respond are already working at the scene.\"\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nRivne\nMinistry of Internal Affairs\ndrones\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRivne\nRussians strike high-rise residential building in Rivne with drone, injuring six\nRussians strike warehouse belonging to major pharmaceutical distributor in Rivne\nTwo women injured in Russian strikes on Rivne Oblast\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
-      "stazeno": "2026-12-05T15:02:32.997Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-d33177d96e28cc22",
-    "zachyceno": "2026-12-05T15:02:30.104Z",
-    "publikovano": "2026-12-05T14:12:31.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-hruzne-zabery-ze-zaporozi-rusky-dron-dopadl-do-lidi-vedle-vanocniho-stromu-40612246",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Hrůzné záběry ze Záporoží. Ruský dron dopadl do lidí vedle vánočního stromu",
-    "titulekPuvodni": "Hrůzné záběry ze Záporoží. Ruský dron dopadl do lidí vedle vánočního stromu",
-    "shrnuti": "Sobotní ruský útok na Záporoží poškodil dvě budovy a vyžádal si životy tří lidí, informovala oblastní vojenská správa. Rusové na toto ukrajinské město v sobotu nezaútočili poprvé. Již dříve ruský dron udeřil na místním náměstí, kde zranil pět lidí, včetně dvou malých dětí.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na",
-      "dron+dopadl",
-      "dron",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Hrůzné záběry ze Záporoží. Ruský dron dopadl do lidí vedle vánočního stromu - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nHrůzné záběry ze Záporoží. Ruský dron dopadl do lidí vedle vánočního stromu\nJaromír Moravec\n1:20\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 5. 12., 15:12\nSobotní ruský útok na Záporoží poškodil dvě budovy a vyžádal si životy tří lidí, informovala oblastní vojenská správa. Rusové na toto ukrajinské město v sobotu nezaútočili poprvé. Již dříve ruský dron udeřil na místním náměstí, kde zranil pět lidí, včetně dvou malých dětí.\nRuský dron zranil lidi, včetně dětí, u vánočního stromku v Záporoží Video: Reuters\nČlánek\nOdpolední ruský útok podle vyjádření oblastní vojenské správy poškodil dvě dvoupatrové budovy, informuje server Ukrajinska pravda . Při útoku také přišli o život tři lidé a hasiči museli uhasit hořící auto. Záchranná akce na místě pokračuje.\nReklama\nO několik hodin dříve ruský dron v Záporoží zasáhl skupinu lidí, kteří se na místním náměstí s ukrajinskými vlajkami fotili u vánočního stromu.\n„Rusové poslali dron přímo na lidi stojící u vánočního stromu. Dosud bylo hlášeno pět zraněných lidí, včetně dvou dětí: dvouleté holčičky…",
-      "stazeno": "2026-12-05T15:02:33.026Z",
       "stav": 200
     }
   }
