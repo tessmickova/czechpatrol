@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-10T00:03:37.875Z",
+  "aktualizovano": "2026-12-10T02:03:15.043Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -13,12 +13,12 @@
         }
       ],
       "postizene": [
+        "Amsterdam, Netherlands - (AMS)",
         "Cloudflare Sites and Services",
-        "Ahmedabad, India - (AMD)",
-        "Albuquerque, United States - (ABQ)",
-        "Arica, Chile - (ARI)"
+        "Amman, Jordan - (AMM)",
+        "Ahmedabad, India - (AMD)"
       ],
-      "zkontrolovano": "2026-12-10T00:03:37.875Z",
+      "zkontrolovano": "2026-12-10T02:03:15.043Z",
       "chyba": null
     },
     {
@@ -29,7 +29,7 @@
         {
           "nazev": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
           "odkaz": "https://stspg.io/dcdbh3ms7rfc",
-          "aktualizovano": "2026-12-09T13:43:42.051-08:00"
+          "aktualizovano": "2026-12-09T17:44:47.385-08:00"
         }
       ],
       "postizene": [
@@ -38,7 +38,7 @@
         "Zoom CX - NORTH AMERICA",
         "Zoom Phone - NORTH AMERICA"
       ],
-      "zkontrolovano": "2026-12-10T00:03:37.875Z",
+      "zkontrolovano": "2026-12-10T02:03:15.043Z",
       "chyba": null
     },
     {
@@ -47,7 +47,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-10T00:03:37.875Z",
+      "zkontrolovano": "2026-12-10T02:03:15.043Z",
       "chyba": null
     }
   ]
