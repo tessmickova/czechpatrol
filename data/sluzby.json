@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-10T06:03:27.151Z",
+  "aktualizovano": "2026-12-10T08:03:14.271Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,27 +18,16 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-10T06:03:27.151Z",
+      "zkontrolovano": "2026-12-10T08:03:14.271Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "omezeni",
-      "popis": "Partially Degraded Service",
-      "incidenty": [
-        {
-          "nazev": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
-          "odkaz": "https://stspg.io/dcdbh3ms7rfc",
-          "aktualizovano": "2026-12-09T17:44:47.385-08:00"
-        }
-      ],
-      "postizene": [
-        "Zoom Phone",
-        "Zoom Contact Center",
-        "Zoom CX - NORTH AMERICA",
-        "Zoom Phone - NORTH AMERICA"
-      ],
-      "zkontrolovano": "2026-12-10T06:03:27.151Z",
+      "stav": "provoz",
+      "popis": "All Systems Operational",
+      "incidenty": [],
+      "postizene": [],
+      "zkontrolovano": "2026-12-10T08:03:14.271Z",
       "chyba": null
     },
     {
@@ -47,7 +36,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-10T06:03:27.151Z",
+      "zkontrolovano": "2026-12-10T08:03:14.271Z",
       "chyba": null
     }
   ]
