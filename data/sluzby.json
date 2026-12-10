@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-10T18:50:24.604Z",
+  "aktualizovano": "2026-12-10T20:04:11.871Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "Delayed Domain Registration",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3",
+          "aktualizovano": "2026-12-10T19:39:53.248Z"
+        },
         {
           "nazev": "Increased HTTP Errors in a few locations in the Middle East and Africa",
           "odkaz": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
@@ -23,7 +28,7 @@
         "Albuquerque, United States - (ABQ)",
         "Auckland, New Zealand - (AKL)"
       ],
-      "zkontrolovano": "2026-12-10T18:50:24.604Z",
+      "zkontrolovano": "2026-12-10T20:04:11.871Z",
       "chyba": null
     },
     {
@@ -32,7 +37,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-10T18:50:24.604Z",
+      "zkontrolovano": "2026-12-10T20:04:11.871Z",
       "chyba": null
     },
     {
@@ -41,7 +46,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-10T18:50:24.604Z",
+      "zkontrolovano": "2026-12-10T20:04:11.871Z",
       "chyba": null
     }
   ]
