@@ -15,6 +15,7 @@ import { Cara, poDnech, Sloupky } from "./mikrograf";
 import { Tlacitko } from "./ui";
 import { InternetBox } from "./internet-banner";
 import { CoNaladitBox } from "./krizove-vysilani";
+import { aktivniVypadek, pocetKraju } from "@/lib/vypadky-uradu";
 import type { SouhrnInternetu } from "@/lib/kyber-souhrn";
 import { stavNalehavosti } from "./urgentni";
 import { HlavickaWidgetu, IkonaKruh } from "./widgety";
@@ -59,6 +60,7 @@ export function SidebarUvodu({ stav, cr, crHistoricky, crPocet, crKampane = [], 
   obcane: StavObcanu;
   pulz?: Pulz; priprava?: DataPripravy; casy: string[]; casyCz: string[]; kandidati: Kandidat[]; zkontrolovano: string | null; ted: number; /** Box Tipy k přípravě — stojí před „AI radí“ (24. 9. 2026). */ tipy?: React.ReactNode;
 }) {
+  const vypadek = aktivniVypadek();
   /* Naléhavé zprávy chytá sběr, tak se čerstvost měří jeho posledním průchodem, ne ručním ověřením. */
   const kontrola = pulz?.kdy ?? zkontrolovano;
   const nal = stavNalehavosti(kandidati, kontrola, ted);
@@ -127,6 +129,25 @@ export function SidebarUvodu({ stav, cr, crHistoricky, crPocet, crKampane = [], 
         {/* Internet v Česku místo „Právě ověřujeme“ (4. 11. 2026, provozovatelka: Souhrn situace stačí). */}
         <InternetBox data={internet} />
       </div>
+
+      {/*
+        Výpadky úřadů (11. 12. 2026, provozovatelka: služba občanům). Jen když
+        výpadek probíhá: jedna věta, počet úřadů a krajů, krizová linka a odkaz
+        na přehled podle krajů. Jantarově — je to praktická informace, ne poplach.
+      */}
+      {vypadek && (
+        <Link href="/vypadky-uradu/" className="group block rounded-[22px] border border-jantar/50 bg-jantar/[0.06] px-4 py-3 transition-colors hover:border-jantar">
+          <span className="flex items-center gap-2">
+            <span aria-hidden className="h-[7px] w-[7px] shrink-0 rounded-full bg-jantar" />
+            <span className="nadpis-boxu leading-tight">Výpadky úřadů</span>
+          </span>
+          <span className="mt-1.5 block text-male font-bold leading-snug text-inkoust">{vypadek.kratce}</span>
+          <span className="mt-1 block text-mikro leading-snug text-tlum">
+            {vypadek.urady.length} {vypadek.urady.length === 1 ? "úřad ohlásil" : vypadek.urady.length < 5 ? "úřady ohlásily" : "úřadů ohlásilo"} v {pocetKraju(vypadek)} {pocetKraju(vypadek) === 1 ? "kraji" : "krajích"}{vypadek.kontakt ? ` · ${vypadek.kontakt.nazev.toLowerCase()} ${vypadek.kontakt.telefon}` : ""}
+          </span>
+          <span className="mt-1.5 block text-mikro font-semibold text-tlum group-hover:text-inkoust">přehled podle krajů →</span>
+        </Link>
+      )}
 
       {/* Situace teď — zatím skrytá (SPUSTENO.situaceTed, 19. 11. 2026). */}
       {SPUSTENO.situaceTed && (

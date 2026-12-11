@@ -1029,3 +1029,25 @@ záznam a zprávu do kanálu zveřejnila provozovatelka až večer. Nový druh
 únik v jaderném zařízení — česky, anglicky, německy; zprávy o elektrárnách
 bez nehody a o jaderných zbraních sem nepatří (test). Do kanálu dál jen po
 ověření člověkem: neověřený titulek o „jaderném výbuchu“ by vystrašil.
+
+
+## Výpadky úřadů (doplněno 11. 12. 2026)
+
+Provozovatelka 11. 12. 2026 po kyberútoku na ministerstvo vnitra: „kraje
+a počty zasažených měst a úřadů, kompletní seznam, přehledně, s řešením,
+které úřad nabízí, nebo krizovým kontaktem — služba občanům“.
+
+- **Stránka `/vypadky-uradu/`**: událost s krizovou linkou (klepnutím volá),
+  celostátní výpadky (co, kde, co dělat, zdroj), 14 dlaždic krajů s počtem
+  úřadů, které výpadek ohlásily, a seznam úřadů (co nejde, kontakt, odkaz na
+  oznámení). Seznam úřadů není úplný a stránka to říká: celostátní výpadek
+  platí všude.
+- **Box na úvodu** (pod Souhrnem situace a Internetem) jen když výpadek
+  probíhá; jantarový, ne červený.
+- **Data `data/vypadky-uradu.json` plní člověk.** Úřad jen s odkazem na
+  vlastní oznámení (`uredni: true`) nebo na zprávu, která ho jmenuje.
+  Kontrola dat hlídá zdroje a kraje a varuje, když probíhající výpadek není
+  24 hodin aktualizovaný. Po obnovení: položky na `obnoveno`, událost na
+  `skoncila` — box zmizí, stránka napíše, že o výpadku nevíme.
+- Weby měst a Munipolis jsou z prostředí, kde se web staví, nedostupné
+  (síťová pravidla); úřady se zatím dohledávají přes vyhledávač a zprávy.

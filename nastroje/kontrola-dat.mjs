@@ -239,6 +239,26 @@ for (const t of tipy) {
   }
 }
 
+// 3e. výpadky úřadů (11. 12. 2026) — služba občanům stojí na zdrojích.
+//
+// Každý úřad i celostátní položka musí mít zdroj s adresou; kraj musí sedět,
+// jinak by dlaždice krajů počítaly špatně.
+{
+  const KRAJE_CR = ["Hlavní město Praha", "Středočeský", "Jihočeský", "Plzeňský", "Karlovarský", "Ústecký", "Liberecký", "Královéhradecký", "Pardubický", "Vysočina", "Jihomoravský", "Olomoucký", "Zlínský", "Moravskoslezský"];
+  const soubor = path.join(koren, "data", "vypadky-uradu.json");
+  const vyp = fs.existsSync(soubor) ? JSON.parse(fs.readFileSync(soubor, "utf-8")) : { udalosti: [] };
+  for (const u of vyp.udalosti ?? []) {
+    const kde = `výpadky/${u.klic ?? "?"}`;
+    if (!u.klic || !u.nazev || !u.kratce || !u.shrnuti || !platneDatum(u.od)) chyby.push(`${kde}: chybí klíč, název, krátká věta, shrnutí nebo datum`);
+    for (const c of u.celostatni ?? []) if (!(c.zdroje ?? []).some((z) => /^https:\/\//.test(z?.url ?? ""))) chyby.push(`${kde}/${c.klic}: celostátní položka bez zdroje`);
+    for (const x of u.urady ?? []) {
+      if (!KRAJE_CR.includes(x.kraj)) chyby.push(`${kde}/${x.obec}: neznámý kraj „${x.kraj}“`);
+      if (!/^https:\/\//.test(x.zdroj?.url ?? "")) chyby.push(`${kde}/${x.obec}: úřad bez zdroje`);
+    }
+    if (u.stav === "probiha" && u.aktualizovano && Date.now() - new Date(u.aktualizovano).getTime() > 24 * 3_600_000) varovani.push(`${kde}: probíhající výpadek neaktualizovaný přes 24 hodin`);
+  }
+}
+
 // 4. stáří ověření
 const ted = Date.now();
 for (const [nazev, sada] of [["právní stav", pravni], ["NATO", nato], ["provoz", provoz]]) {

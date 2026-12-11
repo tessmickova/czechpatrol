@@ -1,0 +1,241 @@
+{
+  "_poznamka": "Výpadky úřadů (11. 12. 2026, provozovatelka: „kraje a počty zasažených měst a úřadů, kompletní seznam, přehledně, s řešením, které úřad nabízí, nebo krizovým kontaktem — služba občanům“). Plní člověk: každý úřad jen s odkazem na jeho vlastní oznámení nebo na zprávu, která ho jmenuje. `urady` je seznam úřadů, které výpadek samy ohlásily, ne úplný výčet — celostátní výpadek platí všude. Stav: nefunguje | omezeno | obnoveno | nejasne. Čas a krizový kontakt jen tak, jak je uvedl zdroj.",
+  "udalosti": [
+    {
+      "klic": "mv-kyberutok-2026-12",
+      "nazev": "Kyberútok na ministerstvo vnitra",
+      "kratce": "Doklady a evidence obyvatel nejdou na žádném úřadě; Portál občana a eDoklady jsou mimo provoz.",
+      "od": "2026-12-10",
+      "stav": "probiha",
+      "aktualizovano": "2026-12-11T09:40:00Z",
+      "shrnuti": "Ministerstvo vnitra 10. 12. večer po zjištěném kybernetickém útoku preventivně odpojilo své informační systémy. Úřady proto nevyřídí doklady ani evidenci obyvatel. Kdy se služby obnoví, ministerstvo zatím neřeklo; zprávy o obnově dává na svých profilech na sociálních sítích.",
+      "kontakt": {
+        "nazev": "Krizová linka ministerstva vnitra",
+        "telefon": "950 819 500",
+        "doba": "10:00–19:00",
+        "zdroj": {
+          "nazev": "Město Trutnov — V pátek 11. prosince nebudou dostupné některé služby městského úřadu",
+          "url": "https://www.trutnov.cz/cs/obcan/informace-pro-verejnost/v-patek-11-prosince-nebudou-dostupne-nektere-sluzby-mestskeho-uradu.html"
+        }
+      },
+      "celostatni": [
+        {
+          "klic": "doklady",
+          "nazev": "Občanské průkazy, pasy, řidičské průkazy, evidence obyvatel",
+          "stav": "nefunguje",
+          "kde": "na všech úřadech",
+          "coDelat": "Návštěvu kvůli dokladům odložte. Kdy to zase půjde, oznámí ministerstvo a váš úřad.",
+          "zdroje": [
+            {
+              "nazev": "Ministerstvo vnitra na X (11. 12. 2026)",
+              "url": "https://x.com/vnitro/status/2131167901084205184"
+            },
+            {
+              "nazev": "Český rozhlas — Není možné vyřídit si pasy, řidičské nebo občanské průkazy",
+              "url": "https://www.irozhlas.cz/zpravy-domov/neni-mozne-vyridit-si-pasy-ridicske-nebo-obcanske-prukazy-po-kyberutoku-vnitro_2612110618_cen"
+            }
+          ]
+        },
+        {
+          "klic": "portaly",
+          "nazev": "Portál občana, Portál veřejné správy, eDoklady",
+          "stav": "nefunguje",
+          "kde": "na internetu a v aplikaci",
+          "coDelat": "Elektronická podání počkají na obnovení. Úřady o něm dají vědět.",
+          "zdroje": [
+            {
+              "nazev": "ČT24 — Kvůli útoku na weby vnitra jsou nedostupné i stránky policie či Portál občana",
+              "url": "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382"
+            }
+          ]
+        },
+        {
+          "klic": "weby-mv",
+          "nazev": "Weby ministerstva vnitra, policie a hasičů",
+          "stav": "nefunguje",
+          "kde": "na internetu",
+          "coDelat": "Policie a hasiči pracují normálně a tísňové linky fungují. V nouzi volejte jako vždy.",
+          "zdroje": [
+            {
+              "nazev": "Novinky — Česko je po útoku hackerů ochromené",
+              "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-ochromene-cesko-40613283"
+            },
+            {
+              "nazev": "Ekonomický deník — Kyberútok vypnul weby ministerstva vnitra",
+              "url": "https://ekonomickydenik.cz/kyberutok-vypnul-weby-vnitra-nevyridi-doklady/"
+            }
+          ]
+        },
+        {
+          "klic": "financni-sprava",
+          "nazev": "Weby Finanční správy",
+          "stav": "nejasne",
+          "kde": "na internetu",
+          "coDelat": "Útok na své weby ohlásila 10. 12. odpoledne. Jak to vypadá teď, jsme neověřili.",
+          "zdroje": [
+            {
+              "nazev": "Novinky — Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
+              "url": "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258"
+            }
+          ]
+        }
+      ],
+      "urady": [
+        {
+          "obec": "Rožnov pod Radhoštěm",
+          "urad": "Městský úřad",
+          "kraj": "Zlínský",
+          "stav": "nefunguje",
+          "coNejde": "občanské průkazy, pasy a další agendy správních evidencí",
+          "kontakt": "krizová linka ministerstva vnitra 950 819 500",
+          "ohlaseno": "2026-12-11",
+          "zdroj": {
+            "nazev": "Město Rožnov pod Radhoštěm — Upozornění: Dnes 11. 12. nebude možné vyřizovat občanské průkazy, pasy…",
+            "url": "https://www.roznov.cz/cs/aktualne-z-mesta-a-okoli/novinky-z-odboru-vyzvy/upozorneni-dnes-11-12-nebude-mozne-vyrizovat-obcanske-prukazy-pasy-ani-dalsi-agendy-spravnich-evidenci.html",
+            "uredni": true
+          }
+        },
+        {
+          "obec": "Trutnov",
+          "urad": "Městský úřad",
+          "kraj": "Královéhradecký",
+          "stav": "nefunguje",
+          "coNejde": "služby navázané na systémy ministerstva vnitra: doklady a evidence obyvatel",
+          "kontakt": "krizová linka ministerstva vnitra 950 819 500 (10:00–19:00)",
+          "ohlaseno": "2026-12-11",
+          "zdroj": {
+            "nazev": "Město Trutnov — V pátek 11. prosince nebudou dostupné některé služby městského úřadu",
+            "url": "https://www.trutnov.cz/cs/obcan/informace-pro-verejnost/v-patek-11-prosince-nebudou-dostupne-nektere-sluzby-mestskeho-uradu.html",
+            "uredni": true
+          }
+        },
+        {
+          "obec": "Hradec Králové",
+          "urad": "Magistrát",
+          "kraj": "Královéhradecký",
+          "stav": "nefunguje",
+          "coNejde": "občanské a řidičské průkazy",
+          "kontakt": null,
+          "ohlaseno": "2026-12-11",
+          "zdroj": {
+            "nazev": "Hradecký deník — Kybernetický útok má dopad i na Hradec",
+            "url": "https://hradecky.denik.cz/zpravy-region/kyberneticky-utok-hradecky-magistrat-odstavka-sluzeb-obcansky-ridicsky-prukaz/",
+            "uredni": false
+          }
+        },
+        {
+          "obec": "Liberec",
+          "urad": "Magistrát",
+          "kraj": "Liberecký",
+          "stav": "nefunguje",
+          "coNejde": "doklady",
+          "kontakt": null,
+          "ohlaseno": "2026-12-11",
+          "zdroj": {
+            "nazev": "Liberecká Drbna — Úřady v Libereckém kraji dnes nevyřídí doklady",
+            "url": "https://liberecka.drbna.cz/spolecnost/908145-urady-v-libereckem-kraji-dnes-nevyridi-doklady-vnitro-celi-kybernetickemu-utoku.html",
+            "uredni": false
+          }
+        },
+        {
+          "obec": "Rokycany",
+          "urad": "Městský úřad",
+          "kraj": "Plzeňský",
+          "stav": "nefunguje",
+          "coNejde": "osobní doklady a evidence obyvatel",
+          "kontakt": null,
+          "ohlaseno": "2026-12-11",
+          "zdroj": {
+            "nazev": "plzen.cz — Kyberútok tvoří problémy i na západě Čech",
+            "url": "https://www.plzen.cz/kyberutok_tvori_problemy_i_na_zapade_cech_",
+            "uredni": false
+          }
+        },
+        {
+          "obec": "Klatovy",
+          "urad": "Městský úřad",
+          "kraj": "Plzeňský",
+          "stav": "nefunguje",
+          "coNejde": "osobní doklady a evidence obyvatel",
+          "kontakt": null,
+          "ohlaseno": "2026-12-11",
+          "zdroj": {
+            "nazev": "plzen.cz — Kyberútok tvoří problémy i na západě Čech",
+            "url": "https://www.plzen.cz/kyberutok_tvori_problemy_i_na_zapade_cech_",
+            "uredni": false
+          }
+        },
+        {
+          "obec": "Tachov",
+          "urad": "Městský úřad",
+          "kraj": "Plzeňský",
+          "stav": "nefunguje",
+          "coNejde": "osobní doklady a evidence obyvatel",
+          "kontakt": null,
+          "ohlaseno": "2026-12-11",
+          "zdroj": {
+            "nazev": "plzen.cz — Kyberútok tvoří problémy i na západě Čech",
+            "url": "https://www.plzen.cz/kyberutok_tvori_problemy_i_na_zapade_cech_",
+            "uredni": false
+          }
+        },
+        {
+          "obec": "Vojkovice (Brno-venkov)",
+          "urad": "Obecní úřad",
+          "kraj": "Jihomoravský",
+          "stav": "nefunguje",
+          "coNejde": "občanské průkazy, pasy, řidičské průkazy, evidence obyvatel",
+          "kontakt": null,
+          "ohlaseno": "2026-12-11",
+          "zdroj": {
+            "nazev": "Obec Vojkovice — Upozornění: omezení provozu správních evidencí Ministerstva vnitra",
+            "url": "https://www.vojkovice.info/zivot-v-obci/aktuality/upozorneni-omezeni-provozu-spravnich-evidenci-ministerstva-vnitra-813cs.html",
+            "uredni": true
+          }
+        },
+        {
+          "obec": "Třeboň",
+          "urad": "Městský úřad",
+          "kraj": "Jihočeský",
+          "stav": "nefunguje",
+          "coNejde": "doklady",
+          "kontakt": null,
+          "ohlaseno": "2026-12-11",
+          "zdroj": {
+            "nazev": "Jindřichohradecký deník — Po kyberútoku lidé nedostanou doklady. Na jihu Čechy zůstaly úřady bez front",
+            "url": "https://jindrichohradecky.denik.cz/zpravy-region/po-kyberutoku-lide-nedostanou-doklady-na-jihu-cechy-zustaly-urady-bez-front/",
+            "uredni": false
+          }
+        },
+        {
+          "obec": "České Budějovice",
+          "urad": "Magistrát",
+          "kraj": "Jihočeský",
+          "stav": "nefunguje",
+          "coNejde": "doklady",
+          "kontakt": null,
+          "ohlaseno": "2026-12-11",
+          "zdroj": {
+            "nazev": "Jindřichohradecký deník — Po kyberútoku lidé nedostanou doklady. Na jihu Čechy zůstaly úřady bez front",
+            "url": "https://jindrichohradecky.denik.cz/zpravy-region/po-kyberutoku-lide-nedostanou-doklady-na-jihu-cechy-zustaly-urady-bez-front/",
+            "uredni": false
+          }
+        }
+      ],
+      "zdroje": [
+        {
+          "nazev": "Ministerstvo vnitra na X (11. 12. 2026)",
+          "url": "https://x.com/vnitro/status/2131167901084205184"
+        },
+        {
+          "nazev": "ČT24 — Weby resortu vnitra po kyberútoku stále nefungují",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/weby-resortu-vnitra-po-kyberutoku-stale-nefunguji-lide-si-nevyridi-prukazy-380392"
+        },
+        {
+          "nazev": "ČTK — Kvůli odstávce webů vnitra po kyberútoku si dnes lidé nevyřídí průkazy",
+          "url": "https://www.ceskenoviny.cz/zpravy/kvuli-odstavce-webu-vnitra-po-kyberutoku-si-dnes-lide-nevyridi-prukazy-/2913857"
+        }
+      ]
+    }
+  ]
+}
