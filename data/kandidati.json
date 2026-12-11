@@ -1,5 +1,49 @@
 [
   {
+    "id": "k-3d49f0d0780c8d95",
+    "zachyceno": "2026-12-11T12:22:30.873Z",
+    "publikovano": "2026-12-11T12:17:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-domov/hayato-okamura-nevim-jestli-spd-nesabotuje-pripravu-na-krize-samas-neni-jen_2612111317_cen",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Hayato Okamura: Nevím, jestli SPD nesabotuje přípravu na krize. Samaš: Není to jen otázka armády",
+    "titulekPuvodni": "Hayato Okamura: Nevím, jestli SPD nesabotuje přípravu na krize. Samaš: Není to jen otázka armády",
+    "shrnuti": "Česko čelí hackerskému útoku. Polsko řeší, jak zasahovat proti ruským dronům a raketám. Estonsko kvůli sabotážím uzavřelo hraniční přechody s Ruskem. „V současné situaci pokládám za velmi důležité, abychom se v české společnosti navzájem povzbudili,“ apeluje v Pro a proti poslanec KDU-ČSL Hayato Oka",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "sabotaz",
+      "hranice",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotaz",
+      "hranic+uzavr",
+      "dron",
+      "hranicni prechod",
+      "rusk"
+    ],
+    "naliehave": {
+      "druh": "hranice-cr",
+      "stupen": 1,
+      "proc": "uzavrel+hranic"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-11T12:22:33.784Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-06c26b31664cf258",
     "zachyceno": "2026-12-10T18:04:00.786Z",
     "publikovano": "2026-12-10T17:20:50.000Z",
@@ -2684,6 +2728,145 @@
     }
   },
   {
+    "id": "k-a6949f7b0934f158",
+    "zachyceno": "2026-12-11T12:22:30.992Z",
+    "publikovano": "2026-12-11T12:17:20.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-utoky-zrychli-a-pribude-jich-stat-neni-pripraveny-varuje-expert-322717",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Útoky zrychlí a přibude jich. Stát není připravený, varuje expert",
+    "titulekPuvodni": "Útoky zrychlí a přibude jich. Stát není připravený, varuje expert",
+    "shrnuti": "Kybernetický útok na ministerstvo vnitra byl jen začátek. Zdroje z oblasti kyberbezpečnosti se shodují, že jich vlivem umělé inteligence přibyde. Vláda ale peníze institucím, které za kyberbezpečnost zodpovídají, seškrtala.",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "kyber",
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberneticky utok",
+      "utok na",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Útoky zrychlí a přibude jich. Stát není připravený, varuje expert - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nÚtoky zrychlí a přibude jich. Stát není připravený, varuje expert\nLukáš Valášek , Zuzana Najvrtová\nvybrat autory ke sledování\neBook\nSdílet\nFoto: René Volfík, Seznam Zprávy\nMinistr vnitra Lubomír Metnar (ANO).\n13:17\nKybernetický útok na ministerstvo vnitra byl jen začátek. Zdroje z oblasti kyberbezpečnosti se shodují, že jich vlivem umělé inteligence přibyde. Vláda ale peníze institucím, které za kyberbezpečnost zodpovídají, seškrtala.\nČlánek\nKybernetický útok ve čtvrtek vyřadil weby ministerstva vnitra. Ministr Lubomír Metnar (ANO) popsal na tiskové konferenci útok jako razantní a závažný, žádná data ale pravděpodobně neunikla. Odstávka webů ministerstva byla podle Metnara preventivní a stát k nim má stále přístup.\nReklama\nKvůli odstávce nefungují evidence obyvatel, občanských či řidičských průkazů. Technická správa komunikací v Praze musela odstavit centrální systém zón placeného stání, není proto možné platit krátkodobé parkování prostřednictvím aplikací a automatů.\nSeznam Zprávy mluvily se třemi zdroji z bezpečnostní komunity obeznámenými s okolnostmi útoku. Ti…",
+      "stazeno": "2026-12-11T12:22:33.854Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-10d714dda9fb9c3a",
+    "zachyceno": "2026-12-11T12:22:30.958Z",
+    "publikovano": "2026-12-11T12:14:34.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zuna-nova-armadni-technika-je-odolna-proti-kybernetickemu-napadeni-40613391",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Zůna: Nová armádní technika je odolná proti kybernetickému napadení",
+    "titulekPuvodni": "Zůna: Nová armádní technika je odolná proti kybernetickému napadení",
+    "shrnuti": "Zaváděné zbraňové systémy české armády jsou podle ministra obrany Jaromíra Zůny (za SPD) odolné proti kybernetickému napadení. Ministr to v pátek řekl ve Vyškově v reakci na rozsáhlý kybernetický útok na ministerstvo vnitra, které po něm dočasně vypnulo některé služby. Zůna doplnil, že armáda si och",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "kyber",
+      "hybridni",
+      "vojsko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberneticky utok",
+      "utok na",
+      "kybernetick",
+      "armada",
+      "vojak"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Zůna: Nová armádní technika je odolná proti kybernetickému napadení - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nZůna: Nová armádní technika je odolná proti kybernetickému napadení\nČTK\neBook\nSdílet\nDnes 11. 12., 13:14\nZaváděné zbraňové systémy české armády jsou podle ministra obrany Jaromíra Zůny (za SPD) odolné proti kybernetickému napadení. Ministr to v pátek řekl ve Vyškově v reakci na rozsáhlý kybernetický útok na ministerstvo vnitra, které po něm dočasně vypnulo některé služby. Zůna doplnil, že armáda si ochranné systémy proti podobným hrozbám buduje dlouhodobě a věnuje se i obraně proti zneužití umělé inteligence. Ministr se ve Vyškově zúčastnil slavnostní přísahy vojáků.\nFoto: Petr Horník, Novinky\nMinistr obrany Jaromír Zůna (za SPD)\nČlánek\nZ velení kybernetických a informačních sil Zůna v listopadu odvolal Radka Haratka. Mimo jiné i kvůli tomuto kroku má výhrady k Zůnovu působení v armádě prezident Petr Pavel. Podle něj zbavuje armádu lidí, kteří mají vzdělání i zkušenosti a jsou připraveni pro ČR mnoho obětovat. Haratek podal proti rozhodnutí ministra rozklad, neboť nesouhlasil s jeho postupem.\nReklama\nZůna řekl, že hybridní působení a kybernetické útoky…",
+      "stazeno": "2026-12-11T12:22:34.797Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-fba22144c8a085ea",
+    "zachyceno": "2026-12-11T12:22:30.963Z",
+    "publikovano": "2026-12-11T12:07:11.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/domaci-babis-ministerstvo-vnitra-kyberutok-resi-dobre-40613398",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Babiš: Ministerstvo vnitra kyberútok řeší dobře",
+    "titulekPuvodni": "Babiš: Ministerstvo vnitra kyberútok řeší dobře",
+    "shrnuti": "Podle premiéra Andreje Babiše (ANO) postupuje ministerstvo vnitra při řešení a komunikaci čtvrtečního kyberútoku na své systémy správně. Opozici, která kritizovala připravenost vlády na podobné hrozby, vzkázal, že za předchozí vlády Petra Fialy (ODS) neudělala pro kyberbezpečnost nic.",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberutok"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Babiš: Ministerstvo vnitra kyberútok řeší dobře - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nBabiš: Ministerstvo vnitra kyberútok řeší dobře\nČTK\neBook\nSdílet\nDnes 11. 12., 13:07\nPodle premiéra Andreje Babiše (ANO) postupuje ministerstvo vnitra při řešení a komunikaci čtvrtečního kyberútoku na své systémy správně. Opozici, která kritizovala připravenost vlády na podobné hrozby, vzkázal, že za předchozí vlády Petra Fialy (ODS) neudělala pro kyberbezpečnost nic.\nFoto: Kateřina Šulová, ČTK\nPremiér Andrej Babiš (ANO) na tiskové konferenci po jednání vlády, 30. listopadu 2026\nČlánek\nNynější opozice pro zvýšení odolnosti proti kybernetickým hrozbám neudělala vůbec nic, uvedl premiér Andrej Babiš (ANO) ve vyjádření pro ČTK. Reagoval tak na výtky vůči jeho vládě ohledně přípravy státu na krizové situace, jako je kybernetický útok, který postihl v posledních hodinách systémy ministerstva vnitra. Ministerstvo podle Babiše komunikuje problém aktivně a zvládá to dobře.\nReklama\n„Opozice má sice plnou pusu řečí, ale ve vládě pro zvýšení odolnosti proti kyberhrozbám neudělali vůbec nic. Peníze Národnímu úřadu pro kybernetickou a informační bezpečnost (NÚKIB) dokonce sebrali a naši…",
+      "stazeno": "2026-12-11T12:22:35.629Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-01a6cf9d76318f1d",
+    "zachyceno": "2026-12-11T12:22:32.009Z",
+    "publikovano": "2026-12-11T12:03:41.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/o0OxcO9/niektore-sluzby-rezortu-vnutra-su-preventivne-obmedzene-pre-kyberneticky-utok-v-cesku/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Dve služby rezortu vnútra sú preventívne obmedzené pre kybernetický útok v Česku",
+    "titulekPuvodni": "Dve služby rezortu vnútra sú preventívne obmedzené pre kybernetický útok v Česku",
+    "shrnuti": "Ministerstvo vnútra spúšťa preventívnu kontrolu dvoch kľúčových registrov pre hrozbu po kyberútoku v Česku. Ľudia musia rátať s výpadkami služieb.",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberneticky utok",
+      "kyberutok",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Dve služby rezortu vnútra sú preventívne obmedzené pre kybernetický útok v Česku | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-1 °C -\nBratislava\npiatok 11. 12.\n11. 12.\nHilda\nSlovensko dnes 11. Dec 2026 o 13:03\n1 min. čítania\nPridať do Google\nDve služby rezortu vnútra sú preventívne obmedzené pre kybernetický útok v Česku\n1 fotka v galérii\nNápis na budove, v ktorej sídli Ministerstvo vnútra SR Zdroj: TASR/Jaroslav Novák\nTASR\nAktuality.sk\nUložiť článok\nMinisterstvo vnútra spúšťa preventívnu kontrolu dvoch kľúčových registrov pre hrozbu po kyberútoku v Česku. Ľudia musia rátať s výpadkami služieb.\nSlužby Živnostenského registra SR a Registra mimovládnych neziskových organizácií môžu byť dočasne obmedzené alebo nedostupné. Ministerstvo vnútra (MV) SR pristúpilo k údržbe a preventívnej kontrole oboch informačných systémov v súvislosti s kybernetickým útokom v Českej republike. TASR o tom informoval hovorca MV SR Matej Neumann.\n„Počas týchto prác môžu byť služby a jednotlivé funkcie oboch registrov obmedzené alebo dočasne nedostupné. Po ich ukončení obnovíme plnú dostupnosť služieb,“ uviedol Neumann. O výsledkoch kontroly a termíne obnovenia prevádzky bude…",
+      "stazeno": "2026-12-11T12:22:35.853Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-9fc6256ef6bd0a30",
     "zachyceno": "2026-12-11T12:03:13.742Z",
     "publikovano": "2026-12-11T11:58:15.000Z",
@@ -2778,6 +2961,76 @@
     "vyrez": {
       "text": "V Brně kvůli anonymní výhrůžce evakuují obchodní centrum - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nV Brně kvůli anonymní výhrůžce evakuují obchodní centrum\nPetr Kozelka\n0:58\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 11. 12., 12:45 Brno\nPolicejní manévry v centru Brna spustila anonymní výhrůžka směřovaná do obchodní Galerie Vaňkovka v těsném sousedství hlavního nádraží. Policisté museli preventivně evakuovat všechny zaměstnance a návštěvníky.\nFoto: Policie ČR\nEvakuace obchodního centra Vaňkovka\nČlánek\n„Z důvodu anonymní výhružky evakuují brněnští policisté preventivně OC Vaňkovka. Pracujeme na tom, aby prohlídka proběhla co nejrychleji a nakupující se mohli vrátit do bezpečného prostoru,“ napsali na sociální síť X policisté.\nReklama\n„Kolem půl dvanácté jsme vyslali na výpomoc naše hlídky. Strážníci na žádost policistů působí u vchodů, informují pěší a směřují je mimo objekt,“ dodal mluvčí strážníků Jakub Ghanem.\nNa místě jsou připraveni i hasiči a záchranáři. Podle policejního mluvčího Davida Chaloupky nelze zatím odhadnout, jak dlouho opatření potrvá.\nPolicie posuzuje zbytečný výjezd k neexistujícímu střelci v příbramské škole jako šíření poplašné…",
       "stazeno": "2026-12-11T12:03:18.737Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-7adb652926d8b11a",
+    "zachyceno": "2026-12-11T12:22:33.662Z",
+    "publikovano": "2026-12-11T11:37:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067292/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russia launches Kh-22/32 missiles after long pause, Ukrainian air defences intercept two of three – Air Force",
+    "titulekPuvodni": "Russia launches Kh-22/32 missiles after long pause, Ukrainian air defences intercept two of three – Air Force",
+    "shrnuti": "Russia launched three Kh-22/Kh-32 missiles from Tu-22M3 bombers during its large-scale combined attack on Ukraine on the night of 10-11 December, two of which were intercepted by Ukrainian air defences.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russia launches Kh-22/32 missiles after long pause, Ukrainian air defences intercept two of three – Air Force | Ukrainska Pravda\nA Tu-22M3 with a Kh-32 missile. Photo: open sources\nRussia launched three Kh-22/Kh-32 missiles from Tu-22M3 bombers during its large-scale combined attack on Ukraine on the night of 10-11 December, two of which were intercepted by Ukrainian air defences.\nSource: Colonel Yurii Ihnat, spokesperson for the Ukrainian Air Force, during the national joint 24/7 newscast\nQuote: \"Tu-22M3 aircraft are scrambled quite rarely these days. Kh-22/Kh-32 cruise missiles were used. These missiles may have been used previously, but there has clearly been a long pause in their use. Three such missiles were launched today, two of which were intercepted.\"\nDetails: Ihnat recalled that these missiles approach their targets on a trajectory similar to that of ballistic missiles and are particularly dangerous because of their large warheads.\nmissile strike\nRussia-Ukraine war\nUkraine's Air Force\nair defence\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nmissile strike\nRussia struck Kyiv and Dnipro with 16 ballistic missiles – Zelenskyy\nKyiv under ballistic missile attack, air defence…",
+      "stazeno": "2026-12-11T12:22:37.503Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-975b81050c1020c6",
+    "zachyceno": "2026-12-11T12:22:33.665Z",
+    "publikovano": "2026-12-11T11:36:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067294/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russians attack farm in Kherson Oblast with missiles: three killed",
+    "titulekPuvodni": "Russians attack farm in Kherson Oblast with missiles: three killed",
+    "shrnuti": "Three men aged 50, 60 and 62, including a farm manager, have been killed in a Russian missile attack on a farm in the Velyka Oleksandrivka hromada.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian missile strike on Kherson Oblast farm kills three men | Ukrainska Pravda\nThe aftermath of an aerial bomb strike in the Tavriiskyi neighbourhood. Photo: police\nThree people have been killed in a Russian missile strike on a farm in Kherson Oblast.\nSource: Oleksandr Prokudin , Head of Kherson Oblast Military Administration\nQuote: \"In the afternoon, the Russians killed three people in the Velyka Oleksandrivka\nhromada\nA hromada is an administrative unit designating a village, several villages, or a town, and their adjacent territories\n.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThree men aged 62, 60 and 50, including a farm manager, sustained fatal injuries in a missile attack on a farm.\"\nBackground:\nRussian forces attacked the Kherson Combined Heat and Power Plant with seven guided aerial bombs on the evening of 10 December, sparking a fire and causing significant damage.\nAnother aerial bomb fell in a residential area of the Tavriiskyi neighbourhood , significantly damaging two apartment buildings.\nYour support on Patreon helps us keep the news free and accessible.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
+      "stazeno": "2026-12-11T12:22:37.550Z",
       "stav": 200
     }
   },
@@ -3527,7 +3780,12 @@
       "kybernetick"
     ],
     "naliehave": null,
-    "stav": "ceka"
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Vnitro podle Metnara odhalilo kyberútok včas - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nVnitro podle Metnara odhalilo kyberútok včas\nŠimon Potměšil\n3:24\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 11. 12., 11:09\nMinisterstvo vnitra označilo čtvrteční kybernetický útok na své systémy jako velmi závažný a razantní. Resort se proto rozhodl své systémy preventivně odstavit a zahájil šetření, do kterého jsou zapojeny zpravodajské služby, NÚKIB a NCTEKK. Podle ministra vnitra Lubomíra Metnara (za ANO) se útok podařilo detekovat včas, zda došlo k úniku citlivých dat, zatím vyšetřování neodhalilo.\nFoto: Petr Horník, Novinky\nMinistr vnitra Lubomír Metnar (za ANO)\nČlánek\n„Včera v odpoledních hodinách jsme detekovali kybernetický útok na systémy resortu vnitra. Tento útok jsme vyhodnotili jako velmi závažný a razantní, proto jsme přistoupili k preventivnímu odstavení všech propojených systémů. Tento postup je v podobných případech jediným správným,“ řekl Metnar na páteční mimořádné tiskové konferenci.\nReklama\nMetnar dále uvedl, že útok necílil na žádný z konkrétních systémů a jejich dočasná nefunkčnost neznamená, že byly napadeny.\nČesko je po útoku hackerů…",
+      "stazeno": "2026-12-11T12:22:37.575Z",
+      "stav": 200
+    }
   },
   {
     "id": "k-20670790ed9245cd",
@@ -3556,7 +3814,12 @@
       "russia"
     ],
     "naliehave": null,
-    "stav": "ceka"
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Police post video of aftermath of Russian bomb strike on Kherson's Tavriiskyi district | Ukrainska Pravda\nPhoto: police\nRussian forces dropped several aerial bombs on Kherson on the night of 10-11 December, one of which landed in the Tavriiskyi residential district, causing extensive damage to two apartment blocks.\nSource: Kherson Oblast Police\nQuote: \"Powerful explosions rocked Kherson overnight. Russian war criminals targeted the city with six guided aerial bombs. One of them struck near residential buildings in the densely populated Tavriiskyi residential district.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe blast wave wrecked flats, shattered windows and doors and damaged the balconies and façades of two high-rise residential buildings.\"\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nBackground: Russian forces were earlier reported to have struck the Kherson Combined Heat and Power Plant with seven guided aerial bombs on the evening of 10 December, sparking a fire and causing extensive damage.\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
+      "stazeno": "2026-12-11T12:22:37.797Z",
+      "stav": 200
+    }
   },
   {
     "id": "k-67854f181094a694",
@@ -3619,7 +3882,12 @@
       "rusk"
     ],
     "naliehave": null,
-    "stav": "ceka"
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Čtyři mrtví po explozi automobilu v Kyjevě. Mezi oběťmi je generál - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nČtyři mrtví po explozi automobilu v Kyjevě. Mezi oběťmi je generál\nMartin Dohnal , ČTK\nvybrat autory ke sledování\n2:08\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 11. 12., 11:00 Kyjev Aktualizováno dnes 13:04\nNejméně čtyři lidé zahynuli a další utrpěl zranění poté, co v Kyjevě vybuchl osobní automobil. Informovala o tom tamní policie a starosta Vitalij Kličko. Exploze podle něj nemá spojitost s ruskými útoky. Ukrajinská generální prokuratura incident vyšetřuje jako teroristický čin. Podle webu Hromadske při útoku zemřel ukrajinský brigádní generál Serhij Sirčenko.\nUlice v Kyjevě po explozi automobilu Video: Reuters\nČlánek\n„Ukrajinský brigádní generál Serhij Sirčenko, zástupce velitele Operačního velitelství Sever a bývalý velitel 11. armádního sboru, byl 11. prosince zabit při výbuchu auta v centru Kyjeva,“ napsal web Hromadske s odvoláním na tři nezávislé zdroje z armády a policie.\nReklama\nDřívější zprávy kolující na Telegramu tvrdily, že jednou z obětí je plukovník Vitalij Demedjuk, nově jmenovaný velitel 56. samostatné motorizované pěší…",
+      "stazeno": "2026-12-11T12:22:37.822Z",
+      "stav": 200
+    }
   },
   {
     "id": "k-724782ca363df4c7",
@@ -3714,7 +3982,12 @@
       "explosion"
     ],
     "naliehave": null,
-    "stav": "ceka"
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Car explosion in central Kyiv leaves four dead | Ukrainska Pravda\nPhoto: Police of Ukraine on Telegram\nFour people were killed and one injured in a car explosion in central Kyiv on the morning of 11 December.\nSource: Kyiv Mayor Vitali Klitschko and Kyiv Police on Telegram\nQuote from Klitschko: \"A car has exploded in the centre of the capital… Early reports indicate that people have been killed.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: The police said that the explosion occurred on Velyka Zhytomyrska Street in Kyiv's Shevchenkivskyi district, where two cars caught fire.\nAccording to the mayor, the incident is not linked to a Russian attack on the city.\nUpdate: The police later reported that four people had been killed in the car explosion .\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.\n\r\nSupport our work on Patreon \r\n\r\n\r\n\r\n\r\n\r\nYour support helps us keep reporting from Ukraine and making stories like this one accessible to readers around the world.\n\r\nBecome a Patreon supporter and…",
+      "stazeno": "2026-12-11T12:22:38.019Z",
+      "stav": 200
+    }
   },
   {
     "id": "k-bc26d16ab2e1d3f4",
@@ -4050,7 +4323,12 @@
       "russia"
     ],
     "naliehave": null,
-    "stav": "ceka"
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attack on Odesa damages furniture factory, injures five | Ukrainska Pravda\nPhoto: State Emergency Service of Ukraine\nA furniture manufacturing facility has been damaged in a Russian attack on Odesa, with the resulting fire brought under control.\nSource: State Emergency Service of Ukraine\nDetails: It was reported that a fire had broken out and spread rapidly because of the large quantity of combustible materials on site. Firefighting efforts were hampered by the threat of air raids.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\"Firefighters have extinguished the fire. More than 40 first responders were deployed to the scene. There have been no reports of casualties,\" the State Emergency Service said.\nOleh Kiper, Head of Odesa Oblast Military Administration, also reported that the Russian attack had damaged the façade of a nine-storey residential building in Odesa. An office building belonging to a private business was damaged at another location.\n\"The fires have now been extinguished. All emergency services are working at the scene,\" he said.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by…",
+      "stazeno": "2026-12-11T12:22:38.047Z",
+      "stav": 200
+    }
   },
   {
     "id": "k-5ec96b43a65c9305",
@@ -10424,245 +10702,6 @@
     "vyrez": {
       "text": "Russian strike near Vinnytsia kills three and injures seven people | Ukrainska Pravda\nScreenshot\nThree people have been killed and seven others injured as a result of another Russian attack on a civil infrastructure facility on the outskirts of Vinnytsia on 8 December.\nSource: Natalia Zabolotna , Head of Vinnytsia Oblast Military Administration\nDetails: Zabolotna reported that as of 13:00, three people are known to have been killed and seven injured. One person is in a serious condition, three are in a moderate condition and another three are in a fair condition.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nNearby buildings and cars were damaged.\nAll the teams needed to respond are working at the scene.\nBackground: A 21-year-old woman was injured and 27 cars damaged in a Russian attack on the outskirts of Vinnytsia .\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nVinnytsia\nRussia-Ukraine war\nwar crimes\nShahed drone\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nVinnytsia\nRussian drone attack injures 21-year-old woman and damages 27 cars on outskirts of Vinnytsia\nTwo hospital staff injured in Russian attack on Vinnytsia\nCars catch fire in Vinnytsia following Russian strike\nLatest…",
       "stazeno": "2026-12-08T12:03:46.057Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-3e8ceba75331a1b9",
-    "zachyceno": "2026-12-08T12:03:38.267Z",
-    "publikovano": "2026-12-08T11:09:24.000Z",
-    "zdroj": {
-      "nazev": "France 24 (anglicky)",
-      "url": "https://www.france24.com/en/video/20261208-war-in-ukraine-zelensky-urges-us-pressure-on-russia-as-trump-threatens-to-cut-aid",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "War in Ukraine: Zelensky urges US pressure on Russia as Trump threatens to cut aid",
-    "titulekPuvodni": "War in Ukraine: Zelensky urges US pressure on Russia as Trump threatens to cut aid",
-    "shrnuti": "Ukrainian President Volodymyr Zelensky urged the United States on Monday to put pressure on Moscow to end the war in his country, as Donald Trump threatened to slash aid for Kyiv in the latest sign of strained relations between the leaders. Relations between Kyiv and Washington have soured as Trump ",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "putin+europ+threat",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "War in Ukraine: Zelensky urges US pressure on Russia as Trump threatens to cut aid - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n01:46\nVideo content\nVideo\nWar in Ukraine: Zelensky urges US pressure on Russia as Trump threatens to cut aid\nIssued on: 08/12/2026 - 12:09\nShare\nUkrainian President Volodymyr Zelensky urged the United States on Monday to put pressure on Moscow to end the war in his country, as Donald Trump threatened to slash aid for Kyiv in the latest sign of strained relations between the leaders. Relations between Kyiv and Washington have soured as Trump stokes warming ties with Russian President Vladimir Putin, sparking concern in Ukraine and among its European allies that they could be excluded from decision-making on the war.\nVideo by:\nOliver FARRY\nRead more\nRead less\nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search…",
-      "stazeno": "2026-12-08T12:03:46.278Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-089408b362c1dd2f",
-    "zachyceno": "2026-12-08T12:03:38.277Z",
-    "publikovano": "2026-12-08T10:59:53.000Z",
-    "zdroj": {
-      "nazev": "France 24 (anglicky)",
-      "url": "https://www.france24.com/en/video/20261208-opinion-poll-across-eu-trump-putin-netanyahu-among-the-least-popular-leaders",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Opinion poll across EU: Trump, Putin, Netanyahu among the least popular leaders",
-    "titulekPuvodni": "Opinion poll across EU: Trump, Putin, Netanyahu among the least popular leaders",
-    "shrnuti": "Donald Trump is almost as unpopular in Europe as Vladimir Putin, according to a new poll published by the Paris-based geopolitical journal Le Grand Continent. 80% of respondents say they have an unfavourable opinion of Trump, putting him almost level with Russian President Vladimir Putin, who is vie",
-    "kodZeme": "EU",
-    "zeme": "EU",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "putin+europ+respond",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Opinion poll across EU: Trump, Putin, Netanyahu among the least popular leaders - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n03:31\nVideo content\nVideo\nOpinion poll across EU: Trump, Putin, Netanyahu among the least popular leaders\nIssued on: 08/12/2026 - 11:59\nShare\nDonald Trump is almost as unpopular in Europe as Vladimir Putin, according to a new poll published by the Paris-based geopolitical journal Le Grand Continent. 80% of respondents say they have an unfavourable opinion of Trump, putting him almost level with Russian President Vladimir Putin, who is viewed negatively by 81 per cent. Other world leaders also fare poorly: Israeli Prime Minister Benjamin Netanyahu receives a negative rating from 76 per cent of respondents, while Chinese President Xi Jinping is viewed unfavourably by 65 per cent. By contrast, the Pope tops the list of the most positively regarded public figures, with…",
-      "stazeno": "2026-12-08T12:03:46.384Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-9b41cc1c1700f5f3",
-    "zachyceno": "2026-12-08T12:03:37.652Z",
-    "publikovano": "2026-12-08T10:42:50.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/domaci-nejvyssi-soud-zrusil-rozsudek-ukladajici-mafre-omluvu-a-odskodneni-pro-podnikatele-40612640",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Nejvyšší soud zrušil rozsudek ukládající Mafře omluvu a odškodnění pro podnikatele",
-    "titulekPuvodni": "Nejvyšší soud zrušil rozsudek ukládající Mafře omluvu a odškodnění pro podnikatele",
-    "shrnuti": "Nejvyšší soud (NS) vyhověl dovolání vydavatelství Mafra a zrušil rozsudek o omluvě a odškodnění pro ruského podnikatele Dmitrije Kalantyrského a jeho manželku. Kalantyrskij, jenž podle dostupných informací žil v Česku, je obviněný z porušování sankcí.",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "obvin+rusk",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Nejvyšší soud zrušil rozsudek ukládající Mafře omluvu a odškodnění pro podnikatele - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nNejvyšší soud zrušil rozsudek ukládající Mafře omluvu a odškodnění pro podnikatele\nČTK\neBook\nSdílet\nDnes 8. 12., 11:42\nNejvyšší soud (NS) vyhověl dovolání vydavatelství Mafra a zrušil rozsudek o omluvě a odškodnění pro ruského podnikatele Dmitrije Kalantyrského a jeho manželku. Kalantyrskij, jenž podle dostupných informací žil v Česku, je obviněný z porušování sankcí.\nFoto: Milan Malíček, Novinky\nBudova Nejvyššího soudu v Brně.\nČlánek\nSoudil se kvůli článku na webu iDnes . Podle NS článek nezasáhl do podnikatelových práv. Téma souviselo s veřejným zájmem, novinářské zjednodušení nepřekročilo běžnou míru. ČTK to zjistila z úřední desky.\nReklama\n„NS dlouhodobě vychází z toho, že média nejsou povinna reprodukovat trestněprávní kvalifikaci s přesností soudního rozhodnutí. Rozhodující je, zda je skutková podstata sdělení pravdivá a zda nedojde k podstatnému zkreslení skutečnosti,“ stojí v rozsudku senátu s předsedkyní Martinou Vršanskou.\nKalantyrskému se nelíbily formulace jako „ruské praní peněz“ a „legalizace desítek milionů korun“. Vyvolávaly podle…",
-      "stazeno": "2026-12-08T12:03:46.552Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-8042da45c9b7bb6f",
-    "zachyceno": "2026-12-08T10:03:23.348Z",
-    "publikovano": null,
-    "zdroj": {
-      "nazev": "The Kyiv Independent",
-      "url": "https://kyivindependent.com/first-russian-deported-from-estonia-after-border-closure/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "First Russian deported from Estonia after border closure.",
-    "titulekPuvodni": "First Russian deported from Estonia after border closure.",
-    "shrnuti": "",
-    "kodZeme": "EE",
-    "zeme": "Estonsko",
-    "kategorie": [
-      "hranice",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "border closure",
-      "border",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "First Russian deported from Estonia after border closure\nEurope First Russian deported from Estonia after border closure\nDecember 8, 2026 11:40 am • 2 min read\nPrefer on Google\nby Yevgeniya Doluda\nTravellers continue to cross the border between Estonia and Russia at the Narva border crossing in Narva, Estonia, on Nov. 30, 2026, during the final hours of operation of the checkpoint. (Mateusz Kotowicz/NurPhoto via Getty Images)\nEstonia deported a Russian citizen on Dec. 4, the first such deportation since it closed its border with Russia three days before, the country's public broadcaster ERR reported on Dec. 8.\nTallinn closed all road border crossings with Moscow on Dec. 1 for six months after repeat drone incursions and an attempted arson attack on Estonian drone manufacturer Threod Systems.\nThe latter was attributed to Russian military intelligence by Estonian authorities.\nThe deported Russian man had finished serving his sentence at Estonia's Viru Prison, ERR reported , citing a spokesperson for the Police and Border Guard Board (PPA). His long-term residence permit was reportedly revoked in 2023.\n\"Since the man had no legal basis for remaining in Estonia, he was issued an order…",
-      "stazeno": "2026-12-08T10:03:26.096Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-dcd03949cd2eadfa",
-    "zachyceno": "2026-12-08T10:03:25.792Z",
-    "publikovano": "2026-12-08T09:23:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066621/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian drone attack injures 21-year-old woman and damages 27 cars on outskirts of Vinnytsia",
-    "titulekPuvodni": "Russian drone attack injures 21-year-old woman and damages 27 cars on outskirts of Vinnytsia",
-    "shrnuti": "A 21-year-old woman has been injured and several vehicles have been damaged in a Russian attack on the outskirts of Vinnytsia.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian drone attack injures 21-year-old woman and damages 27 cars on outskirts of Vinnytsia | Ukrainska Pravda\nPhoto: State Emergency Service of Ukraine\nA 21-year-old woman has been injured and several vehicles have been damaged in a Russian attack on the outskirts of Vinnytsia.\nSource: Natalia Zabolotna , Head of Vinnytsia Oblast Military Administration; State Emergency Service of Ukraine (SES)\nDetails: At 09:00, Zabolotna reported that a lorry was on fire on the outskirts of Vinnytsia following a Russian attack.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPhoto: State Emergency Service of Ukraine\r\n\r\n\r\n\r\nZabolotna later reported that the fire had destroyed a lorry and two trailers.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.\n\r\nSupport our work on Patreon \r\n\r\n\r\n\r\n\r\n\r\nYour support helps us keep reporting from Ukraine and making stories like this one accessible to readers around the world.\n\r\nBecome a Patreon supporter and help independent journalism reach beyond…",
-      "stazeno": "2026-12-08T10:03:26.569Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ed06408564a31ede",
-    "zachyceno": "2026-12-08T10:03:25.759Z",
-    "publikovano": "2026-12-08T09:19:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4192903-zhytomyr-terror-attack-two-students-detained-on-suspicion-of-murdering-ukrainian-armed-forces-officer.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Zhytomyr terror attack: Two students detained on suspicion of murdering Ukrainian Armed Forces officer",
-    "titulekPuvodni": "Zhytomyr terror attack: Two students detained on suspicion of murdering Ukrainian Armed Forces officer",
-    "shrnuti": "The Security Service of Ukraine (SBU), in cooperation with the National Police, has detained two suspects in the murder of a Ukrainian Armed Forces officer in Zhytomyr in early December.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "detained+terror"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Zhytomyr terror attack: Two students detained on suspicion of murdering Ukrainian Armed Forces officer\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 08 December 2026, 12:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThe Security Service of Ukraine (SBU), in cooperation with the National Police, has detained two suspects in the murder of a Ukrainian Armed Forces officer in Zhytomyr in early December.\nThe SBU said this in a statement seen by Ukrinform.\n\r\n\r\nAccording to the investigation, the suspects used an improvised explosive device to blow up a car driven by a Ukrainian Armed Forces officer. The Ukrainian serviceman was killed at the scene by the explosion. SBU and National Police officers detained both perpetrators within…",
-      "stazeno": "2026-12-08T10:03:26.615Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-b93074b4c323243e",
-    "zachyceno": "2026-12-08T10:03:22.940Z",
-    "publikovano": "2026-12-08T09:13:54.000Z",
-    "zdroj": {
-      "nazev": "ČT24 — hlavní zprávy",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ukrajinsky-premier-se-zameril-na-vyjimky-z-mobilizace-vojaky-nema-kdo-stridat-380262",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ukrajinský premiér se zaměřil na výjimky z mobilizace, vojáky nemá kdo střídat",
-    "titulekPuvodni": "Ukrajinský premiér se zaměřil na výjimky z mobilizace, vojáky nemá kdo střídat",
-    "shrnuti": "Ukrajinský premiér Serhij Koreckyj oznámil, že dojde k revizi výjimek z mobilizace, jelikož je v armádě problém se střídáním vojáků. V souvislosti s tím by měly tisíce podniků přijít o „kriticky důležitý status“, který jejich zaměstnance před odvodem chrání. Mezi nimi jsou také některá tamní média v",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "vojsko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vojak+mobiliz",
-      "vojak"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ukrajinský premiér se zaměřil na výjimky z mobilizace, vojáky nemá kdo střídat — ČT24 — Česká televize\nŽivé vysílání\nTV program\nPočasí\nTeletext\nE-shop\nVše o ČT\nTV poplatky\nKontakty\nSpravovat účet\nOblíbené pořady\nRozkoukaná videa\nPřihlásit se do TV\nOdhlásit se\nUkrajinský premiér se zaměřil na výjimky z mobilizace, vojáky nemá kdo střídat\nKlára Machková\npřed 49 m minutami | Zdroj: Deutsche Welle , RBK-Ukrajina , Centre for Eastern Studies (OSW) , Meduza , ČT24 , Council on Foreign Relations\nIlustrační snímek\nZdroj: Reuters/Chris Radburn\nUkrajinský premiér Serhij Koreckyj oznámil, že dojde k revizi výjimek z mobilizace, jelikož je v armádě problém se střídáním vojáků. V souvislosti s tím by měly tisíce podniků přijít o „kriticky důležitý status“, který jejich zaměstnance před odvodem chrání. Mezi nimi jsou také některá tamní média včetně serveru Ukrajinska pravda, který se ve své investigativní práci zaměřuje na vládní strany.\n„Podle ústavy musí každý občan, a tím mám na mysli každého muže v branném věku, sloužit a bránit vlast,“ zdůraznil ukrajinský premiér Koreckyj.\nKoreckyj rovněž upozornil, že na Ukrajině výrazně roste počet osob vyhýbajících se vojenské službě. Podle údajů…",
-      "stazeno": "2026-12-08T10:03:27.467Z",
       "stav": 200
     }
   }
