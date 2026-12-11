@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
-import { stojiRanniPrehled, sestavVyjasneni, vyberMimoradne, castDne, cestaZaznamu, jeCasPrehledu, sestavKratky, sestavPrazdnyPrehled, vyberKratky, vyberTip, jeCesky, palivoDoPrehledu, sestavPrehledDne, sluzbyDoPrehledu, vyberNavrhyDoPrehledu, zmenyStavuZaDen, klicovaVeta, legendaTecek, pocetZdroju, pruhTecek, PUVODCI, radekPokryti, jeArchivni, radekData, rozdelZpravu, sestavPalivo, sestavSouhrn, sestavPrehledZachycenych, sestavSignal, sestavTest, sestavVystrahu, sestavZdroje, sestavZmenuStavu, sestavZpravu, vyberDoPrehledu, vyberNove, vyberPalivo, vyberSignaly, vyberVystrahu, vyberZmenyStavu, zahlavi, sestavVaznyNavrh, vyberVazneNavrhy, smerZmeny, sestavMimoradnou, sestavTip, jeDen, smiTed, zavaznostZmeny, zavaznostZaznamu, NOC_OD_ZAVAZNOSTI } from "../nastroje/rozhlas.mjs";
+import { stojiRanniPrehled, sestavVyjasneni, vyberMimoradne, castDne, cestaZaznamu, jeCasPrehledu, sestavKratky, sestavPrazdnyPrehled, vyberKratky, vyberTip, jeCesky, palivoDoPrehledu, sestavPrehledDne, sluzbyDoPrehledu, vyberNavrhyDoPrehledu, zmenyStavuZaDen, klicovaVeta, legendaTecek, pocetZdroju, pruhTecek, PUVODCI, radekPokryti, jeArchivni, radekData, rozdelZpravu, sestavPalivo, sestavSouhrn, sestavPrehledZachycenych, sestavSignal, sestavTest, sestavVystrahu, sestavZdroje, sestavZmenuStavu, sestavZpravu, vyberDoPrehledu, vyberNove, vyberPalivo, vyberSignaly, vyberVystrahu, vyberZmenyStavu, zahlavi, sestavVaznyNavrh, vyberVazneNavrhy, smerZmeny, sestavMimoradnou, sestavKratkouMimoradnou, sestavTip, jeDen, smiTed, zavaznostZmeny, zavaznostZaznamu, NOC_OD_ZAVAZNOSTI } from "../nastroje/rozhlas.mjs";
 import { smerZmeny as smerZmenyWeb } from "../src/lib/smer";
 import { UROVNE, zDeseti } from "../src/lib/skala";
 import { PUVODCI as PUVODCI_WEB } from "../src/lib/kategorie";
@@ -1094,3 +1094,15 @@ describe("noční klid v kanálu", () => {
     expect(zavaznostZmeny(["právní stav — nouzovy-stav: ANO → NE"])).toBe(5);
   });
 });
+
+/* Odkaz na praktickou stránku v krátké mimořádné zprávě (11. 12. 2026). */
+describe("krátká mimořádná s odkazem na stránku webu", () => {
+  it("přidá řádek s cestou na našem webu, cizí adresu ne", () => {
+    const i = zaznam({});
+    const s = sestavKratkouMimoradnou(i, "Nadpis", [], Date.now(), { cesta: "/vypadky-uradu/", text: "Co nejde a kam se obrátit" });
+    expect(s).toContain("<b>Co nejde a kam se obrátit:</b> https://czechpatrol.cz/vypadky-uradu/");
+    expect(sestavKratkouMimoradnou(i, "Nadpis", [], Date.now(), { cesta: "https://zlo.example/", text: "x" })).not.toContain("zlo.example");
+    expect(sestavKratkouMimoradnou(i, "Nadpis")).not.toContain("<b>Více:</b>");
+  });
+});
+

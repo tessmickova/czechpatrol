@@ -17165,5 +17165,108 @@
     "novy": true,
     "aiZpracovano": true,
     "lidskyOvereno": true
+  },
+  {
+    "id": "i-2026-12-10-kyberutok-ministerstvo-vnitra",
+    "slug": "cesko-kyberutok-ministerstvo-vnitra-vypadek-dokladu-2026",
+    "titulek": "Česko: ministerstvo vnitra po kybernetickém útoku odpojilo své systémy; úřady nevyřídí občanské průkazy, pasy, řidičáky ani evidenci obyvatel, nejdou ani Portál občana a eDoklady",
+    "kratkyTitulek": "Kyberútok na vnitro: úřady nevyřídí doklady, nejde Portál občana ani eDoklady",
+    "zeme": "Česko",
+    "kodZeme": "CZ",
+    "kategorie": [
+      "kyber",
+      "cr"
+    ],
+    "datumUdalosti": "2026-12-10T00:00:00Z",
+    "datumZjisteni": "2026-12-10T00:00:00Z",
+    "aktualizovano": "2026-12-11T09:36:07.792Z",
+    "zavaznost": "O1",
+    "jistota": "vysoka",
+    "stav": "probiha",
+    "atribuce": "neznama",
+    "puvodce": "neznamy",
+    "druh": "pripad",
+    "fakta": [
+      "Ve čtvrtek 10. 12. 2026 krátce před 18. hodinou ministerstvo vnitra oznámilo kybernetický útok a odpojilo své systémy. Nejdou weby ministerstva, policie a hasičů a podle DIA ani Portál občana, Portál veřejné správy a eDoklady.",
+      "Úřady nevyřídí občanské průkazy, pasy, řidičské průkazy ani evidenci obyvatel; ministerstvo mluví o preventivní odstávce. Zasedá krizový štáb ministra vnitra, pomáhá NÚKIB.",
+      "Policie a hasiči podle ministerstva pracují bez omezení a tísňové linky fungují normálně.",
+      "Útok na všechny své weby ohlásila 10. 12. odpoledne i Finanční správa; zda incidenty souvisejí, není jasné."
+    ],
+    "neznameho": [
+      "Kdo útok provedl a jak, ministerstvo ani NÚKIB neuvedly.",
+      "Kdy se služby obnoví, ministerstvo zatím neřeklo. Jeho krizová linka je 950 819 500 (10–19 h)."
+    ],
+    "vyznam": "",
+    "eskalacniSpousteče": [],
+    "deeskalacniSignaly": [],
+    "zdroje": [
+      {
+        "nazev": "Ministerstvo vnitra na X — preventivní odstávka informačních systémů (11. 12. 2026)",
+        "url": "https://x.com/vnitro/status/2131167901084205184",
+        "typ": "social",
+        "publikovano": "2026-12-11T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ČT24 — Weby resortu vnitra po kyberútoku stále nefungují. Lidé si nevyřídí průkazy",
+        "url": "https://ct24.ceskatelevize.cz/clanek/domaci/weby-resortu-vnitra-po-kyberutoku-stale-nefunguji-lide-si-nevyridi-prukazy-380392",
+        "typ": "media",
+        "publikovano": "2026-12-11T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Novinky — Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
+        "url": "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258",
+        "typ": "media",
+        "publikovano": "2026-12-10T17:11:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Novinky — Česko je po útoku hackerů ochromené. Úřady nevyřídí občanky, pasy ani řidičáky",
+        "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-ochromene-cesko-40613283",
+        "typ": "media",
+        "publikovano": "2026-12-11T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Český rozhlas — Není možné vyřídit si pasy, řidičské nebo občanské průkazy",
+        "url": "https://www.irozhlas.cz/zpravy-domov/neni-mozne-vyridit-si-pasy-ridicske-nebo-obcanske-prukazy-po-kyberutoku-vnitro_2612110618_cen",
+        "typ": "media",
+        "publikovano": "2026-12-11T05:18:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ČTK — Kvůli odstávce webů vnitra po kyberútoku si dnes lidé nevyřídí průkazy",
+        "url": "https://www.ceskenoviny.cz/zpravy/kvuli-odstavce-webu-vnitra-po-kyberutoku-si-dnes-lide-nevyridi-prukazy-/2913857",
+        "typ": "wire",
+        "publikovano": "2026-12-11T04:46:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Město Trutnov — V pátek 11. prosince nebudou dostupné některé služby městského úřadu (krizová linka ministerstva)",
+        "url": "https://www.trutnov.cz/cs/obcan/informace-pro-verejnost/v-patek-11-prosince-nebudou-dostupne-nektere-sluzby-mestskeho-uradu.html",
+        "typ": "local",
+        "publikovano": "2026-12-11T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      }
+    ],
+    "souvisejici": [],
+    "historie": [
+      {
+        "kdy": "2026-12-11T09:36:07.792Z",
+        "text": "Ověřeno a zveřejněno na pokyn provozovatelky; přehled úřadů podle krajů na /vypadky-uradu/.",
+        "novySignal": true
+      }
+    ],
+    "novy": true,
+    "aiZpracovano": true,
+    "lidskyOvereno": true
   }
 ]

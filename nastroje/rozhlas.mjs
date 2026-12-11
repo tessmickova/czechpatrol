@@ -558,7 +558,7 @@ export function sestavMimoradnou(i) {
   formátu“). Nadpis, nejvýš dvě doložená fakta, co nevíme a odkaz. Bez
   hodnocení, bez legendy — podrobnosti a zdroje jsou na webu.
 */
-export function sestavKratkouMimoradnou(i, nadpis, dalsi = [], ted = Date.now()) {
+export function sestavKratkouMimoradnou(i, nadpis, dalsi = [], ted = Date.now(), odkaz = null) {
   const uredne = i.lidskyOvereno || i.overeni === "automaticke";
   const fakta = (i.fakta ?? []).slice(0, 2).map((f) => `• ${esc(zkrat(String(f), 260))}`);
   const nevime = (i.neznameho ?? [])[1] ?? (i.neznameho ?? [])[0];
@@ -569,6 +569,11 @@ export function sestavKratkouMimoradnou(i, nadpis, dalsi = [], ted = Date.now())
     ...fakta,
     ...(nevime ? [`<i>${esc(zkrat(String(nevime), 200))}</i>`] : []),
     ...(dulezitePro(i) ? [] : ["Pro Česko z toho neplyne žádné nové úřední opatření."]),
+    /*
+      Odkaz na praktickou stránku webu (11. 12. 2026: výpadky úřadů podle
+      krajů). Jen cesta na našem webu; cizí adresu fronta neprosadí.
+    */
+    ...(odkaz && /^\/[\w/#?=&-]*$/.test(odkaz.cesta ?? "") ? [`<b>${esc(odkaz.text ?? "Více")}:</b> ${WEB}${odkaz.cesta}`] : []),
     `Podrobnosti a zdroje: ${WEB}/incident/${i.slug}/`,
     /*
       Další závažné zachycené (2. 10. 2026): jedna řádka na záznam se
@@ -1777,7 +1782,7 @@ async function main() {
     for (const { f, i } of vyberMimoradne(ctiFrontuMimoradnych(), zaznamy, stav)) {
       // `iVNoci: true` ve frontě = provozovatelka výslovně chce i v noci.
       if (!smiTed(zavaznostZaznamu(i), ted) && f.iVNoci !== true) { noc(`mimořádná „${i.slug}" (${zavaznostZaznamu(i) ?? "?"}/10)`); continue; }
-      const text = f.styl === "vyjasneni" ? sestavVyjasneni(i, f.nadpis, ted) : f.styl === "kratka" ? sestavKratkouMimoradnou(i, f.nadpis, (f.dalsi ?? []).map((sl) => zaznamy.find((z) => z.slug === sl)).filter((z) => z && overeny(z)), ted) : sestavMimoradnou(i);
+      const text = f.styl === "vyjasneni" ? sestavVyjasneni(i, f.nadpis, ted) : f.styl === "kratka" ? sestavKratkouMimoradnou(i, f.nadpis, (f.dalsi ?? []).map((sl) => zaznamy.find((z) => z.slug === sl)).filter((z) => z && overeny(z)), ted, f.odkaz ?? null) : sestavMimoradnou(i);
       let ok = true, messageId = null;
       for (const [n, dil] of rozdelZpravu(text).entries()) {
         const v = await posli(dil, { nahled: n === 0 });
