@@ -2601,6 +2601,76 @@
     }
   },
   {
+    "id": "k-49245bcb8f0db68a",
+    "zachyceno": "2026-12-11T18:33:13.684Z",
+    "publikovano": "2026-12-11T18:20:17.000Z",
+    "zdroj": {
+      "nazev": "Deník N",
+      "url": "https://denikn.cz/2287574/utocnici-statni-spravu-ochromili-zrejme-pomoci-predem-zname-chyby-v-systemech-microsoft/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Útočníci státní správu ochromili zřejmě pomocí předem známé chyby v systémech Microsoft",
+    "titulekPuvodni": "Útočníci státní správu ochromili zřejmě pomocí předem známé chyby v systémech Microsoft",
+    "shrnuti": "Rozsáhlý kybernetický útok na weby ministerstva vnitra je podle informací Deníku N způsoben zranitelností systémů Microsoft známou pod jménem NemesIIS. Oprava k ní byla na webu k dispozici dva dny před útokem.",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "kyber",
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberneticky utok",
+      "utok na",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Útočníci státní správu ochromili zřejmě pomocí předem známé chyby v systémech Microsoft &mdash; Deník N\nFoto: Jakub Kapaník, Deník N\nRozsáhlý kybernetický útok na weby ministerstva vnitra je podle informací Deníku N způsoben zranitelností systémů Microsoft známou pod jménem NemesIIS. Oprava k ní byla na webu k dispozici dva dny před útokem.\nVíce o poslechu Deníku N\nPřidat Deník N mezi oblíbené zdroje\nŘada elektronických systémů státní správy spadajících pod ministerstvo vnitra v tuto chvíli stále ještě nefunguje. Patří k nim  Portál občana ,  Portál veřejné správy  a  eDoklady . Nefunguje  web policie ani  hlavní webová stránka  ministerstva vnitra. To zatím komunikuje jen přes sociální sítě.\n„Zarážející je, že  podle sdělení ministerstva vnitra se výpadky týkají zejména agendových systémů evidence obyvatel, občanských průkazů a cestovních dokladů,“ říká Michal Bláha z  Hlídače státu . „To jsou interní systémy, které nemají být přímo dostupné z internetu – mimo jiné proto, že jsou zdrojem dat i pro základní registry,“ vysvětluje. „Naznačovalo by to, že útočník pronikl z napadeného webového serveru do vnitřní sítě ministerstva vnitra.“\nMicrosoft varoval včas\nZdroj dobře obeznámený…",
+      "stazeno": "2026-12-11T18:33:16.671Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-148ffbad71012199",
+    "zachyceno": "2026-12-11T18:33:13.449Z",
+    "publikovano": "2026-12-11T17:38:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/japonsko-posiluje-obranu-na-ostrov-hokkaido-rozmistilo-rakety-rusko-a-cina-krok_2612111838_tez",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Japonsko posiluje obranu. Na ostrov Hokkaidó rozmístilo rakety, Rusko a Čína krok odsoudily",
+    "titulekPuvodni": "Japonsko posiluje obranu. Na ostrov Hokkaidó rozmístilo rakety, Rusko a Čína krok odsoudily",
+    "shrnuti": "Japonsko v pátek rozmístilo rakety dlouhého doletu na severním ostrově Hokkaidó nedaleko Ruska, oznámilo podle agentury AFP japonské ministerstvo obrany. Krok kritizovala Čína i Rusko, které mají s Japonskem velmi napjaté vztahy.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "odsoud+rusk",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-11T18:33:17.480Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-5d0ec80e09df3745",
     "zachyceno": "2026-12-11T17:33:01.316Z",
     "publikovano": "2026-12-11T17:27:40.000Z",
@@ -2667,6 +2737,38 @@
       "stazeno": "2026-12-11T17:33:05.745Z",
       "stav": 403,
       "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-901671af305d7b47",
+    "zachyceno": "2026-12-11T18:33:15.568Z",
+    "publikovano": "2026-12-11T17:20:42.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/article/2026/12/11/succession-d-antonio-guterres-a-la-tete-de-l-onu-emmanuel-macron-en-soutenant-discretement-lana-nusseibeh-la-candidate-emiratie-irrite-le-quai-d-orsay_6820744_3210.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Succession d’Antonio Guterres à la tête de l’ONU : Emmanuel Macron, en soutenant discrètement Lana Nusseibeh, la candidate émiratie, irrite le Quai d’Orsay",
+    "titulekPuvodni": "Succession d’Antonio Guterres à la tête de l’ONU : Emmanuel Macron, en soutenant discrètement Lana Nusseibeh, la candidate émiratie, irrite le Quai d’Orsay",
+    "shrnuti": "Lors d’un vote informel du Conseil de sécurité, le 30 novembre, Paris a cessé de s’opposer à la candidate émiratie au secrétariat général de l’ONU. Emmanuel Macron l’a depuis reçue discrètement à l’Elysée. Un mauvais signal pour les diplomates français, Abou Dhabi étant accusé d’armer une milice sou",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "diplomacie"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "conseil de securite"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
+      "stazeno": "2026-12-11T18:33:17.575Z",
+      "stav": 200
     }
   },
   {
@@ -10556,115 +10658,6 @@
     "vyrez": {
       "text": "Russian forces strike civilian infrastructure in Kropyvnytskyi again, two injured\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 09 December 2026, 12:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nTwo people were injured in a Russian attack on the city of Kropyvnytskyi.\nAccording to Ukrinform, the State Emergency Service of Ukraine reported this on Facebook .\n\r\n\r\n\"Late in the evening, the enemy launched a second attack on civilian infrastructure in Kropyvnytskyi. The strike sparked a fire in an outbuilding and damaged nearby residential buildings,\" the statement said.\n\r\n\r\nRead also: Russian forces strike central Kropyvnytskyi in evening attack \r\n\r\nRescuers extinguished the fire. SES psychologists provided assistance to residents…",
       "stazeno": "2026-12-09T10:03:29.043Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c853af7733cd2359",
-    "zachyceno": "2026-12-09T08:03:03.214Z",
-    "publikovano": "2026-12-09T07:21:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4193240-russian-attack-damages-industrial-facilities-in-brovary.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian attack damages industrial facilities in Brovary",
-    "titulekPuvodni": "Russian attack damages industrial facilities in Brovary",
-    "shrnuti": "Several industrial facilities were damaged in a Russian attack on the city of Brovary in the Kyiv region.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack damages industrial facilities in Brovary\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 09 December 2026, 10:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nSeveral industrial facilities were damaged in a Russian attack on the city of Brovary in the Kyiv region.\nAccording to Ukrinform, Brovary Mayor Ihor Sapozhko reported this on Telegram .\n\r\n\r\nHe said no fires had broken out. Five people were promptly evacuated. There were no casualties.\n\r\n\r\nThe road surface in the industrial area and several vehicles were also damaged.\n\r\n\r\nMunicipal services are assisting with cleaning up and clearing the affected areas.\n\r\n\r\n\r\nRead also: Russian drone attack causes fires at shopping center, several businesses in Chernivtsi, one…",
-      "stazeno": "2026-12-09T08:03:03.391Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-eac5330b6e137a1f",
-    "zachyceno": "2026-12-09T08:03:03.250Z",
-    "publikovano": "2026-12-09T07:17:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066817/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Two Russian drones violate Moldova's airspace",
-    "titulekPuvodni": "Two Russian drones violate Moldova's airspace",
-    "shrnuti": "Moldova's Defence Ministry has reported that two Russian drones entered its airspace on 9 December amid strikes on Ukraine, prompting a brief closure of northern airspace.",
-    "kodZeme": "MD",
-    "zeme": "Moldavsko",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "violat+airspace",
-      "dron",
-      "drone",
-      "airspace",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Two Russian drones breach Moldova airspace during Ukraine strike | Ukrainska Pravda\nStock Photo: Getty Images\nTwo Russian drones were detected flying through Moldovan airspace during a large-scale Russian attack on Ukraine on the morning of 9 December.\nSource: Moldova's Defence Ministry , as reported by European Pravda\nDetails: The Ministry of Defence said both drones entered Moldovan airspace from the direction of Kreminne in Ukraine's Vinnytsia Oblast, heading towards Naslavcea in the Ocnița district.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe first drone disappeared from radar at 06:50 near Gordinești in the Edineț district. The second left Moldovan airspace at 07:06 near Hlina in the Briceni district, heading towards Podvirivka in Ukraine's Chernivtsi Oblast.\nFlights in northern Moldova were temporarily restricted from 07:06 to 07:14 as a safety precaution.\nThe Air Operations Centre continues to monitor Moldovan airspace in coordination with the relevant authorities and partners.\nBackground:\nIn November, seven drones violated Moldovan airspace during large-scale Russian attacks on Ukraine. Five crashed near Cuhureștii de Jos, Pohorniceni, Pogrebeni, Cuhureștii de Sus and Becșani.\nGermany is…",
-      "stazeno": "2026-12-09T08:03:03.721Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-90fe1597809e50ad",
-    "zachyceno": "2026-12-09T08:03:03.217Z",
-    "publikovano": "2026-12-09T07:00:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4193239-russian-ballistic-missile-and-drone-attack-on-ukraine-air-defenses-down-50-uavs-overnight.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian ballistic missile and drone attack on Ukraine: Air defenses down 50 UAVs overnight",
-    "titulekPuvodni": "Russian ballistic missile and drone attack on Ukraine: Air defenses down 50 UAVs overnight",
-    "shrnuti": "Ukraine's air defense forces neutralized 50 drones used by Russian invaders to attack the country since the evening of December 8.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "uav",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian ballistic missile and drone attack on Ukraine: Air defenses down 50 UAVs overnight\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 09 December 2026, 10:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nUkraine's air defense forces neutralized 50 drones used by Russian invaders to attack the country since the evening of December 8.\nAccording to Ukrinform, the Ukrainian Air Force reported this on Telegram .\n\r\n\r\nFrom 18:00 on Tuesday, December 8, Russian forces attacked Ukraine with Iskander-M/S-400/Zircon ballistic missiles launched from the Bryansk and Rostov regions, as well as 76 Shahed-type attack UAVs (all jet-powered) launched from Oryoll, Millerovo and Primorsko-Akhtarsk in Russia, temporarily occupied Donetsk and…",
-      "stazeno": "2026-12-09T08:03:03.764Z",
       "stav": 200
     }
   }
