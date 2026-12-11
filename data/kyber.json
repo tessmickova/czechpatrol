@@ -1,8 +1,17 @@
 {
-  "aktualizovano": "2026-12-11T06:00:58.208Z",
-  "nacteno": "2026-12-11T06:00:58.208Z",
+  "aktualizovano": "2026-12-11T08:00:59.415Z",
+  "nacteno": "2026-12-11T08:00:59.415Z",
   "stav": "pozor",
   "zpravy": [
+    {
+      "id": "weby-resortu-vnitra-po-kyberutoku-stale-nefunguji-lide-si-ne",
+      "druh": "utok",
+      "titulek": "Weby resortu vnitra po kyberútoku stále nefungují. Lidé si nevyřídí průkazy",
+      "vydavatel": "ČT24",
+      "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/weby-resortu-vnitra-po-kyberutoku-stale-nefunguji-lide-si-nevyridi-prukazy-380392",
+      "kdy": "2026-12-11T06:36:49.000Z",
+      "uredni": false
+    },
     {
       "id": "kyberutok-vyradil-weby-ministerstva-vnitra-lide-si-dnes-nevy",
       "druh": "utok",
@@ -13,9 +22,9 @@
       "uredni": false
     },
     {
-      "id": "kvuli-odstavce-webu-vnitra-po-kyberutoku-si-v-patek-lide-nev",
+      "id": "po-utoku-hackeru-si-lide-dnes-nevyridi-pasy-ridicaky-ani-obc",
       "druh": "utok",
-      "titulek": "Kvůli odstávce webů vnitra po kyberútoku si v pátek lidé nevyřídí průkazy",
+      "titulek": "Po útoku hackerů si lidé dnes nevyřídí pasy, řidičáky ani občanské průkazy",
       "vydavatel": "Seznam Zprávy",
       "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-kvuli-odstavce-webu-vnitra-po-kyberutoku-si-v-patek-lide-nevyridi-prukazy-322689",
       "kdy": "2026-12-11T05:23:42.000Z",
@@ -49,30 +58,12 @@
       "uredni": false
     },
     {
-      "id": "kyberneticky-utok-na-cesko-vnitro-policie-i-hasici-hlasi-vyp",
-      "druh": "vypadek",
-      "titulek": "Kybernetický útok na Česko. Vnitro, policie i hasiči hlásí výpadek webů",
-      "vydavatel": "iDNES.cz",
-      "odkaz": "https://www.idnes.cz/zpravy/domaci/na-weby-ministerstva-vnitra-nekdo-zautocil-ministerstvo-docasne-odpojilo-sve-systemy-uvedlo-nedostup.A261210_181247_domaci_remy#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "kdy": "2026-12-10T17:57:00.000Z",
-      "uredni": false
-    },
-    {
       "id": "kvuli-utoku-na-weby-vnitra-jsou-nedostupne-i-stranky-policie",
       "druh": "vypadek",
       "titulek": "Kvůli útoku na weby vnitra jsou nedostupné i stránky policie či Portál občana",
       "vydavatel": "ČT24",
       "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382",
       "kdy": "2026-12-10T17:15:39.000Z",
-      "uredni": false
-    },
-    {
-      "id": "cesko-pod-palbou-hackeru-mimo-provoz-jsou-weby-statu-policie",
-      "druh": "utok",
-      "titulek": "Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
-      "vydavatel": "Novinky.cz",
-      "odkaz": "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258",
-      "kdy": "2026-12-10T17:11:20.000Z",
       "uredni": false
     }
   ]
