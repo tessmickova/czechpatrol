@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-11T13:30:52.633Z",
+  "kdy": "2026-12-11T14:00:56.786Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -18,10 +18,11 @@
     },
     {
       "klic": "psp",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "senat",
@@ -201,11 +202,10 @@
     },
     {
       "klic": "bundespolizei",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "bmi-de",
@@ -247,7 +247,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 8,
+      "pocetPolozek": 9,
       "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
