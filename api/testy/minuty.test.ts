@@ -1,6 +1,6 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { coOhlasit } from "../src/hlidac";
-import { minutBehu, spocitejSpotrebu, vyberKadenci, type Beh } from "../src/minuty";
+import { jeVerejny, minutBehu, spocitejSpotrebu, vyberKadenci, type Beh } from "../src/minuty";
 
 const beh = (zacatek: string, sekund: number, conclusion = "success"): Beh => ({
   conclusion,
@@ -40,5 +40,20 @@ describe("minuty GitHub Actions", () => {
     const ted = Date.parse("2026-09-23T03:00:00Z");
     const v = coOhlasit({ posledniUspech: "2026-09-23T02:30:00Z", chybnych: 3, odmitaSe: true }, ted, null);
     expect(v.komu).toEqual(["spravce"]);
+  });
+});
+
+describe("veřejný repozitář", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("pozná veřejný repozitář; při chybě počítá s placeným", async () => {
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ private: false }), { status: 200 })));
+    expect(await jeVerejny("t", "a/b")).toBe(true);
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ private: true }), { status: 200 })));
+    expect(await jeVerejny("t", "a/b")).toBe(false);
+    vi.stubGlobal("fetch", vi.fn(async () => new Response("", { status: 403 })));
+    expect(await jeVerejny("t", "a/b")).toBe(false);
+    vi.stubGlobal("fetch", vi.fn(async () => { throw new Error("síť"); }));
+    expect(await jeVerejny("t", "a/b")).toBe(false);
   });
 });
