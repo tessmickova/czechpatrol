@@ -565,6 +565,19 @@ const AKTY_KOMBINACE: { kategorie: string; a: string[]; b: string[]; c?: string[
     a: ["evakuac", "evacuation"],
     b: ["naridil", "naridila", "naridilo", "zahajil", "zahajila", "zahajilo", "ordered", "begins", "started"],
   },
+  {
+    /*
+      Probíhající evakuace v místě (11. 12. 2026). „Rozsáhlá evakuace u
+      Zvonařky v Brně" nebo „Policie evakuovala obchodní centrum" síto
+      shodilo jako „bez skutku": čekalo jen na „nařídil" a „zahájil".
+      „evakuační" (zavazadlo, plán) se schválně nechytá — to jsou rady,
+      ne událost. Druhý sloupec říká, že se to děje teď a kdo zasahuje.
+    */
+    kategorie: "cr",
+    a: ["evakuace", "evakuaci", "evakuova", "evacuated", "evacuating"],
+    b: ["probih", "probehl", "rozsahl", "polici", "hasic", "zachranar", "zachrannou sluzb", "police", "firefighters",
+      "bomb", "vybusn", "nastrazn", "podezrel", "vyhruz", "anonym"],
+  },
 ];
 
 /** Slova, která zprávě jen přidají oblast. Samy o sobě nikdy nestačí. */

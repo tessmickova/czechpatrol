@@ -175,6 +175,19 @@ describe("důvod odmítnutí", () => {
     expect(odhadniZemi("Vnitřní trh trpí, říká komise")).toBeNull();
   });
 
+  /* 11. 12. 2026: „Rozsáhlá evakuace u Zvonařky v Brně" — síto čekalo jen na „nařídil/zahájil". */
+  it("probíhající evakuace v Česku je skutek, evakuační rady ne", () => {
+    for (const t of [
+      "AKTUÁLNĚ: Rozsáhlá evakuace u Zvonařky v Brně",
+      "V Brně probíhá evakuace u Zvonařky",
+      "Hasiči evakuovali lidi z hypermarketu u Zvonařky v Brně",
+    ]) {
+      expect(duvodOdmitnuti(t)).toBeNull();
+      expect(odhadniZemi(t)?.kod).toBe("CZ");
+    }
+    expect(duvodOdmitnuti("Jak sbalit evakuační zavazadlo: hasiči radí")).toBe("bez-skutku");
+  });
+
   it("slovo „vypadá“ není výpadek", () => {
     expect(duvodOdmitnuti("Situace v Polsku vypadá klidně, řekl ministr")).toBe("bez-skutku");
   });
