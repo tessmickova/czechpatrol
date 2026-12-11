@@ -1,81 +1,5 @@
 [
   {
-    "id": "k-a24535a668c4ec6a",
-    "zachyceno": "2026-12-11T09:36:36.163Z",
-    "publikovano": "2026-12-11T04:30:34.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-ochromene-cesko-40613283",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Česko je po útoku hackerů ochromené. Úřady nevyřídí občanky, pasy ani řidičáky",
-    "titulekPuvodni": "Česko je po útoku hackerů ochromené. Úřady nevyřídí občanky, pasy ani řidičáky",
-    "shrnuti": "Lidé si v pátek na úřadech nevyřídí občanské průkazy, pasy ani řidičské průkazy. Ministerstvo vnitra po čtvrtečním kybernetickém útoku preventivně odpojilo systémy, které úředníci k vyřizování dokladů potřebují. Druhý den jsou mimo běžný provoz i weby vnitra, policie a hasičů. Výpadek zasáhl také ně",
-    "kodZeme": null,
-    "zeme": null,
-    "kategorie": [
-      "kyber",
-      "vojsko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "clovek",
-    "shody": [
-      "ručně z odmítnutých (bez-skutku)"
-    ],
-    "stav": "ceka"
-  },
-  {
-    "id": "k-81c215253aeca950",
-    "zachyceno": "2026-12-11T09:36:36.163Z",
-    "publikovano": "2026-12-11T05:18:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-domov/neni-mozne-vyridit-si-pasy-ridicske-nebo-obcanske-prukazy-po-kyberutoku-vnitro_2612110618_cen",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Není možné vyřídit si pasy, řidičské nebo občanské průkazy. Po kyberútoku vnitro odpojilo své systémy",
-    "titulekPuvodni": "Není možné vyřídit si pasy, řidičské nebo občanské průkazy. Po kyberútoku vnitro odpojilo své systémy",
-    "shrnuti": "Kvůli odstávce webů vnitra po kybernetickém útoku si lidé nevyřídí průkazy a další záležitosti. Ministerstvo pracuje na obnově, zasedá krizový štáb vnitra. Úřad to dnes uvedl na síti X. Ve čtvrtek večer vnitro na X informovalo o probíhajícím útoku na své weby, kvůli kterému dočasně odpojilo své syst",
-    "kodZeme": null,
-    "zeme": null,
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "clovek",
-    "shody": [
-      "ručně z odmítnutých (bez-mista)"
-    ],
-    "stav": "ceka"
-  },
-  {
-    "id": "k-b0db64d664e8f48d",
-    "zachyceno": "2026-12-11T09:36:36.161Z",
-    "publikovano": "2026-12-11T06:36:49.000Z",
-    "zdroj": {
-      "nazev": "ČT24 — hlavní zprávy",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/weby-resortu-vnitra-po-kyberutoku-stale-nefunguji-lide-si-nevyridi-prukazy-380392",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Weby resortu vnitra po kyberútoku stále nefungují. Lidé si nevyřídí průkazy",
-    "titulekPuvodni": "Weby resortu vnitra po kyberútoku stále nefungují. Lidé si nevyřídí průkazy",
-    "shrnuti": "Kvůli odstávce webů vnitra po kybernetickém útoku si lidé v pátek nevyřídí průkazy a další záležitosti. Ministerstvo pracuje na obnově, zasedá krizový štáb vnitra. Ve čtvrtek večer vnitro na X informovalo o probíhajícím útoku na své weby, kvůli kterému dočasně odpojilo své systémy. Digitální a infor",
-    "kodZeme": null,
-    "zeme": null,
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "clovek",
-    "shody": [
-      "ručně z odmítnutých (bez-mista)"
-    ],
-    "stav": "ceka"
-  },
-  {
     "id": "k-06c26b31664cf258",
     "zachyceno": "2026-12-10T18:04:00.786Z",
     "publikovano": "2026-12-10T17:20:50.000Z",
@@ -2801,6 +2725,351 @@
     }
   },
   {
+    "id": "k-bc26d16ab2e1d3f4",
+    "zachyceno": "2026-12-11T09:40:40.688Z",
+    "publikovano": null,
+    "zdroj": {
+      "nazev": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/russia-launches-missile-attack-on-ukraine-explosions-reported-in-cherkasy-oblast/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russia launches missile attack on Ukraine, explosions reported in Cherkasy Oblast.",
+    "titulekPuvodni": "Russia launches missile attack on Ukraine, explosions reported in Cherkasy Oblast.",
+    "shrnuti": "",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion",
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russia launches missile attack on Ukraine, explosions reported in Cherkasy Oblast\nWar Russia launches missile attack on Ukraine, explosions reported in Cherkasy Oblast\nDecember 11, 2026 11:22 am • 2 min read\nPrefer on Google\nby Kateryna Hodunova\nIllustrative image: Stock photo of a Russian Kalibr cruise missile flying above the clouds. (Olena Bartienieva / Getty Images)\nEditor's note: This is developing story and is being updated.\nRussian forces launched a series of missiles toward Ukraine on Dec. 11, targeting Cherkasy Oblast during the morning rush hour, local authorities and monitoring channels reported.\nAir raid alerts were also declared in neighboring Poltava and Kyiv oblasts, including the capital, Kyiv, amid the missile threat. The first cruise missiles were launched toward Ukraine at around 8:30 a.m. local time, while Russian strategic aviation had been active throughout the night.\nAt around 10:30 a.m. local time, the first Russian missiles entered Ukrainian airspace. Ukrainian monitoring channels reported that the missiles were heading toward Cherkasy Oblast in central Ukraine, including the city of Kaniv, home to a major reservoir.\nCherkasy Oblast Governor Ihor Taburets…",
+      "stazeno": "2026-12-11T09:40:44.017Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-d34d43bdf86c1581",
+    "zachyceno": "2026-12-11T09:40:40.486Z",
+    "publikovano": null,
+    "zdroj": {
+      "nazev": "CZ Defence",
+      "url": "https://www.czdefence.cz/clanek/ukrajinske-gripeny-ponesou-strely-meteor-hlavnim-cilem-budou-ruske-nosice-klouzavych-bomb",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukrajinské Gripeny ponesou střely Meteor – hlavním cílem budou ruské nosiče klouzavých bomb",
+    "titulekPuvodni": "Ukrajinské Gripeny ponesou střely Meteor – hlavním cílem budou ruské nosiče klouzavých bomb",
+    "shrnuti": "",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukrajinské Gripeny ponesou střely Meteor – hlavním cílem budou ruské nosiče klouzavých bomb | CZDEFENCE - czech army and defence magazine\nMenu\nČlánky Armáda ČR\nAktivní zálohy\nHistorie\nVýstavy/veletrhy/konference\nUdálosti\nRozhovory\nVojenská technika\nTéma\nKatalog firem\nAkce / výstavy\nPodcast CZ DEFENCE\nČasopis CZ DEFENCE\nProjekt FFF Novinky\nRegistrace\nUžitečné informace\nFuture Advanced Technologies\nCEVRO ARENA\nKontakt\nNejoblíbenější články\nCSG představila nový tank CFL-120 Karpat. Firmy podepsaly memorandum o spolupráci CV90 pro českou armádu: Moderní bojové vozidlo přináší nové schopnosti, digitalizaci i ochranu proti dronům Ukrajinské Gripeny ponesou střely Meteor – hlavním cílem budou ruské nosiče klouzavých bomb Generál Šnajdárek po čtyřech letech končí ve vedení spojovacího vojska. Nově se zaměří na rozvoj schopností AČR\nNejnavštěvovanější firmy\nČESKÁ ZBROJOVKA a.s. EXCALIBUR ARMY s.r.o. TATRA TRUCKS a.s. SVOS s.r.o.\nUkrajinské Gripeny ponesou střely Meteor – hlavním cílem budou ruské nosiče klouzavých bomb\n20. 11. 2026\nkategorie: Události\nV úterý 17. listopadu 2026 podepsali v Bruselu ukrajinský ministr obrany Jevgenij Chmara, švédský ministr obrany Pål Jonson a britský…",
+      "stazeno": "2026-12-11T09:40:44.514Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-41f299416788139f",
+    "zachyceno": "2026-12-11T09:40:42.727Z",
+    "publikovano": "2026-12-11T09:35:34.000Z",
+    "zdroj": {
+      "nazev": "ANSA (Itálie, anglicky)",
+      "url": "https://www.ansa.it/english/news/2026/12/11/photoansa-presented-at-romes-maxxi-contemporary-art-museum_0b03c759-a3a4-4d53-81ab-27bc60f72c71.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "PHOTOANSA presented at Rome's MAXXI contemporary art museum",
+    "titulekPuvodni": "PHOTOANSA presented at Rome's MAXXI contemporary art museum",
+    "shrnuti": "(ANSA) - ROME, 11 DIC - The war against Iran waged by the United States and Israel, cyberattacks in Europe and the recent global youth protests are some of the most significant snapshots featured in PHOTOANSA, the premier Italian news agency's traditional photo annual, which was presented at the MAX",
+    "kodZeme": "IT",
+    "zeme": "Itálie",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberattack",
+      "cyber"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "PHOTOANSA presented at Rome's MAXXI contemporary art museum - TopNews - Ansa.it\nSe hai scelto di non accettare i cookie di profilazione e tracciamento, puoi aderire all&rsquo;abbonamento \"Consentless\" a un costo molto accessibile, oppure scegliere un altro abbonamento per accedere ad ANSA.it.\nTi invitiamo a leggere le Condizioni Generali di Servizio , la Cookie Policy e l' Informativa Privacy .\nABBONAMENTO CONSENTLESS\nPuoi leggere tutti i titoli di ANSA.it e 10 contenuti ogni 30 giorni a &euro;16,99/anno\nServizio equivalente a quello accessibile prestando il consenso ai cookie di profilazione pubblicitaria e tracciamento\nDurata annuale (senza rinnovo automatico)\nUn pop-up ti avvertir&agrave; che hai raggiunto i contenuti consentiti in 30 giorni (potrai continuare a vedere tutti i titoli del sito, ma per aprire altri contenuti dovrai attendere il successivo periodo di 30 giorni)\nPubblicit&agrave; presente ma non profilata o gestibile mediante il pannello delle preferenze\nIscrizione alle Newsletter tematiche curate dalle redazioni ANSA.\nALTRI ABBONAMENTI\nPer accedere senza limiti a tutti i contenuti di ANSA.it\nScegli il piano di abbonamento pi&ugrave; adatto alle tue esigenze.\nSe…",
+      "stazeno": "2026-12-11T09:40:45.479Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-8c3a679add6f4f62",
+    "zachyceno": "2026-12-11T09:40:40.335Z",
+    "publikovano": "2026-12-11T09:24:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/metnar-kyberutok-byl-velmi-razantni-weby-odstaveny-preventivne/2913857?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Metnar: Kyberútok byl velmi razantní, weby odstaveny preventivně",
+    "titulekPuvodni": "Metnar: Kyberútok byl velmi razantní, weby odstaveny preventivně",
+    "shrnuti": "Praha - Odstávka webů ministerstva vnitra po kybernetickém útoku je preventivní, stát má nadále k systému přístup. Novinářům to dnes řekl ministr vnitra Lubomír Metnar (ANO). Útok byl podle něj velmi...",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberutok",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Metnar: Kyberútok byl velmi razantní, weby odstaveny preventivně | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMetnar: Kyberútok byl velmi razantní, weby odstaveny preventivně\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n11.12.2026, 10:24 \r\n● aktualizace 11.12., 10:28 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMinistr vnitra Lubomír Metnar (ANO) na tiskové konferenci ke kybernetickému útoku na weby ministerstva vnitra, (raha, 11. prosince 2026. \r\nČTK/Neuveden \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - Odstávka webů ministerstva vnitra po kybernetickém útoku je preventivní, stát má nadále k systému přístup. Novinářům to dnes řekl ministr vnitra Lubomír Metnar (ANO). Útok byl podle něj velmi razantní a závažný, žádná data ale pravděpodobně…",
+      "stazeno": "2026-12-11T09:40:46.385Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-9c0034c361c87ace",
+    "zachyceno": "2026-12-11T09:40:40.573Z",
+    "publikovano": "2026-12-11T09:04:00.000Z",
+    "zdroj": {
+      "nazev": "ERR News (Estonsko)",
+      "url": "https://news.err.ee/1610222029/estonian-court-sentences-fsb-collaborator-to-8-years-in-prison",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Estonian court sentences FSB collaborator to 8 years in prison",
+    "titulekPuvodni": "Estonian court sentences FSB collaborator to 8 years in prison",
+    "shrnuti": "Harju District Court on Friday convicted Estonian-Russian dual citizen Konstantin Jegorov under a plea agreement and sentenced him to eight years and one month in prison.",
+    "kodZeme": "EE",
+    "zeme": "Estonsko",
+    "kategorie": [
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "convicted+russia",
+      "fsb",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Estonian court sentences FSB collaborator to 8 years in prison | News | ERR\n{{noticeUi.heading[langCode]}}\n{{infoLink[langCode].label}}\n{{noticeUi.allowAllLabel[langCode]}}\n{{rewokeLabels[langCode]}}\nX !\nNews\nERR\n{{1796979840000 | amCalendar}}\nshare Facebook X (Twitter) e-mail\nKAPO. Source: Ken Mürk/ERR\nNews\nHarju District Court on Friday convicted Estonian-Russian dual citizen Konstantin Jegorov under a plea agreement and sentenced him to eight years and one month in prison.\nOriginally from Pskov but a permanent resident of Estonia, Jegorov supported intelligence activities targeting Estonia by Russia's Federal Security Service (FSB) by providing an FSB officer with information of interest to the agency, the Prosecutor's Office and the Internal Security Service (KAPO) said.\nAccording to State Prosecutor Vahur Verte, Jegorov provided the FSB officer with information about developments in Estonia and elsewhere in Europe. \"In addition, the FSB officer repeatedly tasked Jegorov with helping an individual enter and operate within the European Union who may be involved in committing crimes targeting the security of European countries, including Estonia,\" Verte said.\nInformation…",
+      "stazeno": "2026-12-11T09:40:47.243Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-0d40a5ad12defccc",
+    "zachyceno": "2026-12-11T09:40:40.202Z",
+    "publikovano": "2026-12-11T09:03:06.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-britanie-resi-unik-dat-milionu-lidi-40613324",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Británie řeší únik dat milionů lidí",
+    "titulekPuvodni": "Británie řeší únik dat milionů lidí",
+    "shrnuti": "Britská vláda vyšetřuje tvrzení bezpečnostního výzkumníka Eatona Zvearea, který uvedl, že získal přístup k údajům milionů lidí z imigračních systémů šesti zemí, včetně informací o řadě významných osobností. Informovala o tom stanice BBC, podle níž měl získat přístup například k pasům prince Harryho ",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "unik dat"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Británie řeší únik dat milionů lidí - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nBritánie řeší únik dat milionů lidí\nVojtěch Bauer\n1:41\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 11. 12., 10:03 Aktualizováno dnes 10:23\nBritská vláda vyšetřuje tvrzení bezpečnostního výzkumníka Eatona Zvearea, který uvedl, že získal přístup k údajům milionů lidí z imigračních systémů šesti zemí, včetně informací o řadě významných osobností. Informovala o tom stanice BBC, podle níž měl získat přístup například k pasům prince Harryho a jeho manželky Meghan. Britský ministr obrany Wes Streeting mluví o etickém hackerovi, který odhaluje slabá místa v kyberbezpečnosti vládních orgánů a následně o nich informuje.\nFoto: Profimedia.cz\nPrinc Harry s manželkou Meghan\nČlánek\nZveare uvedl, že se mu podařilo proniknout do imigračních systémů Nigérie, Etiopie, Zambie, Ghany, Fidži a Srí Lanky. „Výzkum“ mu trval několik měsíců a nepoužil k němu AI. „Tento výzkum byl čistě manuální, s využitím staromódních nástrojů a technik,“ řekl stanici BBC .\nReklama\nBezpečnostní výzkumník tvrdí, že se dostal k žádostem o pasy a víza. Doplnil, že mohl „schvalovat vstup osob do jednotlivých zemí“.…",
+      "stazeno": "2026-12-11T09:40:48.021Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-354ccdd62f999042",
+    "zachyceno": "2026-12-11T09:40:43.806Z",
+    "publikovano": "2026-12-11T08:48:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4194087-russian-invaders-drop-seven-guided-aerial-bombs-on-kherson-chp-plant.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian invaders drop seven guided aerial bombs on Kherson CHP plant",
+    "titulekPuvodni": "Russian invaders drop seven guided aerial bombs on Kherson CHP plant",
+    "shrnuti": "Russian forces carried out one of their heaviest attacks on the Kherson combined heat and power plant on the evening of December 10, causing significant damage.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "sabotaz",
+      "infrastruktura",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "power plant",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian invaders drop seven guided aerial bombs on Kherson CHP plant\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nFriday, 11 December 2026, 11:40\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nRussian forces carried out one of their heaviest attacks on the Kherson combined heat and power plant on the evening of December 10, causing significant damage.\nSergii Fedorenko, acting chairman of the board at Naftogaz of Ukraine, reported this on Facebook , according to Ukrinform.\n\r\n\r\n\"Yesterday evening, the enemy attacked the Naftogaz Group's Kherson CHP plant with seven guided aerial bombs. This was one of the heaviest attacks on the plant since the start of the war,\" Fedorenko wrote.\n\r\n\r\nRead also: Russian forces unsuccessfully attempt to…",
+      "stazeno": "2026-12-11T09:40:48.814Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-f0b30e1e3790a323",
+    "zachyceno": "2026-12-11T09:40:43.844Z",
+    "publikovano": "2026-12-11T08:43:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067253/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russians attack Kryvyi Rih, damaging shopping centre, cultural institution and residential building",
+    "titulekPuvodni": "Russians attack Kryvyi Rih, damaging shopping centre, cultural institution and residential building",
+    "shrnuti": "A Russian attack on the night of 10-11 December damaged a shopping centre, a cultural institution and a residential building in Kryvyi Rih, but no injuries were caused.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attack on Kryvyi Rih damages shopping centre | Ukrainska Pravda\nPhoto: Dnipropetrovsk Oblast Military Administration\nA Russian attack on the night of 10-11 December has damaged a shopping centre building in Kryvyi Rih, Dnipropetrovsk Oblast. No injuries have been reported.\nSource: Oleksandr Hanzha , Head of Dnipropetrovsk Oblast Military Administration; Oleksandr Vilkul , Mayor of Kryvyi Rih\nQuote from Hanzha: \"A night-time enemy attack on Kryvyi Rih has damaged a shopping centre building. A large-scale fire broke out and was extinguished by firefighters.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: Vilkul noted that a Russian UAV strike had also shattered several windows in a cultural institution and a residential building.\nBackground: On the evening of 10 December, Russian forces attacked the Kherson Combined Heat and Power (CHP) Plant with seven guided aerial bombs, sparking a fire and causing significant damage.\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nRussia-Ukraine war\nKryvyi Rih\nattack\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRussia-Ukraine war\nJet-powered Shahed drone hits Epicentr shopping centre in Kovel, sparking fire and causing damage\nRussia loses…",
+      "stazeno": "2026-12-11T09:40:50.131Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-8f36b71e925ca75f",
+    "zachyceno": "2026-12-11T09:40:43.877Z",
+    "publikovano": "2026-12-11T08:27:34.000Z",
+    "zdroj": {
+      "nazev": "Meduza (anglicky)",
+      "url": "https://meduza.io/en/news/2026/12/11/ukrainian-drones-strike-russia-s-ust-luga-port-again-a-chemical-plant-in-veliky-novgorod-catches-fire",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukrainian drones strike Russia’s Ust-Luga port again. A chemical plant in Veliky Novgorod catches fire.",
+    "titulekPuvodni": "Ukrainian drones strike Russia’s Ust-Luga port again. A chemical plant in Veliky Novgorod catches fire.",
+    "shrnuti": "Ukrainian drones struck the Leningrad region overnight on December 11, sparking a fire near the port of Ust-Luga, the region’s governor, Alexander Drozdenko, said. “Fragments” of a drone came down near Gatchina, he said.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "fragment+dron",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukrainian drones strike Russia’s Ust-Luga port again. A chemical plant in Veliky Novgorod catches fire. — Meduza\nSkip to main content\nUkrainian drones strike Russia’s Ust-Luga port again. A chemical plant in Veliky Novgorod catches fire.\nDecember 11, 2026, 8:27 am\nSource: Meduza\nUkrainian drones struck the Leningrad region overnight on December 11, sparking a fire near the port of Ust-Luga, the region’s governor, Alexander Drozdenko, said. “Fragments” of a drone came down near Gatchina, he said.\nDrozdenko reported no casualties and said a total of 69 Ukrainian drones were shot down over the region.\nUkrainian monitoring channels and the independent Telegram channel Astra also reported a drone strike on the Akron chemical plant in Veliky Novgorod. Witnesses said a fire broke out at the plant. There has been no official comment so far.\nThe port of Ust-Luga has repeatedly come under attack by Ukrainian drones. One such attack took place on November 11. On the day of the strike, Z bloggers reported that several helicopters had been shot down during the attack and that the pilots had died. Authorities did not confirm this.\nAkron is a chemical plant belonging to the group of companies…",
+      "stazeno": "2026-12-11T09:40:50.185Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-9459967dab44984b",
+    "zachyceno": "2026-12-11T09:40:43.848Z",
+    "publikovano": "2026-12-11T08:19:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067250/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russia launches one of its most intense attacks on Kherson power plant",
+    "titulekPuvodni": "Russia launches one of its most intense attacks on Kherson power plant",
+    "shrnuti": "Russian forces attacked the Kherson Combined Heat and Power (CHP) Plant with seven guided aerial bombs on the evening of 10 December, sparking a fire and causing significant damage.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "sabotaz",
+      "infrastruktura",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "power plant",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russia launches one of its most intense attacks on Kherson power plant | Ukrainska Pravda\nPhoto: Naftogaz\nRussian forces attacked the Kherson Combined Heat and Power (CHP) Plant with seven guided aerial bombs on the evening of 10 December, sparking a fire and causing significant damage.\nSource: Naftogaz Group , Ukraine's largest national oil and gas company\nDetails: The company described the attack as one of the most intense to date. Thanks to the safety measures in place, no plant employees were injured.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDue to the danger to personnel, experts are not yet able to assess the full extent of the damage or the condition of the equipment. Naftogaz is coordinating its next steps with the local authorities and the appropriate services.\nBackground: On 26 August, Naftogaz had reported serious damage to the Kherson CHP plant following a guided aerial bomb strike. The plant is the primary source of heating for the city. By that point, the Russians had attacked it dozens of times since the start of 2026.\nYour support on Patreon helps us keep the news free and accessible.\nKherson\nattack\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKherson\nRussian Shahed drone strikes…",
+      "stazeno": "2026-12-11T09:40:50.275Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-f09d27b949f6bfa7",
     "zachyceno": "2026-12-11T08:03:06.004Z",
     "publikovano": "2026-12-11T08:00:03.000Z",
@@ -3150,39 +3419,6 @@
       "stazeno": "2026-12-11T06:03:22.122Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-62e9e0790dcb6a03",
-    "zachyceno": "2026-12-11T06:03:17.090Z",
-    "publikovano": "2026-12-11T04:46:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/kvuli-odstavce-webu-vnitra-po-kyberutoku-si-dnes-lide-nevyridi-prukazy-/2913857?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Kvůli odstávce webů vnitra po kyberútoku si dnes lidé nevyřídí průkazy",
-    "titulekPuvodni": "Kvůli odstávce webů vnitra po kyberútoku si dnes lidé nevyřídí průkazy",
-    "shrnuti": "Praha - Kvůli odstávce webů vnitra po kybernetickém útoku si dnes lidé nevyřídí průkazy a další záležitosti. Ministerstvo pracuje na obnově, zasedá krizový štáb vnitra. Úřad to dnes uvedl na síti X. Ve...",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberutok",
-      "kybernetick"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Kvůli odstávce webů vnitra po kyberútoku si dnes lidé nevyřídí průkazy | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKvůli odstávce webů vnitra po kyberútoku si dnes lidé nevyřídí průkazy\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n11.12.2026, 05:46 \r\n● aktualizace 11.12., 5:53 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nInternet, počítače, hacker, alarm, výstraha - ilustrační foto \r\nČTK/Lino Mirgeler \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - Kvůli odstávce webů vnitra po kybernetickém útoku si dnes lidé nevyřídí průkazy a další záležitosti. Ministerstvo pracuje na obnově, zasedá krizový štáb vnitra. Úřad to dnes uvedl na síti X. Ve čtvrtek večer vnitro na X informovalo o probíhajícím útoku na své weby, kvůli kterému dočasně odpojilo své…",
-      "stazeno": "2026-12-11T06:03:22.260Z",
-      "stav": 200
     }
   },
   {
@@ -3885,42 +4121,6 @@
     "vyrez": {
       "text": "Výbuch v Sarově zabil přední ruské vědce. Dělali na experimentálním projektu - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nVýbuch v Sarově zabil přední ruské vědce. Dělali na experimentálním projektu\nSeznam Zprávy , Reuters\nvybrat autory ke sledování\n4:17\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Reuters\nRuský prezident Vladimir Putin.\n18:29\nAčkoliv ruské úřady oficiálně neoznámily, kdo přišel o život při výbuchu v Sarově, nekrology vyvěšené na zdi ukazují, že šlo o přední ruské odborníky.\nČlánek\nMezi zaměstnanci, kteří minulý týden zahynuli při výbuchu v ruském jaderném výzkumném středisku, byli dva přední vědci, kteří od roku 2022 pracovali na experimentálních systémech pro ruské ministerstvo obrany, stojí v nekrolozích, které viděla agentura Reuters.\nReklama\nNekrology také odhalily, že při výbuchu 3. prosince bylo zabito šest lidí, což je o jednu oběť více, než původně uváděly ruské úřady.\nÚřady zatím nezveřejnily totožnost obětí výbuchu v Sarově, který se nachází 400 kilometrů jihovýchodně od Moskvy. Zaměstnanci střediska však u vchodu do budovy vyvěsili nekrology. Agentura Reuters našla fotografii vytištěných nekrologů zveřejněnou na místní online…",
       "stazeno": "2026-12-10T18:04:04.318Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-7acd0d9a0e0f561c",
-    "zachyceno": "2026-12-10T18:03:57.794Z",
-    "publikovano": "2026-12-10T17:11:20.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
-    "titulekPuvodni": "Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
-    "shrnuti": "Ministerstvo vnitra ve čtvrtek kvůli probíhajícímu kybernetickému útoku dočasně odpojilo své systémy a omezilo dostupnost služeb. Podle ČTK byly nedostupné i veřejné weby policie a hasičů. Už dříve odpoledne oznámila útok na všechny své weby Finanční správa. Z vyjádření obou institucí zatím není jas",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "hybridni",
-      "kyber",
-      "vojsko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na",
-      "kybernetick",
-      "policie"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nČesko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů\nMiloslav Fišer , Ivo Horváth\nvybrat autory ke sledování\n2:52\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 10. 12., 18:11 Aktualizováno dnes 18:23\nMinisterstvo vnitra ve čtvrtek kvůli probíhajícímu kybernetickému útoku dočasně odpojilo své systémy a omezilo dostupnost služeb. Podle ČTK byly nedostupné i veřejné weby policie a hasičů. Už dříve odpoledne oznámila útok na všechny své weby Finanční správa. Z vyjádření obou institucí zatím není jasné, zda spolu incidenty souvisejí.\nFoto: Pavel Jaňurek, Novinky\nMinisterstvo vnitra\nČlánek\nVnitro o útoku informovalo krátce před šestou hodinou večer. Podle resortu si situace vyžádala mimořádná bezpečnostní opatření. „Na odstranění hrozby a bezpečném obnovení provozu intenzivně pracujeme,“ uvedlo ministerstvo.\nReklama\nMinisterstvo zatím neupřesnilo, kdy útok začal, které systémy odpojilo ani kdy budou služby opět dostupné. Z oznámení také není jasné, zda se omezení dotklo provozních systémů policie a hasičů. Další informace bude…",
-      "stazeno": "2026-12-10T18:04:05.108Z",
       "stav": 200
     }
   },
@@ -10532,276 +10732,6 @@
       "text": "Berlín prekračuje doterajšiu hranicu podpory Kyjeva. Zásadná zmena príde už v januári | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-1 °C -\nBratislava\npondelok 7. 12.\n7. 12.\nAmbróz\nSprávy dnes 07. Dec 2026 o 11:54\n1 min. čítania\nPridať do Google\nBerlín prekračuje doterajšiu hranicu podpory Kyjeva. Zásadná zmena príde už v januári\n1 fotka v galérii\nVolodoymyr Zelenskyj a Fridrich Merz Zdroj: Reuters\nTASR\nAktuality.sk\nUložiť článok\nBerlín plánuje rozšíriť aj priamu spoluprácu nemeckých spravodajcov s ukrajinskými jednotkami. Nové právomoci majú podliehať súhlasu nezávislého kontrolného orgánu.\nOd 1. januára 2027 nadobudne účinnosť nový zákon o Spolkovej spravodajskej službe (BND), ktorý jej umožní poskytovať Ukrajine súradnice cieľov na území Ruska. Spravodajský web Meduza o tom informuje na základe verejnoprávnej rozhlasovej a televíznej spoločnosti WDR, píše TASR.\nZákon rozširujúci operačné právomoci BND schválil minulý mesiac Spolkový snem. Web pripomína, že po nadobudnutí platnosti zákona sa BND stane „plnohodnotnou spravodajskou službou s operačnými právomocami“, ktorá bude môcť aktívne pôsobiť proti Rusku. V rámci štruktúry spravodajskej služby už…",
       "stazeno": "2026-12-07T12:03:34.086Z",
       "stav": 200
-    }
-  },
-  {
-    "id": "k-2b231e3206aa4fe7",
-    "zachyceno": "2026-12-07T12:03:30.785Z",
-    "publikovano": "2026-12-07T10:45:27.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/ziak-v-polsku-planoval-utok-na-spoluziaka-a-hrozil-vybuchom-skoly?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Žiak v Poľsku plánoval útok na spolužiaka a hrozil výbuchom školy",
-    "titulekPuvodni": "Žiak v Poľsku plánoval útok na spolužiaka a hrozil výbuchom školy",
-    "shrnuti": "Žiaka zadržali počas vyučovania.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "sabotaz",
-      "hybridni"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "utok na"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-07T12:03:35.518Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-eb0964c8bbef3b03",
-    "zachyceno": "2026-12-07T12:03:32.220Z",
-    "publikovano": "2026-12-07T10:23:07.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/ue/putin-va-veni-din-nou-zelenski-vrea-ucraina-sub-umbrela-nucleara-britanica-pentru-a-preveni-o-alta-invazie-4068503",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "„Putin va veni din nou”. Zelenski vrea Ucraina sub umbrela nucleară britanică pentru a preveni o altă invazie",
-    "titulekPuvodni": "„Putin va veni din nou”. Zelenski vrea Ucraina sub umbrela nucleară britanică pentru a preveni o altă invazie",
-    "shrnuti": "Ucraina trebuie să se afle sub protecția armelor nucleare ale Marii Britanii, a declarat președintele țării, Volodimir Zelenski. Liderul ucrainean a făcut această afirmație într-un interviu acordat ziarului The Telegraph, răspunzând la întrebarea dacă garanțiile de securitate pentru Kiev ar trebui s",
-    "kodZeme": "GB",
-    "zeme": "Spojené království",
-    "kategorie": [
-      "hybridni",
-      "nato"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "putin+nato+nuclear",
-      "nato"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "„Putin va veni din nou”. Zelenski vrea Ucraina sub umbrela nucleară britanică pentru a preveni o altă invazie | Digi24\nHOME\nȘtiri\nExterne\nEuropa\n„Putin va veni din nou”. Zelenski vrea Ucraina sub umbrela nucleară britanică pentru a preveni o altă invazie\n„Putin va veni din nou”. Zelenski vrea Ucraina sub umbrela nucleară britanică pentru a preveni o altă invazie\nData publicării: 07.12.2026 12:23\nImagine cu caracter ilustrativ. Foto: Shutterstock Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nUcraina trebuie să se afle sub protecția armelor nucleare ale Marii Britanii, a declarat președintele țării, Volodimir Zelenski. Liderul ucrainean a făcut această afirmație într-un interviu acordat ziarului The Telegraph , răspunzând la întrebarea dacă garanțiile de securitate pentru Kiev ar trebui să includă extinderea asupra sa a „umbrelei nucleare” britanice — după modelul mecanismului aplicabil țărilor NATO.\n„Nimeni din Ucraina nu mai crede acum în hârtii. De aceea spunem: da, umbrela nucleară este un lucru bun. Este important”, a subliniat Zelenski. El a adăugat că, fără un factor concret de descurajare, „Putin va veni din nou”.\nMarea Britanie și Franța…",
-      "stazeno": "2026-12-07T12:03:35.613Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0172ffad85a71079",
-    "zachyceno": "2026-12-07T12:03:32.652Z",
-    "publikovano": "2026-12-07T10:00:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/07/8066425/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Two people injured in Russian attack on Rivne Oblast – photos",
-    "titulekPuvodni": "Two people injured in Russian attack on Rivne Oblast – photos",
-    "shrnuti": "Russian forces have attacked Rivne Oblast, injuring two people and damaging residential buildings and an outbuilding.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Two people injured in Russian attack on Rivne Oblast – photos | Ukrainska Pravda\nA house destroyed in a Russian attack. Photo: State Emergency Service of Ukraine\nRussian forces have attacked Rivne Oblast, injuring two people and damaging residential buildings and an outbuilding.\nSource: State Emergency Service of Ukraine\nQuote: \"Two people have been injured as a result of the Russian attack in Rivne Oblast: residential buildings and an outbuilding damaged.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nA house destroyed in a Russian attack\n\r\n\r\n\r\nPhoto: State Emergency Service of Ukraine\r\n\r\n\r\n\r\nDetails: Rescue workers alongside other emergency services were dealing with the aftermath of the attack at the impact sites.\n\r\n\r\n\r\nA house destroyed in a Russian attack\n\r\n\r\n\r\nPhoto: State Emergency Service of Ukraine\r\n\r\n\r\n\r\nBackground: On the morning of 7 December, Russian forces dropped a guided aerial bomb on a residential area in Izium, Kharkiv Oblast, killing two people and injuring 17 others .\nSubscribe on Patreon to back our journalism long-term.\nRivne Oblast\nState Emergency Service\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRivne Oblast\nThirteen injured as Russians attack Rivne Oblast throughout the…",
-      "stazeno": "2026-12-07T12:03:37.056Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ee033a5ed0830621",
-    "zachyceno": "2026-12-07T10:03:07.075Z",
-    "publikovano": "2026-12-07T09:54:00.000Z",
-    "zdroj": {
-      "nazev": "ČT24 — hlavní zprávy",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/dva-cesi-pujdou-k-soudu-kvuli-vybuchu-v-chorvatsku-zemrelo-pri-nem-dite-380266",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Dva Češi půjdou k soudu kvůli výbuchu v Chorvatsku. Zemřelo při něm dítě",
-    "titulekPuvodni": "Dva Češi půjdou k soudu kvůli výbuchu v Chorvatsku. Zemřelo při něm dítě",
-    "shrnuti": "Státní zástupce obžaloval dva Čechy kvůli výbuchu u města Obrovac v Chorvatsku, který v červnu 2024 usmrtil dítě a další tři lidi zranil. ČT to sdělil mluvčí Městského státního zastupitelství v Praze Aleš Cimbala. Podle dřívějších informací policie kriminalisté vyšetřovali muže, který dopustil, aby ",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "sabotaz",
-      "zpravodajske",
-      "vojsko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "obzalov+vybusn",
-      "policie"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Dva Češi půjdou k soudu kvůli výbuchu v Chorvatsku. Zemřelo při něm dítě — ČT24 — Česká televize\nŽivé vysílání\nTV program\nPočasí\nTeletext\nE-shop\nVše o ČT\nTV poplatky\nKontakty\nSpravovat účet\nOblíbené pořady\nRozkoukaná videa\nPřihlásit se do TV\nOdhlásit se\nDva Češi půjdou k soudu kvůli výbuchu v Chorvatsku. Zemřelo při něm dítě\nMikuláš František Pikhart\n, jch\npřed 9 m minutami | Zdroj: ČT24\nIlustrační snímek\nZdroj: Pexels/Sora Shimazaki\nStátní zástupce obžaloval dva Čechy kvůli výbuchu u města Obrovac v Chorvatsku, který v červnu 2024 usmrtil dítě a další tři lidi zranil. ČT to sdělil mluvčí Městského státního zastupitelství v Praze Aleš Cimbala. Podle dřívějších informací policie kriminalisté vyšetřovali muže, který dopustil, aby si devítiletý chlapec z označeného vojenského cvičiště odnesl výbušné zařízení do auta. Při následné zastávce kvůli poruše vozidla zařízení explodovalo. V případě uznání viny hrozí oběma obžalovaným až deset let vězení.\n„Státní zástupce podal dne 4. prosince 2026 obžalobu na dvě fyzické osoby pro jednání, které bylo na základě důkazů zajištěných a provedených v přípravném řízení kvalifikováno jako přečin obecného ohrožení z nedbalosti,“ uvedl…",
-      "stazeno": "2026-12-07T10:03:09.734Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-50446edadf1ac154",
-    "zachyceno": "2026-12-07T10:03:08.131Z",
-    "publikovano": "2026-12-07T09:44:08.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/AN7OGoc/vybuch-v-bytovke-v-budapesti-zranil-dvoch-ludi-jedneho-museli-vyslobodzovat-spod-trosiek/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Výbuch v bytovke v Budapešti zranil dvoch ľudí. Jedného museli vyslobodzovať spod trosiek",
-    "titulekPuvodni": "Výbuch v bytovke v Budapešti zranil dvoch ľudí. Jedného museli vyslobodzovať spod trosiek",
-    "shrnuti": "Výbuch v budapeštianskom bytovom dome si vyžiadal dvoch zranených. Jeden z nich utrpel ťažké zranenia, ďalší obyvatelia museli opustiť svoje byty.",
-    "kodZeme": "HU",
-    "zeme": "Maďarsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Výbuch v bytovke v Budapešti zranil dvoch ľudí. Jedného museli vyslobodzovať spod trosiek | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-3 °C -\nBratislava\npondelok 7. 12.\n7. 12.\nAmbróz\nSprávy dnes 07. Dec 2026 o 10:44\n1 min. čítania\nPridať do Google\nVýbuch v bytovke v Budapešti zranil dvoch ľudí. Jedného museli vyslobodzovať spod trosiek\n1 fotka v galérii\nMaďarsko, polícia, ilustračná foto. Zdroj: reuters\nTASR\nAktuality.sk\nUložiť článok\nVýbuch v budapeštianskom bytovom dome si vyžiadal dvoch zranených. Jeden z nich utrpel ťažké zranenia, ďalší obyvatelia museli opustiť svoje byty.\nDve osoby utrpeli zranenia pri pondelňajšom výbuchu v bytovke v XIX. budapeštianskom obvode. Záchranári previezli do nemocnice 40-ročného muža s ťažkými zraneniami a 20-ročnú ženu na pozorovanie a ďalšie vyšetrenia. S odvolaním sa na agentúru MTI o tom informuje spravodajca TASR v Budapešti.\nJedného človeka museli hasiči vyslobodiť spod trosiek. Úrad civilnej ochrany pôvodne informoval, že k explózii došlo v rodinnom dome, neskôr správu spresnil s tým, že budova na ulici Kisviola má päť bytov.\nŠkody a presuny obyvateľov\nPo výbuchu sa zrútila bočná stena susedného bytu, ktorý…",
-      "stazeno": "2026-12-07T10:03:10.768Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0288ec2eefee6dae",
-    "zachyceno": "2026-12-07T10:03:09.543Z",
-    "publikovano": "2026-12-07T09:33:08.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/mesaje-de-amenintare-cu-bomba-transmise-pe-email-mai-multor-institutii-publice-politia-face-cercetari-ministrul-sanatatii-fac-apel-la-calm-la-responsabilitate-si-la-evitarea-raspandirii.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Mesaje de amenințare cu bombă transmise pe email mai multor instituții publice / Poliția face cercetări / Ministrul Sănătății: „Fac apel la calm, la responsabilitate și la evitarea răspândirii informațiilor neverificate”",
-    "titulekPuvodni": "Mesaje de amenințare cu bombă transmise pe email mai multor instituții publice / Poliția face cercetări / Ministrul Sănătății: „Fac apel la calm, la responsabilitate și la evitarea răspândirii informațiilor neverificate”",
-    "shrnuti": "Duminică și luni au fost transmise mai multe mesaje de amenințare cu bombă unor instituții publice din România. Poliția a stabilit că amenințările nu sunt reale și face cercetări pentru a stabili cine se află în spatele emailurilor de amenințare transmise mai multor instituții. „Atât ieri, 6 decembr",
-    "kodZeme": "RO",
-    "zeme": "Rumunsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Mesaje de amenințare cu bombă transmise pe email mai multor instituții publice\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Articole » Mesaje de amenințare cu bombă transmise pe email mai multor instituții publice / Poliția face cercetări / Ministrul Sănătății: „Fac apel la calm, la responsabilitate și la evitarea răspândirii informațiilor neverificate”\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMesaje de amenințare cu bombă transmise pe email mai multor instituții publice / Poliția face cercetări / Ministrul Sănătății: „Fac apel la calm, la responsabilitate și la evitarea răspândirii informațiilor neverificate”\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n07 dec. 2026 \r\n\r\n\r\n\r\n\r\nDamian Matei &bull; Rareș Constantin\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSursa Foto: Facebook/ Pollitia Romana\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\nUrmărește-ne in Discover\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nDuminică și luni au fost transmise mai multe mesaje de amenințare cu bombă unor instituții publice din România. Poliția a stabilit că amenințările nu sunt reale și face cercetări pentru a stabili cine se află în spatele emailurilor de amenințare transmise mai multor…",
-      "stazeno": "2026-12-07T10:03:12.046Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c319498842bb49a7",
-    "zachyceno": "2026-12-07T10:03:09.276Z",
-    "publikovano": "2026-12-07T09:04:11.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/actualitate/social/alerta-cu-bomba-la-mai-multe-institutii-medicale-din-romania-precizarile-ministrului-sanatatii-4068343",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Alertă cu bombă la mai multe instituții medicale din România. Precizările ministrului Sănătății",
-    "titulekPuvodni": "Alertă cu bombă la mai multe instituții medicale din România. Precizările ministrului Sănătății",
-    "shrnuti": "Mai multe instituții din România, printre care Ministerul Sănătății și unități medicale, au primit duminică și luni mesaje de amenințare pe adresele oficiale de e-mail. Poliția Română anunță că, în urma verificărilor preliminare efectuate în coordonare cu Serviciul Român de Informații (SRI), nu exis",
-    "kodZeme": "RO",
-    "zeme": "Rumunsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Alertă cu bombă la mai multe instituții medicale din România. Precizările ministrului Sănătății | Digi24\nHOME\nȘtiri\nActualitate\nSocial\nAlertă cu bombă la mai multe instituții medicale din România. Precizările ministrului Sănătății\nAlertă cu bombă la mai multe instituții medicale din România. Precizările ministrului Sănătății\nData actualizării: 07.12.2026 11:04 Data publicării: 07.12.2026 10:59\nAlexandru Rogobete. Foto: Inquam Photos / Octav Ganea Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nMai multe instituții din România, printre care Ministerul Sănătății și unități medicale, au primit duminică și luni mesaje de amenințare pe adresele oficiale de e-mail. Poliția Română anunță că, în urma verificărilor preliminare efectuate în coordonare cu Serviciul Român de Informații (SRI), nu există indicii care să confirme că amenințarea ar fi reală. Ministrul Sănătății, Alexandru Rogobete, a anunțat că autoritățile competente au fost informate și a făcut apel la calm și responsabilitate.\nACTUALIZARE 11:01 „Atât ieri, 6 decembrie, cât şi astăzi, 7 decembrie, Poliţia Română a fost sesizată cu privire la faptul că mai multe instituţii au primit, pe adresele…",
-      "stazeno": "2026-12-07T10:03:13.046Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-735ab920a476f95f",
-    "zachyceno": "2026-12-07T10:03:07.054Z",
-    "publikovano": "2026-12-07T08:35:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-domov/garaz-ktera-spadla-z-nakladniho-auta-komplikuje-dopravu-na-jizni-spojce-na-misto_2612070935_raf",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Garáž, která spadla z nákladního auta, komplikuje dopravu na Jižní spojce. Na místo dorazil jeřáb",
-    "titulekPuvodni": "Garáž, která spadla z nákladního auta, komplikuje dopravu na Jižní spojce. Na místo dorazil jeřáb",
-    "shrnuti": "Dopravu na Jižní spojce v Praze za Lanovým mostem ve směru na Černý most v pondělí komplikuje garáž, která spadla z nákladního auta na vozovku. Tvoří se kolony. Na místo dorazil jeřáb, který garáž naloží. Policie o tom informovala na síti X.",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "sabotaz",
-      "vojsko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "naloz",
-      "policie"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-07T10:03:13.796Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
     }
   }
 ]
