@@ -1783,17 +1783,30 @@ async function main() {
       // `iVNoci: true` ve frontě = provozovatelka výslovně chce i v noci.
       if (!smiTed(zavaznostZaznamu(i), ted) && f.iVNoci !== true) { noc(`mimořádná „${i.slug}" (${zavaznostZaznamu(i) ?? "?"}/10)`); continue; }
       const text = f.styl === "vyjasneni" ? sestavVyjasneni(i, f.nadpis, ted) : f.styl === "kratka" ? sestavKratkouMimoradnou(i, f.nadpis, (f.dalsi ?? []).map((sl) => zaznamy.find((z) => z.slug === sl)).filter((z) => z && overeny(z)), ted, f.odkaz ?? null) : sestavMimoradnou(i);
-      let ok = true, messageId = null;
+      let ok = true, messageId = null, nejisty = false;
       for (const [n, dil] of rozdelZpravu(text).entries()) {
         const v = await posli(dil, { nahled: n === 0 });
         if (!v.ok && !v.nejisty) { ok = false; console.log(`[rozhlas] mimořádná z fronty neodešla: ${v.chyba}`); break; }
+        if (v.nejisty) nejisty = true;
         messageId ??= v.messageId ?? null;
       }
       if (!ok) { selhalo++; continue; }
-      await telefon(text, "hned", undefined, zavaznostZaznamu(i));
+      /*
+        Nejistý výsledek se nepošle znovu sám (mohl by přijít dvakrát), ale
+        nesmí zmizet potichu: 11. 12. 2026 Telegram neodpověděl včas, zpráva
+        v kanálu nebyla a stav ji vedl jako odeslanou. Proto záznam ve stavu
+        a vzkaz správci — ten se podívá do kanálu a případně ji pošle znovu
+        (smazat záznam ve stavu, ve frontě `bezTelefonu: true`).
+      */
+      if (nejisty) {
+        console.log(`[rozhlas] mimořádná „${i.slug}": Telegram neodpověděl včas — nevíme, jestli zpráva v kanálu je. Zkontroluj kanál.`);
+        await posli(`⚠️ Mimořádná zpráva „${i.slug}": Telegram neodpověděl včas, nevíme, jestli je v kanálu. Zkontroluj kanál; když tam není, smaž ji ve stavu (rozhlaseno.json → mimoradne) a do fronty dej <code>bezTelefonu: true</code>.`, { komu: "spravce" });
+      }
+      // Opakované odeslání jen do kanálu: telefony zprávu už jednou dostaly.
+      if (f.bezTelefonu !== true) await telefon(text, "hned", undefined, zavaznostZaznamu(i));
       const kdy = new Date(ted).toISOString();
       stav.mimoradne ??= {};
-      stav.mimoradne[i.id] = { kdy, slug: i.slug, styl: f.styl ?? "mimoradna", messageId };
+      stav.mimoradne[i.id] = { kdy, slug: i.slug, styl: f.styl ?? "mimoradna", messageId, ...(nejisty ? { nejisty: true } : {}) };
       stav.zaznamy[i.id] ??= { kdy, historie: i.historie?.length ?? 0, cesta: "hned", messageId };
       // Záznamy přibalené v „Další:“ už odešly — jinak by přišly znovu zvlášť.
       for (const sl of f.dalsi ?? []) { const z = zaznamy.find((x) => x.slug === sl); if (z) stav.zaznamy[z.id] ??= { kdy, historie: z.historie?.length ?? 0, cesta: "hned", messageId }; }

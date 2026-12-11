@@ -999,6 +999,14 @@ neoznačí jako odeslané a vezme to první běh po sedmé (7:30). Mimořádná
 zpráva ve frontě s `"iVNoci": true` (a ruční `--mimoradne … --i-v-noci`)
 odejde i v noci; to je výslovné rozhodnutí provozovatelky.
 
+**Nejistý výsledek u mimořádné zprávy.** Když Telegram neodpoví do 20 s,
+skript neví, jestli zpráva prošla, a znovu ji sám nepošle (mohla by přijít
+dvakrát). Ve stavu (`rozhlaseno.json` → `mimoradne`) má pak `nejisty: true`
+a správce dostane vzkaz. Postup: podívat se do kanálu; když tam zpráva není,
+smazat její záznam v `mimoradne` a ve frontě jí dát `"bezTelefonu": true` —
+odejde znovu jen do kanálu, telefony ji podruhé nedostanou. Stalo se
+11. 12. 2026 u zprávy o kyberútoku na ministerstvo vnitra.
+
 **Osobní čas v telefonu (API, migrace 0011).** Odběr má `cas`
 `{od, do, nocOd}`: den od–do a od jaké závažnosti smí naléhavá zpráva
 přijít v noci (7–10, 11 = v noci nic). Výchozí je totéž co kanál. Volnější
