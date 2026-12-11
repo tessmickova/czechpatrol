@@ -17272,8 +17272,8 @@
   {
     "id": "i-2026-12-11-brno-vankovka-evakuace-vyhruzka",
     "slug": "cesko-brno-vankovka-evakuace-anonymni-vyhruzka-2026",
-    "titulek": "Česko: brněnská policie kvůli anonymní výhrůžce preventivně evakuovala obchodní centrum Vaňkovka a prohledává ho",
-    "kratkyTitulek": "Brno: kvůli anonymní výhrůžce evakuovali obchodní centrum Vaňkovka",
+    "titulek": "Česko: brněnská policie kvůli anonymnímu oznámení o bombě preventivně evakuovala obchodní centrum Vaňkovka a prohledává ho",
+    "kratkyTitulek": "Brno: kvůli anonymnímu oznámení o bombě evakuovali obchodní centrum Vaňkovka",
     "zeme": "Česko",
     "kodZeme": "CZ",
     "kategorie": [
@@ -17281,20 +17281,21 @@
     ],
     "datumUdalosti": "2026-12-11T00:00:00Z",
     "datumZjisteni": "2026-12-11T00:00:00Z",
-    "aktualizovano": "2026-12-11T11:37:48.808Z",
+    "aktualizovano": "2026-12-11T12:24:01.590Z",
     "zavaznost": "G2",
-    "jistota": "stredni",
+    "jistota": "vysoka",
     "stav": "probiha",
     "atribuce": "neznama",
     "puvodce": "neznamy",
     "druh": "pripad",
     "fakta": [
-      "V pátek 11. 12. 2026 brněnští policisté kvůli anonymní výhrůžce preventivně evakuovali obchodní centrum Vaňkovka a prohledávají ho.",
+      "V pátek 11. 12. 2026 dopoledne brněnská policie kvůli anonymní výhrůžce preventivně evakuovala obchodní centrum Vaňkovka u hlavního nádraží; podle Brněnského deníku tam někdo anonymně nahlásil bombu.",
+      "Centrum museli opustit všichni návštěvníci i zaměstnanci (Novinky.cz); policie ho prohledává.",
       "Policie na síti X uvedla, že pracuje na tom, aby prohlídka proběhla co nejrychleji a nakupující se mohli vrátit do bezpečného prostoru."
     ],
     "neznameho": [
       "Kdo výhrůžku poslal a jakou cestou, policie zatím neuvedla.",
-      "Kdy prohlídka skončí a centrum se znovu otevře, zatím není známo."
+      "Jak dlouho opatření potrvá, podle policejního mluvčího Davida Chaloupky zatím nelze odhadnout (Brněnský deník)."
     ],
     "vyznam": "",
     "eskalacniSpousteče": [],
@@ -17307,6 +17308,38 @@
         "publikovano": "2026-12-11T11:31:00Z",
         "primarni": false,
         "jazyk": "cs"
+      },
+      {
+        "nazev": "Novinky.cz — V Brně kvůli anonymní výhrůžce evakuují obchodní centrum",
+        "url": "https://www.novinky.cz/clanek/krimi-v-brne-kvuli-anonymni-vyhruzce-evakuuji-obchodni-centrum-40613393",
+        "typ": "media",
+        "publikovano": "2026-12-11T11:45:36Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Brněnský deník — Zákazníci i personál museli pryč z Vaňkovky. Někdo tam nahlásil bombu",
+        "url": "https://brnensky.denik.cz/krimi/vankovka-kolony-evakuace-zvonarka-bomba-policie-poplach-patek-dnes-prosinec-2026/",
+        "typ": "media",
+        "publikovano": "2026-12-11T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Brněnská Drbna — Zásah ve Vaňkovce. Policisté kvůli anonymní výhrůžce evakuují návštěvníky",
+        "url": "https://brnenska.drbna.cz/krimi/908177-zasah-ve-vankovce-policiste-kvuli-anonymni-vyhruzce-evakuuji-navstevniky.html",
+        "typ": "local",
+        "publikovano": "2026-12-11T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "CNN Prima NEWS — Poplach v Brně: V obchodním centru probíhá evakuace, zasahují policisté",
+        "url": "https://cnn.iprima.cz/poplach-v-brne-probiha-evakuace-zasahuji-policiste-529597",
+        "typ": "media",
+        "publikovano": "2026-12-11T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
       }
     ],
     "souvisejici": [],
@@ -17315,6 +17348,11 @@
         "kdy": "2026-12-11T11:37:48.808Z",
         "text": "Zveřejněno na pokyn provozovatelky; sběr zprávu zachytil 11. 12. ve 12:34, tři minuty po vydání.",
         "novySignal": true
+      },
+      {
+        "kdy": "2026-12-11T12:24:01.590Z",
+        "text": "Doplněny zdroje (Novinky, Brněnský deník, Brněnská Drbna, CNN Prima NEWS): šlo o anonymně nahlášenou bombu; prohlídka podle nich dál trvá.",
+        "novySignal": false
       }
     ],
     "novy": true,
