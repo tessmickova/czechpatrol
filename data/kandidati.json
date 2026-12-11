@@ -2685,22 +2685,53 @@
     }
   },
   {
-    "id": "k-60d3794c34fd22ff",
-    "zachyceno": "2026-11-20T16:02:09.876Z",
-    "publikovano": "2026-11-20T14:20:52.000Z",
+    "id": "k-f45a8bc74aabb665",
+    "zachyceno": "2026-12-11T14:33:24.562Z",
+    "publikovano": "2026-12-11T14:28:07.000Z",
     "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/video/2026/11/20/polish-cities-sound-air-raid-sirens-after-russian-missile-strike",
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/live/2026/12/11/en-direct-guerre-en-ukraine-a-zaporijia-une-frappe-russe-contre-un-autobus-fait-vingt-morts_6818765_3210.html",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Polish cities sound air raid sirens after Russian missile strike",
-    "titulekPuvodni": "Polish cities sound air raid sirens after Russian missile strike",
-    "shrnuti": "Poland says three Russian objects, believed to be two missiles and a jet-powered drone, entered its airspace during an overnight attack on Ukraine. Air raid sirens sounded in the country's east.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "EN DIRECT, guerre en Ukraine : à Zaporijia, une frappe russe contre un autobus fait vingt morts",
+    "titulekPuvodni": "EN DIRECT, guerre en Ukraine : à Zaporijia, une frappe russe contre un autobus fait vingt morts",
+    "shrnuti": "L’attaque a aussi fait onze blessés. Des images diffusées sur les réseaux sociaux montrent un autobus municipal lourdement endommagé, immobilisé sur un pont équipé de filets de protection antidrones. Dans cette ville du sud-est de l’Ukraine cinq personnes ont déjà été tuées ce matin lors d’un bombar",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
     "kategorie": [
-      "drony",
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
+      "stazeno": "2026-12-11T14:33:25.934Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-2ffa409845560f98",
+    "zachyceno": "2026-12-11T14:33:21.998Z",
+    "publikovano": "2026-12-11T14:18:51.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-rusky-utok-na-autobus-v-zaporozi-si-vyzadal-20-obeti-40613459",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ruský útok na autobus v Záporoží si vyžádal 20 obětí",
+    "titulekPuvodni": "Ruský útok na autobus v Záporoží si vyžádal 20 obětí",
+    "shrnuti": "Páteční ruský útok na autobus v ukrajinském Záporoží si vyžádal 20 obětí na lidských životech. Oznámil to šéf tamní vojenské správy Semikin.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
       "hybridni",
       "rusko"
     ],
@@ -2708,22 +2739,46 @@
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "air raid siren",
-      "attack on",
-      "dron",
-      "drone",
-      "airspace",
-      "russia"
+      "utok na",
+      "rusk"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "entered+airspace"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Video. Polish cities sound air raid sirens after Russian missile strike | Euronews\nLoading the video\nEurope News\nVideo.\nPolish cities sound air raid sirens after Russian missile strike\nCopy/paste the link below:\nCopy\nCopy/paste the article video embed link below:\nCopy\nUpdated: 20 November 2026 - 15:20 GMT+1\nPolish authorities say three Russian objects crossed into the country's airspace during a major overnight attack on neighbouring Ukraine.\nADVERTISEMENT\nADVERTISEMENT\nDefence Minister Władysław Kosiniak-Kamysz said one was a Russian Kh-101 cruise missile, while a second was also believed to be a missile and the third a jet-powered drone. Authorities were investigating three impact sites in the south-east of the country.\nImages posted on social media show people walking in the Lublin region as air raid sirens sound.\nPoland\nUkraine\nRussia\nAttack\nTop stories\nNow playing\nNext\nPolish cities sound air raid sirens after Russian missile strike\nNow playing\nNext\nBrexit betrayal? Furious Farage lashes out at Burnham's EU reset\nNow playing\nNext\nUkraine: Rescue teams search wreckage after deadly Russian strike on Kyiv\nNow playing\nNext\nLatest news bulletin | November 20th, 2026 – Midday\nNow…",
-      "stazeno": "2026-11-20T16:02:11.929Z",
+      "text": "Ruský útok na autobus v Záporoží si vyžádal 20 obětí - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nRuský útok na autobus v Záporoží si vyžádal 20 obětí\nČTK\n0:21\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 11. 12., 15:18 Záporoží Aktualizováno dnes 15:23\nPáteční ruský útok na autobus v ukrajinském Záporoží si vyžádal 20 obětí na lidských životech. Oznámil to šéf tamní vojenské správy Semikin.\nFoto: Novinky\nBlesková zpráva\nČlánek\nPřipravujeme podrobnosti.\nSouvisející témata: Ukrajina\nZáporoží\nÚtok\nAutobusy\nRusko\nVálka Rusko-Ukrajina\nPostranní panel\nReklama\nReklama\nVýběr článků\nNačítám\nPostranní panel\n×\nRuský útok na autobus v Záporoží si vyžádal 20 obětí - Novinky",
+      "stazeno": "2026-12-11T14:33:26.142Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-af321f892681c106",
+    "zachyceno": "2026-12-11T14:33:22.036Z",
+    "publikovano": "2026-12-11T14:04:40.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-obrnenci-cv90-pro-ceskou-armadu-neprosli-minovymi-testy-dodavky-se-zpozdi-322737",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Obrněnci CV90 pro českou armádu neprošli minovými testy, dodávky se zpozdí",
+    "titulekPuvodni": "Obrněnci CV90 pro českou armádu neprošli minovými testy, dodávky se zpozdí",
+    "shrnuti": "Nová bojová vozidla pěchoty CV90 pro českou armádu neuspěla při zkouškách odolnosti proti minám a výbušninám. Ministerstvo obrany kvůli tomu nyní počítá se zhruba půlročním zpožděním dodávek od švédského výrobce.",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybusnina"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Obrněnci CV90 pro českou armádu neprošli minovými testy, dodávky se zpozdí - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nObrněnci CV90 pro českou armádu neprošli minovými testy, dodávky se zpozdí\nČTK\n3:31\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Ministerstvo obrany ČR\nBojové vozidlo pěchoty CV90.\n15:04\nNová bojová vozidla pěchoty CV90 pro českou armádu neuspěla při zkouškách odolnosti proti minám a výbušninám. Ministerstvo obrany kvůli tomu nyní počítá se zhruba půlročním zpožděním dodávek od švédského výrobce.\nČlánek\nNová pásová bojová vozidla pěchoty CV90, která má české armádě dodat švédská společnost BAE Systems Hägglunds, zatím neuspěla při zkouškách odolnosti proti explozím min a improvizovaných výbušných zařízení. Oddálí se kvůli tomu další zkoušky obrněnců i jejich dodávky české armádě. Ministerstvo obrany nyní počítá se zpožděním zhruba o šest měsíců, přesný termín bude záviset na tom, jak rychle výrobce nedostatky odstraní a vozidla úspěšně absolvují testy. Novinářům to řekl vrchní ředitel sekce vyzbrojování a akvizic ministerstva obrany Ján Gurník.\nReklama\nMinisterstvo obrany podle Gurníka jedná s výrobcem o dodávkách vozidel CV90 a jejich…",
+      "stazeno": "2026-12-11T14:33:26.905Z",
       "stav": 200
     }
   },
@@ -3037,6 +3092,40 @@
     "vyrez": {
       "text": "Brigadier General Sirchenko, Lieutenant Colonel Kalyniuk, Major Romaniuk killed in Kyiv terror attack – sources\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nFriday, 11 December 2026, 15:28\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nBrigadier General Serhii Sirchenko, Lieutenant Colonel Bohdan Kalyniuk and Major Viktor Romaniuk were killed in a car explosion in central Kyiv on Friday.\nSources in Ukraine's law enforcement agencies told this to Ukrinform.\n\r\n\r\n\r\n1 / 18\n\r\n\r\n\r\nRead also: Car explosion in central Kyiv classified as terrorist attack, SSU investigating \r\n\r\nThe identity of the fourth victim is being established.\n\r\n\r\n\r\nTop news\nCar explosion in central Kyiv classified as terrorist attack, SSU investigating\nAttempted assassination…",
       "stazeno": "2026-12-11T13:28:17.987Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-982a294bb7a824b6",
+    "zachyceno": "2026-12-11T14:33:25.771Z",
+    "publikovano": "2026-12-11T13:21:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/11/8067312/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Married couple who worked together at school killed in Russian attack on Kyiv Oblast, son in intensive care",
+    "titulekPuvodni": "Married couple who worked together at school killed in Russian attack on Kyiv Oblast, son in intensive care",
+    "shrnuti": "Mykola and Iryna Omelchenko, a married couple, were killed when their home collapsed in a Russian attack on Kyiv Oblast on 11 December. Iryna was the headteacher of the school in Nalyvaikivka, where her husband had also worked for many years.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Married couple who worked together at school killed in Russian attack on Kyiv Oblast, son in intensive care | Ukrainska Pravda\nThe aftermath of the attack on Kyiv Oblast on 11 December. Photo: State Emergency Service of Ukraine\nMykola and Iryna Omelchenko, a married couple, were killed when their home collapsed in a Russian attack on Kyiv Oblast on 11 December. Iryna was the headteacher of the school in Nalyvaikivka, where her husband had also worked for many years.\nSource: Ukraine's Education and Science Minister Andrii Butenko ; Vadym Tokar , Head of Makariv Settlement Council\nDetails: Tokar said Iryna had devoted many years to working with children and had worked as a primary school teacher.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\"She later became head of the school and continued to care sincerely for its students, teachers and her school. Mykola Hryhorovych also worked at the school. For many years, the couple shared their daily work, concerns and joys with the school staff,\" Tokar said.\nColleagues at the Nalyvaikivka school remember Iryna and Mykola as kind, warm-hearted and sincere people.\n\"It is difficult to comprehend that we will no longer have their presence, voices, smiles, sincere…",
+      "stazeno": "2026-12-11T14:33:27.699Z",
       "stav": 200
     }
   },
@@ -4987,6 +5076,40 @@
     "vyrez": {
       "text": "Útok byl velmi závažný. Nad systémy máme kontrolu, prohlásil Metnar - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m…",
       "stazeno": "2026-12-11T10:02:57.181Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-4f7224812f1e6a0d",
+    "zachyceno": "2026-12-11T14:33:22.134Z",
+    "publikovano": "2026-12-11T09:24:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/-kvuli-kyberutoku-na-ministerstvo-vnitra-urady-omezily-vydavani-osobnich-dokladu-/2913857?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Kvůli kyberútoku na ministerstvo vnitra úřady omezily vydávání osobních dokladů",
+    "titulekPuvodni": "Kvůli kyberútoku na ministerstvo vnitra úřady omezily vydávání osobních dokladů",
+    "shrnuti": "Praha - Kvůli kybernetickému útoku na weby ministerstva vnitra a následnému odpojení informačních systémů veřejné správy dnes úřady po celé zemi musely omezit nebo úplně zastavit vyřizování občanských...",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberutok",
+      "kybernetickemu utok",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Kvůli kyberútoku na ministerstvo vnitra úřady omezily vydávání osobních dokladů | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKvůli kyberútoku na ministerstvo vnitra úřady omezily vydávání osobních dokladů\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n11.12.2026, 10:24 \r\n● aktualizace 11.12., 15:15 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPremiér Andrej Babiš (vlevo) a ministr vnitra Lubomír Metnar přichází na schůzi vlády, 19. října 2026, Praha. \r\nCTK/Šimánek Vít \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - Kvůli kybernetickému útoku na weby ministerstva vnitra a následnému odpojení informačních systémů veřejné správy dnes úřady po celé zemi musely omezit nebo úplně zastavit vyřizování občanských a řidičských průkazů i cestovních pasů. Mimo…",
+      "stazeno": "2026-12-11T14:33:27.783Z",
       "stav": 200
     }
   },
@@ -10570,143 +10693,6 @@
     "vyrez": {
       "text": "Russian attack on DTEK facility causes power cuts in Dnipro | Ukrainska Pravda\nStock photo\nA Russian attack on a DTEK energy facility has left Dnipro, as well as the Dnipro and Samar districts of Dnipropetrovsk Oblast, without electricity.\nSource: DTEK , Ukraine's largest private energy company\nDetails: The company described the outage as large-scale.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nPower engineers are already working to restore the electricity supply. Priority is being given to resuming the supply of power to critical infrastructure facilities, as well as to residents' homes.\nBackground: On the night of 7-8 December and in the morning, the Russians attacked power generation facilities and substations in Ukraine. Substations in Chernihiv, Sumy, Kharkiv and Dnipropetrovsk oblasts came under attack.\nYour support on Patreon helps us keep the news free and accessible.\nDnipro\npower\nenergy\nattack\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nDnipro\nRussians attack central Dnipro in daytime: four injured, woman in critical condition – photos\nRussian attacks injure three people in Dnipro and one in Nikopol – photo\nRussian forces hit apartment block in Dnipro: man killed and two people injured,…",
       "stazeno": "2026-12-08T18:03:14.543Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-27e831cde7a0e012",
-    "zachyceno": "2026-12-08T18:03:12.357Z",
-    "publikovano": "2026-12-08T16:43:39.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/sci-tech/experiment-cat-de-periculoasa-poate-fi-ia-jurnalistii-bbc-au-detonat-o-bomba-fabricata-cu-versiuni-comune-ale-chatbotilor-4071195",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Experiment: Cât de periculoasă poate fi IA? Jurnaliștii BBC au detonat o bombă fabricată cu versiuni comune ale chatboților",
-    "titulekPuvodni": "Experiment: Cât de periculoasă poate fi IA? Jurnaliștii BBC au detonat o bombă fabricată cu versiuni comune ale chatboților",
-    "shrnuti": "Cât de periculoasă poate fi Inteligența Artificială? Suficient cât să ajute la fabricarea unor bombe artizanale. Descoperirea aparține jurnaliștilor de la BBC. Ei au plecat de la un demers de testare a siguranței platformelor, iar jurnaliștii susțin că au reușit să ocolească mecanismele de siguranță",
-    "kodZeme": "GB",
-    "zeme": "Spojené království",
-    "kategorie": [
-      "sabotaz",
-      "zpravodajske"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "gru"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Experiment: Cât de periculoasă poate fi IA? Jurnaliștii BBC au detonat o bombă fabricată cu versiuni comune ale chatboților | Digi24\nHOME\nȘtiri\nSci-tech\nExperiment: Cât de periculoasă poate fi IA? Jurnaliștii BBC au detonat o bombă fabricată cu versiuni comune ale chatboților\nVideo Experiment: Cât de periculoasă poate fi IA? Jurnaliștii BBC au detonat o bombă fabricată cu versiuni comune ale chatboților\nData publicării: 08.12.2026 18:43\nFoto: captură video Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nCât de periculoasă poate fi Inteligența Artificială? Suficient cât să ajute la fabricarea unor bombe artizanale. Descoperirea aparține jurnaliștilor de la BBC. Ei au plecat de la un demers de testare a siguranței platformelor, iar jurnaliștii susțin că au reușit să ocolească mecanismele de siguranță menite să oprească AI din furnizarea de conținut dăunător. Platforma britanică scrie că descoperirea este cu atât mai periculoasă, cu cât grupările teroriste apelează, tot mai des, la AI.\nPrima apariție publică a lui Dumitru Chisăliță după ce și-a anunțat demisia: „Mi-am închis firma. Mi-am dorit un minister independent”\nMoș Crăciun amendat de poliție la…",
-      "stazeno": "2026-12-08T18:03:14.682Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-2e74786d6599e94f",
-    "zachyceno": "2026-12-08T18:03:10.861Z",
-    "publikovano": "2026-12-08T16:37:09.000Z",
-    "zdroj": {
-      "nazev": "France 24 (anglicky)",
-      "url": "https://www.france24.com/en/video/20261208-french-pm-forces-social-security-bill-through-parliament",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "French PM forces social security bill through parliament",
-    "titulekPuvodni": "French PM forces social security bill through parliament",
-    "shrnuti": "France's Prime ​Minister Sebastien Lecornu ​used a special constitutional power on Tuesday to ​force the ‌2027 ⁠social security bill through ‌the deeply divided lower house ⁠of parliament without a vote, a ​first step in ‌passing the budget. Lecornu invoked article 49.3 of ‌the Constitution to get ​",
-    "kodZeme": "FR",
-    "zeme": "Francie",
-    "kategorie": [
-      "nato"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "invoked article"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "French PM forces social security bill through parliament - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n02:34\nVideo content\nVideo\nFrench PM forces social security bill through parliament\nIssued on: 08/12/2026 - 17:37\nShare\nFrance's Prime ​Minister Sebastien Lecornu ​used a special constitutional power on Tuesday to ​force the ‌2027 ⁠social security bill through ‌the deeply divided lower house ⁠of parliament without a vote, a ​first step in ‌passing the budget. Lecornu invoked article 49.3 of ‌the Constitution to get ​it through the lower house. Its use automatically ​triggers a no-confidence vote, which can topple the government if sufficient opposition ⁠lawmakers vote in favour. FRANCE 24's Claire Paccalin reports from the French parliament in Paris.\nVideo by:\nClaire PACCALIN\nRead more\nRead less\nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search…",
-      "stazeno": "2026-12-08T18:03:15.285Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-5dd05ab28212ce06",
-    "zachyceno": "2026-12-08T18:03:12.360Z",
-    "publikovano": "2026-12-08T16:35:02.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/rusia/rusia-atrage-atentia-germaniei-ca-planul-de-a-furniza-ucrainei-informatii-despre-tinte-de-pe-teritoriul-sau-este-un-pas-ostil-4071185",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rusia atrage atenția Germaniei că planul de a furniza Ucrainei informații despre ținte de pe teritoriul său este „un pas ostil”",
-    "titulekPuvodni": "Rusia atrage atenția Germaniei că planul de a furniza Ucrainei informații despre ținte de pe teritoriul său este „un pas ostil”",
-    "shrnuti": "Planurile Germaniei de a furniza Ucrainei informaţii despre identificarea unor ţinte care să fie atacate pe teritoriul Rusiei reprezintă un pas ostil care creşte gradul de implicare al Berlinului în conflict, a avertizat marţi Kremlinul, după ce presa germană a relatat că serviciul german de informa",
-    "kodZeme": "DE",
-    "zeme": "Německo",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kreml+german+conflict",
-      "kreml",
-      "kremlin"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Rusia atrage atenția Germaniei că planul de a furniza Ucrainei informații despre ținte de pe teritoriul său este „un pas ostil” | Digi24\nHOME\nȘtiri\nExterne\nRusia\nRusia atrage atenția Germaniei că planul de a furniza Ucrainei informații despre ținte de pe teritoriul său este „un pas ostil”\nRusia atrage atenția Germaniei că planul de a furniza Ucrainei informații despre ținte de pe teritoriul său este „un pas ostil”\nData publicării: 08.12.2026 18:35\nKremlin. Foto cu caracter ilustrativ: Getty Images Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nPlanurile Germaniei de a furniza Ucrainei informaţii despre identificarea unor ţinte care să fie atacate pe teritoriul Rusiei reprezintă un pas ostil care creşte gradul de implicare al Berlinului în conflict, a avertizat marţi Kremlinul, după ce presa germană a relatat că serviciul german de informaţii externe BND a elaborat astfel de planuri pentru extinderea sprijinului militar operaţional oferit Kievului, relatează agenţia EFE.\n„Este un pas ostil. Fără îndoială îl vom lua în considerare în deciziile noastre viitoare”, a declarat la conferinţa sa de presă zilnică purtătorul de cuvânt al preşedinţiei ruse,…",
-      "stazeno": "2026-12-08T18:03:15.420Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-5556b708265d53ac",
-    "zachyceno": "2026-12-08T18:03:12.807Z",
-    "publikovano": "2026-12-08T16:33:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4193108-russian-attack-causes-largescale-power-outage-in-dnipropetrovsk-region.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian attack causes large-scale power outage in Dnipropetrovsk region",
-    "titulekPuvodni": "Russian attack causes large-scale power outage in Dnipropetrovsk region",
-    "shrnuti": "Following a Russian attack on an energy facility, the city of Dnipro and the Dniprovskyi and Samarivskyi districts have been left without electricity.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "infrastruktura",
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "power outage",
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack causes large-scale power outage in Dnipropetrovsk region\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 08 December 2026, 20:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nFollowing a Russian attack on an energy facility, the city of Dnipro and the Dniprovskyi and Samarivskyi districts have been left without electricity.\nAccording to Ukrinform, this was reported by the DTEK Group on Telegram .\n\r\n\r\n\r\n\r\n\r\n\r\n&ldquo;Dnipropetrovsk region: a large-scale power cut has occurred following an attack on a DTEK energy facility. The city of Dnipro, as well as the Dniprovskyi and Samarivskyi districts, are without power,&rdquo; the statement reads.\n\r\n\r\n\r\n\r\n\r\n\r\nRead also: Russian shelling damages residential buildings in Rivne…",
-      "stazeno": "2026-12-08T18:03:15.572Z",
       "stav": 200
     }
   }
