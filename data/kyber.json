@@ -1,24 +1,42 @@
 {
-  "aktualizovano": "2026-12-10T10:01:29.842Z",
-  "nacteno": "2026-12-10T10:01:29.842Z",
-  "stav": "pozor",
+  "aktualizovano": "2026-12-11T04:01:05.172Z",
+  "nacteno": "2026-12-11T04:01:05.172Z",
+  "stav": "klid",
   "zpravy": [
     {
-      "id": "conseq-celil-kyberutoku-klientum-doporucuje-zmenit-heslo",
-      "druh": "utok",
-      "titulek": "Conseq čelil kyberútoku. Klientům doporučuje změnit heslo",
-      "vydavatel": "Novinky.cz",
-      "odkaz": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-conseq-celil-kyberutoku-klientum-doporucuje-zmenit-heslo-40613109",
-      "kdy": "2026-12-10T09:20:33.000Z",
+      "id": "kyberneticky-utok-na-cesko-vnitro-policie-i-hasici-hlasi-vyp",
+      "druh": "vypadek",
+      "titulek": "Kybernetický útok na Česko. Vnitro, policie i hasiči hlásí výpadek webů",
+      "vydavatel": "iDNES.cz",
+      "odkaz": "https://www.idnes.cz/zpravy/domaci/na-weby-ministerstva-vnitra-nekdo-zautocil-ministerstvo-docasne-odpojilo-sve-systemy-uvedlo-nedostup.A261210_181247_domaci_remy#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "kdy": "2026-12-10T17:57:00.000Z",
       "uredni": false
     },
     {
-      "id": "co-noveho-ve-whatsapp-aplikace-upozorni-na-podvodnou-zpravu-",
-      "druh": "podvod",
-      "titulek": "Co nového ve WhatsApp. Aplikace upozorní na podvodnou zprávu, výstrahu si ale nejdřív musíte zapnout",
-      "vydavatel": "Živě.cz",
-      "odkaz": "https://mobilmania.zive.cz/clanky/co-noveho-v-aplikaci-whatsapp-aktualizace-a-pridane-funkce-202612/sc-3-a-1365870/default.aspx",
-      "kdy": "2026-12-08T16:45:00.000Z",
+      "id": "kvuli-utoku-na-weby-vnitra-jsou-nedostupne-i-stranky-policie",
+      "druh": "vypadek",
+      "titulek": "Kvůli útoku na weby vnitra jsou nedostupné i stránky policie či Portál občana",
+      "vydavatel": "ČT24",
+      "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382",
+      "kdy": "2026-12-10T17:15:39.000Z",
+      "uredni": false
+    },
+    {
+      "id": "stranky-ministerstva-vnitra-celi-kybernetickemu-utoku-nefung",
+      "druh": "vypadek",
+      "titulek": "Stránky ministerstva vnitra čelí kybernetickému útoku. Nefungují ani weby policie a hasičů",
+      "vydavatel": "iROZHLAS",
+      "odkaz": "https://www.irozhlas.cz/zpravy-domov/stranky-ministerstva-vnitra-celi-kybernetickemu-utoku-nefunguji-ani-weby-policie_2612101812_bod",
+      "kdy": "2026-12-10T17:12:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "cesko-pod-palbou-hackeru-mimo-provoz-jsou-weby-statu-policie",
+      "druh": "utok",
+      "titulek": "Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
+      "vydavatel": "Novinky.cz",
+      "odkaz": "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258",
+      "kdy": "2026-12-10T17:11:20.000Z",
       "uredni": false
     }
   ]
