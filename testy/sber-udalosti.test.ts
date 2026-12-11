@@ -181,6 +181,7 @@ describe("důvod odmítnutí", () => {
       "AKTUÁLNĚ: Rozsáhlá evakuace u Zvonařky v Brně",
       "V Brně probíhá evakuace u Zvonařky",
       "Hasiči evakuovali lidi z hypermarketu u Zvonařky v Brně",
+      "Policie v Brně evakuuje kvůli anonymní výhrůžce nákupní centrum Vaňkovka",
     ]) {
       expect(duvodOdmitnuti(t)).toBeNull();
       expect(odhadniZemi(t)?.kod).toBe("CZ");

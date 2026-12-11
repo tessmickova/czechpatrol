@@ -574,7 +574,8 @@ const AKTY_KOMBINACE: { kategorie: string; a: string[]; b: string[]; c?: string[
       ne událost. Druhý sloupec říká, že se to děje teď a kdo zasahuje.
     */
     kategorie: "cr",
-    a: ["evakuace", "evakuaci", "evakuova", "evacuated", "evacuating"],
+    // „evakuuje/evakuují" má jiný kmen než „evakuovala" — iDNES 11. 12. 2026: „Policie v Brně evakuuje…"
+    a: ["evakuace", "evakuaci", "evakuova", "evakuuj", "evakuuji", "evacuated", "evacuating"],
     b: ["probih", "probehl", "rozsahl", "polici", "hasic", "zachranar", "zachrannou sluzb", "police", "firefighters",
       "bomb", "vybusn", "nastrazn", "podezrel", "vyhruz", "anonym"],
   },
