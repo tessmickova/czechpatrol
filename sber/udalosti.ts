@@ -197,6 +197,14 @@ const AKTY: { kategorie: string; slova: string[] }[] = [
   { kategorie: "kyber", slova: [
     "cyberattack", "cyber attack", "kyberneticky utok", "kyberutok", "ransomware", "ddos utok", "ddos attack",
     "hacknut", "hacked", "data breach", "unik dat", "vyrazen z provozu",
+    /*
+      Doplněno 11. 12. 2026: „Česko je po útoku hackerů ochromené… po
+      čtvrtečním kybernetickém útoku" síto shodilo jako „bez skutku". Kmen
+      smí mít koncovku jen na konci, takže skloňované přídavné jméno uprostřed
+      fráze („kybernetickém útoku") se musí vypsat v pádech.
+    */
+    "kybernetickeho utok", "kybernetickem utok", "kybernetickemu utok", "kybernetickym utok",
+    "utok hacker", "utoku hacker", "utokem hacker", "hackersky utok", "hackerskeho utok", "hackerskem utok", "hackerskym utok",
   ] },
   { kategorie: "infrastruktura", slova: [
     "poskozen plynovod", "damaged pipeline", "vypadek proudu", "power outage", "blackout",
@@ -791,8 +799,32 @@ export function odhadniZemi(text: string, titulek?: string): { kod: string; naze
   );
   const jina = shody.find((z) => z.kod !== "RU" && z.kod !== "UA" && z.kod !== "BY");
   const v = jina ?? shody[0];
-  return v ? { kod: v.kod, nazev: v.nazev } : null;
+  if (v) return { kod: v.kod, nazev: v.nazev };
+  // Až když se nenašla žádná země: české úřady a služby (viz CESKE_INSTITUCE).
+  if (CESKE_INSTITUCE.some((sl) => obsahujeSlovo(t, sl)) || CESKE_INSTITUCE_PRESNE.some((sl) => obsahujeToken(t, sl))) return { kod: "CZ", nazev: "Česko" };
+  return null;
 }
+
+/*
+  České úřady a státní služby jako náhradní místo.
+
+  Doplněno 11. 12. 2026: „Weby resortu vnitra po kyberútoku stále nefungují.
+  Lidé si nevyřídí průkazy" (ČT24) a „Po kyberútoku vnitro odpojilo své
+  systémy" (iROZHLAS) síto shodilo jako „bez místa" — česká média o českém
+  ministerstvu zemi nepíšou. Platí to jen tehdy, když v textu není žádná
+  jiná země: „ruské ministerstvo vnitra" zůstane ruské a slovenské texty mají
+  jiné tvary („vnútra", „občiansky preukaz"). Obecné úřady („městský úřad")
+  tu schválně nejsou: slovensky se po odstranění diakritiky píšou stejně.
+*/
+const CESKE_INSTITUCE = [
+  "ministerstvo vnitra", "ministerstva vnitra", "ministerstvem vnitra", "ministerstvu vnitra", "resortu vnitra", "resort vnitra",
+  "portal obcana", "portalu obcana", "edoklad", "czech point", "czechpoint",
+  "datove schrank", "datovych schranek", "datovou schrank",
+  "obcanske prukaz", "obcansky prukaz", "obcanskych prukaz", "obcanskeho prukaz", "obcanky", "obcanek",
+  "ridicske prukaz", "ridicsky prukaz", "ridicskych prukaz", "ridicak",
+  "digitalni a informacni agentur", "nukib",
+];
+const CESKE_INSTITUCE_PRESNE = ["vnitro", "vnitra", "vnitru", "vnitrem"];
 
 /**
  * Hledá slovo od začátku slova, ne kdekoli uvnitř. Bez toho se „bis“

@@ -91,6 +91,10 @@ export default function VypadkyUradu() {
                     <li key={z.url}><a href={z.url} target="_blank" rel="nofollow noopener noreferrer" className="odkaz text-drobne text-tlum">{z.nazev} ↗</a></li>
                   ))}
                 </ul>
+                {/* Pro obecní aplikace a weby, které chtějí přehled převzít jako zálohu. */}
+                <p className="mt-4 text-drobne leading-snug text-tlum2">
+                  Pro aplikace a weby obcí: stejný přehled strojově čitelně na <a href="/vypadky-uradu.json" className="odkaz">/vypadky-uradu.json</a>. Přebírat můžete s odkazem na zdroj.
+                </p>
               </section>
             </>
           )}

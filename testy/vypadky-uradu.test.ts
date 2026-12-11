@@ -36,3 +36,16 @@ describe("výpadky úřadů", () => {
     expect(k.reduce((n, x) => n + x.urady.length, 0)).toBe(u.urady.length);
   });
 });
+
+describe("/vypadky-uradu.json", () => {
+  it("nese stejné úřady jako stránka a počty podle krajů sedí", async () => {
+    const { GET } = await import("@/app/vypadky-uradu.json/route");
+    const telo = await GET().json();
+    expect(telo.verze).toBe(1);
+    for (const u of telo.udalosti) {
+      expect(u.pocetUradu).toBe(u.urady.length);
+      expect(u.kraje.reduce((s: number, k: { pocetUradu: number }) => s + k.pocetUradu, 0)).toBe(u.urady.length);
+      for (const x of u.urady) expect(x.zdroj.url).toMatch(/^https:\/\//);
+    }
+  });
+});

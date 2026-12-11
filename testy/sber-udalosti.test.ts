@@ -151,6 +151,30 @@ describe("důvod odmítnutí", () => {
     expect(duvodOdmitnuti("Nationwide mobile network outage hits Poland, operator says")).toBeNull();
   });
 
+  /*
+    11. 12. 2026: tři české zprávy o kyberútoku na ministerstvo vnitra síto
+    shodilo — dvě jako „bez místa" (česká média zemi nepíšou), jedna jako
+    „bez skutku" („útok hackerů", „kybernetickém útoku").
+  */
+  it("kyberútok na české ministerstvo je skutek z Česka i bez slova „Česko“", () => {
+    for (const t of [
+      "Weby resortu vnitra po kyberútoku stále nefungují. Lidé si nevyřídí průkazy",
+      "Není možné vyřídit si pasy, řidičské nebo občanské průkazy. Po kyberútoku vnitro odpojilo své systémy",
+    ]) {
+      expect(duvodOdmitnuti(t)).toBeNull();
+      expect(odhadniZemi(t)?.kod).toBe("CZ");
+    }
+    const t = "Lidé si nevyřídí občanky ani pasy. Systémy jsou po útoku hackerů ochromené, říká ministerstvo vnitra po čtvrtečním kybernetickém útoku";
+    expect(odhadniTemata(t).akty.length).toBeGreaterThan(0);
+    expect(duvodOdmitnuti(t)).toBeNull();
+  });
+
+  it("české úřady jsou jen náhradní místo — jiná země má přednost", () => {
+    expect(odhadniZemi("Ruské ministerstvo vnitra oznámilo kybernetický útok")?.kod).toBe("RU");
+    expect(odhadniZemi("Slovensko: hackeri napadli ministerstvo vnútra, nefungujú občianske preukazy")?.kod).toBe("SK");
+    expect(odhadniZemi("Vnitřní trh trpí, říká komise")).toBeNull();
+  });
+
   it("slovo „vypadá“ není výpadek", () => {
     expect(duvodOdmitnuti("Situace v Polsku vypadá klidně, řekl ministr")).toBe("bez-skutku");
   });
