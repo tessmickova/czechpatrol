@@ -875,6 +875,11 @@
       "kdy": "2026-12-11T06:30:34.885Z",
       "zaznamu": 0,
       "neodeslan": "nic od 7/10"
+    },
+    "2026-12-11-vecer": {
+      "kdy": "2026-12-11T18:30:45.792Z",
+      "zaznamu": 1,
+      "messageId": 84
     }
   },
   "navrhy": {
@@ -1615,6 +1620,12 @@
       "historie": 1,
       "cesta": "hned",
       "messageId": null
+    },
+    "i-2026-12-11-brno-vankovka-evakuace-vyhruzka": {
+      "cesta": "prehled",
+      "kdy": "2026-12-11T18:30:45.792Z",
+      "historie": 2,
+      "prehled": "2026-12-11-vecer"
     }
   },
   "snimky": {
