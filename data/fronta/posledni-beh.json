@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-11T16:00:58.701Z",
+  "kdy": "2026-12-11T16:30:51.051Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -18,10 +18,11 @@
     },
     {
       "klic": "psp",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "senat",
@@ -209,9 +210,9 @@
     {
       "klic": "bmi-de",
       "ok": false,
-      "stav": null,
+      "stav": 400,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
+      "chyba": "HTTP 400",
       "vysledek": "chyba"
     },
     {

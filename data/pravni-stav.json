@@ -27,9 +27,9 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-11T16:00:58.701Z",
+      "zkontrolovano": "2026-12-11T16:30:51.051Z",
       "pokryti": "nedostupne",
-      "pokrytiDuvod": "nepodařilo se přečíst: senat"
+      "pokrytiDuvod": "nepodařilo se přečíst: psp, senat"
     },
     {
       "klic": "valecny-stav",
@@ -49,9 +49,9 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-11T16:00:58.701Z",
+      "zkontrolovano": "2026-12-11T16:30:51.051Z",
       "pokryti": "nedostupne",
-      "pokrytiDuvod": "nepodařilo se přečíst: senat"
+      "pokrytiDuvod": "nepodařilo se přečíst: psp, senat"
     },
     {
       "klic": "mobilizace",
@@ -79,7 +79,7 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-11T16:00:58.701Z",
+      "zkontrolovano": "2026-12-11T16:30:51.051Z",
       "pokryti": "orientacni",
       "pokrytiDuvod": "přečteno vlada, army; žádný z nich není úplný seznam, zápor z nich neplyne"
     },
@@ -101,9 +101,9 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-11T16:00:58.701Z",
+      "zkontrolovano": "2026-12-11T16:30:51.051Z",
       "pokryti": "nedostupne",
-      "pokrytiDuvod": "nepodařilo se přečíst: mvcr"
+      "pokrytiDuvod": "nepodařilo se přečíst: psp, mvcr"
     },
     {
       "klic": "vycestovani",
@@ -123,7 +123,7 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-11T16:00:58.701Z",
+      "zkontrolovano": "2026-12-11T16:30:51.051Z",
       "pokryti": "nedostupne",
       "pokrytiDuvod": "nepodařilo se přečíst: mvcr"
     },
@@ -153,7 +153,7 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-11T16:00:58.701Z",
+      "zkontrolovano": "2026-12-11T16:30:51.051Z",
       "pokryti": "nedostupne",
       "pokrytiDuvod": "nepodařilo se přečíst: mvcr, policie"
     },
@@ -175,9 +175,9 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-11T16:00:58.701Z",
+      "zkontrolovano": "2026-12-11T16:30:51.051Z",
       "pokryti": "nedostupne",
-      "pokrytiDuvod": "nepodařilo se přečíst: senat"
+      "pokrytiDuvod": "nepodařilo se přečíst: psp, senat"
     }
   ],
   "zkontrolovano": "2026-09-15T06:31:32.570Z"
