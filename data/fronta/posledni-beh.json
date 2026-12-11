@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-11T23:00:58.613Z",
+  "kdy": "2026-12-11T23:30:52.044Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -18,11 +18,10 @@
     },
     {
       "klic": "psp",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "senat",
