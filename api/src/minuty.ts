@@ -25,6 +25,33 @@
 export const PRIDEL_MINUT = 2000;
 export const KADENCE = [60, 90, 120, 180, 240] as const;
 
+/*
+  Veřejný repozitář: běhy na běžných runnerech GitHub neúčtuje a příděl
+  2 000 minut se ho netýká. Hlídač pak nemá co šetřit a sbírá se každou
+  půlhodinu. 11. 12. 2026 se ukázalo, proč na tom záleží: hlídač dál
+  počítal minuty, jako by se platily, stáhl sběr na jednou za dvě hodiny
+  a evakuace u Zvonařky v Brně čekala na další běh.
+*/
+export const KADENCE_ZDARMA = 30;
+
+/** Je repozitář veřejný (minuty zdarma)? Při chybě ne — bezpečnější strana je šetřit. */
+export async function jeVerejny(token: string, repo: string): Promise<boolean> {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${repo}`, {
+      headers: {
+        authorization: `Bearer ${token}`,
+        accept: "application/vnd.github+json",
+        "x-github-api-version": "2022-11-28",
+        "user-agent": "czechpatrol-api",
+      },
+    });
+    if (!r.ok) return false;
+    return ((await r.json()) as { private?: boolean }).private === false;
+  } catch {
+    return false;
+  }
+}
+
 export interface Beh {
   conclusion: string | null;
   status?: string;

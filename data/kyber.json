@@ -1,15 +1,69 @@
 {
-  "aktualizovano": "2026-12-11T04:01:05.172Z",
-  "nacteno": "2026-12-11T04:01:05.172Z",
-  "stav": "klid",
+  "aktualizovano": "2026-12-11T23:30:52.044Z",
+  "nacteno": "2026-12-11T23:30:52.044Z",
+  "stav": "pozor",
   "zpravy": [
     {
-      "id": "kyberneticky-utok-na-cesko-vnitro-policie-i-hasici-hlasi-vyp",
+      "id": "kyberutok-projedna-krizovy-stab-nektere-portaly-stale-nefung",
       "druh": "vypadek",
-      "titulek": "Kybernetický útok na Česko. Vnitro, policie i hasiči hlásí výpadek webů",
+      "titulek": "Kyberútok projedná krizový štáb, některé portály stále nefungují",
+      "vydavatel": "ČTK",
+      "odkaz": "https://www.ceskenoviny.cz/zpravy/-kyberutok-projedna-krizovy-stab-nektere-portaly-stale-nefunguji/2913857?utm_source=rss&utm_medium=feed",
+      "kdy": "2026-12-11T23:09:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "kazdy-tyden-jeden-kyberutok-bill-gates-varuje-pred-hackery-p",
+      "druh": "utok",
+      "titulek": "Každý týden jeden kyberútok. Bill Gates varuje před hackery používajícími AI",
       "vydavatel": "iDNES.cz",
-      "odkaz": "https://www.idnes.cz/zpravy/domaci/na-weby-ministerstva-vnitra-nekdo-zautocil-ministerstvo-docasne-odpojilo-sve-systemy-uvedlo-nedostup.A261210_181247_domaci_remy#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "kdy": "2026-12-10T17:57:00.000Z",
+      "odkaz": "https://www.idnes.cz/ekonomika/zahranicni/kyberneticke-utoky-budou-kazdy-tyden-varuje-bill-gates.A261211_180531_zahranicni_hega#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "kdy": "2026-12-11T18:19:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "ceska-narodni-banka-omezuje-pristup-ke-svym-systemum-reaguje",
+      "druh": "utok",
+      "titulek": "Česká národní banka omezuje přístup ke svým systémům, reaguje na hackerský útok vedený na stát",
+      "vydavatel": "Lupa.cz",
+      "odkaz": "https://www.lupa.cz/aktuality/ceska-narodni-banka-omezuje-pristup-ke-svym-systemum-reaguje-na-hackersky-utok-vedeny-na-stat/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+      "kdy": "2026-12-11T16:00:23.000Z",
+      "uredni": false
+    },
+    {
+      "id": "jak-se-hacker-dostal-k-citlivym-udajum-milionu-na-seznamu-js",
+      "druh": "utok",
+      "titulek": "Jak se hacker dostal k citlivým údajům milionů. Na seznamu jsou i mocní",
+      "vydavatel": "Seznam Zprávy",
+      "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-prehledne-jak-se-vyzkumnik-dostal-k-citlivym-udajum-milionu-lidi-322727",
+      "kdy": "2026-12-11T13:00:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "vyjimecne-razantni-kyberutok-portal-obcana-ani-web-policie-d",
+      "druh": "vypadek",
+      "titulek": "„Výjimečně razantní kyberútok.“ Portál občana ani web policie dál nefungují",
+      "vydavatel": "Deník N",
+      "odkaz": "https://denikn.cz/2286898/vyjimecne-razantni-kyberutok-portal-obcana-ani-web-policie-dal-nefunguji/",
+      "kdy": "2026-12-11T10:19:29.000Z",
+      "uredni": false
+    },
+    {
+      "id": "kyberneticky-utok-odstavil-prazsky-parkovaci-system-nejde-pl",
+      "druh": "utok",
+      "titulek": "Kybernetický útok odstavil pražský parkovací systém. Nejde platit ani vyřizovat oprávnění",
+      "vydavatel": "Lupa.cz",
+      "odkaz": "https://www.lupa.cz/aktuality/kyberneticky-utok-odstavil-prazsky-parkovaci-system-nejde-platit-ani-vyrizovat-opravneni/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+      "kdy": "2026-12-11T09:53:23.000Z",
+      "uredni": false
+    },
+    {
+      "id": "vnitro-po-kyberutoku-zprovoznilo-zakladni-registry-nefunguje",
+      "druh": "utok",
+      "titulek": "Vnitro po kyberútoku zprovoznilo základní registry, nefunguje vydávání dokladů",
+      "vydavatel": "ČT24",
+      "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/weby-resortu-vnitra-po-kyberutoku-stale-nefunguji-lide-si-nevyridi-prukazy-380392",
+      "kdy": "2026-12-11T06:36:49.000Z",
       "uredni": false
     },
     {
@@ -19,24 +73,6 @@
       "vydavatel": "ČT24",
       "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382",
       "kdy": "2026-12-10T17:15:39.000Z",
-      "uredni": false
-    },
-    {
-      "id": "stranky-ministerstva-vnitra-celi-kybernetickemu-utoku-nefung",
-      "druh": "vypadek",
-      "titulek": "Stránky ministerstva vnitra čelí kybernetickému útoku. Nefungují ani weby policie a hasičů",
-      "vydavatel": "iROZHLAS",
-      "odkaz": "https://www.irozhlas.cz/zpravy-domov/stranky-ministerstva-vnitra-celi-kybernetickemu-utoku-nefunguji-ani-weby-policie_2612101812_bod",
-      "kdy": "2026-12-10T17:12:00.000Z",
-      "uredni": false
-    },
-    {
-      "id": "cesko-pod-palbou-hackeru-mimo-provoz-jsou-weby-statu-policie",
-      "druh": "utok",
-      "titulek": "Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
-      "vydavatel": "Novinky.cz",
-      "odkaz": "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258",
-      "kdy": "2026-12-10T17:11:20.000Z",
       "uredni": false
     }
   ]

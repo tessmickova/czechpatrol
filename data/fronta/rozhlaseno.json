@@ -46,6 +46,10 @@
     "k-4b9c402c179e48a7": {
       "kdy": "2026-12-09T16:03:48.104Z",
       "messageId": 585
+    },
+    "k-3d49f0d0780c8d95": {
+      "kdy": "2026-12-11T12:22:52.571Z",
+      "messageId": 600
     }
   },
   "tipy": {
@@ -866,6 +870,16 @@
       "kdy": "2026-12-10T18:31:06.758Z",
       "zaznamu": 0,
       "neodeslan": "nic nového"
+    },
+    "2026-12-11-rano": {
+      "kdy": "2026-12-11T06:30:34.885Z",
+      "zaznamu": 0,
+      "neodeslan": "nic od 7/10"
+    },
+    "2026-12-11-vecer": {
+      "kdy": "2026-12-11T18:30:45.792Z",
+      "zaznamu": 1,
+      "messageId": 84
     }
   },
   "navrhy": {
@@ -1600,6 +1614,18 @@
       "historie": 1,
       "cesta": "hned",
       "messageId": 82
+    },
+    "i-2026-12-10-kyberutok-ministerstvo-vnitra": {
+      "kdy": "2026-12-11T09:37:04.390Z",
+      "historie": 1,
+      "cesta": "hned",
+      "messageId": null
+    },
+    "i-2026-12-11-brno-vankovka-evakuace-vyhruzka": {
+      "cesta": "prehled",
+      "kdy": "2026-12-11T18:30:45.792Z",
+      "historie": 2,
+      "prehled": "2026-12-11-vecer"
     }
   },
   "snimky": {
@@ -1662,10 +1688,16 @@
       "slug": "rusko-sarov-vybuch-jaderne-stredisko-2026",
       "styl": "kratka",
       "messageId": 82
+    },
+    "i-2026-12-10-kyberutok-ministerstvo-vnitra": {
+      "kdy": "2026-12-11T09:39:33.876Z",
+      "slug": "cesko-kyberutok-ministerstvo-vnitra-vypadek-dokladu-2026",
+      "styl": "kratka",
+      "messageId": 83
     }
   },
   "kyber": {
-    "stav": "klid",
+    "stav": "pozor",
     "posledni": "2026-11-19T09:04:34.389Z",
     "varovani": [
       "ceska-republika-podporila-mezinarodni-ramec-pro-boj-s-ransom"

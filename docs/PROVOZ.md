@@ -999,6 +999,14 @@ neoznačí jako odeslané a vezme to první běh po sedmé (7:30). Mimořádná
 zpráva ve frontě s `"iVNoci": true` (a ruční `--mimoradne … --i-v-noci`)
 odejde i v noci; to je výslovné rozhodnutí provozovatelky.
 
+**Nejistý výsledek u mimořádné zprávy.** Když Telegram neodpoví do 20 s,
+skript neví, jestli zpráva prošla, a znovu ji sám nepošle (mohla by přijít
+dvakrát). Ve stavu (`rozhlaseno.json` → `mimoradne`) má pak `nejisty: true`
+a správce dostane vzkaz. Postup: podívat se do kanálu; když tam zpráva není,
+smazat její záznam v `mimoradne` a ve frontě jí dát `"bezTelefonu": true` —
+odejde znovu jen do kanálu, telefony ji podruhé nedostanou. Stalo se
+11. 12. 2026 u zprávy o kyberútoku na ministerstvo vnitra.
+
 **Osobní čas v telefonu (API, migrace 0011).** Odběr má `cas`
 `{od, do, nocOd}`: den od–do a od jaké závažnosti smí naléhavá zpráva
 přijít v noci (7–10, 11 = v noci nic). Výchozí je totéž co kanál. Volnější
@@ -1029,3 +1037,25 @@ záznam a zprávu do kanálu zveřejnila provozovatelka až večer. Nový druh
 únik v jaderném zařízení — česky, anglicky, německy; zprávy o elektrárnách
 bez nehody a o jaderných zbraních sem nepatří (test). Do kanálu dál jen po
 ověření člověkem: neověřený titulek o „jaderném výbuchu“ by vystrašil.
+
+
+## Výpadky úřadů (doplněno 11. 12. 2026)
+
+Provozovatelka 11. 12. 2026 po kyberútoku na ministerstvo vnitra: „kraje
+a počty zasažených měst a úřadů, kompletní seznam, přehledně, s řešením,
+které úřad nabízí, nebo krizovým kontaktem — služba občanům“.
+
+- **Stránka `/vypadky-uradu/`**: událost s krizovou linkou (klepnutím volá),
+  celostátní výpadky (co, kde, co dělat, zdroj), 14 dlaždic krajů s počtem
+  úřadů, které výpadek ohlásily, a seznam úřadů (co nejde, kontakt, odkaz na
+  oznámení). Seznam úřadů není úplný a stránka to říká: celostátní výpadek
+  platí všude.
+- **Box na úvodu** (pod Souhrnem situace a Internetem) jen když výpadek
+  probíhá; jantarový, ne červený.
+- **Data `data/vypadky-uradu.json` plní člověk.** Úřad jen s odkazem na
+  vlastní oznámení (`uredni: true`) nebo na zprávu, která ho jmenuje.
+  Kontrola dat hlídá zdroje a kraje a varuje, když probíhající výpadek není
+  24 hodin aktualizovaný. Po obnovení: položky na `obnoveno`, událost na
+  `skoncila` — box zmizí, stránka napíše, že o výpadku nevíme.
+- Weby měst a Munipolis jsou z prostředí, kde se web staví, nedostupné
+  (síťová pravidla); úřady se zatím dohledávají přes vyhledávač a zprávy.

@@ -22,7 +22,7 @@
   Nic z toho není povinné: bez nastavených chatů hlídač jen píše do logu.
 */
 import { posliTelegram } from "./dorucovani";
-import { behyMesice, KADENCE, odmitnuty, PRIDEL_MINUT, spocitejSpotrebu, vyberKadenci, type Beh } from "./minuty";
+import { behyMesice, jeVerejny, KADENCE, KADENCE_ZDARMA, odmitnuty, PRIDEL_MINUT, spocitejSpotrebu, vyberKadenci, type Beh } from "./minuty";
 import type { Env } from "./typy";
 
 /** Po kolika hodinách bez úspěšného sběru se ozve správci. */
@@ -209,7 +209,7 @@ export async function kadenceSberu(env: Env): Promise<number> {
   const r = await env.DB.prepare("SELECT hodnota FROM stav WHERE klic = 'minuty'").first<{ hodnota: string }>();
   try {
     const k = r ? (JSON.parse(r.hodnota) as { kadence?: number }).kadence : undefined;
-    return k && (KADENCE as readonly number[]).includes(k) ? k : KADENCE[0];
+    return k && ((KADENCE as readonly number[]).includes(k) || k === KADENCE_ZDARMA) ? k : KADENCE[0];
   } catch {
     return KADENCE[0];
   }
@@ -218,8 +218,17 @@ export async function kadenceSberu(env: Env): Promise<number> {
 export async function hlidejMinuty(env: Env, ted: number): Promise<{ kadence: number; podil: number } | null> {
   if (!env.GH_TOKEN_SBER || !env.SBER_REPO) return null;
   const ulozeno = await env.DB.prepare("SELECT hodnota FROM stav WHERE klic = 'minuty'").first<{ hodnota: string }>();
-  const minule = ulozeno ? (JSON.parse(ulozeno.hodnota) as { kdy: string; kadence: number; varovano: number; mesic: string }) : null;
-  if (minule && ted - new Date(minule.kdy).getTime() < PREPOCET_H * 3_600_000) return null;
+  const minule = ulozeno ? (JSON.parse(ulozeno.hodnota) as { kdy: string; kadence: number; varovano: number; mesic: string; verejny?: boolean }) : null;
+  // Záznam bez `verejny` je z doby před kontrolou viditelnosti — přepočítá se hned, ne až za 6 h.
+  if (minule && minule.verejny !== undefined && ted - new Date(minule.kdy).getTime() < PREPOCET_H * 3_600_000) return null;
+
+  if (await jeVerejny(env.GH_TOKEN_SBER, env.SBER_REPO)) {
+    const kdy = new Date(ted).toISOString();
+    await env.DB.prepare("INSERT OR REPLACE INTO stav (klic, hodnota, aktualizovano) VALUES ('minuty', ?, ?)")
+      .bind(JSON.stringify({ kdy, kadence: KADENCE_ZDARMA, varovano: 0, mesic: kdy.slice(0, 7), verejny: true }), kdy)
+      .run();
+    return { kadence: KADENCE_ZDARMA, podil: 0 };
+  }
 
   const behy = await behyMesice(env.GH_TOKEN_SBER, env.SBER_REPO, ted);
   if (!behy.length) return null;
@@ -243,7 +252,7 @@ export async function hlidejMinuty(env: Env, ted: number): Promise<{ kadence: nu
 
   const kdy = new Date(ted).toISOString();
   await env.DB.prepare("INSERT OR REPLACE INTO stav (klic, hodnota, aktualizovano) VALUES ('minuty', ?, ?)")
-    .bind(JSON.stringify({ kdy, kadence, varovano: Math.max(varovano, prah), mesic, minut: s.minut, naKonciMesice: s.naKonciMesice }), kdy)
+    .bind(JSON.stringify({ kdy, kadence, varovano: Math.max(varovano, prah), mesic, minut: s.minut, naKonciMesice: s.naKonciMesice, verejny: false }), kdy)
     .run();
   return { kadence, podil: s.podil };
 }
