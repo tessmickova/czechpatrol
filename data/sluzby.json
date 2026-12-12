@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-12T05:33:01.475Z",
+  "aktualizovano": "2026-12-12T06:03:24.999Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,16 +18,21 @@
         "Ahmedabad, India - (AMD)",
         "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-12T05:33:01.475Z",
+      "zkontrolovano": "2026-12-12T06:03:24.999Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
+      "stav": "omezeni",
+      "popis": "Service Under Maintenance",
       "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-12T05:33:01.475Z",
+      "postizene": [
+        "Zoom Meetings",
+        "Zoom Phone",
+        "Zoom Contact Center",
+        "Zoom CX - NORTH AMERICA"
+      ],
+      "zkontrolovano": "2026-12-12T06:03:24.999Z",
       "chyba": null
     },
     {
@@ -36,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-12T05:33:01.475Z",
+      "zkontrolovano": "2026-12-12T06:03:24.999Z",
       "chyba": null
     }
   ]
