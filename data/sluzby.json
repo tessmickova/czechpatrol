@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-11T23:32:49.593Z",
+  "aktualizovano": "2026-12-12T00:03:09.269Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -14,20 +14,31 @@
       ],
       "postizene": [
         "Cloudflare Sites and Services",
+        "Amman, Jordan - (AMM)",
         "Ahmedabad, India - (AMD)",
-        "Albuquerque, United States - (ABQ)",
-        "Arica, Chile - (ARI)"
+        "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-11T23:32:49.593Z",
+      "zkontrolovano": "2026-12-12T00:03:09.269Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
-      "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-11T23:32:49.593Z",
+      "stav": "omezeni",
+      "popis": "Partially Degraded Service",
+      "incidenty": [
+        {
+          "nazev": "Service Degradation Affecting Zoom Clinical Notes in United States",
+          "odkaz": "https://stspg.io/msv0jnr2p56g",
+          "aktualizovano": "2026-12-11T16:01:00.486-08:00"
+        }
+      ],
+      "postizene": [
+        "Knowledge Base",
+        "Ticketing",
+        "Zoom Support",
+        "Clinical Notes"
+      ],
+      "zkontrolovano": "2026-12-12T00:03:09.269Z",
       "chyba": null
     },
     {
@@ -36,7 +47,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-11T23:32:49.593Z",
+      "zkontrolovano": "2026-12-12T00:03:09.269Z",
       "chyba": null
     }
   ]
