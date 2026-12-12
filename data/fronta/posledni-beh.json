@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-12T10:30:57.658Z",
+  "kdy": "2026-12-12T11:00:47.786Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -239,14 +239,14 @@
       "klic": "chmi-cap",
       "ok": true,
       "stav": 200,
-      "pocetPolozek": 1,
+      "pocetPolozek": 3,
       "vysledek": "ok"
     },
     {
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 14,
+      "pocetPolozek": 16,
       "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },

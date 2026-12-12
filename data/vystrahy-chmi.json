@@ -1,10 +1,33 @@
 {
-  "nacteno": "2026-12-12T10:30:57.658Z",
-  "odeslano": "2026-12-11T10:04:38.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261211100438.XOCZ50_OKPR_000436",
+  "nacteno": "2026-12-12T11:00:47.786Z",
+  "odeslano": "2026-12-12T10:38:44.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261212103844.XOCZ50_OKPR_000437",
   "vystrahy": [
     {
-      "id": "chmi:Rizikové sněhové jevy:2026-12-11T17:00:00.000Z:nezname",
+      "id": "chmi:Rizikové sněhové jevy:2026-12-13T07:00:00.000Z:nezname",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "nezname",
+        "popis": "Karlovarský kraj (Karlovy Vary, Kraslice, Ostrov, Sokolov), Ústecký kraj (Děčín, Rumburk, Varnsdorf), Liberecký kraj (Nový Bor, Turnov)"
+      },
+      "titulek": "Rizikové sněhové jevy",
+      "text": "Sněžení s tvorbou sněhové pokrývky o výšce 5 až 10 cm.\n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, Tomáš Mejstřík",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-12T10:38:44.000Z",
+      "platiOd": "2026-12-13T07:00:00.000Z",
+      "platiDo": "2026-12-13T15:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null
+    },
+    {
+      "id": "chmi:Rizikové sněhové jevy:2026-12-12T10:33:04.000Z:nezname",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "nezname",
@@ -16,8 +39,31 @@
       "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, Tomáš Mejstřík",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-11T10:04:38.000Z",
-      "platiOd": "2026-12-11T17:00:00.000Z",
+      "vydano": "2026-12-12T10:38:44.000Z",
+      "platiOd": "2026-12-12T10:33:04.000Z",
+      "platiDo": "2026-12-14T08:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null
+    },
+    {
+      "id": "chmi:Rizikové sněhové jevy:2026-12-13T13:00:00.000Z:nezname",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "nezname",
+        "popis": "Královéhradecký kraj (Dobruška, Rychnov nad Kněžnou), Pardubický kraj (Žamberk)"
+      },
+      "titulek": "Rizikové sněhové jevy",
+      "text": "Sněžení s tvorbou sněhové pokrývky o výšce 7 až 12 cm.\n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, Tomáš Mejstřík",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-12T10:38:44.000Z",
+      "platiOd": "2026-12-13T13:00:00.000Z",
       "platiDo": "2026-12-13T23:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
