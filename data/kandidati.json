@@ -2601,6 +2601,43 @@
     }
   },
   {
+    "id": "k-34e9c74776e73431",
+    "zachyceno": "2026-12-12T07:32:51.384Z",
+    "publikovano": "2026-12-12T07:20:42.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/ukrajina-rusko-zelenskyj-putin-trump-online-minuta-po-minute-12-12-2026?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukrajina Rusko Online: Z bombového útoku na automobil v Kyjeve podozrievajú bývalého ukrajinského vojaka",
+    "titulekPuvodni": "Ukrajina Rusko Online: Z bombového útoku na automobil v Kyjeve podozrievajú bývalého ukrajinského vojaka",
+    "shrnuti": "Vojnu na Ukrajine sledujeme minútu po minúte.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "vojsko",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "vojak",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-12T07:32:53.791Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-04445591c07c76ff",
     "zachyceno": "2026-12-12T07:02:58.532Z",
     "publikovano": "2026-12-12T06:58:00.000Z",
@@ -10614,41 +10651,6 @@
     "vyrez": {
       "text": "Jeden kradl, druhý hlídal. Kapsáři v centru si vyhlédli ženu s batohem na zádech - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou…",
       "stazeno": "2026-12-09T14:03:10.052Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-570d0c01b8ddb98f",
-    "zachyceno": "2026-12-09T14:03:08.635Z",
-    "publikovano": "2026-12-09T12:47:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066884/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Estonia says Russian group was not involved in attack on its defence company despite claiming responsibility",
-    "titulekPuvodni": "Estonia says Russian group was not involved in attack on its defence company despite claiming responsibility",
-    "shrnuti": "The Russia-linked group Global Citizens Against War 1984 (GCAW1984), which publicly claimed responsibility for an attack on Estonian manufacturer Threod Systems, was not involved in the attack, and its statement is part of a broader hybrid attack.",
-    "kodZeme": "EE",
-    "zeme": "Estonsko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia-linked",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Estonia says Russian group was not involved in attack on its defence company despite claiming responsibility | Ukrainska Pravda\nPhoto: Priit Mürk / ERR\nThe Russia-linked group Global Citizens Against War 1984 (GCAW1984), which publicly claimed responsibility for an attack on Estonian manufacturer Threod Systems, was not involved in the attack, and its statement is part of a broader hybrid attack.\nSource: European Pravda, citing a well-informed source in Estonia's security services who spoke on condition of anonymity\nDetails: The Estonian government is convinced that the statement is part of a coordinated Russian information attack aimed at influencing public sentiment.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nWhile categorically denying GCAW1984's involvement in the attempted attack on Threod, Estonian intelligence services maintain that Russia was behind the attempted attack, but not the group that claimed responsibility.\nRepresentatives of Estonia's security services spoke to European Pravda on their own initiative in response to the rapid spread of reports that GCAW1984, a group believed to be linked to the Russian government, had sent a statement to major Estonian media outlets claiming…",
-      "stazeno": "2026-12-09T14:03:12.827Z",
       "stav": 200
     }
   }
