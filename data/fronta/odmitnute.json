@@ -1,5 +1,39 @@
 [
   {
+    "id": "k-0970d99cee039ffa",
+    "zachyceno": "2026-12-12T03:33:30.312Z",
+    "publikovano": "2026-12-12T03:30:00.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/podcasty/c/klik-417-skusali-sme-ai-od-meta-aby-ste-vy-nemuseli?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Klik 417: Skúšali sme AI od Meta, aby ste vy nemuseli",
+    "shrnuti": "Komentovaný prehľad technologických správ.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-753db0333a0fb2f5",
+    "zachyceno": "2026-12-12T03:33:31.090Z",
+    "publikovano": "2026-12-12T03:16:38.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+    "shrnuti": "L’Etat fédéral a trois mois pour traquer ses failles de sécurité, les risques ayant augmenté ces derniers mois avec les progrès fulgurants de l’intelligence artificielle.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "kyber"
+    ],
+    "posouzeni": null
+  },
+  {
     "id": "k-0f0987710df8d585",
     "zachyceno": "2026-12-12T03:03:10.235Z",
     "publikovano": "2026-12-12T03:00:00.000Z",
@@ -8108,38 +8142,6 @@
     "titulek": "Serbia a obţinut o nouă derogare de la sancţiunile SUA pentru compania petrolieră NIS",
     "shrnuti": "Oficiul pentru Controlul Activelor Străine (OFAC), din cadrul Trezoreriei SUA, a prelungit până în 15 ianuarie 2027 derogarea de la regimul sancţiunilor pentru compania petrolieră Naftna Industrija Srbije (NIS), a anunţat vineri postul public sârb de televiziune RTS, conform Agerpres. Derogarea va p",
     "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0cf0763bdd3c6f3d",
-    "zachyceno": "2026-12-11T18:03:15.308Z",
-    "publikovano": "2026-12-11T17:28:48.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/133092/6408802",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "FW Bremerhaven: Mehrere Einsätze der Feuerwehr Bremerhaven am Vormittag",
-    "shrnuti": "Bremerhaven (ots) - Die Feuerwehr Bremerhaven wurde heute (11.12.2026) gegen 9:10 Uhr zu einem Verkehrsunfall auf der Autobahn 27 zwischen den Anschlussstellen Bremerhaven-Wulsdorf und Bremerhaven-Süd in Fahrtrichtung Bremen alarmiert. Ein Pkw ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2d3620f0a888a9cf",
-    "zachyceno": "2026-12-11T17:33:02.512Z",
-    "publikovano": "2026-12-11T17:27:57.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/podcasty/c/cestny-muz-giuseppina-pesce-nemat-moznost-volby-1-2?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Čestný muž: Giuseppina Pesce – Nemať možnosť voľby (1/2)",
-    "shrnuti": "",
-    "duvod": "vylouceno-tematem",
     "kategorie": [],
     "posouzeni": null
   }
