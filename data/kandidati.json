@@ -2429,41 +2429,38 @@
     }
   },
   {
-    "id": "k-c16d23817e83055e",
-    "zachyceno": "2026-11-21T19:00:54.700Z",
-    "publikovano": "2026-11-21T17:50:00.000Z",
+    "id": "k-c61d62cfcce93b6e",
+    "zachyceno": "2026-12-12T18:02:54.385Z",
+    "publikovano": "2026-12-12T18:00:03.000Z",
     "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-emergencies/4187228-finland-suspects-russian-helicopter-of-violating-its-airspace.html",
-      "typ": "wire",
+      "nazev": "Deník N",
+      "url": "https://denikn.cz/2288303/rusko-z-tragedie-v-srbske-tovarne-na-munici-nema-co-ziskat-rika-britsky-expert-edward-lucas/",
+      "typ": "media",
       "primarni": false
     },
-    "titulek": "Finland suspects Russian helicopter of violating its airspace",
-    "titulekPuvodni": "Finland suspects Russian helicopter of violating its airspace",
-    "shrnuti": "Finland suspects that a Russian helicopter violated its airspace on Saturday afternoon.",
-    "kodZeme": "FI",
-    "zeme": "Finsko",
+    "titulek": "Rusko z tragédie v srbské továrně na munici nemá co získat, říká britský expert Edward Lucas",
+    "titulekPuvodni": "Rusko z tragédie v srbské továrně na munici nemá co získat, říká britský expert Edward Lucas",
+    "shrnuti": "Vyšetřování tragédie v srbské továrně na munici je na samém začátku. V kontextu nedávných ruských hybridních i přímých útoků napříč Evropou se nabízí otázka, zda za masivními explozemi nestála Moskva. „Kdyby šlo o sabotáž, vyvolalo by to obrovské rozhořčení nové srbské vlády a mohlo by ji to nasměro",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
     "kategorie": [
-      "drony",
+      "sabotaz",
+      "hybridni",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "violat+airspace",
-      "airspace",
-      "russia"
+      "sabotaz",
+      "hybridni",
+      "rusk"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "violated+airspace"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Finland suspects Russian helicopter of violating its airspace\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nSaturday, 21 November 2026, 21:00\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nFinland suspects that a Russian helicopter violated its airspace on Saturday afternoon.\nThis was reported by Yle , citing the Finnish Ministry of Defence, according to Ukrinform.\n\r\n\r\nAccording to the ministry, the incident occurred at 12:34 on November 21 off the coast of the city of Loviisa. The helicopter reportedly penetrated approximately four kilometers into Finnish airspace.\n\r\n\r\nFinnish Defence Minister Antti H&auml;kk&auml;nen suggested that the incident could be linked to a Russian vessel damaged in the Gulf of Finland.\n\r\n\r\nThe Finnish Defence…",
-      "stazeno": "2026-11-21T19:00:54.861Z",
+      "text": "Rusko z tragédie v srbské továrně na munici nemá co získat, říká britský expert Edward Lucas  &mdash; Deník N\nBritský novinář Edward Lucas. Foto: Tomáš Benedikovič, Denník N\nVyšetřování tragédie v srbské továrně na munici je na samém začátku. V kontextu nedávných ruských hybridních i přímých útoků napříč Evropou se nabízí otázka, zda za masivními explozemi nestála Moskva. „Kdyby šlo o sabotáž, vyvolalo by to obrovské rozhořčení nové srbské vlády a mohlo by ji to nasměrovat k větší podpoře Ukrajiny. Srbsko má tradici nedbalého zacházení s veřejnou infrastrukturou,“ vysvětluje britský expert Edward Lucas, proč ruské zapojení považuje za spíš nepravděpodobné.\nVíce o poslechu Deníku N\nPřidat Deník N mezi oblíbené zdroje\nJaké je vaše předběžné hodnocení situace? Vím, že je ještě brzy, ale na co se v tuto chvíli díváme?\nDomnívám se, že klíčové je, pro koho tato továrna vyráběla výbušniny. První otázka, kterou bychom si tedy měli položit, zní: vyráběli výbušniny pro Ukrajinu? Pokud ano, veškerá podezření by směřovala k Rusům a tuto možnost nemůžeme vyloučit. Je však třeba připomenout, že Srbsko za předchozí vlády velmi jasně deklarovalo, že Ukrajině žádnou munici neprodává.\nMůj prvotní…",
+      "stazeno": "2026-12-12T18:02:56.765Z",
       "stav": 200
     }
   },
