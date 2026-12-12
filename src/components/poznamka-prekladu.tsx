@@ -10,7 +10,13 @@ import { Ikona } from "./ikony";
 export function PoznamkaPrekladu({ trida = "" }: { trida?: string }) {
   return (
     <p className={`text-mikro leading-snug text-akcent ${trida}`}>
-      Zprávy v cizím jazyce (<Ikona nazev="globus" velikost={11} tah={2} trida="inline -mt-0.5" /><span className="sr-only">značka glóbus</span>) zatím nepřekládáme — kvalitní překlad je finančně náročný.{" "}
+      {/*
+        „(glóbus)" drží pohromadě i se slovem před ním: Safari na iPhonu
+        lomí řádek hned za ikonou, takže další řádek začínal samotnou
+        závorkou „) zatím nepřekládáme…" (12. 12. 2026).
+      */}
+      Zprávy v cizím{" "}
+      <span className="whitespace-nowrap">jazyce (<Ikona nazev="globus" velikost={11} tah={2} trida="inline -mt-0.5" /><span className="sr-only">značka glóbus</span>)</span> zatím nepřekládáme — kvalitní překlad je finančně náročný.{" "}
       <Link href="/podporit/" className="whitespace-nowrap font-semibold underline decoration-akcent/50 underline-offset-2 hover:decoration-akcent">Podpořit překlad →</Link>
     </p>
   );
