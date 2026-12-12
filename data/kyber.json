@@ -1,8 +1,17 @@
 {
-  "aktualizovano": "2026-12-12T10:00:51.453Z",
-  "nacteno": "2026-12-12T10:00:51.453Z",
+  "aktualizovano": "2026-12-12T10:30:57.658Z",
+  "nacteno": "2026-12-12T10:30:57.658Z",
   "stav": "pozor",
   "zpravy": [
+    {
+      "id": "ministerstvo-vnitra-po-kyberutoku-obnovuje-systemy-funkcni-j",
+      "druh": "utok",
+      "titulek": "Ministerstvo vnitra po kyberútoku obnovuje systémy. Funkční je evidence obyvatel i vydávání dokladů",
+      "vydavatel": "iROZHLAS",
+      "odkaz": "https://www.irozhlas.cz/zpravy-domov/ministerstvo-vnitra-po-kyberutoku-obnovuje-systemy-funkcni-je-evidence-obyvatel_2612121104_vaa",
+      "kdy": "2026-12-12T10:04:00.000Z",
+      "uredni": false
+    },
     {
       "id": "nektere-systemy-byly-obnoveny-rekl-metnar-po-kybernetickem-u",
       "druh": "utok",
@@ -25,7 +34,7 @@
       "id": "vypadek-ereceptu-statni-ustav-pro-kontrolu-leciv-system-doca",
       "druh": "utok",
       "titulek": "Výpadek eReceptu. Státní ústav pro kontrolu léčiv systém dočasně odstavil kvůli podezření na kyberútok",
-      "vydavatel": "Český rozhlas",
+      "vydavatel": "iROZHLAS",
       "odkaz": "https://www.irozhlas.cz/zpravy-domov/vypadek-ereceptu-statni-ustav-pro-kontrolu-leciv-system-docasne-odstavil-kvuli_2612120907_vaa",
       "kdy": "2026-12-12T08:07:00.000Z",
       "uredni": false
