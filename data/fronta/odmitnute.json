@@ -1,5 +1,37 @@
 [
   {
+    "id": "k-0ef6738e99d38569",
+    "zachyceno": "2026-12-12T01:32:59.317Z",
+    "publikovano": "2026-12-12T01:09:00.000Z",
+    "zdroj": {
+      "nazev": "Helsingin Sanomat (Finsko)",
+      "url": "https://www.hs.fi/maailma/art-2000012474971.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Yhdysvallat | Kaksi kuoli ammuskelussa moskeijalla Milwaukeessa, ampujan panssari­liivissä oli haka­risti",
+    "shrnuti": "Kyseessä oli viranomaisten mukaan isku muslimien yhteisöä vastaan.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-0335e18914798205",
+    "zachyceno": "2026-12-12T01:32:58.624Z",
+    "publikovano": "2026-12-12T01:03:36.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+    "shrnuti": "She stands accused for jumping a turnstile to board the train without paying, menacing and attempted assault The 15-year-old girl at the center of a confrontation that led to the fatal beating of a Chinese chef in New York City will remain in custody, a family court judge ruled Friday, leaving open ",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-a81dbcc7a91f2103",
     "zachyceno": "2026-12-12T01:02:50.161Z",
     "publikovano": "2026-12-12T00:47:26.000Z",
@@ -48,6 +80,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-02d1be1f6e94be50",
+    "zachyceno": "2026-12-12T01:32:57.936Z",
+    "publikovano": "2026-12-12T00:41:20.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/4969/6408841",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-DADI: Zeugenaufruf nach Verkehrsunfallflucht in Mühltal",
+    "shrnuti": "Mühltal (ots) - Am Freitag (11.12.) zwischen 20:15 Uhr und 20:30 Uhr, beschädigte ein noch unbekannter Verkehrsteilnehmer einen silberfarbenen Renault Captur, welcher auf dem Parkplatz des Sportplatzes in der Bahnhofstraße in Mühltal abgestellt ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-91e2b77665323ff6",
     "zachyceno": "2026-12-12T01:02:50.694Z",
     "publikovano": "2026-12-12T00:35:00.000Z",
@@ -60,6 +108,22 @@
     "titulek": "Čo ak by vám štát chcel vziať vlastné deti? Kiná hrajú jeden z filmov roka",
     "shrnuti": "Vypočujte si tipy na filmové novinky v podcaste Vertigo.",
     "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-580aa5fdf645f855",
+    "zachyceno": "2026-12-12T01:32:57.938Z",
+    "publikovano": "2026-12-12T00:33:29.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/126719/6408840",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "LPI-EF: Vorfahrtfehler sorgt für hohen Sachschaden",
+    "shrnuti": "Erfurt (ots) - Am Abend des 11.12.2026, gegen 21:00 Uhr, kam es am Leipziger Platz in Erfurt zu einem schwerwiegenden Verkehrsunfall. Eine 73-jährige Renault-Fahrerin wollte, von der Thälmannstraße kommend, links in Richtung Stauffenbergallee ...",
+    "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
   },
@@ -77,6 +141,24 @@
     "shrnuti": "Lunta voi kertyä lauantaina viidestä kymmeneen senttiä.",
     "duvod": "bez-skutku",
     "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-3d9972847ba5a519",
+    "zachyceno": "2026-12-12T01:33:00.526Z",
+    "publikovano": "2026-12-12T00:27:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4194168-russian-forces-claim-advances-in-kharkiv-region-in-areas-where-they-have-never-been-military.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian forces claim advances in Kharkiv region in areas where they have never been – military",
+    "shrnuti": "Russian forces are claiming advances in their reports in parts of the Kharkiv region where they have never even been spotted.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "rusko"
+    ],
     "posouzeni": null
   },
   {
@@ -8065,86 +8147,6 @@
     },
     "titulek": "Noční silný vítr lámal na jihu Čech stromy, ve všech domácnostech už jde opět proud",
     "shrnuti": "Zhruba sedm tisíc domácností v Jihočeském kraji zůstalo v pátek ráno po nočním silném větru bez dodávek elektřiny kvůli pádům stromů a větví do vedení. Po desáté hodině se jejich počet snížil na 1 200 a po poledni na 300. Po 18. hodině mluvčí EG.D sdělil, že se všechny poruchy podařilo opravit. Hasi",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-67d53337b2bb531a",
-    "zachyceno": "2026-12-11T17:33:03.595Z",
-    "publikovano": "2026-12-11T17:20:52.000Z",
-    "zdroj": {
-      "nazev": "ANSA (Itálie, anglicky)",
-      "url": "https://www.ansa.it/english/news/2026/12/11/forza-italia-to-form-an-agreement-with-radical-party-says-tajani_63f2c892-55d3-4ee8-9459-3381a744bab5.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Forza Italia to form an agreement with Radical Party says Tajani",
-    "shrnuti": "(ANSA) - ROME, 11 DIC - The centre-right post Berlusconi Forza Italia (FI) party is to form an agreement with the tiny and once-.glorious Radical Party, FI leader, Deputy Premier and Foreign Minister Antonio Tajani said Friday. FI, which is polling at just over 7% ahead of next year's general electi",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6921bdb920248b03",
-    "zachyceno": "2026-12-11T17:33:03.597Z",
-    "publikovano": "2026-12-11T17:20:52.000Z",
-    "zdroj": {
-      "nazev": "ANSA (Itálie, anglicky)",
-      "url": "https://www.ansa.it/english/news/politics/2026/12/11/forza-italia-to-form-an-agreement-with-radical-party-says-tajani_bf95ff4b-cb5f-4a62-8441-6d1d5de2efbf.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Forza Italia to form an agreement with Radical Party says Tajani",
-    "shrnuti": "(ANSA) - ROME, 11 DIC - The centre-right post Berlusconi Forza Italia (FI) party is to form an agreement with the tiny and once-.glorious Radical Party, FI leader, Deputy Premier and Foreign Minister Antonio Tajani said Friday. FI, which is polling at just over 7% ahead of next year's general electi",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-fc95694f060f3ea2",
-    "zachyceno": "2026-12-11T18:33:14.218Z",
-    "publikovano": "2026-12-11T17:20:30.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/12/11/syrian-jewish-community-celebrates-hanukkah-at-old-damascus-synagogue-for-first-time-in-a-",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Syrian Jewish community celebrates Hanukkah at Old Damascus synagogue for first time in a decade",
-    "shrnuti": "Hanukkah, also known as the Festival of Lights, is an eight-day Jewish religious festival commemorating the Hasmoneans’ victory over the Seleucid Greeks during the Second Temple period.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-bb08ac722859de0e",
-    "zachyceno": "2026-12-11T17:33:02.604Z",
-    "publikovano": "2026-12-11T17:20:08.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/plus-minus/art45626471-smiech-na-skraju-przepasci-kasperla-i-margit-nowa-ksiazka-macieja-plazy",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Śmiech na skraju przepaści. „Kasperla i Margit” – nowa książka Macieja Płazy",
-    "shrnuti": "Czy zostajemy zachęceni przez „Kasperla i Margit”, by wybrać pełne dobrodusznego śmiechu zakończenie naszej historii?",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-712d5bc0fd5818ac",
-    "zachyceno": "2026-12-11T18:03:17.216Z",
-    "publikovano": "2026-12-11T17:20:07.000Z",
-    "zdroj": {
-      "nazev": "NRK (Norsko)",
-      "url": "https://www.nrk.no/sport/klaebo-suveren-i-davos-_-norsk-komet-forbannet-etter-fall-1.18096166",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Klæbo suveren i Davos – norsk komet forbannet etter fall",
-    "shrnuti": "Norges Milla Grosberghaugen Andreassen gikk i bakken i en sving bare noen runder før slutt i lagsprinten. Samtidig kunne Lars Heggen og Johannes Høstflot Klæbo juble for gull.",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
