@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-12T13:00:54.646Z",
+  "kdy": "2026-12-12T13:31:01.727Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -201,17 +201,18 @@
     },
     {
       "klic": "bundespolizei",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "The operation was aborted due to timeout",
+      "vysledek": "chyba"
     },
     {
       "klic": "bmi-de",
       "ok": false,
       "stav": null,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
+      "chyba": "The operation was aborted due to timeout",
       "vysledek": "chyba"
     },
     {
@@ -226,7 +227,7 @@
       "ok": true,
       "stav": 200,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "vysledek": "obsah"
     },
     {
       "klic": "minv-sk",
@@ -246,7 +247,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 15,
+      "pocetPolozek": 16,
       "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
