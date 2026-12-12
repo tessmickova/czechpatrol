@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-12T11:30:44.684Z",
+  "kdy": "2026-12-12T12:00:57.525Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -226,7 +226,7 @@
       "ok": true,
       "stav": 200,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "vysledek": "obsah"
     },
     {
       "klic": "minv-sk",
@@ -246,7 +246,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 17,
+      "pocetPolozek": 18,
       "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
