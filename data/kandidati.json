@@ -2601,6 +2601,44 @@
     }
   },
   {
+    "id": "k-282bce0668233962",
+    "zachyceno": "2026-12-12T09:02:43.048Z",
+    "publikovano": "2026-12-12T08:47:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/online-rusko-i-ukrajina-hlasi-vzajemne-dronove-utoky-na-oblast-moskvy-jich_2612120947_cen",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "ONLINE: Rusko i Ukrajina hlásí vzájemné dronové útoky, na oblast Moskvy jich mířilo 600",
+    "titulekPuvodni": "ONLINE: Rusko i Ukrajina hlásí vzájemné dronové útoky, na oblast Moskvy jich mířilo 600",
+    "shrnuti": "Ruská protivzdušná obrana v noci na sobotu zničila nad 15 ruskými regiony, okupovaným Krymem a Černým mořem 892 ukrajinských dronů, oznámilo ráno ruské ministerstvo obrany. Ukrajinské letectvo naopak informovalo, že ruská armáda v noci vyslalo na Ukrajinu 151 bezpilotních letounů různých typů, z nic",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "vojsko",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "letectv+vyslal",
+      "dron",
+      "armada",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-12T09:02:46.945Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-ad1e7232cf38adfb",
     "zachyceno": "2026-12-12T08:33:11.164Z",
     "publikovano": "2026-12-12T07:48:00.000Z",
@@ -10615,44 +10653,6 @@
     "vyrez": {
       "text": "Houthis 'sending very powerful message' with strike on landmark Saudi tower - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n03:33\nVideo content\nVideo\nHouthis 'sending very powerful message' with strike on landmark Saudi tower\nIssued on: 09/12/2026 - 13:56\nShare\nYemen's Houthis struck one of the Saudi capital's tallest skyscrapers on Wednesday, wounding 13 people and inflicting serious damage to the structure that houses a luxury hotel and high-profile offices. The attack on the Kingdom Tower was designed to send a \"very powerful message\" that they can strike at Riyadh's \"commercial heart\", says France 24's Doug Herbert.\nRead more\nRead less\nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search results.\nFrench govt forces through partial budget, triggers no-confidence motions\n09/12/2026\nVideo content\nVideo\nThousands rally across Germany after far right…",
       "stazeno": "2026-12-09T14:03:09.967Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-98038cfc35ecedf0",
-    "zachyceno": "2026-12-09T14:03:08.632Z",
-    "publikovano": "2026-12-09T12:51:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066887/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian Taganrog reports missile strike: drone manufacturing plants likely targeted – video",
-    "titulekPuvodni": "Russian Taganrog reports missile strike: drone manufacturing plants likely targeted – video",
-    "shrnuti": "A missile attack on Taganrog on 9 December reportedly targeted UAV maker Atlant Aero and Beriev aircraft facilities, causing fires, injuries and deaths.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "uav",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Explosions rock Russian Taganrog near Atlant Aero and Beriev plants | Ukrainska Pravda\nStock photo: Ukrainian Navy\nA series of explosions were heard in Russia's Taganrog, Rostov Oblast, during a missile attack on the afternoon of 9 December. The attack likely targeted UAV manufacturing plants.\nSource: Russian media outlet Astra ; Yuri Slyusar , Governor of Rostov Oblast\nDetails: In local Telegram chats, residents reported explosions in areas where the Atlant Aero drone manufacturing plant and the Beriev Aircraft Company, which is part of the Russian state corporation Rostec, are located.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nSvitlana Kambulova, Head of Taganrog, previously declared a threat of missiles in the city and urged residents to go to shelters.\nSlyusar confirmed the attack on the city without naming the struck facilities.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.\n\r\nSupport our work on Patreon \r\n\r\n\r\n\r\n\r\n\r\nYour support helps us keep reporting from Ukraine and making stories…",
-      "stazeno": "2026-12-09T14:03:10.012Z",
       "stav": 200
     }
   }
