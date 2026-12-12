@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-12T23:00:51.881Z",
+  "kdy": "2026-12-12T23:30:59.502Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -166,10 +166,11 @@
     },
     {
       "klic": "letiste-praha",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "celni-sprava",
@@ -246,7 +247,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 15,
+      "pocetPolozek": 14,
       "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
