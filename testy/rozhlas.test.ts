@@ -1106,3 +1106,17 @@ describe("krátká mimořádná s odkazem na stránku webu", () => {
   });
 });
 
+
+/* Informativní krátká zpráva bez poplachu (12. 12. 2026). */
+describe("krátká mimořádná informativně", () => {
+  it("místo vykřičníku ℹ️ a tři fakta", () => {
+    const i = zaznam({ fakta: ["První fakt.", "Druhý fakt.", "Třetí fakt."] });
+    const s = sestavKratkouMimoradnou(i, "Nadpis", [], Date.now(), null, { informativni: true });
+    expect(s).not.toContain("❗");
+    expect(s).toContain("ℹ️ <b>");
+    expect(s).toContain("Třetí fakt.");
+    const b = sestavKratkouMimoradnou(i, "Nadpis");
+    expect(b).toContain("❗");
+    expect(b).not.toContain("Třetí fakt.");
+  });
+});
