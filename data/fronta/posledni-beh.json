@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-12T13:31:01.727Z",
+  "kdy": "2026-12-12T14:00:50.312Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -204,7 +204,7 @@
       "ok": false,
       "stav": null,
       "pocetPolozek": 0,
-      "chyba": "The operation was aborted due to timeout",
+      "chyba": "fetch failed",
       "vysledek": "chyba"
     },
     {
@@ -212,7 +212,7 @@
       "ok": false,
       "stav": null,
       "pocetPolozek": 0,
-      "chyba": "The operation was aborted due to timeout",
+      "chyba": "fetch failed",
       "vysledek": "chyba"
     },
     {
@@ -227,7 +227,7 @@
       "ok": true,
       "stav": 200,
       "pocetPolozek": 0,
-      "vysledek": "obsah"
+      "vysledek": "ok"
     },
     {
       "klic": "minv-sk",
@@ -247,7 +247,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 16,
+      "pocetPolozek": 15,
       "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
