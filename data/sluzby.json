@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-13T11:03:31.064Z",
+  "aktualizovano": "2026-12-13T11:33:21.752Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,17 +18,17 @@
         "Ahmedabad, India - (AMD)",
         "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-13T11:03:31.064Z",
+      "zkontrolovano": "2026-12-13T11:33:21.752Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
+      "stav": "nezjisteno",
+      "popis": null,
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-13T11:03:31.064Z",
-      "chyba": null
+      "zkontrolovano": "2026-12-13T11:33:21.752Z",
+      "chyba": "The operation was aborted due to timeout"
     },
     {
       "klic": "discord",
@@ -36,7 +36,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-13T11:03:31.064Z",
+      "zkontrolovano": "2026-12-13T11:33:21.752Z",
       "chyba": null
     }
   ]
