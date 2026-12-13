@@ -1440,7 +1440,14 @@ export function vyberNove(zaznamy, stav, { rezim, ted = Date.now() }) {
     if (rezim === "okamzite") {
       if (cestaZaznamu(i) !== "hned") continue;
       if (!z) vybrane.push({ i, aktualizace: false });
-      else if (vice) vybrane.push({ i, aktualizace: true });
+      /*
+        Aktualizace hned jen tehdy, když je v ní něco zásadního (13. 12. 2026,
+        provozovatelka: „nemělo by se zveřejňovat každá kravina ohledně
+        incidentu… pouze pokud je k události něco zásadního, může to být
+        zvlášť“). Zásadnost nese položka historie (`novySignal: true`);
+        ostatní doplnění počkají na přehled dne a přijdou tam souhrnně.
+      */
+      else if (vice && (i.historie ?? []).slice(z.historie ?? 0).some((h) => h.novySignal === true)) vybrane.push({ i, aktualizace: true });
     } else {
       /*
         Přehled neopakuje, co už odešlo průběžně (29. 9. 2026, provozovatelka:
