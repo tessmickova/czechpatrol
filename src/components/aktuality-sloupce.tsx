@@ -10,8 +10,8 @@ import { vetaPrekladu } from "@/lib/preklad";
 import { ZnackaOdchylky, VYZNAM_ODCHYLKY } from "./odchylka";
 import { PoznamkaPrekladu } from "./poznamka-prekladu";
 import type { OdchylkaKandidata } from "@/lib/odchylky";
-import { naliehaveNahoru, naliehavaBezRedakci, naliehavaDo, naliehavostSkupiny, nazevNaliehave, type NaliehavostSkupiny } from "@/lib/naliehave";
-import { jeSignal, pocetZdroju, seskupSignaly } from "@/lib/signaly";
+import { naliehavaBezRedakci, naliehavaDo, naliehavostSkupiny, nazevNaliehave, type NaliehavostSkupiny } from "@/lib/naliehave";
+import { jeSignal, pocetZdroju, seskupSignaly, seskupUdalosti, type SkupinaSignalu } from "@/lib/signaly";
 import { KATEGORIE } from "@/lib/kategorie";
 import { JISTOTY, PASMA, UROVNE } from "@/lib/skala";
 import type { Kandidat, Kategorie } from "@/lib/typy";
@@ -91,7 +91,19 @@ interface Radek {
   */
   odchylka?: { uroven: OdchylkaKandidata["uroven"]; vlastni: boolean } | null;
   odchylkyZdroju?: { nazev: string; odchylka: OdchylkaKandidata }[];
+  /*
+    Navazující zprávy o téže události (13. 12. 2026, provozovatelka: „souhrny
+    1–3 větami vnořené pod hlavní událost“): pod řádkem nejvýš tři titulky,
+    zbytek jen počtem. Viz seskupUdalosti v src/lib/signaly.ts.
+  */
+  vnorene?: VnorenaZprava[];
+  vnorenychDalsich?: number;
 }
+
+interface VnorenaZprava { klic: string; titulek: string; url: string; kdy: string | null; nazev: string }
+
+/* Nejvýš tři věty pod hlavní událostí — víc už by z ní udělalo seznam. */
+const VNORENYCH = 3;
 
 interface ZdrojRadku { klic: string; nazev: string; url: string; kdy: string | null; titulek: string | null; odchylka?: OdchylkaKandidata | null; prelozeno?: boolean }
 
@@ -238,6 +250,18 @@ function PolozkaRadku({ r, ted, otevreno, prepni, slovo = "naléhavé", trida = 
         </span>
         <Ikona nazev="dolu" velikost={12} tah={2} trida={`shrink-0 text-tlum2 transition-transform group-hover:text-akcent ${otevreno ? "rotate-180" : ""}`} />
       </button>
+      {r.vnorene?.length || r.vnorenychDalsich ? (
+        <ul className="-mt-1.5 mb-1.5 ml-[37px] space-y-0.5 border-l border-linka/70 pl-2.5" aria-label="Navazující zprávy">
+          {r.vnorene?.map((v) => (
+            <li key={v.klic} className="text-mikro leading-snug text-tlum2">
+              <a href={v.url} target="_blank" rel="nofollow noopener noreferrer" className="line-clamp-1 hover:text-inkoust" title={`${v.nazev}: ${v.titulek}`}>
+                <span className="cislice">{kratkeDatum(v.kdy, ted)}</span> · {v.titulek}
+              </a>
+            </li>
+          ))}
+          {r.vnorenychDalsich ? <li className="text-mikro leading-snug text-tlum2">+ {r.vnorenychDalsich} {sklon(r.vnorenychDalsich, "další zpráva", "další zprávy", "dalších zpráv")} k téže události</li> : null}
+        </ul>
+      ) : null}
       {otevreno && <Rozbaleni r={r} />}
     </li>
   );
@@ -306,6 +330,48 @@ function odchylkaRadku(k: Kandidat, polozky: readonly Kandidat[]): Pick<Radek, "
   };
 }
 
+/** Navazující zprávy pod řádek: česky psané jako věta, ostatní jen počtem. Řádek nese čas poslední z nich. */
+function sVnorenymi(r: Radek, skupiny: readonly SkupinaSignalu<Kandidat>[]): Radek {
+  if (!skupiny.length) return r;
+  const vety = skupiny
+    .map((g) => g.polozky.find((p) => jeCesky(p.titulek)) ?? null)
+    .filter((p): p is Kandidat => p !== null)
+    .map((p) => ({ klic: `v-${p.id}`, titulek: p.titulek, url: p.zdroj.url, kdy: p.publikovano ?? p.zachyceno, nazev: p.zdroj.nazev }));
+  const posledni = new Date(Math.max(...skupiny.map((g) => new Date(g.polozky[0].publikovano ?? g.polozky[0].zachyceno).getTime()))).toISOString();
+  return {
+    ...r,
+    kdy: r.kdy && r.kdy > posledni ? r.kdy : posledni,
+    vnorene: vety.slice(0, VNORENYCH),
+    vnorenychDalsich: skupiny.length - Math.min(vety.length, VNORENYCH),
+  };
+}
+
+/*
+  Pořadí podle důležitosti (13. 12. 2026, provozovatelka: „primárně co
+  nejdůležitější info, to méně důležité nemá tolik prostoru“). Tři patra,
+  v každém nejnovější nahoře:
+  1. naléhavé (lhůta běží) — jako dosud,
+  2. důležité za posledních 48 hodin: zveřejněný záznam, ke kterému přibývají
+     zprávy, nebo událost, o které píšou aspoň tři redakce či zprávy,
+  3. ostatní.
+  Viditelných je osm řádků; méně důležité tak spadnou pod „zobrazit další“.
+*/
+function seradPodleDulezitosti(radky: readonly Radek[], ted: number): Radek[] {
+  const podleData = (a: Radek, b: Radek) => (b.kdy ?? "").localeCompare(a.kdy ?? "");
+  const dulezity = (r: Radek) => {
+    if (!r.kdy || ted - new Date(r.kdy).getTime() > 2 * DEN) return false;
+    const zpravy = r.pocetZdroju + (r.vnorene?.length ?? 0) + (r.vnorenychDalsich ?? 0);
+    return (r.stitek === "doloženo" && Boolean(r.vnorene?.length || r.vnorenychDalsich)) || zpravy >= 3;
+  };
+  const nal = radky.filter((r) => r.naliehavost).sort(podleData);
+  const dul = radky.filter((r) => !r.naliehavost && dulezity(r)).sort(podleData);
+  const ost = radky.filter((r) => !r.naliehavost && !dulezity(r)).sort(podleData);
+  return [...nal, ...dul, ...ost];
+}
+
+/** Kdy se záznamu naposledy něco stalo (zjištění nebo aktualizace). */
+const posledniAktivita = (z: Zaznam) => Math.max(new Date(kdyZjisteno(z)).getTime() || 0, new Date(z.aktualizovano ?? "").getTime() || 0);
+
 /* ---------- boxy témat: hranice NATO a mezinárodní vody (20. 11. 2026) ---------- */
 
 const DEN = 86_400_000;
@@ -331,14 +397,18 @@ function dulezitostZaznamu(z: Zaznam, kdy: string | null, ted: number): Naliehav
  */
 function radkyTematu(tema: Tema, zaznamy: Zaznam[], nepotvrzene: Zaznam[], zachycene: Kandidat[], ted: number): Radek[] {
   const vOkne = (z: Zaznam) => ted - new Date(kdyZjisteno(z)).getTime() <= OKNO_TEMAT_DNI * DEN;
-  const zaz = zaznamy.filter((z) => temaZpravy(z) === tema && vOkne(z)).map((z) => {
+  const zazTematu = zaznamy.filter((z) => temaZpravy(z) === tema && vOkne(z));
+  /* Navazující zprávy pod záznam nebo pod hlavní zprávu události — stejně jako ve Signálech (13. 12. 2026). */
+  const udalosti = seskupUdalosti(seskupSignaly(zachycene.filter((k) => temaZpravy(k) === tema)), zazTematu);
+  const kZaznamu = new Map(udalosti.filter((u) => u.zaznam).map((u) => [u.zaznam!.id, u.vnorene]));
+  const zaz = zazTematu.map((z) => {
     const dolozeno = z.overeni !== "neovereno";
     const r = zZaznamu(z, `${tema}-${z.slug}`, `/incident/${z.slug}/`, dolozeno ? "doloženo" : "jen média", dolozeno ? PASMA[UROVNE[z.zavaznost].pasmo].tecka : "bg-jantar");
-    return { ...r, naliehavost: dulezitostZaznamu(z, r.kdy, ted) };
+    return sVnorenymi({ ...r, naliehavost: dulezitostZaznamu(z, r.kdy, ted) }, kZaznamu.get(z.id) ?? []);
   });
   const nep = nepotvrzene.filter((z) => temaZpravy(z) === tema && vOkne(z)).map((z) => zZaznamu(z, `${tema}-n-${z.id}`, `/nepotvrzeno/${z.id}/`, "nepotvrzeno", "bg-jantar"));
-  const kand = seskupSignaly(zachycene.filter((k) => temaZpravy(k) === tema)).map((g) => zeSkupiny(g, ted));
-  return naliehaveNahoru<Radek>([...zaz, ...nep, ...kand]);
+  const kand = udalosti.filter((u) => !u.zaznam && u.hlavni).map((u) => sVnorenymi(zeSkupiny(u.hlavni!, ted), u.vnorene));
+  return seradPodleDulezitosti([...zaz, ...nep, ...kand], ted);
 }
 
 /**
@@ -439,8 +509,23 @@ export function AktualitySloupce({ zaznamy, nepotvrzene = [], kandidati = [], te
   */
   const vTematu = (z: Zaznam) => temaZpravy(z) !== null && ted - new Date(kdyZjisteno(z)).getTime() <= OKNO_TEMAT_DNI * DEN;
   const skupiny = seskupSignaly(kandidati.filter((k) => temaZpravy(k) === null));
-  const neoverene: Radek[] = naliehaveNahoru<Radek>([
-    ...zaznamy.filter((z) => z.overeni === "neovereno" && !vTematu(z)).map((z) => zZaznamu(z, `u-${z.slug}`, `/incident/${z.slug}/`, "jen média", "bg-jantar")),
+  /*
+    Události (13. 12. 2026): zprávy, které navazují na zveřejněný záznam
+    z posledních 14 dní, jsou pod ním; ostatní zprávy o téže události pod
+    její hlavní zprávou. Záznam se tu ukáže, jen když k němu přibyl signál.
+  */
+  const kPripojeni = zaznamy.filter((z) => !vTematu(z) && ted - posledniAktivita(z) <= 14 * DEN);
+  const udalosti = seskupUdalosti(skupiny, kPripojeni)
+    .filter((u) => [...(u.hlavni ? [u.hlavni] : []), ...u.vnorene].some((g) => g.polozky.some(jeSignal)));
+  const hlavyZaznamu = new Set(udalosti.flatMap((u) => (u.zaznam ? [u.zaznam.id] : [])));
+  const radkyUdalosti = udalosti.map((u) => {
+    if (!u.zaznam) return sVnorenymi(zeSkupiny(u.hlavni!, ted), u.vnorene);
+    const z = u.zaznam;
+    const dolozeno = z.overeni !== "neovereno";
+    return sVnorenymi(zZaznamu(z, `z-${z.slug}`, `/incident/${z.slug}/`, dolozeno ? "doloženo" : "jen média", dolozeno ? PASMA[UROVNE[z.zavaznost].pasmo].tecka : "bg-jantar"), u.vnorene);
+  });
+  const neoverene: Radek[] = seradPodleDulezitosti([
+    ...zaznamy.filter((z) => z.overeni === "neovereno" && !vTematu(z) && !hlavyZaznamu.has(z.id)).map((z) => zZaznamu(z, `u-${z.slug}`, `/incident/${z.slug}/`, "jen média", "bg-jantar")),
     ...nepotvrzene.filter((z) => !vTematu(z)).map((z) => zZaznamu(z, `n-${z.id}`, `/nepotvrzeno/${z.id}/`, "nepotvrzeno", "bg-jantar")),
     /*
       Údery uvnitř Ukrajiny a Ruska bez doloženého následku pro sledované
@@ -455,10 +540,10 @@ export function AktualitySloupce({ zaznamy, nepotvrzene = [], kandidati = [], te
       česky psaná nebo naléhavá zpráva, ostatní (i cizojazyčné) jsou v něm
       jako zdroje. Vlajka řádku je země události (kodZeme), ne redakce.
     */
-    ...skupiny.filter((g) => g.polozky.some(jeSignal)).map((g) => zeSkupiny(g, ted)),
-  ]).slice(0, 40);
-  /* Co se do sloupce nedostalo (cizí jazyk, nic o útoku, projev) — na úvodu jen jako počet s odkazem do fronty. */
-  const zobrazene = new Set(skupiny.filter((g) => g.polozky.some(jeSignal)).flatMap((g) => g.polozky.map((p) => p.id)));
+    ...radkyUdalosti,
+  ], ted).slice(0, 40);
+  /* Co se do sloupce nedostalo (cizí jazyk, nic o útoku, projev) — na úvodu jen jako počet s odkazem do fronty. Navazující zprávy jsou vidět pod řádkem. */
+  const zobrazene = new Set(udalosti.flatMap((u) => [...(u.hlavni ? [u.hlavni] : []), ...u.vnorene]).flatMap((g) => g.polozky.map((p) => p.id)));
   const dalsich = kandidati.filter((k) => !zobrazene.has(k.id) && temaZpravy(k) === null).length;
   const hranice = radkyTematu("hranice", zaznamy, nepotvrzene, temata, ted);
   const vody = radkyTematu("vody", zaznamy, nepotvrzene, temata, ted);
@@ -470,7 +555,7 @@ export function AktualitySloupce({ zaznamy, nepotvrzene = [], kandidati = [], te
         {/* Místo „Doloženo zdroji“ boxy hranic a vod (20. 11. 2026); doložené záznamy jsou na stránce Události. */}
         <TemataSloupec hranice={hranice} vody={vody} ted={ted} poradi={{ hranice: poradiNaMobilu.hranice, vody: poradiNaMobilu.vody }} />
         {/* Mobil: sloupce podle aktuálnosti varování (21. 11. 2026). Na počítači zůstávají boxy vlevo a Signály vpravo. */}
-        <Sloupec trida={poradiNaMobilu.signaly} ted={ted} nadpis="Signály z médií" ikona="otaznik" ton="pozor" radky={neoverene} prazdne="Právě žádný nový signál." napoveda="Neověřené. Do počtů ani hodnocení nevstupují. Hranice NATO a moře jsou v boxech vedle."
+        <Sloupec trida={poradiNaMobilu.signaly} ted={ted} nadpis="Signály z médií" ikona="otaznik" ton="pozor" radky={neoverene} prazdne="Právě žádný nový signál." napoveda="Zachycené zprávy médií — neověřené, do počtů ani hodnocení nevstupují. Zprávy o téže události jsou pod její hlavní zprávou, nebo pod zveřejněným záznamem (štítek Doloženo). Nahoře naléhavé, pak důležité: o čem píšou aspoň tři redakce, nebo záznam, ke kterému přibývají zprávy. Hranice NATO a moře jsou v boxech vedle."
           paticka={dalsich > 0 ? <Link href="/udalosti/?tab=cekajici" className="text-drobne text-tlum2 hover:text-tlum">+ {dalsich} dalších ve frontě →</Link> : <span className="text-drobne text-tlum2">Do počtů ani hodnocení nevstupují.</span>} />
       </div>
     </section>

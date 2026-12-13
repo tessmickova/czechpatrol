@@ -128,3 +128,61 @@ describe("do sloupce jen zprávy o útoku nebo ohrožení", () => {
     expect(jeSignal({ titulek: "Český černý humor a boj o dědictví. Komedie Něco jako rodina", kodZeme: "CZ", naliehave: null })).toBe(false);
   });
 });
+
+/* ---------- hlavní událost a navazující zprávy (13. 12. 2026) ---------- */
+import { seskupUdalosti } from "../src/lib/signaly";
+
+describe("navazující zprávy pod hlavní událostí", () => {
+  let n = 0;
+  const zp = (titulek: string, kodZeme: string, zeme: string, kategorie: string[], kdy: string, extra: Record<string, unknown> = {}) => ({
+    id: `t-${++n}`, titulek, titulekPuvodni: titulek, kodZeme, zeme, kategorie, zachyceno: kdy, publikovano: kdy,
+    zdroj: { nazev: `Redakce ${n}`, url: `https://example.cz/${n}` }, naliehave: null, ...extra,
+  });
+  const kyber = {
+    id: "z-kyber", slug: "kyber", titulek: "Česko: po kybernetickém útoku na ministerstvo vnitra jsou systémy pro doklady znovu v provozu; Portál občana a eDoklady se zpřístupňují",
+    kratkyTitulek: "Kyberútok na vnitro", fakta: ["V sobotu ministr Metnar oznámil, že systémy evidence jsou obnoveny."], kategorie: ["kyber", "cr"],
+    kodZeme: "CZ", zeme: "Česko", datumUdalosti: "2026-12-10T00:00:00Z", datumZjisteni: "2026-12-10T00:00:00Z", aktualizovano: "2026-12-12T10:00:00Z",
+  };
+  const kaliningrad = {
+    id: "z-kal", slug: "kal", titulek: "Rusko: Putin oznámil posílení vojenské obrany Kaliningradské oblasti",
+    kratkyTitulek: "Kaliningrad: Rusko ohlásilo posílení armády", fakta: ["Vladimir Putin oznámil, že Rusko posílí obranu Kaliningradské oblasti a rozmístí tam další prostředky."], kategorie: ["rusko", "nato"],
+    kodZeme: "RU", zeme: "Rusko", datumUdalosti: "2026-12-10T00:00:00Z", datumZjisteni: "2026-12-12T00:00:00Z", aktualizovano: "2026-12-12T10:00:00Z",
+  };
+
+  it("zprávy o kyberútoku jsou pod záznamem, pomoc Srbsku k výbuchu v Srbsku", () => {
+    const zpravy = [
+      zp("Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady", "CZ", "Česko", ["kyber"], "2026-12-12T18:46:00Z"),
+      zp("Metnar: Problémy pražského systému parkování s kyberútoky na MV nesouvisí", "CZ", "Česko", ["kyber"], "2026-12-12T15:00:00Z"),
+      zp("Mohutné exploze u Bělehradu. Zranilo se 1300 lidí, sedm zemřelo", "RS", "Srbsko", ["sabotaz"], "2026-12-12T08:00:00Z"),
+      zp("BBC: Svědci popsali okamžiky po výbuchu v srbském Bariči", "RS", "Srbsko", ["sabotaz"], "2026-12-13T05:00:00Z"),
+      zp("Česko nabízí Srbsku pomoc po výbuchu. Babiš i Pavel napsali stejná slova soucitu", "CZ", "Česko", ["sabotaz"], "2026-12-12T12:00:00Z"),
+    ];
+    const u = seskupUdalosti(seskupSignaly(zpravy), [kyber, kaliningrad]);
+    const kZaznamu = u.find((x) => x.zaznam?.id === "z-kyber")!;
+    expect(kZaznamu.vnorene.map((g) => g.hlavni.titulek)).toEqual([
+      "Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady",
+      "Metnar: Problémy pražského systému parkování s kyberútoky na MV nesouvisí",
+    ]);
+    const srbsko = u.find((x) => x.hlavni?.hlavni.kodZeme === "RS")!;
+    // Hlavní je první česká zpráva o tom, co se stalo; reakce a svědectví jsou pod ní.
+    expect(srbsko.hlavni!.hlavni.titulek).toMatch(/^Mohutné exploze/);
+    expect(srbsko.vnorene.map((g) => g.hlavni.titulek).sort()).toEqual([
+      "BBC: Svědci popsali okamžiky po výbuchu v srbském Bariči",
+      "Česko nabízí Srbsku pomoc po výbuchu. Babiš i Pavel napsali stejná slova soucitu",
+    ]);
+  });
+
+  it("obecná slova ani jméno země zprávu k záznamu nepřipojí", () => {
+    const japonsko = zp("Japonsko posiluje obranu. Na ostrov Hokkaidó rozmístilo rakety, Rusko a Čína krok odsoudily", "RU", "Rusko", ["zpravodajske", "rusko"], "2026-12-12T09:00:00Z");
+    const u = seskupUdalosti(seskupSignaly([japonsko]), [kaliningrad]);
+    expect(u.find((x) => x.zaznam)).toBeUndefined();
+  });
+
+  it("naléhavá zpráva se nikdy nevnořuje", () => {
+    const nal = zp("Polsko uzavřelo vzdušný prostor nad Lublinem kvůli kyberútoku na řízení letového provozu", "CZ", "Česko", ["kyber"], "2026-12-12T20:00:00Z", { naliehave: { druh: "vzdusny-prostor-nato", proc: "test" } });
+    const u = seskupUdalosti(seskupSignaly([nal]), [kyber]);
+    expect(u).toHaveLength(1);
+    expect(u[0].zaznam).toBeNull();
+    expect(u[0].vnorene).toHaveLength(0);
+  });
+});

@@ -58,14 +58,24 @@ describe("rozhlas", () => {
     const stav = { zaznamy: { a: { kdy: "x", historie: 1 } }, snimky: {}, prvniBeh: "2026-09-05T00:00:00Z" };
     expect(vyberNove([zaznam({ id: "a", slug: "a" })], stav, { rezim: "souhrn", ted })).toEqual([]);
   });
-  it("nová položka v historii případu = jedna zpráva aktualizace", () => {
+  it("zásadní položka v historii případu = jedna zpráva aktualizace hned", () => {
     const ted = new Date("2026-09-06T12:00:00Z").getTime();
-    const i = zaznam({ id: "a", slug: "a", historie: [{ kdy: "2026-09-04T00:00:00Z", text: "Událost." }, { kdy: "2026-09-06T00:00:00Z", text: "Obvinění." }] });
+    const i = zaznam({ id: "a", slug: "a", historie: [{ kdy: "2026-09-04T00:00:00Z", text: "Událost." }, { kdy: "2026-09-06T00:00:00Z", text: "Obvinění.", novySignal: true }] });
     const stav = { zaznamy: { a: { kdy: "x", historie: 1 } }, snimky: {}, prvniBeh: "2026-09-05T00:00:00Z" };
     const v = vyberNove([i], stav, { rezim: "okamzite", ted });
     expect(v).toHaveLength(1);
     expect(v[0].aktualizace).toBe(true);
     expect(sestavZpravu(i, { aktualizace: true })).toContain("Obvinění.");
+  });
+  /* 13. 12. 2026: drobné doplnění k případu nejde do kanálu zvlášť, počká na přehled dne. */
+  it("drobná položka v historii počká na přehled", () => {
+    const ted = new Date("2026-09-06T12:00:00Z").getTime();
+    const i = zaznam({ id: "a", slug: "a", historie: [{ kdy: "2026-09-04T00:00:00Z", text: "Událost." }, { kdy: "2026-09-06T00:00:00Z", text: "Doplněn zdroj.", novySignal: false }] });
+    const stav = { zaznamy: { a: { kdy: "x", historie: 1 } }, snimky: {}, prvniBeh: "2026-09-05T00:00:00Z" };
+    expect(vyberNove([i], stav, { rezim: "okamzite", ted })).toHaveLength(0);
+    const p = vyberNove([i], stav, { rezim: "souhrn", ted });
+    expect(p).toHaveLength(1);
+    expect(p[0].aktualizace).toBe(true);
   });
   it("první běh starší záznamy jen zaznamená, nepošle; zpětně doplněná osa se neposílá nikdy", () => {
     const ted = new Date("2026-09-06T12:00:00Z").getTime();

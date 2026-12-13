@@ -147,6 +147,8 @@ const AKTY: { kategorie: string; slova: string[] }[] = [
     "sabotage", "sabotaz", "arson", "incendiary device", "zhar", "zharstvi", "zapalna lahev",
     "explosion", "vybuch", "vybusnina", "naloz", "bomb", "poskozeni kabelu", "preruseny kabel",
     "prestrizeny", "vykolejeni", "derailment",
+    // „Po explozích u Bělehradu…“ (13. 12. 2026) — česká a rumunská „exploze“; ne kmen „exploz“, ten chytá „explozivní růst“.
+    "exploze", "explozi", "explozich", "explozemi", "explozii", "exploziile", "explozia", "sabotaj", "sabotaggio",
   ] },
   { kategorie: "drony", slova: [
     "airspace violation", "violated airspace", "narusil vzdusny prostor", "naruseni vzdusneho prostoru",
@@ -205,6 +207,13 @@ const AKTY: { kategorie: string; slova: string[] }[] = [
     */
     "kybernetickeho utok", "kybernetickem utok", "kybernetickemu utok", "kybernetickym utok",
     "utok hacker", "utoku hacker", "utokem hacker", "hackersky utok", "hackerskeho utok", "hackerskem utok", "hackerskym utok",
+    /*
+      Další jazyky (13. 12. 2026): „Les ministères … visés par des
+      cyberattaques“ a „Mehrere Fluggesellschaften werden Ziel von
+      Cybervorfällen“ síto shodilo jako bez skutku. Anglické „cyber-attack“
+      se spojovníkem pod „cyber attack“ s mezerou nespadá.
+    */
+    "cyber-attack", "cyberattaque", "cyberangriff", "cybervorfall", "cybervorfalle", "cyberatak",
   ] },
   { kategorie: "infrastruktura", slova: [
     "poskozen plynovod", "damaged pipeline", "vypadek proudu", "power outage", "blackout",
@@ -567,6 +576,17 @@ const AKTY_KOMBINACE: { kategorie: string; a: string[]; b: string[]; c?: string[
   },
   {
     /*
+      Soustřeďování vojsk (13. 12. 2026): „Putin u hranic shromažďuje 40
+      tisíc vojáků“ (TN.cz) není útok, ale přesně to, co si lidé u hranic
+      NATO chtějí ověřit. Jen sloveso shromažďování a předmět vojsko —
+      „posílí armádu“ (rozpočet) sem schválně nepatří.
+    */
+    kategorie: "vojsko",
+    a: ["shromazdu", "shromazdil", "soustreduje", "soustredil", "massing", "build-up", "buildup", "rozmisti", "rozmistil", "rozmistuje"],
+    b: ["vojak", "vojsk", "jednotk", "troops", "soldiers"],
+  },
+  {
+    /*
       Probíhající evakuace v místě (11. 12. 2026). „Rozsáhlá evakuace u
       Zvonařky v Brně" nebo „Policie evakuovala obchodní centrum" síto
       shodilo jako „bez skutku": čekalo jen na „nařídil" a „zahájil".
@@ -698,6 +718,32 @@ const ZEME: { kod: string; nazev: string; slova: string[]; presna?: string[] }[]
   { kod: "BY", nazev: "Bělorusko", slova: ["belarus", "belorus", "minsk"] },
   { kod: "IT", nazev: "Itálie", slova: ["italy", "italian", "itali", "rome"], presna: ["rim"] },
   { kod: "ES", nazev: "Španělsko", slova: ["spain", "spanish", "spanel", "madrid"] },
+  /*
+    Doplněno 13. 12. 2026: výbuch muniční továrny u Bělehradu (12. 12.) nesl
+    ukrajinskou, britskou i českou vlajku — Srbsko v seznamu chybělo, takže
+    vyhrála jiná zmíněná země („součástky na Ukrajině“, „britský expert“).
+    Zbytek Evropy a sousedství se doplnil zároveň. Kmeny jsou vybrané tak,
+    aby se netrefily do běžných slov: „aten“ by chytalo „atentát“, „bern“
+    „Bernard“, anglické „georgia“ je i americký stát.
+  */
+  { kod: "RS", nazev: "Srbsko", slova: ["serbia", "serbian", "srbsk", "belehrad", "belgrad", "beograd"] },
+  { kod: "HR", nazev: "Chorvatsko", slova: ["croatia", "croatian", "chorvat", "zagreb", "zahreb"] },
+  { kod: "SI", nazev: "Slovinsko", slova: ["slovenia", "slovenian", "slovinsk", "ljubljan", "lublan"] },
+  { kod: "BA", nazev: "Bosna a Hercegovina", slova: ["bosnia", "bosensk", "hercegovin", "herzegovin", "sarajev"] },
+  { kod: "ME", nazev: "Černá Hora", slova: ["montenegr", "cerne hor", "cerna hora", "cernohor", "podgoric"] },
+  { kod: "MK", nazev: "Severní Makedonie", slova: ["macedonia", "makedon", "skopj"] },
+  { kod: "AL", nazev: "Albánie", slova: ["albania", "albansk", "albanie", "tirana", "tirane"] },
+  { kod: "GR", nazev: "Řecko", slova: ["greece", "greek", "recko", "recku", "recke", "athens", "athen"] },
+  { kod: "CH", nazev: "Švýcarsko", slova: ["switzerland", "swiss", "svycar", "zeneva", "geneva", "zurich", "curych"] },
+  { kod: "IE", nazev: "Irsko", slova: ["ireland", "irish", "irsk", "dublin"] },
+  { kod: "PT", nazev: "Portugalsko", slova: ["portugal", "lisbon", "lisabon"] },
+  { kod: "TR", nazev: "Turecko", slova: ["turkiye", "turkish", "turecko", "tureck", "istanbul", "ankar"] },
+  { kod: "GE", nazev: "Gruzie", slova: ["gruzi", "tbilis"] },
+  { kod: "AM", nazev: "Arménie", slova: ["armenia", "armensk", "armenie", "jerevan", "yerevan"] },
+  { kod: "AZ", nazev: "Ázerbájdžán", slova: ["azerbaij", "azerbajdz"] },
+  { kod: "CY", nazev: "Kypr", slova: ["cyprus", "kypr", "nicosia", "nikosi"] },
+  { kod: "MT", nazev: "Malta", slova: ["malta", "maltese", "maltsk"] },
+  { kod: "IS", nazev: "Island", slova: ["iceland", "islandsk", "reykjav"] },
   { kod: "EU", nazev: "EU", slova: ["european union", "european commission", "evropska unie", "evropska komise"], presna: ["eu"] },
 ];
 
@@ -757,7 +803,10 @@ function kdeZeme(t: string, z: (typeof ZEME)[number]): number {
     const re = new RegExp(vzor.source, "g");
     for (let m = re.exec(t); m; m = re.exec(t)) {
       const zacatek = m.index + m[1].length;
-      if (!TRASA_PRED.test(t.slice(0, zacatek))) { if (nej === -1 || zacatek < nej) nej = zacatek; break; }
+      // Začátek trasy „Dublin-Rome“ (13. 12. 2026, s Irskem v seznamu): slovo hned následované spojovníkem a dalším slovem.
+      const konec = m.index + m[0].length - (m[2]?.length ?? 0);
+      const startTrasy = t[konec] === "-" && /[a-z]/.test(t[konec + 1] ?? "");
+      if (!startTrasy && !TRASA_PRED.test(t.slice(0, zacatek))) { if (nej === -1 || zacatek < nej) nej = zacatek; break; }
       re.lastIndex = zacatek + 1;
     }
   };

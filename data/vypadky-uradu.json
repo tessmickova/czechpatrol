@@ -4,11 +4,11 @@
     {
       "klic": "mv-kyberutok-2026-12",
       "nazev": "Kyberútok na ministerstvo vnitra",
-      "kratce": "Doklady a evidence obyvatel nejdou na žádném úřadě; Portál občana a eDoklady jsou mimo provoz.",
+      "kratce": "Doklady a evidence obyvatel na úřadech znovu fungují (12. 12.); Portál občana a eDoklady se postupně zpřístupňují.",
       "od": "2026-12-10",
       "stav": "probiha",
-      "aktualizovano": "2026-12-11T09:40:00Z",
-      "shrnuti": "Ministerstvo vnitra 10. 12. večer po zjištěném kybernetickém útoku preventivně odpojilo své informační systémy. Úřady proto nevyřídí doklady ani evidenci obyvatel. Kdy se služby obnoví, ministerstvo zatím neřeklo; zprávy o obnově dává na svých profilech na sociálních sítích.",
+      "aktualizovano": "2026-12-13T06:28:21.298Z",
+      "shrnuti": "Ministerstvo vnitra 10. 12. večer po zjištěném kybernetickém útoku preventivně odpojilo své informační systémy. V sobotu 12. 12. ministr Metnar oznámil, že systémy evidence obyvatel, občanských a řidičských průkazů a pasů jsou plně obnoveny a funguje i Czech POINT. Portál občana, Portál veřejné správy a eDoklady Digitální a informační agentura od soboty postupně zpřístupňuje.",
       "kontakt": {
         "nazev": "Krizová linka ministerstva vnitra",
         "telefon": "950 819 500",
@@ -22,10 +22,14 @@
         {
           "klic": "doklady",
           "nazev": "Občanské průkazy, pasy, řidičské průkazy, evidence obyvatel",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "kde": "na všech úřadech",
-          "coDelat": "Návštěvu kvůli dokladům odložte. Kdy to zase půjde, oznámí ministerstvo a váš úřad.",
+          "coDelat": "Doklady a evidenci obyvatel úřady od soboty 12. 12. znovu vyřizují. Pokud jste návštěvu odložili, ověřte si úřední hodiny svého úřadu.",
           "zdroje": [
+            {
+              "nazev": "Novinky — Metnar: Systémy vnitra včetně občanek, pasů a řidičáků jsou plně obnoveny",
+              "url": "https://www.novinky.cz/clanek/domaci-metnar-systemy-vnitra-vcetne-obcanek-pasu-a-ridicaku-jsou-plne-obnoveny-40613523"
+            },
             {
               "nazev": "Ministerstvo vnitra na X (11. 12. 2026)",
               "url": "https://x.com/vnitro/status/2131167901084205184"
@@ -39,10 +43,18 @@
         {
           "klic": "portaly",
           "nazev": "Portál občana, Portál veřejné správy, eDoklady",
-          "stav": "nefunguje",
+          "stav": "omezeno",
           "kde": "na internetu a v aplikaci",
-          "coDelat": "Elektronická podání počkají na obnovení. Úřady o něm dají vědět.",
+          "coDelat": "Od soboty 12. 12. se postupně zpřístupňují. Když něco ještě nejde, zkuste to později.",
           "zdroje": [
+            {
+              "nazev": "Novinky — Po kybernetickém útoku se postupně zpřístupňují státní weby",
+              "url": "https://www.novinky.cz/clanek/domaci-uzivatelum-se-po-kybernetickem-utoku-postupne-zpristupnuji-portaly-obcana-a-verejne-spravy-40613557"
+            },
+            {
+              "nazev": "ČTK — DIA: Po útoku se zpřístupňují portály občana, veřejné správy, eDoklady",
+              "url": "https://www.ceskenoviny.cz/zpravy/dia-po-utoku-se-zpristupnuji-portaly-obcana-verejne-spravy-edoklady/2913857"
+            },
             {
               "nazev": "ČT24 — Kvůli útoku na weby vnitra jsou nedostupné i stránky policie či Portál občana",
               "url": "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382"
@@ -52,10 +64,14 @@
         {
           "klic": "weby-mv",
           "nazev": "Weby ministerstva vnitra, policie a hasičů",
-          "stav": "nefunguje",
+          "stav": "nejasne",
           "kde": "na internetu",
-          "coDelat": "Policie a hasiči pracují normálně a tísňové linky fungují. V nouzi volejte jako vždy.",
+          "coDelat": "Státní weby se od soboty 12. 12. postupně zpřístupňují; jak jsou na tom weby ministerstva, policie a hasičů, jsme neověřili. Policie a hasiči pracují normálně a tísňové linky fungují.",
           "zdroje": [
+            {
+              "nazev": "Novinky — Po kybernetickém útoku se postupně zpřístupňují státní weby",
+              "url": "https://www.novinky.cz/clanek/domaci-uzivatelum-se-po-kybernetickem-utoku-postupne-zpristupnuji-portaly-obcana-a-verejne-spravy-40613557"
+            },
             {
               "nazev": "Novinky — Česko je po útoku hackerů ochromené",
               "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-ochromene-cesko-40613283"
@@ -85,7 +101,7 @@
           "obec": "Rožnov pod Radhoštěm",
           "urad": "Městský úřad",
           "kraj": "Zlínský",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "coNejde": "občanské průkazy, pasy a další agendy správních evidencí",
           "kontakt": "krizová linka ministerstva vnitra 950 819 500",
           "ohlaseno": "2026-12-11",
@@ -99,7 +115,7 @@
           "obec": "Trutnov",
           "urad": "Městský úřad",
           "kraj": "Královéhradecký",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "coNejde": "služby navázané na systémy ministerstva vnitra: doklady a evidence obyvatel",
           "kontakt": "krizová linka ministerstva vnitra 950 819 500 (10:00–19:00)",
           "ohlaseno": "2026-12-11",
@@ -113,7 +129,7 @@
           "obec": "Hradec Králové",
           "urad": "Magistrát",
           "kraj": "Královéhradecký",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "coNejde": "občanské a řidičské průkazy",
           "kontakt": null,
           "ohlaseno": "2026-12-11",
@@ -127,7 +143,7 @@
           "obec": "Liberec",
           "urad": "Magistrát",
           "kraj": "Liberecký",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "coNejde": "doklady",
           "kontakt": null,
           "ohlaseno": "2026-12-11",
@@ -141,7 +157,7 @@
           "obec": "Rokycany",
           "urad": "Městský úřad",
           "kraj": "Plzeňský",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "coNejde": "osobní doklady a evidence obyvatel",
           "kontakt": null,
           "ohlaseno": "2026-12-11",
@@ -155,7 +171,7 @@
           "obec": "Klatovy",
           "urad": "Městský úřad",
           "kraj": "Plzeňský",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "coNejde": "osobní doklady a evidence obyvatel",
           "kontakt": null,
           "ohlaseno": "2026-12-11",
@@ -169,7 +185,7 @@
           "obec": "Tachov",
           "urad": "Městský úřad",
           "kraj": "Plzeňský",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "coNejde": "osobní doklady a evidence obyvatel",
           "kontakt": null,
           "ohlaseno": "2026-12-11",
@@ -183,7 +199,7 @@
           "obec": "Vojkovice (Brno-venkov)",
           "urad": "Obecní úřad",
           "kraj": "Jihomoravský",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "coNejde": "občanské průkazy, pasy, řidičské průkazy, evidence obyvatel",
           "kontakt": null,
           "ohlaseno": "2026-12-11",
@@ -197,7 +213,7 @@
           "obec": "Třeboň",
           "urad": "Městský úřad",
           "kraj": "Jihočeský",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "coNejde": "doklady",
           "kontakt": null,
           "ohlaseno": "2026-12-11",
@@ -211,7 +227,7 @@
           "obec": "České Budějovice",
           "urad": "Magistrát",
           "kraj": "Jihočeský",
-          "stav": "nefunguje",
+          "stav": "obnoveno",
           "coNejde": "doklady",
           "kontakt": null,
           "ohlaseno": "2026-12-11",

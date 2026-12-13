@@ -556,6 +556,34 @@ zdrojů s vlajkou země redakce (`zemeZdroje`: ze jména zdroje, z národní
 domény, nebo ze známé redakce; jinak bez vlajky). Souhrn situace počítá
 stejně: události, ne zprávy, a u druhu počet zdrojů.
 
+### Hlavní událost a navazující zprávy (doplněno 13. 12. 2026)
+
+Provozovatelka: „Nemělo by se zveřejňovat každá kravina ohledně incidentu.
+Ty by mohly být jako souhrny 1–3 větami vnořené pod hlavní událost. Pouze
+pokud je k události něco zásadního pro bezpečnost, může to být zvlášť.“
+
+- **Pod zveřejněný záznam** (`seskupUdalosti` v `src/lib/signaly.ts`):
+  zpráva ze stejné země do 5 dní od poslední aktualizace záznamu, která
+  s ním sdílí jméno (místo, osobu, věc s velkým písmenem uprostřed věty)
+  a další slovo, nebo slovo a týž skutek (kyber, sabotáž, drony,
+  infrastruktura, hranice). Jména zemí a slova z většiny titulků se
+  nepočítají. Řádek pak zastupuje záznam (štítek Doloženo) a ukáže se ve
+  Signálech jen tehdy, když k němu přibyl signál.
+- **Mezi sebou**: skupiny o téže události za 72 hodin se slijí; u malé
+  země stačí týž skutek („výbuch u Bělehradu“), u denně omílaných zemí
+  (ČR, Polsko, Rusko, Ukrajina…) je potřeba víc společných slov. Zpráva
+  z jiné země, která tu druhou jmenuje („Česko nabízí Srbsku pomoc po
+  výbuchu“), patří k ní. Hlavní je první česky psaný signál — ten bývá
+  o tom, co se stalo.
+- **Pod řádkem** nejvýš tři navazující titulky, zbytek počtem („+ 31 dalších
+  zpráv k téže události“). Naléhavá zpráva se nikdy nevnořuje.
+- **Pořadí**: naléhavé, pak důležité za 48 hodin (záznam s novými zprávami,
+  nebo aspoň tři redakce či zprávy), pak ostatní; v každém patře nejnovější
+  nahoře. Totéž platí v boxech Na hranicích a Mezinárodní vody.
+- **Telegram**: aktualizace záznamu jde do kanálu hned jen tehdy, když nová
+  položka historie nese `novySignal: true` (zásadní změna); ostatní
+  doplnění přijdou souhrnně v přehledu dne.
+
 ### Typy útoků a rady občanům (doplněno 3. 11. 2026)
 
 Stránka `/typy-utoku/` řadí typy útoků podle naší evidence (doložené
