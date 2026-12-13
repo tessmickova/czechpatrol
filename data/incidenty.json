@@ -17169,8 +17169,8 @@
   {
     "id": "i-2026-12-10-kyberutok-ministerstvo-vnitra",
     "slug": "cesko-kyberutok-ministerstvo-vnitra-vypadek-dokladu-2026",
-    "titulek": "Česko: ministerstvo vnitra po kybernetickém útoku odpojilo své systémy; úřady nevyřídí občanské průkazy, pasy, řidičáky ani evidenci obyvatel, nejdou ani Portál občana a eDoklady",
-    "kratkyTitulek": "Kyberútok na vnitro: úřady nevyřídí doklady, nejde Portál občana ani eDoklady",
+    "titulek": "Česko: po kybernetickém útoku na ministerstvo vnitra jsou systémy pro doklady a evidenci obyvatel od 12. 12. znovu v provozu; Portál občana, Portál veřejné správy a eDoklady se postupně zpřístupňují",
+    "kratkyTitulek": "Kyberútok na vnitro: doklady se znovu vyřizují, portály se postupně obnovují",
     "zeme": "Česko",
     "kodZeme": "CZ",
     "kategorie": [
@@ -17179,7 +17179,7 @@
     ],
     "datumUdalosti": "2026-12-10T00:00:00Z",
     "datumZjisteni": "2026-12-10T00:00:00Z",
-    "aktualizovano": "2026-12-11T09:36:07.792Z",
+    "aktualizovano": "2026-12-13T06:28:21.298Z",
     "zavaznost": "O1",
     "jistota": "vysoka",
     "stav": "probiha",
@@ -17187,6 +17187,7 @@
     "puvodce": "neznamy",
     "druh": "pripad",
     "fakta": [
+      "V sobotu 12. 12. ministr Metnar oznámil, že systémy evidence obyvatel, občanských a řidičských průkazů a pasů jsou plně obnoveny; Portál občana a eDoklady od soboty postupně zpřístupňuje DIA.",
       "Ve čtvrtek 10. 12. 2026 krátce před 18. hodinou ministerstvo vnitra oznámilo kybernetický útok a odpojilo své systémy. Nejdou weby ministerstva, policie a hasičů a podle DIA ani Portál občana, Portál veřejné správy a eDoklady.",
       "Úřady nevyřídí občanské průkazy, pasy, řidičské průkazy ani evidenci obyvatel; ministerstvo mluví o preventivní odstávce. Zasedá krizový štáb ministra vnitra, pomáhá NÚKIB.",
       "Policie a hasiči podle ministerstva pracují bez omezení a tísňové linky fungují normálně.",
@@ -17194,7 +17195,7 @@
     ],
     "neznameho": [
       "Kdo útok provedl a jak, ministerstvo ani NÚKIB neuvedly.",
-      "Kdy se služby obnoví, ministerstvo zatím neřeklo. Jeho krizová linka je 950 819 500 (10–19 h)."
+      "Zda jsou už zpět všechny weby ministerstva, policie a hasičů, zdroje zatím neuvádějí."
     ],
     "vyznam": "",
     "eskalacniSpousteče": [],
@@ -17255,6 +17256,38 @@
         "publikovano": "2026-12-11T00:00:00Z",
         "primarni": false,
         "jazyk": "cs"
+      },
+      {
+        "nazev": "Novinky — Metnar: Systémy vnitra včetně občanek, pasů a řidičáků jsou plně obnoveny",
+        "url": "https://www.novinky.cz/clanek/domaci-metnar-systemy-vnitra-vcetne-obcanek-pasu-a-ridicaku-jsou-plne-obnoveny-40613523",
+        "typ": "media",
+        "publikovano": "2026-12-12T09:41:17Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Novinky — Po kybernetickém útoku se postupně zpřístupňují státní weby",
+        "url": "https://www.novinky.cz/clanek/domaci-uzivatelum-se-po-kybernetickem-utoku-postupne-zpristupnuji-portaly-obcana-a-verejne-spravy-40613557",
+        "typ": "media",
+        "publikovano": "2026-12-12T17:52:47Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ČTK — DIA: Po útoku se zpřístupňují portály občana, veřejné správy, eDoklady",
+        "url": "https://www.ceskenoviny.cz/zpravy/dia-po-utoku-se-zpristupnuji-portaly-obcana-verejne-spravy-edoklady/2913857",
+        "typ": "wire",
+        "publikovano": "2026-12-12T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Seznam Zprávy — Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady",
+        "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-po-kyberutoku-se-zpristupnuji-portaly-obcana-verejne-spravy-ci-edoklady-322789",
+        "typ": "media",
+        "publikovano": "2026-12-12T18:46:01Z",
+        "primarni": false,
+        "jazyk": "cs"
       }
     ],
     "souvisejici": [],
@@ -17262,6 +17295,11 @@
       {
         "kdy": "2026-12-11T09:36:07.792Z",
         "text": "Ověřeno a zveřejněno na pokyn provozovatelky; přehled úřadů podle krajů na /vypadky-uradu/.",
+        "novySignal": true
+      },
+      {
+        "kdy": "2026-12-13T06:28:21.298Z",
+        "text": "Systémy pro doklady a evidenci obyvatel obnoveny (ministr Metnar, 12. 12.); Portál občana, Portál veřejné správy a eDoklady se postupně zpřístupňují (DIA). Přehled Výpadky úřadů aktualizován.",
         "novySignal": true
       }
     ],
