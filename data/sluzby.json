@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-14T08:03:16.890Z",
+  "aktualizovano": "2026-12-14T08:33:33.724Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "Network Performance Issues in Luoyang Beijiao, China",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg",
+          "aktualizovano": "2026-12-14T08:16:20.084Z"
+        },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "odkaz": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
@@ -18,7 +23,7 @@
         "Ahmedabad, India - (AMD)",
         "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-14T08:03:16.890Z",
+      "zkontrolovano": "2026-12-14T08:33:33.724Z",
       "chyba": null
     },
     {
@@ -27,7 +32,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-14T08:03:16.890Z",
+      "zkontrolovano": "2026-12-14T08:33:33.724Z",
       "chyba": null
     },
     {
@@ -36,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-14T08:03:16.890Z",
+      "zkontrolovano": "2026-12-14T08:33:33.724Z",
       "chyba": null
     }
   ]
