@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-14T10:00:48.238Z",
+  "kdy": "2026-12-14T10:30:46.643Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -105,11 +105,10 @@
     },
     {
       "klic": "cnb",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "ctu",
@@ -258,5 +257,5 @@
       "vysledek": "ok"
     }
   ],
-  "novychVeFronte": 0
+  "novychVeFronte": 1
 }

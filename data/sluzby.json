@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-14T10:02:49.211Z",
+  "aktualizovano": "2026-12-14T10:32:40.441Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,16 +18,25 @@
         "Ahmedabad, India - (AMD)",
         "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-14T10:02:49.211Z",
+      "zkontrolovano": "2026-12-14T10:32:40.441Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
-      "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-14T10:02:49.211Z",
+      "stav": "omezeni",
+      "popis": "Partially Degraded Service",
+      "incidenty": [
+        {
+          "nazev": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region",
+          "odkaz": "https://stspg.io/1r2s3401c8z8",
+          "aktualizovano": "2026-12-14T02:29:48.106-08:00"
+        }
+      ],
+      "postizene": [
+        "Calling (Inbound/Outbound)",
+        "Zoom Phone - HONG KONG/CHINA"
+      ],
+      "zkontrolovano": "2026-12-14T10:32:40.441Z",
       "chyba": null
     },
     {
@@ -36,7 +45,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-14T10:02:49.211Z",
+      "zkontrolovano": "2026-12-14T10:32:40.441Z",
       "chyba": null
     }
   ]
