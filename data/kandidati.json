@@ -2339,42 +2339,240 @@
     }
   },
   {
-    "id": "k-57b362213f3ad4e2",
-    "zachyceno": "2026-11-23T16:02:49.692Z",
-    "publikovano": "2026-11-23T12:31:00.000Z",
+    "id": "k-302381f6ccc91734",
+    "zachyceno": "2026-12-14T12:33:13.473Z",
+    "publikovano": "2026-12-14T12:25:00.000Z",
     "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/11/23/8064207/",
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-domov/hasici-evakuovali-pres-50-lidi-z-cernosickeho-stadionu-nadychali-se-oxidu_2612141325_raf",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Poland to summon Russian ambassador after three Russian missiles breached its airspace",
-    "titulekPuvodni": "Poland to summon Russian ambassador after three Russian missiles breached its airspace",
-    "shrnuti": "Maciej Wewiór has said Poland will summon Ambassador Georgy Mikhno once military and intelligence procedures conclude following the 20 November airspace violation.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "Hasiči evakuovali přes 50 lidí z černošického stadionu. Nadýchali se oxidu uhličitého",
+    "titulekPuvodni": "Hasiči evakuovali přes 50 lidí z černošického stadionu. Nadýchali se oxidu uhličitého",
+    "shrnuti": "Čtyřiačtyřicet dětí a osm dospělých bylo v pondělí dopoledne evakuováno ze zimního stadionu v Černošicích u Prahy. Důvodem byly zvýšené hodnoty oxidu uhličitého, řekla mluvčí krajských hasičů Jana Deylová. Osmi dětem se udělalo nevolno, skončily v péči záchranné služby. Podle mluvčího krajských zách",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
     "kategorie": [
-      "drony",
+      "cr"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "evakuova+hasic"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-14T12:33:16.482Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-3f3cc30192be2926",
+    "zachyceno": "2026-12-14T12:33:14.205Z",
+    "publikovano": "2026-12-14T12:23:22.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | First Thing",
+    "titulekPuvodni": "G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | First Thing",
+    "shrnuti": "The risk of AI-fueled cyber-attacks is high on the agenda in a meeting that Russian president will address via video link. Plus, seven great video games to play with your children this Christmas Good morning. World leaders have urged AI giants to bring the technology to heel as they landed in Miami ",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "kyber",
+      "hybridni",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "airspace violation",
-      "violat+airspace",
-      "airspace",
+      "cyber-attack",
+      "putin+german+threat",
+      "cyber",
       "russia"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "breached+airspace"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Warsaw prepares to summon Russian envoy after three Kh-101 missiles entered Polish airspace | Ukrainska Pravda\nStock photo: Getty Images\nPoland's Ministry of Foreign Affairs will summon Russian Ambassador in Warsaw, Georgy Mikhno, in connection with the violation of Polish airspace by three Russian missiles on 20 November.\nSource: Polish media outlet Onet , citing Foreign Ministry spokesperson Maciej Wewiór, as reported by European Pravda\nDetails: The ministry's spokesperson told journalists on Monday that \"the Ambassador of the Russian Federation will be summoned, but first certain procedures must be completed, including by the military and intelligence services\".\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\"The aim is not to summon merely for the sake of summoning,\" Wewiór added.\nBackground:\nThe ambassador is being summoned over an incident in which Russian missiles violated Polish airspace during attacks on Ukraine on 20 November. Debris from Kh-101 cruise missiles was found at three locations: Nowy Lipowiec in Lublin Voivodeship, and Rudnik nad Sanem and Mołodycz in Subcarpathian Voivodeship.\nOn 21 November, Polish Foreign Minister Radosław Sikorski announced that the government would express…",
-      "stazeno": "2026-11-23T16:02:50.036Z",
+      "text": "First Thing: G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | US news | The Guardian\nSkip to main content Skip to navigation\nPresident Donald Trump speaks during a meeting with Saudi Arabian ministers in Miami before the G20 summit. Photograph: Mandel Ngan/AFP/Getty Images\nView image in fullscreen\nPresident Donald Trump speaks during a meeting with Saudi Arabian ministers in Miami before the G20 summit. Photograph: Mandel Ngan/AFP/Getty Images\nFirst Thing: G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit\nThe risk of AI-fueled cyber-attacks is high on the agenda in a meeting that Russian president will address via video link. Plus, seven great video games to play with your children this Christmas\nGood morning. World leaders have urged AI giants to bring the technology to heel as they landed in Miami for the G20 summit, with its unchecked rise expected to dominate the agenda. The leaders of Australia, Canada, Germany and Mexico met top tech CEOs, calling on them to help governments resist cyber-attacks being supercharged by frontier AI models.\nAustralia’s prime, minister, Anthony Albanese said: “The world’s major AI…",
+      "stazeno": "2026-12-14T12:33:16.544Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-ecaf7150e0c0942c",
+    "zachyceno": "2026-12-14T12:33:13.592Z",
+    "publikovano": "2026-12-14T12:20:00.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-sabotaz-srbsko-je-pro-ruske-rozvedciky-bezpecnym-tylem-322862",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Sabotáž? Srbsko je pro ruské rozvědčíky bezpečným týlem",
+    "titulekPuvodni": "Sabotáž? Srbsko je pro ruské rozvědčíky bezpečným týlem",
+    "shrnuti": "Zatím není jasné, co způsobilo mohutnou explozi v muniční továrně ve městě Barič. Srbští politici nevylučují sabotáž.",
+    "kodZeme": "RS",
+    "zeme": "Srbsko",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotaz",
+      "explozi",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Sabotáž? Srbsko je pro ruské rozvědčíky bezpečným týlem - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nSabotáž? Srbsko je pro ruské rozvědčíky bezpečným týlem\nMartin Novák\n4:29\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nTovárna v Bariči a její okolí jsou po explozi totálně zdevastované. Video: Reuters\n13:20\nZatím není jasné, co způsobilo mohutnou explozi v muniční továrně ve městě Barič. Srbští politici nevylučují sabotáž.\nČlánek\nVyšetřování sobotní masivní exploze továrny na munici v srbském městě Barič teprve začíná. Bývalý srbský prezident Aleksandar Vučič označil výbuch za „podezřelý.“\nReklama\nPodobně se vyjádřil ministr vnitra Bratislav Gašič: „Nevylučuji žádnou příčinu exploze včetně sabotáže.“ Ve hře tak zůstávají i další vyšetřovací verze, jako nedbalost nebo technická chyba.\nPři sérií explozí zahynulo nejméně čtrnáct lidí a přes 1800 obyvatel Bariče utrpělo zranění. Pokud se potvrdí varianta záměrného zničení továrny, na seznamu podezřelých nebude chybět Rusko.\nRuská vojenská rozvědka GRU už zorganizovala několik útoků na sklady munice nebo zbrojovky v Evropě, včetně českých Vrbětic v dubnu 2021. Moskva několikrát varovala Bělehrad, že se jí nelíbí srbské…",
+      "stazeno": "2026-12-14T12:33:17.030Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-8865a0fceb84d031",
+    "zachyceno": "2026-12-14T12:33:13.512Z",
+    "publikovano": "2026-12-14T12:12:11.000Z",
+    "zdroj": {
+      "nazev": "ČT24 — hlavní zprávy",
+      "url": "https://ct24.ceskatelevize.cz/clanek/regiony/stredocesky-kraj/desitky-lidi-musely-kvuli-oxidu-uhlicitemu-ze-stadionu-v-cernosicich-380464",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Desítky lidí musely kvůli oxidu uhličitému ze stadionu v Černošicích",
+    "titulekPuvodni": "Desítky lidí musely kvůli oxidu uhličitému ze stadionu v Černošicích",
+    "shrnuti": "Čtyřiačtyřicet dětí a osm dospělých bylo dopoledne evakuováno ze zimního stadionu v Černošicích u Prahy. Osm dětí záchranáři ošetřili a převezli do nemocnic s lehkou nevolností. Důvodem byly zvýšené hodnoty oxidu uhličitého, řekla mluvčí krajských hasičů Jana Deylová.",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "cr"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "evakuova+hasic"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Desítky lidí musely kvůli oxidu uhličitému ze stadionu v Černošicích — ČT24 — Česká televize\nŽivé vysílání\nTV program\nPočasí\nTeletext\nE-shop\nVše o ČT\nTV poplatky\nKontakty\nSpravovat účet\nOblíbené pořady\nRozkoukaná videa\nPřihlásit se do TV\nOdhlásit se\nDesítky lidí musely kvůli oxidu uhličitému ze stadionu v Černošicích\nČTK\n14. 12. 2026 před 13 m minutami | Zdroj: ČTK\nStadion v Černošicích\nZdroj: Profimedia/iDnes.cz/Jiří Meixner\nČtyřiačtyřicet dětí a osm dospělých bylo dopoledne evakuováno ze zimního stadionu v Černošicích u Prahy. Osm dětí záchranáři ošetřili a převezli do nemocnic s lehkou nevolností. Důvodem byly zvýšené hodnoty oxidu uhličitého, řekla mluvčí krajských hasičů Jana Deylová.\nPodle mluvčího krajských záchranářů Marka Hylebranta záchranáři ošetřili osm dětí. „Všechny měly jen lehkou nevolnost,“ uvedl. Záchranáři je po ošetření převezli do nemocnic v pražském Motole, Krči a Hořovicích na Berounsku. „Převezli jsme je tam k dovyšetření,“ dodal.\nUdálost byla hlášena před 11:00. „Na zimním stadionu byly zjištěny nadlimitní hodnoty CO 2 . Evakuovali jsme děti, které tam byly na bruslení,“ uvedla mluvčí.\nŠtítky\nStředočeský kraj\nDomácí\nČernošice\nStadion\nOxid…",
+      "stazeno": "2026-12-14T12:33:18.131Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-ff28e25854954f95",
+    "zachyceno": "2026-12-14T12:33:14.263Z",
+    "publikovano": "2026-12-14T12:08:47.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/14/russia-hits-trains-hospitals-in-ukraine-ukraine-strikes-depots-in-taganrog-voronezh",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
+    "titulekPuvodni": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh",
+    "shrnuti": "British intelligence chiefs say Russia is likely to escalate its war in Ukraine and step up hybrid attacks across Europe in 2027 while avoiding open war with the West, as London blames Moscow for a cyberattack on its energy sector.",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "kyber",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberattack",
+      "cyber",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh | Euronews\nAdvertisement\nBy&nbsp Serhiy Dubyna\nPublished on\n14 December 2026 - 13:08 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nBritish intelligence chiefs say Russia is likely to escalate its war in Ukraine and step up hybrid attacks across Europe in 2027 while avoiding open war with the West, as London blames Moscow for a cyberattack on its energy sector.\nOvernight into Monday 14 December, Russian forces launched 123 drones at Ukraine. They included Iranian-designed Shahed attack drones and Gerbera decoys, which are used to overwhelm air defences. Ukraine's air force said (source in Russian) it shot down or jammed 93 of them, 73 of which were jet-powered. Drones hit 21 sites, and debris fell in seven other places.\nADVERTISEMENT\nADVERTISEMENT\nA Russian attack on a suburban train in Ukraine's Dnipropetrovsk region killed a woman and injured two people. Later, two more people were reported killed and seven wounded in Dnipro, the regional capital.\n\"We once again stress: the enemy is deliberately shelling transport... Commuter trains,…",
+      "stazeno": "2026-12-14T12:33:19.447Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-14822d0612729c2e",
+    "zachyceno": "2026-12-14T12:33:14.690Z",
+    "publikovano": "2026-12-14T12:07:32.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/europe-chyba-tnt-znicenie-srbskej-tovarne-stazi-vyrobu-municie-a-zvysi-zavislost-od-dovozu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Európe chýba TNT. Zničenie srbskej továrne sťaží výrobu munície a zvýši závislosť od dovozu",
+    "titulekPuvodni": "Európe chýba TNT. Zničenie srbskej továrne sťaží výrobu munície a zvýši závislosť od dovozu",
+    "shrnuti": "Mohlo ísť o nedbalosť aj sabotáž, vravia úrady.",
+    "kodZeme": "RS",
+    "zeme": "Srbsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotaz"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-14T12:33:19.479Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-0fefaff042365872",
+    "zachyceno": "2026-12-14T12:33:16.256Z",
+    "publikovano": "2026-12-14T12:04:21.000Z",
+    "zdroj": {
+      "nazev": "G4Media (Rumunsko)",
+      "url": "https://www.g4media.ro/polonia-inaspreste-masurile-de-siguranta-pentru-productia-de-tnt-in-urma-exploziilor-din-serbia-14-morti-peste-1-700-de-raniti-si-distrugeri-grave-la-sute-de-locuinte.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Polonia înăsprește măsurile de siguranţă pentru producţia de TNT, în urma exploziilor din Serbia / 14 morţi, peste 1.700 de răniţi şi distrugeri grave la sute de locuinţe",
+    "titulekPuvodni": "Polonia înăsprește măsurile de siguranţă pentru producţia de TNT, în urma exploziilor din Serbia / 14 morţi, peste 1.700 de răniţi şi distrugeri grave la sute de locuinţe",
+    "shrnuti": "Polonia va înăspri măsurile de siguranţă pentru producţia de trinitrotoluen (TNT), în urma seriei de explozii la o fabrică de explozibili din Serbia, care s-au soldat cu 14 morţi, peste 1.700 de răniţi şi distrugeri grave la sute de locuinţe, informează luni agenţia de știri Reuters, citată de Agerp",
+    "kodZeme": "RS",
+    "zeme": "Srbsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explozi",
+      "explozii"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Polonia înăsprește măsurile de siguranţă pentru producţia de TNT, în urma exploziilor din Serbia\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Articole » Polonia înăsprește măsurile de siguranţă pentru producţia de TNT, în urma exploziilor din Serbia / 14 morţi, peste 1.700 de răniţi şi distrugeri grave la sute de locuinţe\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPolonia înăsprește măsurile de siguranţă pentru producţia de TNT, în urma exploziilor din Serbia / 14 morţi, peste 1.700 de răniţi şi distrugeri grave la sute de locuinţe\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n14 dec. 2026 \r\n\r\n\r\n\r\n\r\nRareș Constantin &bull;\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nScreenshot\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nPolonia va înăspri măsurile de siguranţă pentru producţia de trinitrotoluen (TNT), în urma seriei de explozii la o fabrică de explozibili din Serbia, care s-au soldat cu 14 morţi, peste 1.700 de răniţi şi distrugeri grave la sute de locuinţe, informează luni agenţia de știri Reuters, citată de Agerpres.\nCu o producţie anuală de aproximativ 10.000 de tone, compania poloneză Nitro-Chem, parte a grupului polonez…",
+      "stazeno": "2026-12-14T12:33:19.517Z",
       "stav": 200
     }
   },
@@ -3335,6 +3533,42 @@
     "vyrez": {
       "text": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live | Ukraine | The Guardian\nSkip to main content Skip to navigation\nSkip to key events\nEurope live with Jakub Krupa Ukraine\nEU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at G20 – Europe live\nUkrainian president has not been invited to summit in Miami despite presence of delegation from Russia\nLIVE  Updated  1m ago\nJakub Krupa\nMon 14 Dec 2026 04.31 EST First published on Mon 14 Dec 2026 03.49 EST\nShare\nKey events\n20s ago\nDanish minister wants to see travel ban on non-essential EU travel for Russians\n15m ago\nEU should do the opposite of what Putin wants it to do, Sweden's Busch says\n33m ago\n'Appeasing an aggressor has never yielded positive results,' German foreign minister says as he calls for support for Ukraine\n43m ago\nMorning opening: EU meets to discuss Russia sanctions as Ukraine misses G20 talks in Miami\nKaja Kallas, the EU’s chief diplomat, in Brussels. Photograph: Nicolas Tucat/AFP/Getty Images\nView image in fullscreen\nKaja Kallas, the EU’s chief diplomat, in Brussels. Photograph: Nicolas Tucat/AFP/Getty Images\nFrom 43m ago\nEU foreign policy chief Kaja…",
       "stazeno": "2026-12-14T09:33:20.561Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-544fbda75ab04cd0",
+    "zachyceno": "2026-12-14T12:33:13.678Z",
+    "publikovano": "2026-12-14T09:13:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/za-kyberutokem-v-britanii-bylo-rusko-rekl-burnham-chce-kritizovat-putina/2915238?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Za kyberútokem v Británii bylo Rusko, řekl Burnham; chce kritizovat Putina",
+    "titulekPuvodni": "Za kyberútokem v Británii bylo Rusko, řekl Burnham; chce kritizovat Putina",
+    "shrnuti": "Miami/Moskva - Za červnovým kyberútokem na britskou energetickou infrastrukturu bylo téměř s jistotou Rusko, uvedl v prohlášení britský premiér Andy Burnham. Moskva toto obvinění označila za nepodložené....",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "kyber",
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberutok",
+      "obvin+rusk",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Za kyberútokem v Británii bylo Rusko, řekl Burnham; chce kritizovat Putina | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nZa kyberútokem v Británii bylo Rusko, řekl Burnham; chce kritizovat Putina\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n14.12.2026, 10:13 \r\n● aktualizace 14.12., 11:14 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIlustrační foto - Britský premiér Andy Burnham.   \r\nAP/Isabel Infantes \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMiami/Moskva - Za červnovým kyberútokem na britskou energetickou infrastrukturu bylo téměř s jistotou Rusko, uvedl v prohlášení britský premiér Andy Burnham. Moskva toto obvinění označila za nepodložené. Burnham také novinářům před dnešním zahájením summitu skupiny G20 v Miami řekl, že hlasitě odsoudí ruskou…",
+      "stazeno": "2026-12-14T12:33:20.564Z",
       "stav": 200
     }
   },
@@ -10234,240 +10468,6 @@
     "vyrez": {
       "text": "Explosion in Serbia/President Nicusor Dan: Romania stands in solidarity with Serbian people, ready to provide assistance - AGERPRES\nAgerpres – National News Agency: Current news with reliable information for a well-informed society.\nHome\nPaid news feed\nFoto Agerpres\nPress Monitoring\nBucharest\nPiaţa Presei Libere nr. 1, sector 1\nPhone: +4 021.2076.110\noffice@agerpres.ro\nExplosion in Serbia/President Nicusor Dan: Romania stands in solidarity with Serbian people, ready to provide assistance\nCategory: English\nDate: 2026-12-12 13:30:20\nFoto: SILVIU MATEI / AGERPRES FOTO\nPresident Nicusor Dan on Saturday sent a message to all those affected by the explosion in the Serbian town of Baric, conveying Romania's solidarity with the Serbian people and readiness to offer assistance. \r\n\r\n'I extend my heartfelt sympathies to all those affected by the explosion in the Serbian town of Baric. My thoughts are with everyone affected and with the emergency response teams working to provide medical assistance and manage the situation,' President Dan wrote on X platform. \r\n\r\nThe head of state also showed that 'in these difficult moments, Romania stands in solidarity with the Serbian people and stands…",
       "stazeno": "2026-12-12T12:03:35.317Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-e5efa82e42ad6c6f",
-    "zachyceno": "2026-12-12T11:32:33.771Z",
-    "publikovano": null,
-    "zdroj": {
-      "nazev": "AGERPRES (státní agentura Rumunska)",
-      "url": "https://agerpres.ro/english/2026/12/12/explosion-in-serbia-pm-niculescu-romania-stands-ready-to-provide-immediate-support-and-assistance-to--1621784",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Explosion in Serbia/PM Niculescu: Romania stands ready to provide immediate support and assistance to our neighbors",
-    "titulekPuvodni": "Explosion in Serbia/PM Niculescu: Romania stands ready to provide immediate support and assistance to our neighbors",
-    "shrnuti": "",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explosion"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Explosion in Serbia/PM Niculescu: Romania stands ready to provide immediate support and assistance to our neighbors - AGERPRES\nAgerpres – National News Agency: Current news with reliable information for a well-informed society.\nHome\nPaid news feed\nFoto Agerpres\nPress Monitoring\nBucharest\nPiaţa Presei Libere nr. 1, sector 1\nPhone: +4 021.2076.110\noffice@agerpres.ro\nExplosion in Serbia/PM Niculescu: Romania stands ready to provide immediate support and assistance to our neighbors\nCategory: English\nDate: 2026-12-12 13:11:25\nFoto: GRIGORE POPESCU / AGERPRES FOTO\nPrime Minister Luca Niculescu on Saturday voiced solidarity with Serbia and the Serbian people, following the explosion occurred in a factory near Belgrade, mentioning Romania is ready to provide immediate support and assistance. \r\n\r\n'On behalf of the Romanian Government, I express our full solidarity with Serbia and the Serbian people following the tragic explosions at a factory near Belgrade,' Niculescu wrote on X. \r\n\r\nHe send heartfelt condolences to the families of those who lost their lives, wish a swift recovery to the injured, and offer strength to the emergency response team. \r\n\r\n'Romania stands ready to provide…",
-      "stazeno": "2026-12-12T11:32:36.039Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-2c9b9f379fe36a68",
-    "zachyceno": "2026-12-12T12:03:33.054Z",
-    "publikovano": "2026-12-12T11:22:22.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-    "titulekPuvodni": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-    "shrnuti": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private c",
-    "kodZeme": "GB",
-    "zeme": "Spojené království",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "data breach",
-      "cyber"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks | Cybercrime | The Guardian\nSkip to main content Skip to navigation\nThe hotel chain Premier Inn said it was investigating ‘unauthorised access’ to customers booking information, but said no payment information was accessed. Photograph: Mike Egerton/PA\nView image in fullscreen\nThe hotel chain Premier Inn said it was investigating ‘unauthorised access’ to customers booking information, but said no payment information was accessed. Photograph: Mike Egerton/PA\nPremier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks\nFresh reports of data breaches come shortly after Ryanair said customer data had been compromised\nA spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks.\nThe development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more numerous.\nThis week, the passports of high-profile figures including Duke and Duchess of…",
-      "stazeno": "2026-12-12T12:03:35.575Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-089de680cb9abf87",
-    "zachyceno": "2026-12-12T11:32:33.425Z",
-    "publikovano": "2026-12-12T11:17:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/domaci/ministerstvo-vnitra-kyberneticky-utok-cizinecka-agenda.A261212_120023_domaci_aya#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Odbavování cizinců zamrzlo. Vnitro po kyberútoku otevře krizové pracoviště",
-    "titulekPuvodni": "Odbavování cizinců zamrzlo. Vnitro po kyberútoku otevře krizové pracoviště",
-    "shrnuti": "Ministerstvo vnitra chce v pondělí v hlavním městě zprovoznit krizové pracoviště, které bude cizincům vyřizovat neodkladné záležitosti, zejména ty spojené s vycestováním a doklady. Cizinecká agenda na pracovištích vnitra totiž po čtvrtečním kybernetickém útoku na informační systémy zatím zůstává ods",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberutok",
-      "kybernetickem utok",
-      "kybernetick"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Cizinecká agenda po kyberútoku nefunguje - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m zobrazov�ny v r�mci na�ich web�…",
-      "stazeno": "2026-12-12T11:32:36.215Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-d9c2a427ea2e0e55",
-    "zachyceno": "2026-12-12T11:32:33.428Z",
-    "publikovano": "2026-12-12T11:01:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/vyber-velkych-vybuchu-municnich-tovaren-nebo-skladist-v-evrope.A261212_103655_zahranicni_mikp#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Vrbětice, Nováky i srbský Barič. Evropa zažila řadu výbuchů muničních továren",
-    "titulekPuvodni": "Vrbětice, Nováky i srbský Barič. Evropa zažila řadu výbuchů muničních továren",
-    "shrnuti": "Při výbuších muničních továren a skladišť zemřelo v Evropě za posledních 20 let stovky lidí. K nejtragičtějším patřily exploze v tureckém Afyonkarahisaru v roce 2012, ruském Lesnoji o dva roky poté, nebo bulharské továrně na výbušniny. Dvě velké exploze zasáhly také české Vrbětice. Nejnověji otřásly",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "vybuch+munic",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Výběr velkých výbuchů muničních továren nebo skladišť v Evropě - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m…",
-      "stazeno": "2026-12-12T11:32:38.926Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c527c335dd3ef8b8",
-    "zachyceno": "2026-12-13T07:02:41.126Z",
-    "publikovano": "2026-12-12T10:45:39.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/serbia-nu-exclude-un-sabotaj-in-cazul-exploziilor-de-la-fabrica-de-langa-belgrad-ce-spune-ministrul-apararii-4076575",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Serbia nu exclude un sabotaj în cazul exploziilor de la fabrica de lângă Belgrad. Ce spune ministrul Apărării",
-    "titulekPuvodni": "Serbia nu exclude un sabotaj în cazul exploziilor de la fabrica de lângă Belgrad. Ce spune ministrul Apărării",
-    "shrnuti": "Autoritățile din Serbia nu exclud ipoteza unui sabotaj în cazul deflagrației de la fabrica de explozibili „Prva Iskra”, din localitatea Barič, lângă Belgrad. Aflat la fața locului, ministrul interimar al Apărării Bratislav Gašić a declarat, pentru postul de televiziune Nova, că în fabrică se aflau p",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explozi",
-      "explozii",
-      "sabotaj"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Serbia nu exclude un sabotaj în cazul exploziilor de la fabrica de lângă Belgrad. Ce spune ministrul Apărării | Digi24\nHOME\nȘtiri\nExterne\nSerbia nu exclude un sabotaj în cazul exploziilor de la fabrica de lângă Belgrad. Ce spune ministrul Apărării\nSerbia nu exclude un sabotaj în cazul exploziilor de la fabrica de lângă Belgrad. Ce spune ministrul Apărării\nData publicării: 12.12.2026 12:45\nDeflagraţia s-a produs în localitatea Baric, situată la sud de Belgrad, în jurul orei locale 3:30. Foto: Profimedia Images Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nAutoritățile din Serbia nu exclud ipoteza unui sabotaj în cazul deflagrației de la fabrica de explozibili „Prva Iskra”, din localitatea Barič, lângă Belgrad. Aflat la fața locului, ministrul interimar al Apărării Bratislav Gašić a declarat, pentru postul de televiziune Nova , că în fabrică se aflau puțini angajați în momentul incidentului și că verificările sunt în desfășurare. Sunt peste 700 de răniți și posibil mai mulți morți, printre care și un pompier.\n„Percheziția instalațiilor din Barič este încă în curs. La momentul exploziei, se aflau puțini angajați, iar posibilitatea unui act de sabotaj…",
-      "stazeno": "2026-12-13T08:33:24.973Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c28ddd9b329f715e",
-    "zachyceno": "2026-12-12T11:02:51.880Z",
-    "publikovano": "2026-12-12T10:35:17.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/swiat/minister-obrony-serbii-bratislav-gaszic-o-wybuchach-w-fabryce-zbrojeniowej-w-bariczu-nie-mozna-wykluczyc-sabotazu-st9384656?source=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Minister obrony Serbii o wybuchach w fabryce zbrojeniowej: nie można wykluczyć sabotażu",
-    "titulekPuvodni": "Minister obrony Serbii o wybuchach w fabryce zbrojeniowej: nie można wykluczyć sabotażu",
-    "shrnuti": "Minister obrony Serbii Bratislav Gaszić powiedział, że w sprawie serii wybuchów w fabryce zbrojeniowej pod Belgradem, \"nie można wykluczyć sabotażu\". - Czy ma to związek z problemem technicznym? Byłoby to bardzo dziwne - stwierdził w rozmowie z serbską telewizją N1 analityk wojskowy Aleksandar Radić",
-    "kodZeme": "SK",
-    "zeme": "Slovensko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotaz"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Minister obrony Serbii Bratislav Gaszić o wybuchach w fabryce zbrojeniowej w Bariczu: nie można wykluczyć sabotażu - TVN24\nSUBSKRYBUJ Przejdź do\nSzukaj\nZnaleziono 0 materiałów zawierających:\nRedakcja poleca:\nZobacz więcej wyników\nMoje konto\nPobrane materiały\nOglądaj dalej\nObserwowane\nNewslettery\nPreferencje treści\nMoje zakupy i karty\nSklep\nZrealizuj voucher\nPomoc\nZgłoś problem\nEdytuj dane\nWyloguj się\nZaloguj się\nMenu\nZamknij\nOglądaj TVN24\nNajnowsze\nFakty\nŚwiat\nPolska\nRegionalne\nWarszawa\nŁódź\nKatowice\nKraków\nPoznań\nTrójmiasto\nWrocław\nKielce\nKujawsko-pomorskie\nLublin\nLubuskie\nOlsztyn\nOpole\nRzeszów\nSzczecin\nBiałystok\nWięcej\nBiznes\nMeteo\nSport\nZdrowie\nTechnologia\nKultura i styl\nKonkret24\nKontakt24\nCiekawostki\nNewslettery\nQuizy\nTematy\nChińska ekspansja\nMęskie zdrowie\nWybory w USA\nCzytaj\nSłuchaj\nOglądaj\nWiceminister spraw wewnętrznych Serbii: mamy do czynienia z serią bardzo silnych detonacji\nŹródło wideo: Reuters, TVN24\nŹródło zdj. gł.: Reuters\nPosłuchaj artykułu Czyta lektor AI\nWykup subskrypcję TVN24+, aby posłuchać artykułu. Masz subskrypcję? Zaloguj się.\nDowiedz się więcej\nUdostępnij Facebook Kopiuj link\nDodaj do preferowanych źródeł w Google Dodaj nas do listy preferowanych źródeł…",
-      "stazeno": "2026-12-12T11:02:53.591Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-887e2ac607b668c0",
-    "zachyceno": "2026-12-12T11:32:35.916Z",
-    "publikovano": "2026-12-12T10:34:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067435/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Sabotage not ruled out in explosion at Serbian defence plant, official says",
-    "titulekPuvodni": "Sabotage not ruled out in explosion at Serbian defence plant, official says",
-    "shrnuti": "Serbia's acting defence minister Bratislav Gašić, who is at the scene of the explosion at the defence plant in Barič, has not ruled out sabotage.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotage",
-      "explosion",
-      "explosion+defence plant"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Sabotage not ruled out in explosion at Serbian defence plant, official says | Ukrainska Pravda\nPhoto: N1\nSerbia's acting defence minister Bratislav Gašić, who is at the scene of the explosion at the defence plant in Barič, has not ruled out sabotage.\nSource: Nova.rs , as reported by European Pravda\nDetails: The Defence Ministry of Serbia reported that a powerful explosion occurred at the Prva Iskra defence company in Barič at around 03:15 on Saturday morning.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote from the ministry: \"Numerous fire and rescue crews, as well as ambulance teams, are working at the scene. The evacuation of local residents is ongoing.\"\nQuote from Gašić: \"Search operations on the company's premises in Barič are continuing. A small number of employees were at the plant at the time of the explosion, and at this stage sabotage is not being ruled out.\"\nDetails: Also at the scene are Lieutenant General Tiosav Janković, Deputy Chief of the General Staff of the Serbian Armed Forces and Commander of the Air Force and Air Defence; Dr Nenad Miloradović, acting assistant minister for material resources; and company director Stanoje Biočanin.\nBackground:\nThe first explosion at the Prva…",
-      "stazeno": "2026-12-12T11:32:40.589Z",
       "stav": 200
     }
   }
