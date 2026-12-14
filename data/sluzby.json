@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-14T06:02:56.478Z",
+  "aktualizovano": "2026-12-14T06:33:14.278Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,16 +18,25 @@
         "Ahmedabad, India - (AMD)",
         "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-14T06:02:56.478Z",
+      "zkontrolovano": "2026-12-14T06:33:14.278Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
-      "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-14T06:02:56.478Z",
+      "stav": "omezeni",
+      "popis": "Partially Degraded Service",
+      "incidenty": [
+        {
+          "nazev": "Partial Outage Affecting WhatsApp Integration",
+          "odkaz": "https://stspg.io/pwb8y3v54gsk",
+          "aktualizovano": "2026-12-13T22:10:18.749-08:00"
+        }
+      ],
+      "postizene": [
+        "Zoom CX - Global",
+        "3rd Party Integration Clients (e.g. Salesforce, ServiceNow, Zendesk, Meta)"
+      ],
+      "zkontrolovano": "2026-12-14T06:33:14.278Z",
       "chyba": null
     },
     {
@@ -36,7 +45,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-14T06:02:56.478Z",
+      "zkontrolovano": "2026-12-14T06:33:14.278Z",
       "chyba": null
     }
   ]
