@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-14T10:32:40.441Z",
+  "aktualizovano": "2026-12-14T11:02:50.906Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,7 +18,7 @@
         "Ahmedabad, India - (AMD)",
         "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-14T10:32:40.441Z",
+      "zkontrolovano": "2026-12-14T11:02:50.906Z",
       "chyba": null
     },
     {
@@ -27,6 +27,11 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
+          "nazev": "Service Degradation Affecting Zoom billing & payments pages.",
+          "odkaz": "https://stspg.io/zsvtzkmr1575",
+          "aktualizovano": "2026-12-14T03:02:16.373-08:00"
+        },
+        {
           "nazev": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region",
           "odkaz": "https://stspg.io/1r2s3401c8z8",
           "aktualizovano": "2026-12-14T02:29:48.106-08:00"
@@ -34,9 +39,10 @@
       ],
       "postizene": [
         "Calling (Inbound/Outbound)",
-        "Zoom Phone - HONG KONG/CHINA"
+        "Zoom Phone - HONG KONG/CHINA",
+        "Zoom Subscriptions"
       ],
-      "zkontrolovano": "2026-12-14T10:32:40.441Z",
+      "zkontrolovano": "2026-12-14T11:02:50.906Z",
       "chyba": null
     },
     {
@@ -45,7 +51,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-14T10:32:40.441Z",
+      "zkontrolovano": "2026-12-14T11:02:50.906Z",
       "chyba": null
     }
   ]
