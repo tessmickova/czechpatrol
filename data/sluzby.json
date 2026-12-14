@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-14T11:32:59.729Z",
+  "aktualizovano": "2026-12-14T12:03:02.066Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,7 +18,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-14T11:32:59.729Z",
+      "zkontrolovano": "2026-12-14T12:03:02.066Z",
       "chyba": null
     },
     {
@@ -27,22 +27,21 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
+          "nazev": "Service Degradation Affecting Zoom billing & payments pages.",
+          "odkaz": "https://stspg.io/zsvtzkmr1575",
+          "aktualizovano": "2026-12-14T03:36:06.618-08:00"
+        },
+        {
           "nazev": "Service Degradation Affecting Zoom Phone Outbound Calls in China Region",
           "odkaz": "https://stspg.io/1r2s3401c8z8",
           "aktualizovano": "2026-12-14T03:29:14.719-08:00"
-        },
-        {
-          "nazev": "Service Degradation Affecting Zoom billing & payments pages.",
-          "odkaz": "https://stspg.io/zsvtzkmr1575",
-          "aktualizovano": "2026-12-14T03:02:16.373-08:00"
         }
       ],
       "postizene": [
         "Calling (Inbound/Outbound)",
-        "Zoom Phone - HONG KONG/CHINA",
-        "Zoom Subscriptions"
+        "Zoom Phone - HONG KONG/CHINA"
       ],
-      "zkontrolovano": "2026-12-14T11:32:59.729Z",
+      "zkontrolovano": "2026-12-14T12:03:02.066Z",
       "chyba": null
     },
     {
@@ -51,7 +50,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-14T11:32:59.729Z",
+      "zkontrolovano": "2026-12-14T12:03:02.066Z",
       "chyba": null
     }
   ]
