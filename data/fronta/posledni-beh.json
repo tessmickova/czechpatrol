@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-14T17:00:45.133Z",
+  "kdy": "2026-12-14T17:30:44.116Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -208,9 +208,9 @@
     {
       "klic": "bmi-de",
       "ok": false,
-      "stav": null,
+      "stav": 400,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
+      "chyba": "HTTP 400",
       "vysledek": "chyba"
     },
     {
