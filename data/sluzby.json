@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-14T13:32:49.074Z",
+  "aktualizovano": "2026-12-14T14:03:11.793Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,7 +18,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-14T13:32:49.074Z",
+      "zkontrolovano": "2026-12-14T14:03:11.793Z",
       "chyba": null
     },
     {
@@ -33,16 +33,19 @@
         }
       ],
       "postizene": [],
-      "zkontrolovano": "2026-12-14T13:32:49.074Z",
+      "zkontrolovano": "2026-12-14T14:03:11.793Z",
       "chyba": null
     },
     {
       "klic": "discord",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
+      "stav": "omezeni",
+      "popis": "Partially Degraded Service",
       "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-14T13:32:49.074Z",
+      "postizene": [
+        "Tax Calculation Service",
+        "Third-party"
+      ],
+      "zkontrolovano": "2026-12-14T14:03:11.793Z",
       "chyba": null
     }
   ]

@@ -2295,47 +2295,183 @@
     }
   },
   {
-    "id": "k-ec8ebcb08c430892",
-    "zachyceno": "2026-11-23T16:02:45.905Z",
-    "publikovano": "2026-11-23T14:00:00.000Z",
+    "id": "k-afb8f2d61eeedff9",
+    "zachyceno": "2026-12-14T14:03:06.978Z",
+    "publikovano": "2026-12-14T13:56:44.000Z",
     "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-svet/polska-ochrana-se-bude-posilovat-rika-k-dalsim-moznym-krokum-aliance_2611231500_eml",
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-vybuch-diplomat-propagandista-informace-kolem-exploze-v-barici-zacinaji-zapadat-do-sebe-40613764",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Polská ochrana se bude posilovat, říká k dalším možným krokům Aliance generálporučík Macko",
-    "titulekPuvodni": "Polská ochrana se bude posilovat, říká k dalším možným krokům Aliance generálporučík Macko",
-    "shrnuti": "Varšava brzy dostane od spojenců silnou podporu na ochranu své východní hranice, oznámil polský ministr obrany Władysław Kosiniak-Kamysz poté, co ruské rakety narušily tamní vzdušný prostor. „Jakmile operujete v ukrajinském vzdušném prostoru a nemáte na to mandát Rady bezpečnosti OSN, může vás druhá",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "Výbuch, diplomat, propagandista. Informace kolem exploze v Bariči začínají zapadat do sebe",
+    "titulekPuvodni": "Výbuch, diplomat, propagandista. Informace kolem exploze v Bariči začínají zapadat do sebe",
+    "shrnuti": "Zkáza srbského města Barič a tamní továrny na trhaviny může souviset s pobytem ruského diplomata, který byl po výbuších muničních skladů vyhoštěn z Bulharska. Ruský propagandista na svém telegramovém vláknu prakticky přiznal, že Moskva měla zájem na likvidaci srbské zbrojovky, jejíž produkce je klíč",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
     "kategorie": [
-      "drony",
-      "nato",
-      "hranice",
+      "sabotaz",
+      "zpravodajske",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "narusil+vzdusny prostor",
-      "vzdusny prostor",
-      "aliance",
-      "hranice",
+      "vybuch",
+      "exploze",
+      "vyhost",
+      "vybuch+zbrojovk",
       "rusk"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "narusil+vzdusny prostor"
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Výbuch, diplomat, propagandista. Informace kolem exploze v Bariči začínají zapadat do sebe - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nVýbuch, diplomat, propagandista. Informace kolem exploze v Bariči začínají zapadat do sebe\nTaťána Voců\neBook\nSdílet\nDnes 14. 12., 14:56\nZkáza srbského města Barič a tamní továrny na trhaviny může souviset s pobytem ruského diplomata, který byl po výbuších muničních skladů vyhoštěn z Bulharska. Ruský propagandista na svém telegramovém vláknu prakticky přiznal, že Moskva měla zájem na likvidaci srbské zbrojovky, jejíž produkce je klíčová pro dodávky dělostřelecké munice pro Ukrajinu. V pondělí měl z továrny Prva Iskra podle srbské agentury Beta odjet český kamion se 16 tunami výbušnin.\nZáběry z exploze v průmyslovém areálu u Bělehradu Video: Síť X\nČlánek\nJmenuje se Alexandr Krasij a jeho kariéra v ruských diplomatických službách je výbušná, a to doslova. Podle Rádia Svobodná Evropa/Rádia Svoboda (RFE/RL) v současné době slouží na ruské ambasádě v Bělehradě jako zástupce vojenského přidělence.\nReklama\nPředtím pracoval na ruské ambasádě v Sofii, ale v dubnu 2021 jej Bulharsko prohlásilo za nežádoucí osobu v souvislosti se špionážním skandálem…",
+      "stazeno": "2026-12-14T14:03:09.920Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-77156191ddc455c3",
+    "zachyceno": "2026-12-14T14:03:08.118Z",
+    "publikovano": "2026-12-14T13:56:36.000Z",
+    "zdroj": {
+      "nazev": "Denník N (Slovensko)",
+      "url": "https://dennikn.sk/5909719/vyvoj-bojov-1754-den-rusi-v-kyjive-zabili-vojaka-s-najvyssou-hodnostou-za-desat-rokov-hrdina-ukrajiny-zomrel-pri-vybuchu-auta/",
+      "typ": "media",
+      "primarni": false
     },
+    "titulek": "Vývoj bojov (1754. deň): Rusi v Kyjive zabili vojaka s najvyššou hodnosťou za desať rokov – Hrdina Ukrajiny zomrel pri výbuchu auta",
+    "titulekPuvodni": "Vývoj bojov (1754. deň): Rusi v Kyjive zabili vojaka s najvyššou hodnosťou za desať rokov – Hrdina Ukrajiny zomrel pri výbuchu auta",
+    "shrnuti": "Rusi spáchali atentát na ukrajinského generála, vojaka s vyššou hodnosťou nezabili desať rokov. Za rok otrávili agenti najatí Ruskom 60 ukrajinských vojakov. Rusi šírili AI obrázok, ktorý mal dokázať, že ich vojaci sú na hranici mesta Zaporižžia. Autor si však pomýlil vstupy do mesta a vojakov umies",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "hranice",
+      "vojsko",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch",
+      "hranic+vojak",
+      "vojak",
+      "vojaci",
+      "rusk"
+    ],
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
       "text": "",
-      "stazeno": "2026-11-23T16:02:49.880Z",
+      "stazeno": "2026-12-14T14:03:11.028Z",
       "stav": 403,
       "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-13df2a9586f30f57",
+    "zachyceno": "2026-12-14T14:03:06.981Z",
+    "publikovano": "2026-12-14T13:55:56.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-hlavni-mesto-praha-unikat-ze-108-panelu-je-zpet-v-prazskem-metru-na-florenc-se-vratila-slavna-kamenna-mozaika-40613753",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Unikát ze 108 panelů je zpět v pražském metru. Na Florenc se vrátila slavná kamenná mozaika",
+    "titulekPuvodni": "Unikát ze 108 panelů je zpět v pražském metru. Na Florenc se vrátila slavná kamenná mozaika",
+    "shrnuti": "Zachycuje hrdinství československých vojáků v prvním bojovém nasazení na východní frontě proti Hitlerovi. Pražská kamenná mozaika Bitva u Sokolova od umělce Saura Ballardiniho a malíře Oldřicha Oplta je nyní po pěti letech opět k vidění po modernizaci vestibulu stanice metra Florenc v části u autobu",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "vojsko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vojak+nasazen",
+      "vojak"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Unikát ze 108 panelů je zpět v pražském metru. Na Florenc se vrátila slavná kamenná mozaika - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nUnikát ze 108 panelů je zpět v pražském metru. Na Florenc se vrátila slavná kamenná mozaika\nJan Šponar\neBook\nSdílet\nDnes 14. 12., 14:55\nZachycuje hrdinství československých vojáků v prvním bojovém nasazení na východní frontě proti Hitlerovi. Pražská kamenná mozaika Bitva u Sokolova od umělce Saura Ballardiniho a malíře Oldřicha Oplta je nyní po pěti letech opět k vidění po modernizaci vestibulu stanice metra Florenc v části u autobusového nádraží.\nFoto: Jan Šponar, Novinky\nMozaika po zrestaurování ve vestibulu stanice metra Florenc jako by záříla novotou.\nČlánek\nMozaika z roku 1974 byla před stavebními pracemi rozdělena na jednotlivé díly. Samotné restaurování zabralo zhruba 12 měsíců. Komplikované pak ale prý bylo skládání mozaiky na místě pod umělým světlem, kdy člověk nemá tak jasná barevná spojení jako na sluníčku.\nReklama\n„Díky holkám spolupracovnicím nám ale vše vyšlo a stihly jsme sešít spáry mezi panely v horní části mozaiky. Celkem 108 dílů by mělo působit jednotně, bez viditelných přechodů a spár mezi jednotlivými částmi. Tu…",
+      "stazeno": "2026-12-14T14:03:11.062Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-9095de702b350e4b",
+    "zachyceno": "2026-12-14T14:03:08.103Z",
+    "publikovano": "2026-12-14T13:42:05.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/kyberutok-na-systemy-ministerstva-vnutra-bol-vaznym-ohrozenim-cesko-bolo-hodiny-od-paralyzy-tvrdi-babis?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Kyberútok na systémy ministerstva vnútra bol vážnym ohrozením. Česko bolo hodiny od paralýzy, tvrdí Babiš",
+    "titulekPuvodni": "Kyberútok na systémy ministerstva vnútra bol vážnym ohrozením. Česko bolo hodiny od paralýzy, tvrdí Babiš",
+    "shrnuti": "Problém podľa premiéra existoval od roku 2023, pričom po jeho odhalení ho údajne niekto zatajoval.",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberutok"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-14T14:03:11.352Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-2a3bbcfe6e348381",
+    "zachyceno": "2026-12-14T14:03:06.993Z",
+    "publikovano": "2026-12-14T13:39:24.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/domaci-metnar-podekoval-babis-razne-odmitl-seznam-urcite-ne-rekl-premier-k-nabidce-pomoci-s-kyberutokem-40613746",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Metnar poděkoval, Babiš rázně odmítl. „Seznam určitě ne,“ řekl premiér k nabídce pomoci s kyberútokem",
+    "titulekPuvodni": "Metnar poděkoval, Babiš rázně odmítl. „Seznam určitě ne,“ řekl premiér k nabídce pomoci s kyberútokem",
+    "shrnuti": "Na nabídku společnosti Seznam.cz pomoci s řešením následků čtvrtečního kybernetického útoku na systémy státní správy zazněly ze strany vlády dvě různé reakce. Zatímco ministr vnitra Lubomír Metnar (za ANO) v sobotu na tiskové konferenci krok technologické společnosti ocenil, premiér Andrej Babiš (AN",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "kyber",
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberutok",
+      "kybernetickeho utok",
+      "odsoud+kyber",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Metnar poděkoval, Babiš rázně odmítl. „Seznam určitě ne,“ řekl premiér k nabídce pomoci s kyberútokem - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nMetnar poděkoval, Babiš rázně odmítl. „Seznam určitě ne,“ řekl premiér k nabídce pomoci s kyberútokem\nOndřej Krutilek\n3:42\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 14. 12., 14:39\nNa nabídku společnosti Seznam.cz pomoci s řešením následků čtvrtečního kybernetického útoku na systémy státní správy zazněly ze strany vlády dvě různé reakce. Zatímco ministr vnitra Lubomír Metnar (za ANO) v sobotu na tiskové konferenci krok technologické společnosti ocenil, premiér Andrej Babiš (ANO) ho o den později odsoudil.\nFoto: Seznam.cz\nSeznam.cz\nČlánek\n„Seznam určitě ne, ti by to akorát použili pro svoje byznysové věci,“ řekl Babiš v neděli v pořadu Partie Terezie Tománkové. Reagoval tak na nabídku firmy bezplatně poskytnout své zkušenosti při řešení dopadů kyberútoku.\nReklama\nBabiš nabídku odmítl a připomněl, že se se společností soudí. Seznam.cz předsedu vlády žaluje kvůli ochraně pověsti. Server Novinky a deník Právo patří do skupiny Seznam.cz.\nMinistr vnitra Metnar byl přitom v sobotu mnohem smířlivější. Ocenil nejen…",
+      "stazeno": "2026-12-14T14:03:11.389Z",
+      "stav": 200
     }
   },
   {
@@ -2432,6 +2568,38 @@
     "vyrez": {
       "text": "FOTO: Satelitní záběry ukazují zkázu po obřím výbuchu v Srbsku - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nFOTO: Satelitní záběry ukazují zkázu po obřím výbuchu v Srbsku\nVojtěch Man\n0:35\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 14. 12., 14:19 Barič/Srbsko\nKRÁTCE: Srbsko se vypořádává s následky obří exploze nedaleko Bělehradu, která zdemolovala továrnu i okolní domy. Satelitní záběry společnosti Vantor ukazují rozsah škod z výšky. Počet obětí sobotního výbuchu vzrostl na čtrnáct, zraněných je více než 1800 lidí, další tisíce jsou evakuovány. Příčiny stále nejsou jasné, vyšetřování převzalo státní zastupitelství pro boj s organizovaným zločinem.\nExploze továrny nedaleko Bělehradu Video: Síť X\nČlánek\nFoto: Vantor Satellite Images, ČTK/AP\n+12\nNásleduje obsah vložený z jiného webu. Zde jej můžete přeskočit.\nPřejít před obsah vložený z jiného webu.\nNásleduje obsah vložený z jiného webu. Zde jej můžete přeskočit.\nPřejít před obsah vložený z jiného webu.\nZůstaly jen holé zdi. Obyvatelé srbského Bariče se vrátili do zničených domovů\nEvropa\nSouvisející témata: Výbuch\nSrbsko\nBělehrad\nBarič\nExploze\nPostranní panel\nReklama\nReklama\nVýběr článků\nNačítám\nPostranní…",
       "stazeno": "2026-12-14T13:32:48.319Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-dc14728f178010b5",
+    "zachyceno": "2026-12-14T14:03:07.651Z",
+    "publikovano": "2026-12-14T13:17:20.000Z",
+    "zdroj": {
+      "nazev": "France 24 (anglicky)",
+      "url": "https://www.france24.com/en/video/20261214-ruins-smoulder-in-serbian-town-two-days-after-blast",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ruins smoulder in Serbian town, two days after blast",
+    "titulekPuvodni": "Ruins smoulder in Serbian town, two days after blast",
+    "shrnuti": "Serbia on Monday marked the second day of national mourning after a devastating explosion in the town of Baric early on Saturday killed at least 14 people. The cause of the blast, at a factory for explosives, has not been established so far.",
+    "kodZeme": "RS",
+    "zeme": "Srbsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ruins smoulder in Serbian town, two days after blast - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: Ruins smoulder in Serbian town, two days after blast © France 24\n00:43\nVideo content\nVideo\nRuins smoulder in Serbian town, two days after blast\nIssued on: 14/12/2026 - 14:17\nShare\nSerbia on Monday marked the second day of national mourning after a devastating explosion in the town of Baric early on Saturday killed at least 14 people. The cause of the blast, at a factory for explosives, has not been established so far.\nVideo by:\nTanishk Saha\nKeywords for this article\nSerbia\nRead more\nRead less\nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search results.\nSerbia: Death toll from factory blast rises to 13\n13/12/2026\nVideo content\nVideo\nEurope\nPrva Iskra explosives factory plays strategic role in Serbia's defence industry\n13/12/2026\nVideo content\nVideo\nEurope\nSerbia…",
+      "stazeno": "2026-12-14T14:03:11.670Z",
       "stav": 200
     }
   },
@@ -3797,6 +3965,43 @@
     "vyrez": {
       "text": "Wygrał fortunę w indyjskich „Milionerach”. W finałowym pytaniu padło pytanie o Polskę - rp.pl\n\r\nReklama\nWydarzenia\nKultura\nTelewizja\nPytanie o Polskę w indyjskich „Milionerach”. 60-latek zgarnął fortunę\nW indyjskiej wersji „Milionerów” po raz pierwszy padła główna wygrana, a ostatnie pytanie dotyczyło Polski. Zwycięzcą został 60-letni Dilip Kulkarni z Bombaju, który część nagrody planuje przeznaczyć na wsparcie edukacji młodzieży i pomoc rolnikom poszkodowanym w wyniku suszy.\nAktualizacja:\n14.12.2026 11:30\nPublikacja:\n14.12.2026 11:06\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\n60-letni Dilip Kulkarni z Bombaju został pierwszym w historii zwycięzcą indyjskich „Milionerów”\nFoto: ETimes TV / Facebook\nReklama\nReklama\nReklama\nJoanna Kamińska\n60-latek\nwygrał 10 milionów rupii, czyli równowartość ok. 450 tys. zł.\nReklama\nReklama\nCzytaj więcej\nPrawo w Polsce\nRolnik o wyroku dla komornika, który zajął mu ciągnik: „Śmiech z wymiaru sprawiedliwości”\n- To jest żadna kara, to jest śmiech z wymiaru sprawiedliwości – w ten sposób sądowy wyrok ocenił Radosław Zaremba, któremu 12 lat temu asesor komo...\nPytanie o\nPolskę w indyjskiej wersji „Milionerów”. 60-latek zdobył…",
       "stazeno": "2026-12-14T10:32:39.354Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-9b53cb8cca3fa385",
+    "zachyceno": "2026-12-14T14:03:09.846Z",
+    "publikovano": "2026-12-14T09:45:27.000Z",
+    "zdroj": {
+      "nazev": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/14/britain-blames-fsb-for-june-cyberattack-on-energy-sector-a812517",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Britain Blames FSB for June Cyberattack on Energy Sector",
+    "titulekPuvodni": "Britain Blames FSB for June Cyberattack on Energy Sector",
+    "shrnuti": "The British government claimed that the FSB unit responsible for the June attack had also targeted Poland’s power grid last December.",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "kyber",
+      "infrastruktura",
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberattack",
+      "cyber",
+      "power grid",
+      "fsb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Britain Blames FSB for June Cyberattack on Energy Sector — The Moscow Times Skip to main content\nBritish Prime Minister Andy Burnham,\nKin Cheung / Pool via REUTERS\nThe United Kingdom is “almost certain” that Russia’s FSB security service carried out a cyberattack on the British energy sector in June, Prime Minister Andy Burnham said on Monday as his government announced new sanctions in response.\nBurnham’s office said the impact of the attack was limited and that Britain’s energy supply had not been threatened. The statement added that the same FSB unit responsible for the attack had also targeted Poland’s power grid last December.\nBurnham described the June intrusion as the first Russian state-backed cyberattack on British energy infrastructure.\nThe Kremlin said the allegations were groundless.\nRead more Ksenia Maximova Went From Top Model to Anti-War Activist to London Councillor. Now She’s Wanted By Russia. Russia’s Embassy in London also rejected Burnham’s accusations, saying Moscow had “no plans, reasons or intentions to attack the United Kingdom.”\nSpeaking to reporters before arriving in Miami for this week’s G20 summit, Burnham said British intelligence was almost certain…",
+      "stazeno": "2026-12-14T14:03:11.746Z",
       "stav": 200
     }
   },
@@ -10279,207 +10484,6 @@
       "stazeno": "2026-12-12T15:03:21.063Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-fd24b282d20cfae7",
-    "zachyceno": "2026-12-12T20:03:12.696Z",
-    "publikovano": "2026-12-12T14:33:28.000Z",
-    "zdroj": {
-      "nazev": "Le Monde (Francie)",
-      "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
-    "titulekPuvodni": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
-    "shrnuti": "Une « énorme explosion » et une « série de détonations extrêmement puissantes » ont eu lieu, dans la nuit de samedi à dimanche, dans l’usine Prva Iskra. La Serbie a décrété un deuil national de trois jours.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explosion"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
-      "stazeno": "2026-12-12T20:03:14.880Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-6ae294fb5e6d4c2a",
-    "zachyceno": "2026-12-12T15:03:17.953Z",
-    "publikovano": "2026-12-12T14:32:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/metnar-problemy-prazskeho-systemu-parkovani-s-kyberutoky-na-mv-nesouvisi/2914605?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Metnar: Problémy pražského systému parkování s kyberútoky na MV nesouvisí",
-    "titulekPuvodni": "Metnar: Problémy pražského systému parkování s kyberútoky na MV nesouvisí",
-    "shrnuti": "Praha - Odstávka pražského systému zón placeného parkování nesouvisí s kybernetickými útoky, které postihly systém ministerstva vnitra. Novinářům to dnes po jednání krizového štábu svého úřadu řekl ministr...",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberutok",
-      "kybernetick"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Metnar: Problémy pražského systému parkování s kyberútoky na MV nesouvisí | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMetnar: Problémy pražského systému parkování s kyberútoky na MV nesouvisí\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n12.12.2026, 15:32 \r\n● aktualizace 12.12., 15:32 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nŽena platí u parkovacího automatu - ilustrační foto. \r\nČTK/Černý Vít \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - Odstávka pražského systému zón placeného parkování nesouvisí s kybernetickými útoky, které postihly systém ministerstva vnitra. Novinářům to dnes po jednání krizového štábu svého úřadu řekl ministr vnitra Lubomír Metnar (ANO). Vyjádření městské Technické správy komunikací (TSK) ČTK shání.\n\r\n\r\n\r\n\r\n\r\nReklama…",
-      "stazeno": "2026-12-12T15:03:21.102Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-96e6cf2ab63e3eac",
-    "zachyceno": "2026-12-13T07:02:39.511Z",
-    "publikovano": "2026-12-12T14:28:02.000Z",
-    "zdroj": {
-      "nazev": "France 24 (anglicky)",
-      "url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Deadly blast hits Serbian factory, injuring hundreds of people",
-    "titulekPuvodni": "Deadly blast hits Serbian factory, injuring hundreds of people",
-    "shrnuti": "A state of emergency has been declared after a major explosion at an explosives factory near the town of Baric, in Serbia, on Saturday. The death toll currently stands at 11, including a firefighter, while around 1,600 people have been injured. Nearby homes have been damaged, forcing authorities to ",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz",
-      "pravo"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explosion",
-      "state of emergency"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Deadly blast hits Serbian factory, injuring hundreds of people - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n01:34\nVideo content\nVideo\nDeadly blast hits Serbian factory, injuring hundreds of people\nIssued on: 12/12/2026 - 15:28\nShare\nA state of emergency has been declared after a major explosion at an explosives factory near the town of Baric, in Serbia, on Saturday. The death toll currently stands at 11, including a firefighter, while around 1,600 people have been injured. Nearby homes have been damaged, forcing authorities to evacuate residents. The town, located around 30 kilometres from the capital Belgrade, has seen widespread destruction. Serbia’s defence minister said only a small number of employees were inside the factory at the time of the blast. Authorities have also warned that drinking water in the region may be contaminated. The situation is still developing.\nVideo by:\nShirli…",
-      "stazeno": "2026-12-13T08:03:04.511Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-658b72dc69846f43",
-    "zachyceno": "2026-12-12T14:32:51.713Z",
-    "publikovano": "2026-12-12T14:28:01.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/ukmSjqN/srbska-municia-koncila-aj-na-ukrajine-co-vieme-o-vybuchu-klucoveho-zbrojarskeho-zavodu/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Srbská munícia končila aj na Ukrajine. Čo vieme o výbuchu kľúčového zbrojárskeho závodu",
-    "titulekPuvodni": "Srbská munícia končila aj na Ukrajine. Čo vieme o výbuchu kľúčového zbrojárskeho závodu",
-    "shrnuti": "Srbské úrady zatiaľ nevylúčili ani možnosť sabotáže. K tragédii došlo v čase politických zmien, keď krajina stále nemá novú vládu.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotaz",
-      "vybuch",
-      "vybuch+munic"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Srbská munícia končila aj na Ukrajine. Čo vieme o výbuchu kľúčového zbrojárskeho závodu | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-1 °C -\nBratislava\nsobota 12. 12.\n12. 12.\nOtília\nSvet dnes 12. Dec 2026 o 15:28\n3 min. čítania\nPridať do Google\nSrbská munícia končila aj na Ukrajine. Čo vieme o výbuchu kľúčového zbrojárskeho závodu\n3 fotky v galérii\nTragédia v Srbsku Zdroj: TASR/AP\nSamuel Škultéty Redaktor zahraničného oddelenia\nUložiť článok\nSrbské úrady zatiaľ nevylúčili ani možnosť sabotáže. K tragédii došlo v čase politických zmien, keď krajina stále nemá novú vládu.\nVýbuch továrne na výrobu výbušnín v srbskej obci Barič neďaleko Belehradu patrí medzi najväčšie tragédie v Srbsku za posledné roky. Explózia poškodila takmer celú obec a fotografie, ktoré obiehajú médiá, ukazujú rozsiahlu skazu. Jeden z miestnych obyvateľov prirovnal výbuch k jadrovej explózii.\nExplózia si zatiaľ vyžiadala 11 obetí a viac ako 1600 ľudí vyhľadalo lekársku pomoc. Srbskí novinári opisujú situáciu pred nemocnicami, do ktorých neustále privážajú ďalších zranených. Očakáva sa, že počet obetí ešte môže narásť.\nObyvatelia Bariču už niekoľko rokov upozorňovali na to, že nie je…",
-      "stazeno": "2026-12-12T14:32:53.997Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-4ced8afc0854cfdd",
-    "zachyceno": "2026-12-12T14:32:50.339Z",
-    "publikovano": "2026-12-12T14:22:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/belehrad-srbsko-pozar-exploze-vybuch-munice-tovarna-zraneni-mrtvi-baric-vybusniny-evakuace.A261212_132400_zahranicni_mikp/foto#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Polibek války v podbřišku Evropy. Jak po devastující vlně vzniklo město duchů",
-    "titulekPuvodni": "Polibek války v podbřišku Evropy. Jak po devastující vlně vzniklo město duchů",
-    "shrnuti": "Jako by to byly záběry ze zničeného města někde na Ukrajině. Sobotní výbuch v továrně na výbušniny v srbském městě Barić zdevastoval předměstí Bělehradu a zanechal po sobě nejméně 11 mrtvých a přibližně 1 642 zraněných lidí. Ze zničené obce se museli obyvatelé evakuovat. Rozsáhlý průmyslový areál by",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "cr"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "evakuova+rozsahl"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "iDNES.cz – s námi víte víc \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m zobrazov�ny v r�mci na�ich web� iDNES.cz, Lidovky.cz,…",
-      "stazeno": "2026-12-12T14:32:55.342Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-bfb005209389ab3a",
-    "zachyceno": "2026-12-13T07:02:39.107Z",
-    "publikovano": "2026-12-12T14:01:24.000Z",
-    "zdroj": {
-      "nazev": "Deník N",
-      "url": "https://denikn.cz/2288132/vetsi-incident-si-nepamatuji-vybuch-v-srbske-tovarne-na-vybusniny-neprezilo-jedenact-lidi-pres-1600-je-zraneno/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "„Větší incident si nepamatuji.“ Výbuch v srbské továrně nepřežilo jedenáct lidí, přes 1600 je zraněno",
-    "titulekPuvodni": "„Větší incident si nepamatuji.“ Výbuch v srbské továrně nepřežilo jedenáct lidí, přes 1600 je zraněno",
-    "shrnuti": "Tak rozsáhlou tragédii v podniku zbrojního průmyslu Evropa dlouho nezažila. Přinášíme první reakce lidí, kteří viděli explozi v srbské továrně na výbušniny naživo.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "explozi",
-      "vybuch+zbrojni"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "„Větší incident si nepamatuji.“ Výbuch v srbské továrně nepřežilo jedenáct lidí, přes 1600 je zraněno &mdash; Deník N\nZáběr z dronu zachycuje poškozené budovy v místě výbuchu v areálu průmyslového komplexu v Bariči. Foto: Marko Djurica, Reuters\nTak rozsáhlou tragédii v podniku zbrojního průmyslu Evropa dlouho nezažila. Přinášíme první reakce lidí, kteří viděli explozi v srbské továrně na výbušniny naživo.\nVíce o poslechu Deníku N\nPřidat Deník N mezi oblíbené zdroje\nNejméně jedenáct lidí zemřelo a  více než 1600 jich utrpělo zranění během série výbuchů v továrně na výbušniny Prva iskra v srbském městě Barič, zhruba dvacet kilometrů od Bělehradu.\nJde o jedinou továrnu v Srbsku, která se zabývá vysoce výkonnými vojenskými a průmyslovými výbušninami.\nExploze, které začaly dnes krátce po třetí hodině ráno, téměř zničily výrobní areál a poškodily rodinné domy v blízkosti několika kilometrů. Některé rodiny musely své domovy opustit a uchýlit se k příbuzným.\nCo tragédii přesně spustilo, zatím není známo; případ si převzalo srbské Veřejné státní zastupitelství pro organizovaný zločin. Nevyloučilo sabotáž. První detonace podle ředitele továrny Stanoje Biočanina nastala v provozu, kde…",
-      "stazeno": "2026-12-13T08:03:04.536Z",
-      "stav": 200
     }
   }
 ]
