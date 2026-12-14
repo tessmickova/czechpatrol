@@ -1,8 +1,17 @@
 {
-  "aktualizovano": "2026-12-14T15:00:47.601Z",
-  "nacteno": "2026-12-14T15:00:47.601Z",
+  "aktualizovano": "2026-12-14T15:30:44.261Z",
+  "nacteno": "2026-12-14T15:30:44.261Z",
   "stav": "pozor",
   "zpravy": [
+    {
+      "id": "modni-retezec-prisel-tyden-pred-vanoci-o-e-shop-podezriva-ha",
+      "druh": "utok",
+      "titulek": "Módní řetězec přišel týden před Vánoci o e-shop. Podezřívá hackery",
+      "vydavatel": "Novinky.cz",
+      "odkaz": "https://www.novinky.cz/clanek/ekonomika-modni-retezec-prisel-tyden-pred-vanoci-o-e-shop-podezriva-hackery-40613732",
+      "kdy": "2026-12-14T15:16:18.000Z",
+      "uredni": false
+    },
     {
       "id": "byli-jsme-hodiny-od-totalni-paralyzy-rekl-babis-ke-kyberneti",
       "druh": "utok",
@@ -40,21 +49,21 @@
       "uredni": false
     },
     {
-      "id": "system-placeneho-stani-v-praze-je-opet-v-provozu-od-patku-by",
-      "druh": "utok",
-      "titulek": "Systém placeného stání v Praze je opět v provozu. Od pátku byl vypnutý kvůli kybernetickým útokům",
-      "vydavatel": "iROZHLAS",
-      "odkaz": "https://www.irozhlas.cz/zpravy-domov/system-placeneho-stani-v-praze-je-opet-v-provozu-od-patku-byl-vypnuty-kvuli_2612141251_raf",
-      "kdy": "2026-12-14T11:51:00.000Z",
-      "uredni": false
-    },
-    {
       "id": "meta-po-vypadku-obnovuje-sluzby-instagramu-facebooku-i-whats",
       "druh": "vypadek",
       "titulek": "Meta po výpadku obnovuje služby Instagramu, Facebooku i WhatsAppu",
       "vydavatel": "Seznam Zprávy",
       "odkaz": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-uzivatele-hlasi-vypadky-instagramu-facebooku-a-whatsappu-322842",
       "kdy": "2026-12-14T06:58:18.000Z",
+      "uredni": false
+    },
+    {
+      "id": "meta-po-vypadku-obnovila-sluzby-instagramu-facebooku-i-whats",
+      "druh": "vypadek",
+      "titulek": "Meta po výpadku obnovila služby Instagramu, Facebooku i WhatsAppu",
+      "vydavatel": "ČT24",
+      "odkaz": "https://ct24.ceskatelevize.cz/clanek/svet/facebook-instagram-a-whatsapp-maji-celosvetovy-vypadek-380457",
+      "kdy": "2026-12-14T06:44:35.000Z",
       "uredni": false
     },
     {
@@ -109,15 +118,6 @@
       "vydavatel": "Živě.cz",
       "odkaz": "https://www.zive.cz/clanky/kyberneticke-utoky-ochromuji-zakladni-sluzby-tentokrat-stat-odstavil-erecept/sc-3-a-244978/default.aspx",
       "kdy": "2026-12-12T10:19:00.000Z",
-      "uredni": false
-    },
-    {
-      "id": "ceska-narodni-banka-omezuje-pristup-ke-svym-systemum-reaguje",
-      "druh": "utok",
-      "titulek": "Česká národní banka omezuje přístup ke svým systémům, reaguje na hackerský útok vedený na stát",
-      "vydavatel": "Lupa.cz",
-      "odkaz": "https://www.lupa.cz/aktuality/ceska-narodni-banka-omezuje-pristup-ke-svym-systemum-reaguje-na-hackersky-utok-vedeny-na-stat/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-      "kdy": "2026-12-11T16:00:23.000Z",
       "uredni": false
     }
   ]

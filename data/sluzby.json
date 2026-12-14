@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-14T15:02:45.626Z",
+  "aktualizovano": "2026-12-14T15:32:40.799Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,7 +18,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-14T15:02:45.626Z",
+      "zkontrolovano": "2026-12-14T15:32:40.799Z",
       "chyba": null
     },
     {
@@ -27,27 +27,25 @@
       "popis": "All Systems Operational",
       "incidenty": [
         {
-          "nazev": "Subset of users may have experienced issues with Zoom Phone Voicemail and Recording",
-          "odkaz": "https://stspg.io/vdm18nms43cr",
-          "aktualizovano": "2026-12-14T06:54:36.560-08:00"
-        },
-        {
           "nazev": "Service Degradation Affecting Zoom billing & payments pages.",
           "odkaz": "https://stspg.io/zsvtzkmr1575",
           "aktualizovano": "2026-12-14T03:36:06.618-08:00"
         }
       ],
       "postizene": [],
-      "zkontrolovano": "2026-12-14T15:02:45.626Z",
+      "zkontrolovano": "2026-12-14T15:32:40.799Z",
       "chyba": null
     },
     {
       "klic": "discord",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
+      "stav": "omezeni",
+      "popis": "Partially Degraded Service",
       "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-14T15:02:45.626Z",
+      "postizene": [
+        "Tax Calculation Service",
+        "Third-party"
+      ],
+      "zkontrolovano": "2026-12-14T15:32:40.799Z",
       "chyba": null
     }
   ]
