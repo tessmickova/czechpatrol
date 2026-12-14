@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-14T09:00:56.942Z",
+  "kdy": "2026-12-14T09:30:53.260Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -210,9 +210,9 @@
     {
       "klic": "bmi-de",
       "ok": false,
-      "stav": null,
+      "stav": 400,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
+      "chyba": "HTTP 400",
       "vysledek": "chyba"
     },
     {
@@ -247,7 +247,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 14,
+      "pocetPolozek": 15,
       "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
