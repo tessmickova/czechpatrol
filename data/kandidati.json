@@ -2256,41 +2256,74 @@
     }
   },
   {
-    "id": "k-f4b845dd5578aefb",
-    "zachyceno": "2026-11-23T16:02:46.923Z",
-    "publikovano": "2026-11-23T15:58:56.000Z",
+    "id": "k-8576fff2382b1363",
+    "zachyceno": "2026-12-14T16:02:44.528Z",
+    "publikovano": "2026-12-14T15:49:11.000Z",
     "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/11/23/finland-summons-russian-ambassador-as-it-condemns-russias-dangerous-and-reckless-actions-i",
+      "nazev": "Denník N (Slovensko)",
+      "url": "https://dennikn.sk/5904922/reporterka-zasidkovycova-o-cestach-po-juhu-ukrajiny-niektori-uz-ziju-iba-v-podzemi-aj-skolkari-maju-vsetkych-kamaratov-iba-v-telefone/",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Finland summons Russian ambassador as it condemns Russia's 'dangerous and reckless actions' in Europe",
-    "titulekPuvodni": "Finland summons Russian ambassador as it condemns Russia's 'dangerous and reckless actions' in Europe",
-    "shrnuti": "It comes after a Russian helicopter was suspected of having violated Finnish airspace on Saturday afternoon, off the coast of Loviisa.",
-    "kodZeme": "FI",
-    "zeme": "Finsko",
+    "titulek": "Reportérka Zasidkovyčová o cestách po juhu Ukrajiny: Niektorí už žijú iba v podzemí. Aj škôlkari majú všetkých kamarátov iba v telefóne",
+    "titulekPuvodni": "Reportérka Zasidkovyčová o cestách po juhu Ukrajiny: Niektorí už žijú iba v podzemí. Aj škôlkari majú všetkých kamarátov iba v telefóne",
+    "shrnuti": "Prečo ľudia neodídu z mesta, ktoré dennodenne čelí ruskému bombardovaniu? Reportérka Ilona Zasidkovyčová z Českej televízie túto otázku kládla mnohým respondentom, ktorých v posledných rokoch stretla na Ukrajine. Prednedávnom sa v Chersone zoznámila s pánom, ktorý žije so 77-ročnou imobilnou matkou.",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
     "kategorie": [
-      "drony",
+      "sabotaz",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "violat+airspace",
-      "airspace",
-      "russia"
+      "bomb",
+      "rusk"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "violated+airspace"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Finland summons Russian ambassador as it condemns Russia's 'dangerous and reckless actions' in Europe | Euronews\nAdvertisement\nBy&nbsp Nathan Rennolds\nPublished on\n23 November 2026 - 16:58 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nIt comes after a Russian helicopter was suspected of having violated Finnish airspace on Saturday afternoon, off the coast of Loviisa.\nFinland announced on Monday that it had summoned the Russian ambassador as it condemned Moscow's strikes on Ukraine and hit out at what it called Russia's \"dangerous and reckless actions\" in Europe.\nADVERTISEMENT\nADVERTISEMENT\n\"We strongly condemn Russia's illegal war of aggression and its escalating strikes against civilian targets in Ukraine. We stand in solidarity with Denmark, Poland and our other European partners,\" the foreign ministry said in a post on social media.\nIt comes after a Russian helicopter was suspected of having violated Finnish airspace on Saturday afternoon, off the coast of Loviisa.\nFinnish Defence Minister Antti Häkkänen said the incident may have been related to \"rescue or monitoring operations\" involving the Russian cargo ship…",
-      "stazeno": "2026-11-23T16:02:49.836Z",
+      "text": "",
+      "stazeno": "2026-12-14T16:02:46.436Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-926d73d337ff90f2",
+    "zachyceno": "2026-12-14T16:02:43.978Z",
+    "publikovano": "2026-12-14T15:35:35.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+    "titulekPuvodni": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+    "shrnuti": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “fir",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "kyber",
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyber-attack",
+      "cyber",
+      "fsb",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Did Russia really try to hack the UK’s energy network, and how do we know? | UK security and counter-terrorism | The Guardian\nSkip to main content Skip to navigation\nGCHQ in Gloucestershire. The intelligence agency works with MI5, MI6 and the private sector to attribute cyber-attacks. Photograph: Adrian Sherratt/Alamy\nView image in fullscreen\nGCHQ in Gloucestershire. The intelligence agency works with MI5, MI6 and the private sector to attribute cyber-attacks. Photograph: Adrian Sherratt/Alamy\nExplainer\nDid Russia really try to hack the UK’s energy network, and how do we know?\nAttributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’\nEn route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known offensive cyber-attack against Britain” by the Russian state.\nThe revelation comes amid a growing drumbeat of cyber-attacks across Europe carried out by various actors, including Iran and Russia.\nBurnham pointed the finger at FSB Centre 16, a group linked to Russia’s domestic intelligence services. But…",
+      "stazeno": "2026-12-14T16:02:46.716Z",
       "stav": 200
     }
   },
@@ -10453,39 +10486,6 @@
     "vyrez": {
       "text": "Serbia: Massive blasts at explosives factory, hundreds wounded - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n05:30\nVideo content\nVideo\nSerbia: Massive blasts at explosives factory, hundreds wounded\nIssued on: 12/12/2026 - 18:39\nShare\nA state of emergency has been declared after a major explosion at an explosives factory near the town of Baric, in Serbia, on Saturday. The death toll currently stands at 11, including a firefighter, while around 1,600 people have been injured. Nearby homes have been damaged, forcing authorities to evacuate residents. The town, located around 30 kilometres from the capital Belgrade, has seen widespread destruction. Serbia’s defence minister said only a small number of employees were inside the factory at the time of the blast. Authorities have also warned that drinking water in the region may be contaminated. The situation is still developing. Associate…",
       "stazeno": "2026-12-13T07:57:14.195Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ddddf3ae393503f5",
-    "zachyceno": "2026-12-13T07:02:39.680Z",
-    "publikovano": "2026-12-12T17:01:47.000Z",
-    "zdroj": {
-      "nazev": "ORF News (Rakousko)",
-      "url": "https://orf.at/stories/3450860/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Explosion in Serbien hinterlässt Trümmerfeld",
-    "titulekPuvodni": "Explosion in Serbien hinterlässt Trümmerfeld",
-    "shrnuti": "Die verheerende Explosion im Gebiet einer Rüstungsfabrik nahe der serbischen Hauptstadt Belgrad Samstagfrüh hat eine Spur der Verwüstung hinterlassen. Infolge der Detonationen wurden im Ort Baric mindestens elf Menschen getötet und fast 1.800 verletzt, wie der amtierende Regierungschef Djuro Macut n",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotage",
-      "explosion"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Elf Tote und fast 1.800 Verletzte: Explosion in Serbien hinterl&auml;sst Tr&uuml;mmerfeld - news.ORF.at\nElf Tote und fast 1.800 Verletzte\nExplosion in Serbien hinterlässt Trümmerfeld\nDie verheerende Explosion im Gebiet einer Rüstungsfabrik nahe der serbischen Hauptstadt Belgrad Samstagfrüh hat eine Spur der Verwüstung hinterlassen. Infolge der Detonationen wurden im Ort Baric mindestens elf Menschen getötet und fast 1.800 verletzt, wie der amtierende Regierungschef Djuro Macut nach einer Sondersitzung in Belgrad sagte. Die Ursache ist unklar, der Verteidigungsminister schließt Sabotage nicht aus. Die Regierung habe zudem eine dreitägige Staatstrauer ab Sonntag angeordnet.\n12.12.2026 18.01\nOnline seit gestern, 18.01 Uhr\n(Update: gestern, 21.21 Uhr)\nIn Onlinenetzwerken und TV-Sendern verbreitete Bilder zeigten Explosionen, die noch vom rund 30 Kilometer entfernten Belgrad aus zu sehen waren. Am Himmel leuchtete es rot und es stiegen Rauchwolken auf. Eine Augenzeugin beschrieb den Zeitpunkt der Explosion als „ein heftiges Grollen“ und „ein unglaublich helles Licht“.\n„Jede Tür wurde herausgesprengt, alle Fenster zersplitterten, sämtliche Dachziegel fielen vom Haus, das Garagentor –…",
-      "stazeno": "2026-12-13T07:57:14.276Z",
       "stav": 200
     }
   }
