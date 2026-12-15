@@ -1683,6 +1683,42 @@
     }
   },
   {
+    "id": "k-3db196fc348b4c7a",
+    "zachyceno": "2026-12-15T20:32:57.801Z",
+    "publikovano": "2026-12-15T20:15:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4195658-russia-attacks-kyiv-with-ballistic-missile-debris-falls-on-roadway-casualties-reported.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russia attacks Kyiv with ballistic missiles, debris falls on roadway, four dead",
+    "titulekPuvodni": "Russia attacks Kyiv with ballistic missiles, debris falls on roadway, four dead",
+    "shrnuti": "Explosions were heard in Kyiv as Russian forces attacked the city with ballistic missiles. Debris fell onto a roadway in the Obolonskyi district, killing at least four people and injuring three others",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion",
+      "debris+missile",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russia attacks Kyiv with ballistic missiles, debris falls on roadway, four dead\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 15 December 2026, 22:32\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nExplosions were heard in Kyiv as Russian forces attacked the city with ballistic missiles. Debris fell onto a roadway in the Obolonskyi district, killing at least four people and injuring three others\nAccording to Ukrinform, Kyiv Mayor Vitali Klitschko reported this on Telegram .\n\r\n\r\n\"Explosions in the city. The capital is under a ballistic missile attack,\" he wrote, urging residents to remain in shelters.\n\r\n\r\nKlitschko later reported that debris had fallen onto a roadway in the Obolonskyi district, as well as onto nearby kiosks and…",
+      "stazeno": "2026-12-15T20:32:57.980Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-a3bdd85e6d7fd9d2",
     "zachyceno": "2026-12-15T20:02:55.239Z",
     "publikovano": "2026-12-15T19:27:00.000Z",
@@ -10441,39 +10477,6 @@
     "vyrez": {
       "text": "Partisans destroy Russian freight locomotive in Rostov, disrupting supplies to Zaporizhzhia front\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nMonday, 14 December 2026, 02:02\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nAgents of the Atesh partisan movement carried out a successful sabotage operation in Rostov, setting a freight locomotive on fire and disrupting supplies to Russian forces on the Zaporizhzhia front.\nAccording to Ukrinform, Atesh reported this on Telegram .\n\r\n\r\nThe locomotive was completely disabled, the partisans said. The train had been prepared for dispatch to the Zaporizhzhia front to supply Russia&rsquo;s 70th, 71st and 291st Motor Rifle Regiments.\n\r\n\r\nThe Rostov railway hub is a key rear supply artery for…",
       "stazeno": "2026-12-14T00:02:55.602Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-865a8ce896f6d55c",
-    "zachyceno": "2026-12-14T12:02:49.439Z",
-    "publikovano": "2026-12-13T23:03:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/zive-tk-po-jednani-vlady/2914890?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "ŽIVĚ: TK po jednání vlády",
-    "titulekPuvodni": "ŽIVĚ: TK po jednání vlády",
-    "shrnuti": "Praha - Kybernetický útok, kvůli kterému minulý týden odstavilo ministerstvo vnitra některé své systémy, projedná dnes vláda. Na programu má i zákaz prodeje kratomu od července příštího roku. Nyní je...",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberneticky utok",
-      "kybernetick"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "ŽIVĚ: TK po jednání vlády | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nŽIVĚ: TK po jednání vlády\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n14.12.2026, 00:03 \r\n● aktualizace 14.12., 0:03 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIlustrační foto - Premiér Andrej Babiš (ANO) na tiskové konferenci po jednání vlády, 30. listopadu 2026, Praha. PC \r\nCTK/Šulová Kateřina \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - Kybernetický útok, kvůli kterému minulý týden odstavilo ministerstvo vnitra některé své systémy, projedná dnes vláda. Na programu má i zákaz prodeje kratomu od července příštího roku. Nyní je povolený prodej dospělým v licencovaných prodejnách a e-shopech, podle ministerstva zdravotnictví jich je 130. Premiér Andrej Babiš (ANO) po…",
-      "stazeno": "2026-12-14T12:03:01.359Z",
       "stav": 200
     }
   }
