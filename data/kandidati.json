@@ -1972,45 +1972,35 @@
     }
   },
   {
-    "id": "k-b4f99610cc6ed250",
-    "zachyceno": "2026-11-24T08:02:34.608Z",
-    "publikovano": "2026-11-24T05:52:00.000Z",
+    "id": "k-c5d2f9fee6baf9f7",
+    "zachyceno": "2026-12-15T06:02:46.371Z",
+    "publikovano": "2026-12-15T05:58:53.000Z",
     "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-svet/polsko-dron-bezpilotni-letoun-online-valka-na-ukrajine-rusko-ukrajina_2611240652_tez",
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-des-bombardements-sur-zaporijia-font-au-moins-neuf-blesses_6821338_3210.html",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "ONLINE: Narušení vzdušného prostoru Polska. Opět tam vletěl ruský bezpilotní letoun",
-    "titulekPuvodni": "ONLINE: Narušení vzdušného prostoru Polska. Opět tam vletěl ruský bezpilotní letoun",
-    "shrnuti": "Ruský bezpilotní letoun v noci na úterý během útoku na západní Ukrajinu krátce narušil polský vzdušný prostor. Informovala o tom agentura Reuters s tím, že polské ozbrojené síly měly povolení ho sestřelit, po změně kurzu zpět na východ tak ale neučinily.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "EN DIRECT, guerre en Ukraine : des bombardements sur Zaporijia font au moins neuf blessés",
+    "titulekPuvodni": "EN DIRECT, guerre en Ukraine : des bombardements sur Zaporijia font au moins neuf blessés",
+    "shrnuti": "Les armées russe et ukrainienne vont observer trois trêves à Noël, pour le jour de l’An et à l’occasion du Noël orthodoxe russe, dans le prolongement des annonces de Donald Trump faites la semaine dernière.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
     "kategorie": [
-      "drony",
-      "rusko"
+      "sabotaz"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "naruseni vzdusneho prostoru",
-      "sestrel",
-      "narusil+vzdusny prostor",
-      "vzdusny prostor",
-      "rusk"
+      "bomb"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "narusil+vzdusny prostor"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "",
-      "stazeno": "2026-11-24T08:02:41.810Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
+      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
+      "stazeno": "2026-12-15T06:02:47.409Z",
+      "stav": 200
     }
   },
   {
@@ -2397,6 +2387,40 @@
     "vyrez": {
       "text": "România a cerut la Bruxelles un răspuns ferm la atacurile hibride ale Rusiei. Ce conține declarația comună a UE | Digi24\nHOME\nȘtiri\nExterne\nRomânia a cerut la Bruxelles un răspuns ferm la atacurile hibride ale Rusiei. Ce conține declarația comună a UE\nRomânia a cerut la Bruxelles un răspuns ferm la atacurile hibride ale Rusiei. Ce conține declarația comună a UE\nData publicării: 15.12.2026 00:39\nMinistrul Afacerilor Externe Dan Neculăescu. Foto: Profimedia Images Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nMinistrul de Externe, Dan Neculăescu, a cerut, luni, la Consiliul Afaceri Externe de la Bruxelles, un răspuns ferm la atacurile hibride. La eveniment a fost adoptată o declaraţie comună a UE care condamnă campania hibridă a Rusiei, menţionând explicit sabotajul de la Carfil Braşov .\n„La masa Consiliului, România şi celelalte state membre au convenit declaraţia comună a UE care condamnă campania hibridă a Rusiei, menţionează explicit sabotajul din 14 septembrie de la Carfil Braşov şi reafirmă solidaritatea deplină cu ţara noastră. ​În intervenţia sa, ministrul Dan Neculăescu a cerut un răspuns colectiv ferm la atacurile hibride şi o cooperare mai…",
       "stazeno": "2026-12-14T23:03:09.906Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-2386dee0eed22728",
+    "zachyceno": "2026-12-15T06:02:47.250Z",
+    "publikovano": "2026-12-14T22:18:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067774/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russian forces strike Zaporizhzhia with guided aerial bombs, injuring nine people, including child – photos",
+    "titulekPuvodni": "Russian forces strike Zaporizhzhia with guided aerial bombs, injuring nine people, including child – photos",
+    "shrnuti": "Russian forces struck the Shevchenkivskyi and Kosmichnyi districts of Zaporizhzhia on 14 December, damaging residential and non-residential buildings. Nine people were injured and are receiving medical treatment.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian guided aerial bomb attack on Zaporizhzhia injures nine, including 13-year-old girl | Ukrainska Pravda\nA damaged building. Photo: Zaporizhzhia Oblast Defence Council\nRussian forces attacked Zaporizhzhia with guided aerial bombs on the evening of 14 December, injuring nine people, including a child.\nSource: Ivan Fedorov , co-chair of Zaporizhzhia Oblast Defence Council; Mykhailo Semikin , acting Head of Zaporizhzhia Oblast Military Administration\n\r\n\r\n\r\nDamage caused by Russia\n\r\n\r\n\r\nPhoto: Zaporizhzhia Oblast Military Administration\r\n\r\n\r\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\nQuote from Fedorov: \"Seven people, including one child, have been injured in an enemy attack on Zaporizhzhia. The Russians struck the oblast centre with guided aerial bombs.\"\nUpdate: Semikin later reported that the number of people injured had risen to nine – one child, four men and four women.\n\r\n\r\n\r\nDamage caused by Russia\n\r\n\r\n\r\nPhoto: Zaporizhzhia Oblast Military Administration\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the…",
+      "stazeno": "2026-12-15T06:02:47.601Z",
       "stav": 200
     }
   },
@@ -10150,6 +10174,38 @@
     }
   },
   {
+    "id": "k-4faef4d67eec457c",
+    "zachyceno": "2026-12-15T06:02:47.137Z",
+    "publikovano": "2026-12-13T10:09:37.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/rachete-lansate-de-bombardierele-lui-putin-au-cazut-in-rusia-expert-militar-kh-22-o-racheta-sovietica-primitiva-4077197",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Rachete lansate de bombardierele lui Putin au căzut în Rusia. Expert militar: Kh-22, o „rachetă sovietică primitivă”",
+    "titulekPuvodni": "Rachete lansate de bombardierele lui Putin au căzut în Rusia. Expert militar: Kh-22, o „rachetă sovietică primitivă”",
+    "shrnuti": "Mai multe rachete rusești de croazieră supersonice Kh-22, lansate sâmbătă dimineață de pe bombardiere strategice Tu-22M3, au suferit defecțiuni înainte de a ajunge în spațiul aerian al Ucrainei și s-au prăbușit în regiunea Briansk din Rusia, relatează surse ucrainene de monitorizare, potrivit Kyiv P",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Rachete lansate de bombardierele lui Putin au căzut în Rusia. Expert militar: Kh-22, o „rachetă sovietică primitivă” | Digi24\nHOME\nȘtiri\nExterne\nRachete lansate de bombardierele lui Putin au căzut în Rusia. Expert militar: Kh-22, o „rachetă sovietică primitivă”\nRachete lansate de bombardierele lui Putin au căzut în Rusia. Expert militar: Kh-22, o „rachetă sovietică primitivă”\nData actualizării: 13.12.2026 12:09 Data publicării: 13.12.2026 10:17\nBombardierul Tu-22M3 poate lansa rachete nucleare. Foto: tupolev.ru Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nDin articol\nKh-22, o amenințare majoră, dar extrem de nesigure Loviturile asupra infrastructurii energetice ucrainene continuă\nMai multe rachete rusești de croazieră supersonice Kh-22, lansate sâmbătă dimineață de pe bombardiere strategice Tu-22M3, au suferit defecțiuni înainte de a ajunge în spațiul aerian al Ucrainei și s-au prăbușit în regiunea Briansk din Rusia, relatează surse ucrainene de monitorizare, potrivit Kyiv Post . Potrivit unui expert militar ucrainean, Kh-22 este o „rachetă sovietică primitivă și defectuoasă”, dar cu caracteristici care o fac „imposibil de distrus”.\nSâmbătă…",
+      "stazeno": "2026-12-15T06:02:47.767Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-31be096d50c69540",
     "zachyceno": "2026-12-13T10:33:02.580Z",
     "publikovano": "2026-12-13T10:06:38.000Z",
@@ -10418,77 +10474,6 @@
     "vyrez": {
       "text": "Silničáři kvůli sněžení uzavřeli pro nákladní auta tah na Harrachov - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nSilničáři kvůli sněžení uzavřeli pro nákladní auta tah na Harrachov\nBlanka Freiwilligová , ČTK\nvybrat autory ke sledování\n1:47\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 13. 12., 10:03\nSilničáři kvůli sněžení v neděli dopoledne uzavírají pro nákladní dopravu nad 3,5 tuny hlavní silniční tah I/10 z Tanvaldu na Harrachov na Jablonecku a dál do Polska. Osobní auta a autobusy mohou trasu využít, řidiči nákladních aut by měli využít hraniční přechod v Hrádku nad Nisou na silnici I/35.\nFoto: Ludmila Žlábková, Právo\nIlustrační foto\nČlánek\nPodle Ředitelství silnic a dálnic (ŘSD) začne uzavírka platit od 10 hodin a termín jejího trvání se může měnit podle počasí. Řidiče na silničních tazích v Libereckém kraji o omezení informují proměnné dopravní značky.\nReklama\nOsmnáctikilometrový úsek silnice z Tanvaldu na Harrachov se v posledních letech pro nákladní dopravu zavírá při každém silnějším sněžení. K zablokování silnice tam stačí jediný uvízlý kamion. Na uzavření tahu do Polska přes Krkonoše upozorňuje proměnné dopravní značení na hlavních…",
       "stazeno": "2026-12-13T09:33:13.982Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-29bed88110397c94",
-    "zachyceno": "2026-12-13T09:33:04.264Z",
-    "publikovano": "2026-12-13T09:03:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-svet/zazila-jsem-bombardovani-v-roce-1999-v-porovnani-s-vybuchem-ale-nic-nebylo-rika_2612131003_adn",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zažila jsem bombardování v roce 1999. V porovnání s výbuchem to ale nic nebylo, říká obyvatelka Bariče",
-    "titulekPuvodni": "Zažila jsem bombardování v roce 1999. V porovnání s výbuchem to ale nic nebylo, říká obyvatelka Bariče",
-    "shrnuti": "V Srbsku začal třídenní státní smutek za jedenáct obětí výbuchu v továrně na třaskaviny ve městě Barič vzdáleném asi třicet kilometrů od centra Bělehradu. Při explozi bylo zraněno přes 1700 lidí, mezi oběťmi je i jeden hasič a příslušnice četnictva. Příčiny výbuchu vyšetřuje prokuratura pro organizo",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "bomb",
-      "explozi"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-13T09:33:14.673Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-46ea8dd961e2d0c1",
-    "zachyceno": "2026-12-13T12:03:54.010Z",
-    "publikovano": "2026-12-13T09:02:15.000Z",
-    "zdroj": {
-      "nazev": "ČT24 — hlavní zprávy",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/srbsko-drzi-statni-smutek-za-obeti-explozi-v-barici-380436",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Počet obětí výbuchů v srbské továrně vzrostl na třináct, píše AP",
-    "titulekPuvodni": "Počet obětí výbuchů v srbské továrně vzrostl na třináct, píše AP",
-    "shrnuti": "Počet obětí sobotních explozí v továrně na výbušniny v srbském městě Barić vzrostl na třináct poté, co záchranáři objevili další dvě těla v domech v bezprostřední blízkosti závodu, píše AP s odvoláním na tamní ministerstvo vnitra. Zraněných je téměř 1800. Příčiny se stále vyšetřují, úřady nevylučují",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz",
-      "diplomacie"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotaz",
-      "vybuch",
-      "explozi",
-      "svolal+bezpecnost"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Počet obětí výbuchů v srbské továrně vzrostl na třináct, píše AP — ČT24 — Česká televize\nŽivé vysílání\nTV program\nPočasí\nTeletext\nE-shop\nVše o ČT\nTV poplatky\nKontakty\nSpravovat účet\nOblíbené pořady\nRozkoukaná videa\nPřihlásit se do TV\nOdhlásit se\nPočet obětí výbuchů v srbské továrně vzrostl na třináct, píše AP\nČT24\n, kma\n13. 12. 2026 před 50 m minutami | Zdroj: ČT24\nNásledky explozí v továrně v srbském Bariči (13. prosince 2026)\nZdroj: Reuters/Fedja Grulovic\nPočet obětí sobotních explozí v továrně na výbušniny v srbském městě Barić vzrostl na třináct poté, co záchranáři objevili další dvě těla v domech v bezprostřední blízkosti závodu, píše AP s odvoláním na tamní ministerstvo vnitra. Zraněných je téměř 1800. Příčiny se stále vyšetřují, úřady nevylučují lidskou chybu ani sabotáž. Úřadující prezident Aleksandar Čupić na nedělní odpoledne svolal zasedání Rady národní bezpečnosti. V zemi začal platit třídenní smutek.\nHlavním úkolem zůstává sanace místa s cílem zabránit dalšímu šíření ohně a zajištění pomoci pro evakuované.\n„Úřady prozatím neuvedly žádnou konkrétní příčinu jako jasně definovaný výsledek vyšetřování. Nadále pracují se třemi hlavními verzemi, tedy lidské pochybení,…",
-      "stazeno": "2026-12-13T12:04:02.680Z",
       "stav": 200
     }
   }
