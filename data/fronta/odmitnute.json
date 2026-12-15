@@ -1,5 +1,1354 @@
 [
   {
+    "id": "k-68ff3722bf7affba",
+    "zachyceno": "2026-12-15T13:02:51.865Z",
+    "publikovano": "2026-12-15T13:02:00.000Z",
+    "zdroj": {
+      "nazev": "Rzeczpospolita (Polsko)",
+      "url": "https://pro.rp.pl/faktury-vat/art45638161-dostales-minusowa-fakture-korygujaca-musisz-zmniejszyc-odliczenie-vat",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Dostałeś minusową fakturę korygującą? Musisz zmniejszyć odliczenie VAT",
+    "shrnuti": "Przedsiębiorca nie może zignorować faktury korygującej. Jeśli sprzedawca zmniejszył w niej podstawę opodatkowania i podatek należny, nabywca powinien obniżyć swój VAT naliczony.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d17f7309ce65cb5e",
+    "zachyceno": "2026-12-15T13:02:50.728Z",
+    "publikovano": "2026-12-15T13:01:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/zpravy/domaci/snemovna-zahranicni-vojenske-mise-mimoradna-schuze.A261215_040124_domaci_kop#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Poslanci budou schvalovat zahraniční vojenské mise, jednání o nich odložila SPD",
+    "shrnuti": "Návrh zahraničních misí Armády České republiky na další dva roky mají na mimořádné schůzi Sněmovny schvalovat poslanci. Schvalování misí Sněmovna přerušila koncem listopadu na návrh šéfa poslanců SPD Radima Fialy. Návrh předpokládá snížení počtu vojáků vyčleněných k obraně východního křídla NATO.",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [
+      "nato",
+      "vojsko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-a78ad94bda58b638",
+    "zachyceno": "2026-12-15T13:02:52.202Z",
+    "publikovano": "2026-12-15T13:01:00.000Z",
+    "zdroj": {
+      "nazev": "Helsingin Sanomat (Finsko)",
+      "url": "https://www.hs.fi/urheilu/art-2000012481468.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "HS-analyysi | Sebastian Ahon mahtivireen takaa löytyy ketju­kaveri, joka on ymmärretty NHL:ssä väärin",
+    "shrnuti": "Peliaikaansa suhteutettuna Aho on tehnyt viidellä viittä vastaan pisteitä lähes 50 prosenttia tehokkaammin kuin viime kaudella, kirjoittaa NHL-kirjeenvaihtaja Teemu Suvinen.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-147b8576dbd104a3",
+    "zachyceno": "2026-12-15T13:02:53.089Z",
+    "publikovano": "2026-12-15T13:01:00.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/actualitate/justitie/calin-georgescu-ajunge-azi-de-doua-ori-in-fata-judecatorilor-fostul-candidat-incearca-sa-scape-de-arestul-la-domiciliu-4079989",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Călin Georgescu ar putea rămâne în arest la domiciliu de Crăciun. Tribunalul Ilfov i-a respins cererea de plasare sub control judiciar",
+    "shrnuti": "Călin Georgescu încearcă să scape de arestul la domiciliu și de brățara electronică de monitorizare, în timp ce procurorii cer prelungirea acestei măsuri în dosarul de înșelăciune. Fostul candidat la alegerile prezidențiale a avut marți un termen și în dosarul în care este acuzat de propagandă legio",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ccea1e05fd9293fb",
+    "zachyceno": "2026-12-15T13:02:51.522Z",
+    "publikovano": "2026-12-15T13:00:55.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000354370/eu-parlament-stimmt-fuer-lockerung-des-verbrenner-aus?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "EU-Parlament stimmt für Lockerung des \"Verbrenner-Aus\"",
+    "shrnuti": "Eine Mehrheit der Abgeordneten stimmte dafür, nach der bisherigen Frist 2035 weiter neue Fahrzeuge mit Verbrennermotor zuzulassen",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-7c84a1964acc3f88",
+    "zachyceno": "2026-12-15T13:02:51.816Z",
+    "publikovano": "2026-12-15T13:00:33.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/nfSLZPM/europska-prokuratura-vysetruje-na-slovensku-rozsiahly-danovy-a-colny-podvod-s-dovozom-chladiacich-plynov-z-ciny/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Európska prokuratúra vyšetruje na Slovensku rozsiahly daňový a colný podvod s dovozom chladiacich plynov z Číny",
+    "shrnuti": "Organizovaná skupina takmer tri roky zneužívala colný režim EÚ na fiktívny dovoz a vývoz fluórovaných skleníkových plynov z Číny. Hoci na papieri opúšťali Úniu cez európske prístavy, v skutočnosti končili v chladiacich zariadeniach na európskom trhu.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-a511771124dc91ac",
+    "zachyceno": "2026-12-15T13:02:51.956Z",
+    "publikovano": "2026-12-15T13:00:27.000Z",
+    "zdroj": {
+      "nazev": "HVG (Maďarsko)",
+      "url": "https://hvg.hu/elet/20261215_radics-peti-bocsanatkeres-semjen-zsolt-retvari-bence-parlament-fidesz",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Radics Peti: Onnan tudod, hogy lejtmenetben van a karriered, hogy a Fidesz elkezd szeretni",
+    "shrnuti": "A youtuber azután posztolt, hogy már Rétvári Bence is vele példálózott a parlamentben.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-22d148ace36f39ac",
+    "zachyceno": "2026-12-15T13:02:51.525Z",
+    "publikovano": "2026-12-15T13:00:00.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000354229/experte-zum-design-der-eu-geldscheine-ein-grosser-wurf-ist-das-nicht?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Experte zum Design der EU-Geldscheine: \"Ein großer Wurf ist das nicht\"",
+    "shrnuti": "Wir haben Grafikdesigner Erwin Bauer gefragt, was er von den Gewinnerentwürfen des deutschen Designateliers hält",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f07ca29af60630b7",
+    "zachyceno": "2026-12-15T13:02:51.529Z",
+    "publikovano": "2026-12-15T13:00:00.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000351174/letzte-station-der-zootiere-zu-besuch-auf-der-pathologie-des-schoenbrunner-tiergartens?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Letzte Station der Zootiere: Zu Besuch auf der Pathologie des Schönbrunner Tiergartens",
+    "shrnuti": "Stirbt ein Tier im Zoo Schönbrunn unerwartet oder aus ungeklärter Ursache, wird es im hauseigenen Labor näher untersucht. DER STANDARD hat eine Sektion begleitet",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-0d0a63746300fdf9",
+    "zachyceno": "2026-12-15T13:02:51.542Z",
+    "publikovano": "2026-12-15T13:00:00.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000354084/fuer-die-verbreiter-von-hass-gibt-es-eine-neue-schonfrist?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Für die Verbreiter von Hass gibt es eine neue Schonfrist",
+    "shrnuti": "Die neue 5-Tages-Frist für die Entfernung rechtswidriger Userkommentare kommt jenen zugute, die mit der Empörung und den Rechtsverletzungen anderer gezielt Reichweite und wirtschaftlichen Erfolg erzielen",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-0747b83764ac6a76",
+    "zachyceno": "2026-12-15T13:02:52.204Z",
+    "publikovano": "2026-12-15T13:00:00.000Z",
+    "zdroj": {
+      "nazev": "Helsingin Sanomat (Finsko)",
+      "url": "https://www.hs.fi/mielipide/art-2000012479272.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Terveys | Rasva-arvot kannattaa mitata viimeistään 40-vuotiaana",
+    "shrnuti": "Tärkeintä on ainakin kertaalleen mitata kaikki rasva-arvot. Kuitenkin keskeinen seurannan ja hoidon kohde on LDL.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e5163a0a90e6c140",
+    "zachyceno": "2026-12-15T13:02:52.707Z",
+    "publikovano": "2026-12-15T12:59:51.000Z",
+    "zdroj": {
+      "nazev": "ANSA (Itálie, anglicky)",
+      "url": "https://www.ansa.it/english/news/sports/2026/12/15/romas-gasperini-gets-two-match-ban-after-derby-red-card_bb906025-a8ab-40f9-9812-e72b2c301b86.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Roma's Gasperini gets two-match ban after derby red card",
+    "shrnuti": "(ANSA) - ROME, 15 DIC - AS Roma coach Gian Piero Gasperini was given a two-match touchline ban by Serie A's sporting judge on Tuesday after getting a red card in his side's 2-1 defeat to Lazio on Sunday and blasting officials when speaking to the media after the match. Gasperini was sent off for dis",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8901e319f2cff94f",
+    "zachyceno": "2026-12-15T13:02:52.704Z",
+    "publikovano": "2026-12-15T12:59:33.000Z",
+    "zdroj": {
+      "nazev": "ANSA (Itálie, anglicky)",
+      "url": "https://www.ansa.it/english/news/2026/12/15/romas-gasperini-gets-two-match-ban-after-derby-red-card_11f74c41-75eb-4570-9ab0-0e2234c78a41.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Roma's Gasperini gets two-match ban after derby red card",
+    "shrnuti": "(ANSA) - ROME, 15 DIC - AS Roma coach Gian Piero Gasperini was given a two-match touchline ban by Serie A's sporting judge on Tuesday after getting a red card in his side's 2-1 defeat to Lazio on Sunday and blasting officials when speaking to the media after the match. Gasperini was sent off for dis",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-eef5e614b4627444",
+    "zachyceno": "2026-12-15T13:02:53.061Z",
+    "publikovano": "2026-12-15T12:59:14.000Z",
+    "zdroj": {
+      "nazev": "El Mundo (Španělsko)",
+      "url": "https://www.elmundo.es/andalucia/2026/12/15/6b213390e4d4d85e3a8b45be.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Moreno exige al Ministerio más garantías y \"transparencia\" para la reanudación del AVE y el alcalde de Sevilla habla de \"temeridad\"",
+    "shrnuti": "Reclama las certificaciones emitidas que acrediten que el corredor del AVE está \"en perfecto estado para operar\" Leer",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-2be66a27a7077b25",
+    "zachyceno": "2026-12-15T13:02:51.780Z",
+    "publikovano": "2026-12-15T12:59:08.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/domov/c/hlada-sa-najstastnejsia-macka-na-svete-aj-posledny-clovek-na-planete-tipy-na-stolove-hry-pod-stromcek?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Hľadá sa najšťastnejšia mačka na svete aj posledný človek na planéte. Tipy na stolové hry pod stromček",
+    "shrnuti": "Vianočné darčeky pre hravé povahy.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-07737e2d311168a4",
+    "zachyceno": "2026-12-15T13:02:51.760Z",
+    "publikovano": "2026-12-15T12:58:12.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/panorama/bis-zu-500-euro-fuer-ein-selfie-am-mafioso-grab-corleone-geht-gegen-cosa-nostra-tourismus-vor-ld.10092809",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Bis zu 500 Euro für ein Selfie am Mafioso-Grab: Corleone geht gegen Cosa-Nostra-Tourismus vor",
+    "shrnuti": "Sizilien will den rufschädigenden und makabren Mafia-Tourismus eindämmen.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-411269d83ba6effd",
+    "zachyceno": "2026-12-15T13:02:51.782Z",
+    "publikovano": "2026-12-15T12:58:00.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/magyar-si-nevie-predstavit-ze-by-nitky-odhalenych-kauz-neviedli-k-orbanovi?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Magyar si nevie predstaviť, že by nitky odhalených káuz neviedli k Orbánovi",
+    "shrnuti": "Odmietol, že by svojím nedávnym parlamentným vystúpením vyzval Orbána na diskusiu.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-088cb8a175057535",
+    "zachyceno": "2026-12-15T13:02:52.562Z",
+    "publikovano": "2026-12-15T12:58:00.000Z",
+    "zdroj": {
+      "nazev": "NOS Nieuws (Nizozemsko)",
+      "url": "https://nos.nl/l/2644009",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Richard K. krijgt in hoger beroep lagere straf voor dubbele moord Weiteveen",
+    "shrnuti": "Richard K. heeft in hoger beroep dertig jaar gevangenisstraf gekregen voor de dubbele moord in het Drentse Weiteveen. Het Openbaar Ministerie had levenslang geëist in het hoger beroep. K. (53) doodde op 16 januari 2024 Ineke (44) en Sam (38). Dit echtpaar kocht het geboortehuis van K., waarna zij in",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-00685c4a0b7db771",
+    "zachyceno": "2026-12-15T13:02:51.866Z",
+    "publikovano": "2026-12-15T12:57:30.000Z",
+    "zdroj": {
+      "nazev": "Rzeczpospolita (Polsko)",
+      "url": "https://www.rp.pl/polityka/art45639741-donald-tusk-po-pierwszym-dniu-szczytu-g20-imponujacy-pokaz-jednosci-europy",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Donald Tusk po pierwszym dniu szczytu G20: Imponujący pokaz jedności Europy",
+    "shrnuti": "Premier Donald Tusk podkreślił znaczenie wspólnego stanowiska europejskich przywódców wobec Rosji i rolę Polski w jego wypracowaniu. Poinformował też o decyzji Brukseli w sprawie wypłaty ostatniej transzy środków z KPO.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ec4fea9df684195f",
+    "zachyceno": "2026-12-15T13:02:51.329Z",
+    "publikovano": "2026-12-15T12:57:02.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/15/slovakias-treatment-of-some-roma-children-breaches-eu-law-court-rules",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Slovakia's treatment of some Roma children breaches EU law, court rules",
+    "shrnuti": "Slovakia must comply with the ruling \"without delay\" or risk further legal action from the European Commission, which could seek financial penalties.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ff0ef4a66308c44f",
+    "zachyceno": "2026-12-15T13:02:51.762Z",
+    "publikovano": "2026-12-15T12:56:57.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/wirtschaft/steigende-arbeitslosigkeit-wegen-ki-zuercher-oekonomen-erachten-den-effekt-als-vergleichbar-mit-jenem-in-der-covid-pandemie-ld.10092170",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Steigende Arbeitslosigkeit wegen KI: Zürcher Ökonomen erachten den Effekt als vergleichbar mit jenem in der Covid-Pandemie",
+    "shrnuti": "Eine neue Studie misst einen markanten Anstieg der Arbeitslosigkeit in der Schweiz seit der Einführung von Chat-GPT. Akademiker sind doppelt so häufig betroffen. Die Kosten gehen schon jetzt in die Milliarden.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-daa36ed62a7815f6",
+    "zachyceno": "2026-12-15T13:02:52.964Z",
+    "publikovano": "2026-12-15T12:56:54.000Z",
+    "zdroj": {
+      "nazev": "El País (Španělsko, anglicky)",
+      "url": "https://english.elpais.com/international/2026-12-15/ukraine-and-russia-carry-out-largest-pow-exchange-of-the-war.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukraine and Russia carry out largest POW exchange of the war",
+    "shrnuti": "Over 3,400 soldiers from both sides will be released over the course of two days in Belarus, a country that has hosted some 80 prisoner exchanges since the conflict began in 2022",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "rusko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-0459f7d852d58d4b",
+    "zachyceno": "2026-12-15T13:02:52.564Z",
+    "publikovano": "2026-12-15T12:56:18.000Z",
+    "zdroj": {
+      "nazev": "NOS Nieuws (Nizozemsko)",
+      "url": "https://nos.nl/l/2644008",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "AfD-deelstaatpremier Siegmund wil verbinder lijken, maar ook radicale plannen doorzetten",
+    "shrnuti": "\"Ik wil een minister-president zijn voor alle rechtschapen burgers, ongeacht bij welke partij u hoort of hoe u bij de laatste verkiezingen hebt gestemd. Daarom reik ik u allen uitdrukkelijk de hand\", met die woorden eindigde AfD-deelstaatpremier Ulrich Siegmund zijn regeringsverklaring in het parlem",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8d12b85709faeffa",
+    "zachyceno": "2026-12-15T13:02:53.090Z",
+    "publikovano": "2026-12-15T12:56:18.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/mapamond/ce-se-va-intampla-cu-averea-de-158-de-miliarde-de-dolari-a-lui-warren-buffett-milioane-de-dolari-lasati-angajatilor-4080627",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ce se va întâmpla cu averea de 158 de miliarde de dolari a lui Warren Buffett. Milioane de dolari, lăsați angajaților",
+    "shrnuti": "Averea de 158 de miliarde de dolari a miliardarului american Warren Buffett, care a încetat din viaţă marţi, va fi destinată aproape în totalitate unor acţiuni filantropice, conform unui plan succesoral elaborat de investitor şi modificat de două ori în ultimii ani ai vieţii sale, relatează CNBC.",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-363e43dd72d2991c",
+    "zachyceno": "2026-12-15T13:02:50.671Z",
+    "publikovano": "2026-12-15T12:56:00.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/auto-bmw-m3-poprve-bez-spalovaciho-motoru-elektricka-novinka-se-predstavi-v-lednu-40613869",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "BMW M3 poprvé bez spalovacího motoru. Elektrická novinka se představí v lednu",
+    "shrnuti": "Automobilka BMW oznámila datum světové premiéry prvního čistě elektrického modelu M3. Ostrý sedan, který má být nejvýkonnějším sériovým vozem v historii sportovní divize BMW M, se veřejnosti představí 6. ledna na veletrhu spotřební elektroniky CES v Las Vegas.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-b3f3917e308617b2",
+    "zachyceno": "2026-12-15T13:02:51.817Z",
+    "publikovano": "2026-12-15T12:55:56.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/ohsBpmW/ziarlivost-fyzicke-utoky-a-vyhrazky-smrtou-vyvrcholili-podpalenim-domu-muza-z-okresu-trebisov-vzal-sudca-do-vazby/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Žiarlivosť, fyzické útoky a vyhrážky smrťou vyvrcholili podpálením domu: Muža z okresu Trebišov vzal sudca do väzby",
+    "shrnuti": "Polícia obvinila 36-ročného muža z nebezpečného vyhrážania a poškodzovania cudzej veci. Muž z okresu Trebišov sa opakovane vyhrážal partnerke zabitím a po vykázaní zo spoločného obydlia založil požiar v jej rodinnom dome.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-71a18fee9f52a5bb",
+    "zachyceno": "2026-12-15T13:02:51.883Z",
+    "publikovano": "2026-12-15T12:55:46.000Z",
+    "zdroj": {
+      "nazev": "Telex (Maďarsko)",
+      "url": "https://telex.hu/gazdasag/2026/12/15/opus-global-nyrt-harmadik-negyedev-beszamolo-visszaeses-meszaros-lorinc",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Visszaesés Mészáros tőzsdei cégénél: 28 százalékkal csökkent az adózott eredménye, az építőipari üzletág is bezuhant",
+    "shrnuti": "Megjelent az Opus Global Nyrt. harmadik negyedéves beszámolója.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-4c68eb304de0acb5",
+    "zachyceno": "2026-12-15T13:02:52.972Z",
+    "publikovano": "2026-12-15T12:55:43.000Z",
+    "zdroj": {
+      "nazev": "El País (Španělsko, anglicky)",
+      "url": "https://english.elpais.com/sports/2026-12-15/ioc-considers-new-olympic-program-padel-parkour-lifesaving-cricket-or-snooker-in-exchange-for-canoeing-sailing-and-race-walking.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "IOC considers new Olympic program: Padel, parkour, lifesaving, cricket, or snooker in exchange for canoeing, sailing, and race walking",
+    "shrnuti": "The International Olympic Committee is planning cuts and the addition of new sports for the 2032 Games in Brisbane based on criteria of global popularity, cost, and universality",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-bc20aeed3ac40e0c",
+    "zachyceno": "2026-12-15T13:02:51.331Z",
+    "publikovano": "2026-12-15T12:54:10.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/15/eu-lawmakers-scrap-mandatory-national-targets-for-greening-company-cars",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "EU lawmakers scrap mandatory national targets for greening company cars",
+    "shrnuti": "EU lawmakers largely back aspirational goals to electrify company cars instead of sticking to binding national targets. Meanwhile, EU countries have failed to agree on a joint position to kick-start negotiations, as issues like financial support and tax benefits are splitting EU capitals.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-49aa4e32e8de0464",
+    "zachyceno": "2026-12-15T13:02:51.332Z",
+    "publikovano": "2026-12-15T12:54:03.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/15/greek-police-arrest-25-in-suspected-2-million-prescription-fraud-case",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Greek police arrest 25 in suspected €2 million prescription fraud case",
+    "shrnuti": "During the searches, police have seized luxury vehicles, cash and pharmaceutical products.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-431abee9a6dd1f5d",
+    "zachyceno": "2026-12-15T13:02:51.783Z",
+    "publikovano": "2026-12-15T12:53:48.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/rozsiahla-medzinarodna-operacia-rozlozila-rusku-ransomverovu-skupinu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Rozsiahla medzinárodná operácia rozložila ruskú ransomvérovú skupinu",
+    "shrnuti": "Od obetí vylákali viac ako 355 miliónov eur.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "rusko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-68391bd7412b999a",
+    "zachyceno": "2026-12-15T13:02:52.709Z",
+    "publikovano": "2026-12-15T12:53:29.000Z",
+    "zdroj": {
+      "nazev": "ANSA (Itálie, anglicky)",
+      "url": "https://www.ansa.it/english/news/news_from_embassies/2026/12/15/amb.-mignano-italian-cooperation-supports-sudan-and-will-continue-to-do-so_1a6f06d8-5499-421b-847c-2d4c44264d32.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Amb. Mignano, Italian cooperation supports Sudan and will continue to do so",
+    "shrnuti": "(ANSA) - ROMA, 15 DIC - “Sudan is a country at war—a war that may have been forgotten, but it’s important to remember this when we talk about the country,” said Italy’s ambassador to Sudan, Silvio Mignano, in remarks to ANSA on the sidelines of a meeting of ambassadors at the Farnesina. “Italy has a",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-c3d54d4c5a6f66cb",
+    "zachyceno": "2026-12-15T13:02:51.334Z",
+    "publikovano": "2026-12-15T12:53:24.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/15/meet-the-italian-robot-dog-with-two-arms-built-for-disaster-zones",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Meet the Italian robot dog with two arms built for disaster zones",
+    "shrnuti": "Researchers at the Italian Institute of Technology are developing Kyon, a four-legged robot designed to navigate difficult terrain, carry supplies and operate in environments too dangerous for people.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-895f1c74f8b1438f",
+    "zachyceno": "2026-12-15T13:02:52.566Z",
+    "publikovano": "2026-12-15T12:52:45.000Z",
+    "zdroj": {
+      "nazev": "NOS Nieuws (Nizozemsko)",
+      "url": "https://nos.nl/l/2644005",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Politie vraagt hulp tandartsen bij zoektocht identiteit onbekende dode Dronten",
+    "shrnuti": "De politie weet nog altijd niet van wie de botresten zijn die afgelopen zomer werden gevonden in een bos in Dronten. Daarom hebben tandartsen in het hele land de vraag gekregen of iemand het gebit van de man herkent. De oproep is enkele weken geleden verspreid via het Academisch Centrum Tandheelkund",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "drony"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-6d83bb47f912e5bd",
+    "zachyceno": "2026-12-15T13:02:53.065Z",
+    "publikovano": "2026-12-15T12:52:34.000Z",
+    "zdroj": {
+      "nazev": "El Mundo (Španělsko)",
+      "url": "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
+    "shrnuti": "El Ministerio Público pide penas de prisión y multa para otras 52 personas en el marco del 'caso Titella' por haber formado parte de una red que captaba financiación de entidades bancarias e inversores privados a favor de sociedades sin actividad real Leer",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-07b722f3497dad72",
+    "zachyceno": "2026-12-15T13:02:51.535Z",
+    "publikovano": "2026-12-15T12:52:29.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000353716/guru-der-gewalt-12-das-system-markus-streinz?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Guru der Gewalt (1/2): Das System Markus Streinz",
+    "shrnuti": "Ein oberösterreichischer \"Coach\" schart seit Jahren vor allem junge Menschen um sich. Doch es gibt schwere Vorwürfe gegen ihn: Er soll unter dem Vorwand der Heilung Gewalt ausüben – bis hin zur Vergewaltigung",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e9378cfd0a6fdf9f",
+    "zachyceno": "2026-12-15T13:02:51.491Z",
+    "publikovano": "2026-12-15T12:52:23.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3451121/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Handels-KV: Noch wenig Bewegung in fünfter Gesprächsrunde",
+    "shrnuti": "",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-060463a1b604ee30",
+    "zachyceno": "2026-12-15T13:02:53.554Z",
+    "publikovano": "2026-12-15T12:52:20.000Z",
+    "zdroj": {
+      "nazev": "G4Media (Rumunsko)",
+      "url": "https://www.g4media.ro/curtea-constitutionala-din-republica-moldova-a-emis-aviz-negativ-asupra-unei-initiative-de-eliminare-a-serviciului-militar-obligatoriu.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Curtea Constituţională din Republica Moldova a emis aviz negativ asupra unei iniţiative de eliminare a serviciului militar obligatoriu",
+    "shrnuti": "Curtea Constituţională din Republica Moldova a anunţat marţi că a emis un aviz negativ asupra unei iniţiative de modificare a Constituţiei prin care un grup de deputaţi din opoziţie propunea eliminarea serviciului militar obligatoriu pe timp de pace şi ca acesta să fie realizat în mod benevol, în ba",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "zpravodajske"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-78dc795bbd89eada",
+    "zachyceno": "2026-12-15T13:02:52.711Z",
+    "publikovano": "2026-12-15T12:51:40.000Z",
+    "zdroj": {
+      "nazev": "ANSA (Itálie, anglicky)",
+      "url": "https://www.ansa.it/english/news/news_from_embassies/2026/12/15/foreign-minister-cassese-talking-about-security-and-defense-in-europe-also_273ae079-ca02-477b-9e3e-9255ce6c9058.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Foreign Minister Cassese: ‘Talking about security and defense in Europe also means talking with the UK’",
+    "shrnuti": "(ANSA) - ROMA, 15 DIC - “This is a very important moment in which a debate has reopened on the need to reflect on the United Kingdom’s perspective within Europe. And regardless of whatever outcome may arise, the very fact of raising this issue again and engaging in strategic reflection is very impor",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-9c8658f3bdf98a18",
+    "zachyceno": "2026-12-15T13:02:53.556Z",
+    "publikovano": "2026-12-15T12:51:03.000Z",
+    "zdroj": {
+      "nazev": "G4Media (Rumunsko)",
+      "url": "https://www.g4media.ro/aur-declanseaza-campania-pentru-alegerile-din-2028-oameni-noi-pe-comunicare-liste-de-candidati-recrutarea-de-oameni-noi-in-organizatii-care-sa-candideze-la-locale-si-parlamentare.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "AUR declanșează campania pentru alegerile din 2028 – oameni noi pe comunicare, liste de candidați, recrutarea de figuri noi în organizații care să candideze la locale și parlamentare (surse)",
+    "shrnuti": "Partidul condus de George Simion caută noi adepți în teritoriu, conform unui document intern al partidului consultat de G4Media. Pe lângă membri simpli, fiecare organizație județeană are obligația de a recruta noi membri capabili să ocupe funcții de conducere. Conform aceluiași document, AUR a final",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8dd50e99dc63d3a9",
+    "zachyceno": "2026-12-15T13:02:51.336Z",
+    "publikovano": "2026-12-15T12:50:20.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/15/finnish-lawmakers-amend-constitution-to-expand-powers-of-intelligence-services",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Finnish lawmakers amend constitution to expand powers of intelligence services",
+    "shrnuti": "While the amendment itself does not grant authorities new powers, it enables the passage of new laws that could significantly expand the powers of Finland's intelligence authorities to gather information in homes.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-129e09be0c2fd41c",
+    "zachyceno": "2026-12-15T13:02:53.558Z",
+    "publikovano": "2026-12-15T12:49:49.000Z",
+    "zdroj": {
+      "nazev": "G4Media (Rumunsko)",
+      "url": "https://www.g4media.ro/centrul-cultural-favorit-termen-ratat-primaria-sectorului-6-solicitari-comunitate.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "FOTO | Construcția clădirii futuriste din Drumul Taberei – Centrul Cultural Favorit – riscă să înghețe din nou / Constructorul cere încă un an peste cei 7 ani / EXCLUSIV Primăria Sectorului 6 acceptă prelungirea, dar fără costuri suplimentare. Constructorul a refuzat propunerea, spune viceprimarul / Asociația civică se teme de o nouă licitație",
+    "shrnuti": "Asociația Inițiativa Favorit cere Primăriei Sectorului 6 și constructorului Aedificia Carpați să găsească, înainte de 24 decembrie, o soluție pentru continuarea lucrărilor la Centrul Cultural Favorit din Drumul Taberei. După 16 ani de așteptare, locuitorii cartierului riscă să mai aștepte cel puțin ",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-cf23f01c563ef9fe",
+    "zachyceno": "2026-12-15T13:02:51.885Z",
+    "publikovano": "2026-12-15T12:49:43.000Z",
+    "zdroj": {
+      "nazev": "Telex (Maďarsko)",
+      "url": "https://telex.hu/belfold/2026/12/15/legfobb-ugyesz-elios-ugy-polt-peter-aranykonvoj-ugy",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Az új legfőbb ügyész szerint nem Polt Péter dobta vissza a politikailag érzékeny ügyekben született feljelentéseket",
+    "shrnuti": "Fejes Péter azt mondta a Telex élő műsorában, hogy szerinte az ügyészség korábban is tisztességesen működött, még ha történtek is hibák. Az aranykonvoj-ügyben indított belső vizsgálat nem tárt fel politikai befolyásolást, de nem kezelték megfelelően a feljelentést.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-dbb1d9367a315810",
+    "zachyceno": "2026-12-15T13:02:51.819Z",
+    "publikovano": "2026-12-15T12:49:02.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/hnPi0Pf/usa-utocia-na-medzinarodny-trestny-sud-icc-ziada-eu-o-pomoc-hrozi-rozklad-tehlu-po-tehle/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "USA útočia na Medzinárodný trestný súd. ICC žiada EÚ o pomoc, hrozí rozklad „tehlu po tehle“",
+    "shrnuti": "Medzinárodný trestný súd stojí medzi prestížou a existenčnou hrozbou. Po ocenení Sacharovovou cenou naliehavo žiada EÚ o pomoc proti americkým sankciám.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-2e55090abd3a6a37",
+    "zachyceno": "2026-12-15T13:02:51.402Z",
+    "publikovano": "2026-12-15T12:48:22.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
+    "shrnuti": "Der neue AfD-Ministerpräsident Siegmund hält am Vormittag im Landtag seine erste Regierungserklärung. Außerdem befasst sich das Landesparlament mit der Haushaltssperre, den Medienstaatsverträgen und der Kinderbetreuung.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-feccffb973b8432c",
+    "zachyceno": "2026-12-15T13:02:51.785Z",
+    "publikovano": "2026-12-15T12:48:16.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/afd-planuje-v-sasku-anhaltsku-hromadne-deportacie-migrantov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "AfD avizuje v Sasku-Anhaltsku zriadenie pracoviska pre remigráciu",
+    "shrnuti": "Krajinská vláda zriadi koordinačné pracovisko pre remigráciu.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d898a0238fa855fc",
+    "zachyceno": "2026-12-15T13:02:51.493Z",
+    "publikovano": "2026-12-15T12:48:11.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3451087/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Große Pläne, aber wenig Geld",
+    "shrnuti": "Seit einer Woche ist Ulrich Siegmund der erste AfD-Ministerpräsident Deutschlands und die Aufregung ist immer noch groß. Am Dienstag stellte er in seiner Regierungserklärung die Pläne der rechtsextremen Partei in Sachsen-Anhalt vor. Dabei wird aufs Tempo gedrückt, schon am Mittwoch soll sich der Lan",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ec0ef8a8e1a52449",
+    "zachyceno": "2026-12-15T13:02:53.561Z",
+    "publikovano": "2026-12-15T12:47:52.000Z",
+    "zdroj": {
+      "nazev": "G4Media (Rumunsko)",
+      "url": "https://www.g4media.ro/japonia-amana-inlocuirea-distrugatoarelor-aegis-pe-fondul-presiunilor-bugetare.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Japonia amână înlocuirea distrugătoarelor Aegis, pe fondul presiunilor bugetare",
+    "shrnuti": "Japonia intenționează să amâne cu mai mulți ani înlocuirea a patru distrugătoare învechite dotate cu sistemul de apărare antirachetă Aegis, în condițiile în care presiunile asupra bugetului determină guvernul de la Tokyo să își revizuiască prioritățile privind cheltuielile militare, au declarat trei",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-431c1edcb7fa82ce",
+    "zachyceno": "2026-12-15T13:02:51.787Z",
+    "publikovano": "2026-12-15T12:47:48.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/index/c/v-tretom-kvartali-sa-v-priemysle-zvysili-vynosy-aj-mierne-ozivila-produkcia?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "V treťom kvartáli sa v priemysle zvýšili výnosy aj mierne oživila produkcia",
+    "shrnuti": "Celkové výnosy veľkých priemyselných podnikov medziročne vzrástli o 12,5 percenta na 33,2 miliardy eur.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-c352175e3b0717e6",
+    "zachyceno": "2026-12-15T13:02:52.714Z",
+    "publikovano": "2026-12-15T12:47:32.000Z",
+    "zdroj": {
+      "nazev": "ANSA (Itálie, anglicky)",
+      "url": "https://www.ansa.it/english/news/news_from_embassies/2026/12/15/amb.-davoli-ecuador-passes-anti-mafia-law-inspired-by-italian-legislation_4db4866e-5c06-4309-a310-2f3b1c9d4739.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Amb. Davoli: Ecuador Passes Anti-Mafia Law Inspired by Italian Legislation",
+    "shrnuti": "(ANSA) - ROMA, 15 DIC - “A month ago, the Ecuadorian Parliament approved an anti-mafia law inspired by Italian legislation and, above all, drafted with the help of our experts.” This was stated by the Italian Ambassador to Ecuador, Giovanni Davoli, on the sidelines of the Ambassadors’ Conference cur",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-1624910c73fb2904",
+    "zachyceno": "2026-12-15T13:02:51.495Z",
+    "publikovano": "2026-12-15T12:46:43.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3451113/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Abkehr von Verbrenner-Aus beschlossen",
+    "shrnuti": "Das EU-Parlament hat für eine Abkehr vom Verbrenner-Aus und damit für eine Aufweichung europäischer Klimaschutzregeln gestimmt. Eine Mehrheit der Abgeordneten sprach sich am Dienstag in Straßburg dafür aus, nach der bisherigen Frist 2035 weiterhin neue Pkws mit Verbrennermotor zuzulassen. Die Detail",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-bda58b2adfff5a52",
+    "zachyceno": "2026-12-15T13:02:51.764Z",
+    "publikovano": "2026-12-15T12:45:45.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/panorama/der-streit-um-prinz-harrys-polizeischutz-erreicht-das-britische-parlament-ld.10093013",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Der Streit um Prinz Harrys Polizeischutz erreicht das britische Parlament",
+    "shrnuti": "Brauchen Prinz Harry und seine Familie einen ständigen Polizeischutz? Das zuständige Gremium sagt Nein. Eine Gruppe britischer Parlamentarier fordert nun ein Umdenken. Zu ihr gehört ein unverhoffter Verbündeter des Prinzen.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "zpravodajske"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-514ac3ac1d73d37a",
+    "zachyceno": "2026-12-15T13:02:51.958Z",
+    "publikovano": "2026-12-15T12:45:25.000Z",
+    "zdroj": {
+      "nazev": "HVG (Maďarsko)",
+      "url": "https://hvg.hu/itthon/20261215_ablonczy-balazs-parizs-nagykovet-politika-ambicio-kulugyminiszterium",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ablonczy Balázs három okot lát a Fidesz bukása mögött",
+    "shrnuti": "A párizsi nagykövet szerint nemcsak az „elkényeztetett” hegyvidékiek meg a „félretájékoztatott” fiatalok mondták áprilisban, hogy elég volt, hanem a középosztály jelentős része is.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d88f81d7041d6410",
+    "zachyceno": "2026-12-15T13:02:52.698Z",
+    "publikovano": "2026-12-15T12:45:24.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/argent/article/2026/12/15/airbags-takata-tout-ce-que-vous-devez-savoir-sur-l-indemnisation-du-stop-drive_6821836_1657007.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Airbags Takata : tout ce que vous devez savoir sur l’indemnisation du « stop drive »",
+    "shrnuti": "Montants, délais, pièces à fournir : voici le mode d’emploi pour les propriétaires de Citroën, DS et Opel immobilisées pendant les rappels des véhicules pour cause d’airbags défectueux.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ef18b27f514247dd",
+    "zachyceno": "2026-12-15T13:02:51.959Z",
+    "publikovano": "2026-12-15T12:43:48.000Z",
+    "zdroj": {
+      "nazev": "HVG (Maďarsko)",
+      "url": "https://hvg.hu/360/20261215_szerbia-robbanas-szabotazs-oroszok",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Visszaszúrtak az oroszok? – miért merült fel, hogy orosz szabotázs a szerbiai gyárrobbanás",
+    "shrnuti": "Amikor tavaly sokadszorra kiderült, hogy szerb hadfelszerelések, elsősorban lőszerek rendszeresen jutnak el az orosz agresszió ellen harcoló ukrán hadsereghez, Moszkvában több politikus is azzal vádolta Belgrádot, hogy Szerbia hátba szúrja a „nagy orosz testvért”. Most Oroszországot vádolják mind tö",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-01f7efa238af981a",
+    "zachyceno": "2026-12-15T13:02:51.497Z",
+    "publikovano": "2026-12-15T12:43:01.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3451119/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "EU-Parlament stimmt für Hernandez de Cos als EZB-Chef",
+    "shrnuti": "",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-52e9f0665757b346",
+    "zachyceno": "2026-12-15T13:02:51.887Z",
+    "publikovano": "2026-12-15T12:42:45.000Z",
+    "zdroj": {
+      "nazev": "Telex (Maďarsko)",
+      "url": "https://telex.hu/belfold/2026/12/15/takacs-peter-volt-egeszsegugyi-allamtitkar-kossuth-radio-interju-benyo-rita-musorvezeto",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Takács Péter a Kossuth rádióban: Folyamatosan demagóg és tendenciózus kérdéseket tesz fel",
+    "shrnuti": "A volt egészségügyi államtitkár először alig hagyta szóhoz jutni a műsorvezetőt, aztán parttalan vita lett a beszélgetésből.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-c75b9630132ddac5",
+    "zachyceno": "2026-12-15T13:02:51.788Z",
+    "publikovano": "2026-12-15T12:42:22.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/index/c/meta-dostala-vo-francuzsku-pokutu-275-milionov-eur?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Meta dostala vo Francúzsku pokutu 275 miliónov eur",
+    "shrnuti": "Vyšetrovanie Mety sa začalo v roku 2025.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-194a2f59b06c091c",
+    "zachyceno": "2026-12-15T13:02:50.625Z",
+    "publikovano": "2026-12-15T12:42:19.000Z",
+    "zdroj": {
+      "nazev": "ČT24 — hlavní zprávy",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/lidovci-budou-hlasovat-o-vylouceni-cyrila-svobody-oznamil-grolich-380493",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Lidovci budou hlasovat o vyloučení Cyrila Svobody, oznámil Grolich",
+    "shrnuti": "Celostátní výbor KDU-ČSL bude 26. ledna jednat o vyloučení Cyrila Svobody. Předseda strany Jan Grolich novinářům ve sněmovně řekl, že Svoboda spolu s šéfem Motoristů Petrem Macinkou dělá vše pro svou kandidaturu na prezidenta. Uvedl, že se Svobodou mluvil o tom, že jako politik KDU-ČSL nemůže reprez",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-adafbd55542e420b",
+    "zachyceno": "2026-12-15T13:02:53.095Z",
+    "publikovano": "2026-12-15T12:41:23.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/magazin/timp-liber/divertisment/retragerea-unei-legende-dionne-warwick-anunta-sfarsitul-carierei-si-dezvaluie-motivele-deciziei-sale-de-a-nu-mai-concerta-4080587",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Retragerea unei legende: Dionne Warwick anunță sfârșitul carierei și dezvăluie motivele deciziei sale de a nu mai concerta",
+    "shrnuti": "Dionne Warwick a anunţat sfârşitul unei ilustre cariere artistice care s-a întins pe mai bine de şase decenii. Cântăreaţa, cunoscută pentru piesele „Walk on By”, „Do You Know the Way to San Jose” şi multe altele, a publicat un mesaj de rămas-bun pe reţelele de socializare, transmite News.ro.",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-58e444d87eb9e2f9",
+    "zachyceno": "2026-12-15T13:02:53.097Z",
+    "publikovano": "2026-12-15T12:41:07.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/avertismentul-papei-leon-al-xiv-lea-privind-utilizarea-inteligentei-artificiale-in-sistemele-de-control-al-armelor-nucleare-4080599",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Avertismentul papei Leon al XIV-lea privind utilizarea inteligenței artificiale în sistemele de control al armelor nucleare",
+    "shrnuti": "Papa Leon al XIV-lea a avertizat, marți, asupra riscurilor asociate utilizării inteligenței artificiale în domeniul militar, în special în sistemele de comandă și control al armelor nucleare. Suveranul pontif a atras atenția că integrarea acestor tehnologii poate crește riscul de erori, manipulare ș",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-200fa1c94970243c",
+    "zachyceno": "2026-12-15T13:02:50.673Z",
+    "publikovano": "2026-12-15T12:41:03.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-francie-rusi-sex-jako-manzelskou-povinnost-40613904",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Francie ruší sex jako manželskou povinnost",
+    "shrnuti": "Sex už nebude ve Francii považován za manželskou povinnost. Předpokládá to návrh novely zákona, který tento měsíc jednomyslně schválilo Národní shromáždění.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-77e52344f115fee4",
+    "zachyceno": "2026-12-15T13:02:50.674Z",
+    "publikovano": "2026-12-15T12:41:00.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zdravi-pozorujte-ptaky-zpomalite-starnuti-mozku-40613505",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Pozorujte ptáky. Zpomalíte stárnutí mozku",
+    "shrnuti": "Je známo, že osvojování si nových dovedností mění mozek. Například učení se novému sportu nebo cizímu jazyku vede k jemným změnám v mozkové aktivitě i jeho struktuře. Nový výzkum ale naznačuje, že schopnost rozpoznávat a určovat jednotlivé druhy ptáků mění mozek způsobem, který by mohl zpomalovat je",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-2e94d7f493d9b7d4",
+    "zachyceno": "2026-12-15T13:02:50.734Z",
+    "publikovano": "2026-12-15T12:41:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/afd-nemecko-migrace-politika-sasko-anhaltsko.A261215_130325_zahranicni_pluh#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Jde o naši otčinu. Premiér Saska-Anhaltska nastínil prvních sto dní AfD u moci",
+    "shrnuti": "Nový sasko-anhaltský premiér Ulrich Siegmund ze strany Alternativa pro Německo (AfD) chce zavést pracovní povinnost pro žadatele o azyl, zřídit koordinační centrum pro takzvanou remigraci a vypovědět státní smlouvy o veřejnoprávním vysílání. Uvedl to v úterý ve vládním prohlášení, které týden po své",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ec548a78990d30fc",
+    "zachyceno": "2026-12-15T13:02:53.099Z",
+    "publikovano": "2026-12-15T12:40:22.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/economie/bnr-avertizeaza-asupra-a-doua-riscuri-severe-pentru-romania-tensiunile-globale-si-dezechilibrele-economice-interne-4080581",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "BNR avertizează asupra a două riscuri severe pentru România: tensiunile globale și dezechilibrele economice interne",
+    "shrnuti": "Dezechilibrele bugetare și externe ale României, alături de tensiunile geopolitice și de șocul energetic, sunt principalele amenințări la adresa stabilității financiare, potrivit BNR. Cel mai recent raport al băncii centrale arată că datoria publică a urcat la 61,1% din PIB, peste pragul de referinț",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-3afe68362bd352ef",
+    "zachyceno": "2026-12-15T13:02:51.790Z",
+    "publikovano": "2026-12-15T12:40:13.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/bratislava/c/v-starom-meste-sa-zvysia-poplatky-za-socialne-sluzby-skolky-a-stravovanie?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "V Starom Meste sa zvýšia poplatky za sociálne služby, škôlky a stravovanie",
+    "shrnuti": "Zmeny nadobudnú účinnosť od 1. januára 2027.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-030ff6212f91ac29",
+    "zachyceno": "2026-12-15T13:02:52.069Z",
+    "publikovano": "2026-12-15T12:40:04.000Z",
+    "zdroj": {
+      "nazev": "LSM (Lotyšsko, anglicky)",
+      "url": "https://eng.lsm.lv/article/culture/sport/15.12.2026-ltv-flexes-its-investigative-muscle-at-latvias-gyms.a676263/?utm_source=rss&utm_campaign=rss&utm_medium=links",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "LTV flexes its investigative muscle at Latvia's gyms",
+    "shrnuti": "Anabolic steroids are often used to increase muscle mass and appear bigger and more muscular, and they are becoming increasingly popular amongst young people too. Their effects are quite rapid, but the consequences for health can be dangerous. Furthermore, the distribution of these substances is ill",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-1da2efe3bc348ef8",
+    "zachyceno": "2026-12-15T13:02:50.580Z",
+    "publikovano": "2026-12-15T12:40:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-domov/voda-prosla-i-salem-krnovske-divadlo-dokoncuje-opravy-ktere-zpusobila-niciva_2612151440_aru",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "‚Voda prošla i sálem.‘ Krnovské divadlo dokončuje opravy, které způsobila ničivá povodeň z roku 2024",
+    "shrnuti": "V Krnově dokončují rekonstrukci městského divadla, které před více než dvěma lety poškodila povodeň. Voda zaplavila především technické zázemí budovy. Opravy stály přes 20 milionů korun. „Na konci dubna bychom divadlo velmi rádi otevřeli pro veřejnost,“ říká Marcela Procházková z Městského informačn",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "cr"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-35fd0090df609a03",
+    "zachyceno": "2026-12-15T13:02:50.700Z",
+    "publikovano": "2026-12-15T12:40:00.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-zvratit-vyhynuti-dropu-trvalo-roky-ted-policie-patra-kdo-je-plasi-delem-322961",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Zvrátit vyhynutí dropů trvalo roky. Teď policie pátrá, kdo je plaší dělem",
+    "shrnuti": "Část ptáků se už do oblasti nedaleko Bratislavy vrátila. Zimoviště bylo jedinou rostoucí populací dropa velkého na světě.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "vojsko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-00401f1ae9e657c9",
+    "zachyceno": "2026-12-15T13:02:50.770Z",
+    "publikovano": "2026-12-15T12:40:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/policie-v-berline-vyklizi-znamy-squat-rigaer-94-bastu-krajni-levice/2916002?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Policie v Berlíně vyklízí známý squat Rigaer 94, baštu krajní levice",
+    "shrnuti": "Berlín - Berlínská policie od dnešního rána vyklízí byty ve squatu Rigaer 94, který patří k posledním baštám krajně levicové scény v německém hlavním městě. Proti zásahu protestují stovky lidí. Více než...",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "vojsko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e299ee5854e631df",
+    "zachyceno": "2026-12-15T13:02:53.071Z",
+    "publikovano": "2026-12-15T12:39:15.000Z",
+    "zdroj": {
+      "nazev": "El Mundo (Španělsko)",
+      "url": "https://www.elmundo.es/motor/2026/12/15/6b21312ce9cf4a23138b4589.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Tesla logra el permiso de la UE para implantar su sistema de conducción autónoma",
+    "shrnuti": "Los coches que lo llevan podrán gestionar por sí solos la velocidad y las distintas maniobras, pero el conductor deberá estar siempre pendiente por si debe tomar el control y será el último responsable. Leer",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-a0e29bbdd88e8b9b",
+    "zachyceno": "2026-12-15T13:02:51.421Z",
+    "publikovano": "2026-12-15T12:37:39.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-rigaer-strasse-94-raeumung-100.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Räumung in Rigaer Straße 94 - Festnahmen und Verletzte",
+    "shrnuti": "Die Rigaer Straße 94 ist eines der bekanntesten Häuser der linksextremen Szene in Berlin. Seit dem Morgen läuft dort ein Polizeieinsatz zur Räumung mehrerer Wohnungen. Dabei gab es Proteste - und mehr als 30 Festnahmen.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-c04a0d9f17d98cba",
+    "zachyceno": "2026-12-15T13:02:50.675Z",
+    "publikovano": "2026-12-15T12:36:39.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-hlavni-mesto-praha-muz-prepadl-benzinku-v-praze-se-stativem-predstiral-ze-ma-zbran-hrozi-mu-10-let-40613925",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Muž přepadl benzínku v Praze, se stativem předstíral, že má zbraň. Hrozí mu 10 let",
+    "shrnuti": "Maskovaný muž přišel začátkem listopadu na čerpací stanici v Praze 9 a vyžadoval peníze. Obsluze při tom vyhrožoval údajnou zbraní schovanou pod bundou. Koncem měsíce jej policisté zadrželi. Obviněnému za loupežné přepadení hrozí až 10 let za mřížemi.",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [
+      "zpravodajske"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-7ff7fadf6db00928",
+    "zachyceno": "2026-12-15T13:02:51.791Z",
+    "publikovano": "2026-12-15T12:36:07.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/domov/c/europska-prokuratura-vysetruje-na-slovensku-podozrenie-z-podvodu-s-chladiacimi-plynmi-z-ciny?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Európska prokuratúra vyšetruje na Slovensku podozrenie z podvodu s chladiacimi plynmi z Číny",
+    "shrnuti": "Odhadovaná škoda je 6,6 milióna eur.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-0ee86ef836ce06b8",
+    "zachyceno": "2026-12-15T13:02:51.519Z",
+    "publikovano": "2026-12-15T12:35:58.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000354315/afd-ministerpraesident-siegmund-schafft-neue-stelle-fuer-remigration-in-seiner-staatskanzlei?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "AfD-Ministerpräsident Siegmund schafft neue Stelle für \"Remigration\" in seiner Staatskanzlei",
+    "shrnuti": "Der neue Regierungschef von Sachsen-Anhalt kündigt in seiner ersten Regierungserklärung ein Gremium zum Abbau von Migrationsanreizen und einen harten Sparkurs an. Den anderen Fraktionen reicht er – trotz Kritik – die Hand",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-34925457c349cfc3",
+    "zachyceno": "2026-12-15T13:02:51.537Z",
+    "publikovano": "2026-12-15T12:35:29.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000354361/lexus-im-wiener-donaukanal-war-fluchtauto-von-juweliereinbrechern?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Lexus im Wiener Donaukanal war Fluchtauto von Juwelier-Einbrechern",
+    "shrnuti": "Die Polizei bestätigte am Dienstag offiziell den \"Zusammenhang\" mit dem Einbruch in ein Juweliergeschäft in der Wiener Innenstadt. Der SUV war im November im Donaukanal entdeckt worden",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-336d11ad8156a512",
+    "zachyceno": "2026-12-15T13:02:51.835Z",
+    "publikovano": "2026-12-15T12:35:02.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://tvn24.pl/tvnmeteo/swiat/ponad-200-odwolanych-lotow-i-tornado-grozna-aura-na-florydzie-st9388896?source=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ponad 200 odwołanych lotów i tornado. Groźna aura na Florydzie",
+    "shrnuti": "Centralna Floryda zmaga się z groźną pogodą. Burza sparaliżowała duże lotnisko, a przez jedno z hrabstw przetoczyło się tornado, które uszkodziło domy. We wtorek pogoda również ma być tam groźna.",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-3819449b4d0e568a",
+    "zachyceno": "2026-12-15T13:02:51.793Z",
+    "publikovano": "2026-12-15T12:34:57.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/domov/c/krestanska-unia-rokovala-s-kdh-o-spolupraci-krajniak-presadzuje-hradzu-proti-progresivizmu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Kresťanská únia rokovala s KDH o spolupráci. Krajniak presadzuje hrádzu proti progresivizmu",
+    "shrnuti": "Chce vylúčiť možnosť uznávania manželstiev párov rovnakého pohlavia.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-b8c77c13497a3130",
+    "zachyceno": "2026-12-15T13:02:51.667Z",
+    "publikovano": "2026-12-15T12:33:47.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000354358/die-resolution-soll-nun-als-europ228ische-position-in-die-weltweiten-beratungen-252ber-die-internationalen-spielkalender-auf-fifa-ebene-einflie223en?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Profifußballern sollen künftig drei Wochen Pause zustehen",
+    "shrnuti": "Ein Schulterschluss auf europäischer Ebene soll in die weltweiten Beratungen über die internationalen Spielkalender auf FIFA-Ebene einfließen",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8d3a652aff9d70af",
+    "zachyceno": "2026-12-15T13:02:53.101Z",
+    "publikovano": "2026-12-15T12:33:32.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/economie/romania-ar-putea-avea-un-rol-cheie-in-piata-materiilor-prime-4080543",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "România ar putea avea un rol-cheie în piața materiilor prime",
+    "shrnuti": "Un document prezentat săptămâna trecută în Parlament de experții Centrului AGORA arată cum poate contribui țara noastră la reducerea dependenței Uniunii Europene de China, devenind un furnizor important de materii prime critice.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-1e89b0276bd3632b",
+    "zachyceno": "2026-12-15T13:02:51.576Z",
+    "publikovano": "2026-12-15T12:33:08.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000352930/rtv-rechte-agitation-und-verschwoerungen-folgten-esoterischem-schwank?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "RTV: Rechte Agitation und Verschwörungen folgten esoterischem Schwank",
+    "shrnuti": "Die Milieuplattform aus Garsten hat seine esoterischen Schmankerl aus der Vergangenheit entsorgt. Jetzt werden Verschwörungsplaudereien geliefert",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-373e7616e0542d48",
+    "zachyceno": "2026-12-15T13:02:51.498Z",
+    "publikovano": "2026-12-15T12:32:17.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3451117/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Neue Regeln gegen Kindesmissbrauch im Netz",
+    "shrnuti": "",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-93a9badcba4d0d95",
+    "zachyceno": "2026-12-15T13:02:51.280Z",
+    "publikovano": "2026-12-15T12:31:23.000Z",
+    "zdroj": {
+      "nazev": "Politico Europe",
+      "url": "https://www.politico.eu/article/uk-bank-of-england-no-specific-plans-ai-bubble-pop/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Bank of England has no specific plans for an AI bubble pop",
+    "shrnuti": "It's a departure from previous practice around risks to financial stability.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-27a1290b54ade2a3",
     "zachyceno": "2026-12-15T12:33:10.637Z",
     "publikovano": "2026-12-15T12:31:15.000Z",
@@ -32,6 +1381,38 @@
     "posouzeni": null
   },
   {
+    "id": "k-ab6f7546f563286d",
+    "zachyceno": "2026-12-15T13:02:51.837Z",
+    "publikovano": "2026-12-15T12:31:00.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://tvn24.pl/biznes/tech/nvidia-pod-presja-wstrzymuje-czesc-dostaw-chipow-ai-do-chin-st9388909?source=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nvidia pod presją. Wstrzymuje część dostaw do Chin",
+    "shrnuti": "Nvidia przekazała swoim klientom w Chinach, że wstrzymała dostawy kilku modeli układów scalonych wykorzystywanych do trenowania i obsługi modeli sztucznej inteligencji, mimo że ma prawo sprzedawać je w Państwie Środka - poinformował Reuters. To wyraźny zwrot w dotychczasowej strategii koncernu, któr",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-45ba7e3ccc2bee56",
+    "zachyceno": "2026-12-15T13:02:50.420Z",
+    "publikovano": "2026-12-15T12:30:57.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/43526/6410885",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-ST: Rheine, Schwerer Raub - Zeugen gesucht",
+    "shrnuti": "Rheine (ots) - Am späten Montagabend (14.12.) ist gegen 22.55 Uhr ein Mann aus Lünne (Landkreis Emsland) Opfer eines schweren Raubes geworden. Der Mann war zu Fuß unterwegs und wollte zur Stadthalle. Im Bereich der Brücke am Timmermannufer wurde ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-c9b6be9787732dcf",
     "zachyceno": "2026-12-15T12:33:10.172Z",
     "publikovano": "2026-12-15T12:30:49.000Z",
@@ -43,6 +1424,22 @@
     },
     "titulek": "Venezuela laat honderden politieke gevangenen vrij",
     "shrnuti": "In Venezuela zijn meer dan 140 gevangenen vrijgelaten die werden beschuldigd of zijn veroordeeld voor \"daden van politiek geweld\" of \"politieke destabilisatie\". Dat bevestigt het hoofd van de Venezolaanse mensenrechtenorganisatie Foro Penal. Onder hen zijn met name Venezolanen die in 2024 hadden dee",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8313c6d19ffee7ab",
+    "zachyceno": "2026-12-15T13:02:52.602Z",
+    "publikovano": "2026-12-15T12:30:38.000Z",
+    "zdroj": {
+      "nazev": "VRT NWS (Belgie)",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/voorjaar-vrt-2027.rss.xml",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "VRT gooit vooravond om: 'Thuis' halfuur vroeger en een nieuwe afsluiter",
+    "shrnuti": "VRT 1 gooit vanaf 4 januari zijn hele avondschema om. Het vertrouwde slot na VRT NWS Journaal voor programma's als 'Man bijt hond' en 'Iedereen beroemd' verdwijnt, waardoor 'Thuis' vanaf 4 januari al om 20 uur begint. Zo is er elke avond plaats voor 2 volwaardige primetimeprogramma's en de nieuwe af",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -80,6 +1477,70 @@
     "posouzeni": null
   },
   {
+    "id": "k-55072790d7a797f1",
+    "zachyceno": "2026-12-15T13:02:50.422Z",
+    "publikovano": "2026-12-15T12:30:07.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/50153/6410884",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-LM: Senior schlägt Betrüger in die Flucht +++ Einbruch in Gaststätte +++ Keine Beute für Einbrecher +++ Sachbeschädigung an Solarstromanlage",
+    "shrnuti": "Limburg (ots) - 1. Senior schlägt Betrüger in die Flucht, Villmar, Am Kuhgraben, Montag, 14.12.2026, 13:40 Uhr (mg)Am Montagmittag hat eine unbekannte Betrügerin in Villmar versucht, eine Seniorin zur Herausgabe ihrer EC-Karte an einen Komplizen ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-34a4ac1e42740295",
+    "zachyceno": "2026-12-15T13:02:50.582Z",
+    "publikovano": "2026-12-15T12:30:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-domov/253-prodejen-kratomu-musi-do-leta-skoncit-nejvic-jich-je-v-praze-v-poctu-na_2612151330_mst",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "253 prodejen kratomu musí do léta skončit. Nejvíc jich je v Praze, v počtu na obyvatele ale vede Brno",
+    "shrnuti": "Od července příštího roku bude v Česku úplně zakázaný prodej kratomu, vláda totiž rozhodla o jeho zařazení na seznam psychoaktivních látek. Doposud šlo kratom prodávat s povolením a v Česku se tak do července musí uzavřít víc jak 250 prodejen. Nejvíc jich je ve velkých městech, na počet prodejen na ",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-9ac241c9fb2e1615",
+    "zachyceno": "2026-12-15T13:02:50.424Z",
+    "publikovano": "2026-12-15T12:29:45.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/4970/6410882",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-F: 261215 - 1547 Frankfurt - Innenstadt: Zeugenaufruf nach gefährlicher Körperverletzung",
+    "shrnuti": "Frankfurt (ots) - (ma) Am Montagabend (14. Dezember 2026) meldete eine aufmerksame Zeugin gegen 21:30 Uhr eine körperliche Auseinandersetzung zwischen mehreren Personen im Bereich des Willy-Brandt-Platzes. Die umgehend entsandten Kräfte konnten in ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-cd3d9f231cdcee88",
+    "zachyceno": "2026-12-15T13:02:50.426Z",
+    "publikovano": "2026-12-15T12:29:27.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/110974/6410881",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-LB: Sindelfingen: Einbruch in Wohnhaus",
+    "shrnuti": "Ludwigsburg (ots) - Am vergangenen Montag (14.12.2026) brachen bislang noch unbekannte Täter zwischen 09:30 Uhr und 11:00 Uhr in eine Wohnung eines Hochhauses in der Sommerhofenstraße in Sindelfingen ein. Nachdem die Unbekannten das Treppenhaus ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-fa00e01a25ef88fb",
     "zachyceno": "2026-12-15T12:33:09.564Z",
     "publikovano": "2026-12-15T12:29:27.000Z",
@@ -91,6 +1552,38 @@
     },
     "titulek": "Egységesítik, mit kell tennie az iskoláknak, ha fenyegetést kapnak",
     "shrnuti": "Az oktatási és gyermekügyi minisztérium a belüggyel közösen dolgozza ki az eljárásrendet.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ead8199b47fbb124",
+    "zachyceno": "2026-12-15T13:02:53.594Z",
+    "publikovano": "2026-12-15T12:29:09.000Z",
+    "zdroj": {
+      "nazev": "NewsMaker (Moldavsko)",
+      "url": "https://newsmaker.md/ru/opasayutsya-ehat-v-kishinev-tiraspol-obvinil-kishinev-v-otkaze-provodit-vstrechi-chto-skazali-v-byuro-reintegraczii",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Опасаются ехать в Кишинев? Тирасполь обвинил Правобережье в отказе проводить встречи. Что сказали в Бюро реинтеграции",
+    "shrnuti": "Тирасполь обвинил Кишинев в отказе от проведения встречи на уровне политических представителей. Хотя ранее договорились провести следующую встречу до конца текущего года. Бюро по реинтеграции опровергло эту информацию, заявив, что нет объективных причин избегать организации следующей встречи в Кишин",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-7680d4bc6af55ff1",
+    "zachyceno": "2026-12-15T13:02:50.428Z",
+    "publikovano": "2026-12-15T12:28:30.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/4970/6410879",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-F: 261215 - 1546 Frankfurt - Dornbusch: Hochwertige Waren gestohlen - Zeugen gesucht",
+    "shrnuti": "Frankfurt (ots) - (ha) Zwei bislang unbekannte Täter brachen in der Nacht von Sonntag (13. Dezember 2026 auf Montag 14. Dezember 2026) in ein Fachgeschäft ein und stahlen diverse hochwertige Waren. Die Polizei sucht jetzt nach Zeugen. Der Einbruch ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -163,6 +1656,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-12d43e802e128e20",
+    "zachyceno": "2026-12-15T13:02:50.430Z",
+    "publikovano": "2026-12-15T12:27:41.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/4970/6410876",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-F: 261215 - 1545 Frankfurt - Fechenheim: Größere Auseinandersetzung auf Supermarktparkplatz",
+    "shrnuti": "Frankfurt (ots) - (ma) Am Montagnachmittag (14. Dezember 2026) wurde die Polizei zu einer größeren Auseinandersetzung auf einem Supermarktparkplatz in der Wächtersbacher Straße gerufen. Aktuellen Erkenntnissen zu Folge, sei es gegen 17:40 Uhr zu ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-8bb1e05fdd05c624",
     "zachyceno": "2026-12-15T12:33:09.518Z",
     "publikovano": "2026-12-15T12:27:15.000Z",
@@ -174,6 +1683,38 @@
     },
     "titulek": "Dwa lata czekania na zabieg ratujący życie. \"Nie wytrzymałbym\"",
     "shrnuti": "Kolejka do zabiegów wymiany zastawki aortalnej wzrosła w tym roku o ponad 70 procent. Pacjenci słyszą, że na leczenie muszą czekać nawet dwa lata. Kardiolodzy alarmują, że wielu chorych może nie doczekać pomocy. Domagają się zniesienia limitów finansowania zabiegów przez Narodowy Fundusz Zdrowia. Dl",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-2dbe364ce4e460fb",
+    "zachyceno": "2026-12-15T13:02:50.431Z",
+    "publikovano": "2026-12-15T12:26:55.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/70090/6410875",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-CLP: Einzelmeldung für den Landkreis Vechta",
+    "shrnuti": "Cloppenburg/Vechta (ots) - Landkreis Vechta - Zahlreiche Durchsuchungen im Betäubungsmittelmilieu Am Dienstag, den 15.12.2026, wurden auf Antrag der Staatsanwaltschaft Oldenburg und Beschluss des Amtsgerichtes Oldenburg in den frühen Morgenstunden ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-4f6ea45be443b993",
+    "zachyceno": "2026-12-15T13:02:50.433Z",
+    "publikovano": "2026-12-15T12:26:38.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/4970/6410874",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-F: 261215 - 1544 Frankfurt - Bergen-Enkheim: Festnahme eines mutmaßlichen Betrügers",
+    "shrnuti": "Frankfurt (ots) - (di) Gestern Abend (14. Dezember 2026) gelang Polizisten in Bergen-Enkheim die Festnahme eines mutmaßlichen Betrügers. Dieser steht im Verdacht, zuvor ein Motorrad in Seligenstadt betrügerisch erlangt zu haben. Nachdem gestern ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -227,6 +1768,38 @@
     "posouzeni": null
   },
   {
+    "id": "k-8dbfe7966f36dbd3",
+    "zachyceno": "2026-12-15T13:02:50.435Z",
+    "publikovano": "2026-12-15T12:25:55.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/4970/6410873",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-F: 261215 - 1543 Frankfurt - Sachsenhausen: Verkehrskontrolle endet in Festnahme eines mutmaßlichen Dealers",
+    "shrnuti": "Frankfurt (ots) - (de) Die Polizei nahm Dienstagnacht (14. auf 15. Dezember 2026) in Sachsenhausen einen Fahrzeugführer fest, der diverse Betäubungsmittel und szenetypisches Verpackungsmaterial mit sich führte. Zudem gab es Hinweise darauf, dass ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-270e95e2d75aa817",
+    "zachyceno": "2026-12-15T13:02:50.437Z",
+    "publikovano": "2026-12-15T12:25:35.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/110970/6410872",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-FR: Freiburg: Pedelec-Fahrerin bei Zusammenstoß mit Straßenbahn schwer verletzt",
+    "shrnuti": "Freiburg (ots) - Bereits am 10. Dezember 2026 gegen 13.20 Uhr ereignete sich in Freiburg ein Verkehrsunfall zwischen einer Radfahrerin und einer Straßenbahn. Nach derzeitigem Kenntnisstand befuhr die Frau mit ihrem Pedelec die Eschholzstraße in ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-ad642eabd4edf308",
     "zachyceno": "2026-12-15T12:33:08.972Z",
     "publikovano": "2026-12-15T12:25:32.000Z",
@@ -259,6 +1832,56 @@
     "posouzeni": null
   },
   {
+    "id": "k-b923f29a1ff73e38",
+    "zachyceno": "2026-12-15T13:02:50.439Z",
+    "publikovano": "2026-12-15T12:25:06.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/4970/6410871",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-F: 261215 - 1542 Frankfurt - Gallus: Festnahme eines mutmaßlichen Fahrraddiebes",
+    "shrnuti": "Frankfurt (ots) - (de) Gestern Abend (14. Dezember 2026) soll gegen 20:20 Uhr ein aufmerksamer Zeuge im Gallus den Versuch eines Fahrraddiebstahls beobachtet und den Notruf gewählt haben. Beim Eintreffen der Polizeibeamten habe der Tatverdächtige ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-aa5368db0640b74c",
+    "zachyceno": "2026-12-15T13:02:50.771Z",
+    "publikovano": "2026-12-15T12:25:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/sid-nove-sankce-proti-rusku-nejspis-zachranily-hokejove-ms/2915993?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "SID: Nové sankce proti Rusku nejspíš zachránily hokejové MS",
+    "shrnuti": "Kolín nad Rýnem - Nový balíček sankcí Evropské unie proti Rusku rozptýlil největší obavy ohledně hokejového mistrovství světa, napsala dnes německá agentura SID v reakci na zákaz účasti ruských sportovních...",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [
+      "rusko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d4ef535a65ce6a0d",
+    "zachyceno": "2026-12-15T13:02:50.441Z",
+    "publikovano": "2026-12-15T12:24:51.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/110974/6410870",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-LB: Affalterbach / Großbottwar: Einbrüche in Wohnhäuser",
+    "shrnuti": "Ludwigsburg (ots) - Am vergangenen Montag (14.12.2026) verzeichnete die Polizei zwei Einbrüche in Wohnhäuser in Affalterbach und Großbottwar. Zwischen 06:35 Uhr und 18:20 Uhr brachen bislang noch unbekannte Täter in ein Einfamilienhaus in der ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-b59e1b8d21bef2be",
     "zachyceno": "2026-12-15T12:33:09.986Z",
     "publikovano": "2026-12-15T12:24:20.000Z",
@@ -270,6 +1893,22 @@
     },
     "titulek": "Bil och buss i frontalkrock – en skadad satt fast i bilen",
     "shrnuti": "En personbil och en buss har frontalkrockat på E45 ovanför Vänersborg. En skadad person satt fast i personbilen men ska ha fått hjälp av räddningstjänsten att ta sig ut.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-142b7931549f87aa",
+    "zachyceno": "2026-12-15T13:02:53.056Z",
+    "publikovano": "2026-12-15T12:24:13.000Z",
+    "zdroj": {
+      "nazev": "El Mundo (Španělsko)",
+      "url": "https://www.elmundo.es/espana/2026/12/15/6b21309ce9cf4a1a7a8b459b.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Moncloa sigue defendiendo la inocencia del ex fiscal general y mantiene la puerta abierta a su indulto: \"Queda un próximo Consejo de Ministros\"",
+    "shrnuti": "Leer",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -302,6 +1941,22 @@
     },
     "titulek": "Katso podcast | Rydman-saaga eteni yhteenottoon piispan kanssa",
     "shrnuti": "Katso, miten tämän viikon podcastissa puhutaan jo kolmatta kertaa ministeri Wille Rydmanin järjestöleikkauksista.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-efdff131c7b6792e",
+    "zachyceno": "2026-12-15T13:02:50.442Z",
+    "publikovano": "2026-12-15T12:23:41.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/12727/6410869",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-LIP: Bad Salzuflen. Betrug durch falschen Stadtwerke-Mitarbeiter - Zeugen gesucht.",
+    "shrnuti": "Lippe (ots) - In der Alten Vlothoer Straße wurde am 09.12.2026 eine Seniorin durch einen Betrüger bestohlen. Gegen 16 Uhr klingelte ein bislang Unbekannter an ihrer Haustür und gab sich als Mitarbeiter der Stadtwerke aus. Sie ließ ihn in ihre ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -341,6 +1996,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-c6e76967ac7cee4b",
+    "zachyceno": "2026-12-15T13:02:50.736Z",
+    "publikovano": "2026-12-15T12:23:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/hradec-kralove/zpravy/napis-sidlo-ano-podpora-ct-poslanecka-kancelar-doksansky.A261215_110630_hradec-zpravy_tuu#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "„ANO, bude líp 4:36“ Do sídla hnutí v Hradci se někdo strefuje kvůli médiím",
+    "shrnuti": "Královéhradecká krajská kancelář hnutí ANO se znovu stala terčem protestu. K logu na vývěsním štítě „ANO bude líp“ kdosi přidal číslice 4:36, které se před několika týdny po překvapivém hlasování ve Sněmovně staly symbolem občanských protestů proti změně financování veřejnoprávních médií. Už v říjnu",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-3a08bea6426a0905",
     "zachyceno": "2026-12-15T12:33:08.419Z",
     "publikovano": "2026-12-15T12:22:57.000Z",
@@ -370,6 +2041,54 @@
     },
     "titulek": "Le nouveau gouvernement d’Israël veut améliorer ses relations avec l’UE et promet d’agir contre les colons en Cisjordanie occupée, « un phénomène qui nous fait honte », affirme Yaïr Lapid",
     "shrnuti": "Dans un changement de ton radical, le ministre des affaires étrangères israélien a de nouveau promis de mettre fin aux nombreuses violences de colons commises envers les Palestiniens, jusqu’ici restées pratiquement impunies",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-6d2efd487ee70aba",
+    "zachyceno": "2026-12-15T13:02:50.444Z",
+    "publikovano": "2026-12-15T12:22:02.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/59460/6410868",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-HK: Schneverdingen: Einbruch in Lagerhalle",
+    "shrnuti": "Heidekreis (ots) - 13.12.2026 / Einbruch in Lagerhalle Schneverdingen: Am frühen Sonntagmorgen kam es im Gewerbegebiet Veersebogen-West zu einem Einbruch in eine Lagerhalle. Unbekannte drangen gewaltsam in das Gebäude ein und entwendeten mehrere ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-bb1eb0cd804a8b08",
+    "zachyceno": "2026-12-15T13:02:50.773Z",
+    "publikovano": "2026-12-15T12:22:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/analyza-nemovitosti-k-bydleni-garaze-i-pozemky-letos-mezirocne-zdrazily/2915992?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Analýza: Nemovitosti k bydlení, garáže i pozemky letos meziročně zdražily",
+    "shrnuti": "Praha - Od letošního ledna do listopadu vzrostly meziročně ceny starších bytů o 12 procent, domů o sedm procent a nájemné v bytech o šest procent. Zvýšila se ale také nabídka bytů k prodeji i pronájmu,...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-6fead9d2d65c83b5",
+    "zachyceno": "2026-12-15T13:02:50.446Z",
+    "publikovano": "2026-12-15T12:21:41.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/129251/6410867",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "FW Hagen: Gemeinsame Pressemitteilung von Feuerwehr und Polizei Hagen - Reizgas in der Liselotte-Funcke-Schule versprüht",
+    "shrnuti": "Hagen (ots) - Die Feuerwehr wurde um 09:45 zur Lieselotte Funke Schule alarmiert, dort kam es im Bereich einer Toilette zur Freisetzung von Reizgas, bei der fünf Personen betroffen sein sollten. Es wurden daraufhin Einsatzkräfte von Feuerwehr, ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -452,6 +2171,22 @@
     },
     "titulek": "Európa má plán ako obmedziť nebezpečnú závislosť od Číny",
     "shrnuti": "Týždenný prehľad vysvetľuje príčiny zablokovania reformy emisných povoleniek a nástroje, ktoré si Únia pripravuje na ochranu pred hospodárskou mocou Číny.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-30cd27b7b8dab481",
+    "zachyceno": "2026-12-15T13:02:53.063Z",
+    "publikovano": "2026-12-15T12:19:58.000Z",
+    "zdroj": {
+      "nazev": "El Mundo (Španělsko)",
+      "url": "https://www.elmundo.es/madrid/2026/12/15/6b21305ee4d4d820648b45aa.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "El Constitucional suspende la ley de Ayuso sobre el concebido no nacido",
+    "shrnuti": "El Pleno de la corte de garantías ha admitido a trámite el recurso del Ejecutivo central, lo que llevaba aparejada automáticamente la suspensión de las medidas recurridas por un plazo de cinco meses Leer",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -658,6 +2393,22 @@
     "kategorie": [
       "sabotaz"
     ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8b6cb3acdca5176d",
+    "zachyceno": "2026-12-15T13:02:52.906Z",
+    "publikovano": "2026-12-15T12:15:10.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/cultura/2026/12/15/news/il_diritto_alla_casa_e_ormai_soltanto_letteratura_vincenzo_latronico-425796929/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Il diritto alla casa è ormai soltanto letteratura",
+    "shrnuti": "L’emergenza abitativa finisce nelle campagne elettorali. E intanto a chi ha tra i 30 e i 50 anni non resta che sognare attraverso reel e serie tv qualcosa che non potranno mai possedere",
+    "duvod": "bez-skutku",
+    "kategorie": [],
     "posouzeni": null
   },
   {
@@ -1378,6 +3129,24 @@
     "posouzeni": null
   },
   {
+    "id": "k-6f16d7a11a43f831",
+    "zachyceno": "2026-12-15T13:02:52.908Z",
+    "publikovano": "2026-12-15T12:02:18.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/politica/2026/12/15/news/angelino_alfano_vertice_eurolink_de_gennaro-425796893/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ponte, il ritorno di Angelino Alfano: ora punta al vertice di Eurolink al posto di De Gennaro",
+    "shrnuti": "Chiusa l'esperienza con il Gruppo San Donato, adesso l’ex ministro ed ex enfant prodige del berlusconismo starebbe consolidando una fitta rete di relazioni attorno al Gruppo Ferrovie e al consorzio legato all’infrastruttura cara al governo Meloni",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "zpravodajske"
+    ],
+    "posouzeni": null
+  },
+  {
     "id": "k-620737d2f3faa96b",
     "zachyceno": "2026-12-15T12:02:59.529Z",
     "publikovano": "2026-12-15T12:01:54.000Z",
@@ -1661,6 +3430,22 @@
     },
     "titulek": "Albanien und Montenegro rücken näher an EU-Beitritt",
     "shrnuti": "Die Westbalkan-Länder schließen weitere Verhandlungskapitel ab, eine Finalisierung in diesem Jahr ist jedoch unwahrscheinlich",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d96e073d91352462",
+    "zachyceno": "2026-12-15T13:02:51.405Z",
+    "publikovano": "2026-12-15T11:59:07.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/video/video-1701478.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Regierungserklärung in Sachsen-Anhalt: Politikwissenschaftler analysiert Siegmunds Kurs",
+    "shrnuti": "Regierungserklärung in Sachsen-Anhalt: Politikwissenschaftler analysiert Siegmunds Kurs",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -2408,6 +4193,24 @@
     "posouzeni": null
   },
   {
+    "id": "k-b4bafd336fbf8352",
+    "zachyceno": "2026-12-15T13:02:53.639Z",
+    "publikovano": "2026-12-15T11:45:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067851/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Buses with Ukrainian POWs are heading from Belarusian Homiel to Ukrainian border",
+    "shrnuti": "Dmytro Lubinets, Iryna Vereshchuk and Yana Lantratova met on the border as buses with POW moved towards Nova Huta border crossing point.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "hranice"
+    ],
+    "posouzeni": null
+  },
+  {
     "id": "k-600a46a8a552d690",
     "zachyceno": "2026-12-15T12:02:57.277Z",
     "publikovano": "2026-12-15T11:45:00.000Z",
@@ -2522,6 +4325,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-b1145e93d725bbfe",
+    "zachyceno": "2026-12-15T13:02:51.846Z",
+    "publikovano": "2026-12-15T11:43:32.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://tvn24.pl/polska/parlament-europejski-zdecydowal-o-uchyleniu-immunitetu-europosla-pis-mariusza-kaminskiego-st9389092?source=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Jest decyzja w sprawie immunitetu Mariusza Kamińskiego",
+    "shrnuti": "Parlament Europejski zdecydował o uchyleniu immunitetu europosła PiS Mariusza Kamińskiego. Prokuratura podejrzewa go o przekroczenie uprawnień w czasie, kiedy pełnił funkcję szefa CBA.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-dbda503b8998c9e7",
     "zachyceno": "2026-12-15T12:02:58.094Z",
     "publikovano": "2026-12-15T11:43:30.000Z",
@@ -2615,6 +4434,22 @@
     },
     "titulek": "Strage Pioltello, la corte d’appello conferma assoluzioni: condannato solo il capo dei manutentori",
     "shrnuti": "La pm Maura Ripamonti, a fianco della sostituta pg Olimpia Bossi, aveva chiesto di ribaltare la decisione di primo grado e condannare a 8 anni e 4 mesi l’ex ad di Rfi Gentile e gli ex dirigenti che invece sono stati assolti",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-b96ead1f98c9661b",
+    "zachyceno": "2026-12-15T13:02:52.208Z",
+    "publikovano": "2026-12-15T11:42:00.000Z",
+    "zdroj": {
+      "nazev": "Helsingin Sanomat (Finsko)",
+      "url": "https://www.hs.fi/politiikka/art-2000012465899.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Eduskunta | Sosiaalitukien uudistamisesta tuli pannu­kakku: Kaikki puolueet irti­sanoutuivat loppu­tuloksesta",
+    "shrnuti": "Sosiaaliturvakomitea ehdottaa esimerkiksi työttömyysturvan suojaosan ja monilapsisten perheideen lapsilisien leikkaamista. Ehdotukset eivät ole yksimielisiä.",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -4249,6 +6084,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-e5aa0fa391a553d2",
+    "zachyceno": "2026-12-15T13:02:52.910Z",
+    "publikovano": "2026-12-15T11:12:37.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/cronaca/2026/12/15/news/papa_leone_intelligenza_artificiale_guerra-425796765/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "L’allarme del Papa per l’intelligenza artificiale usata in guerra: “Rischio di escalation militare”",
+    "shrnuti": "Nell’annuale messaggio per la giornata della pace Leone mette in guardia dall’assenza di “limiti vincolanti e condivisi” alle big tech",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-dce2ced6af72c960",
     "zachyceno": "2026-12-15T11:33:44.991Z",
     "publikovano": "2026-12-15T11:12:19.000Z",
@@ -4311,6 +6162,22 @@
     },
     "titulek": "Zadowolenie z Donalda Trumpa w USA bliskie rekordowo niskiego poziomu",
     "shrnuti": "Akceptacja dla sposobu, w jaki Donald Trump wywiązuje się z obowiązków prezydenta, utrzymuje się w USA blisko rekordowo niskiego poziomu – wynika z najnowszego sondażu Reuters/Ipsos.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-0a93404c54112d11",
+    "zachyceno": "2026-12-15T13:02:52.911Z",
+    "publikovano": "2026-12-15T11:10:57.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/economia/2026/12/15/news/apple_retromarcia_apple_watch_ammazza_alibi_sospesa_la_messa_sul_mercato_a_tempo_indeterminato-425796753/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Apple, retromarcia smartwatch“ammazza alibi”. Sospesa la vendita a tempo indeterminato",
+    "shrnuti": "Dopo le proteste, per il timore che le conversazione registrate siano un problema per la privacy, la Mela ha ritirato il prodotto. Continua invece il Bee Frontier di Amazon",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -4425,6 +6292,22 @@
     },
     "titulek": "Wydali list gończy za żołnierzem. Chodzi o obrót sterydami i środkami odurzającymi",
     "shrnuti": "Prokuratura wydała list gończy za Sebastianem Gumielą, 33-letnim żołnierzem z Zamościa (Lubelskie), który jest poszukiwany w związku z udziałem w obrocie sfałszowanymi sterydami oraz środkami odurzającymi. W tle jest też pranie brudnych pieniędzy. W areszcie jest już dziewięć osób, w tym dwóch żołni",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-6db1bb453652796b",
+    "zachyceno": "2026-12-15T13:02:51.407Z",
+    "publikovano": "2026-12-15T11:07:56.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/video/video-1701430.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Neues Design für Euro-Banknoten: Vögel lösen alte Motive ab",
+    "shrnuti": "Stell Dir vor, von Dir designte Bilder stecken bald in jedem Portemonnaie in ganz Europa. Kein Wunder, dass eine Agentur in Regensburg gerade mächtig feiert. Sie wurde selbst davon überrumpelt, dass die EZB ihre Entwürfe von Vögeln und Flüssen ausgewählt hat, um bald schon neue Euroscheine zu zieren",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -4571,6 +6454,22 @@
     },
     "titulek": "Investeerder Buffett laat zijn vrouw 100 miljoen dollar na, assistente krijgt 3 miljoen",
     "shrnuti": "Zijn vrouw krijgt met 100 miljoen dollar het meest, zijn kinderen komen daarna, maar ook zijn personeel hoeft niet op een houtje te bijten. Dat blijkt uit het testament van de Amerikaanse multimiljardair dat bij de rechtbank in Omaha is ingediend. Voor de dood van Buffett was al bekend dat een groot",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-2c8e251bf6e33afb",
+    "zachyceno": "2026-12-15T13:02:53.125Z",
+    "publikovano": "2026-12-15T11:03:43.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/actualitate/justitie/contracte-atribuite-in-schimbul-unor-lucrari-de-renovare-dinu-iancu-salajanu-presedintele-cj-salaj-este-din-nou-in-atentia-dna-4080217",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Dinu Iancu-Sălăjanu, președintele CJ Sălaj, a fost pus sub control judiciar pentru contracte atribuite în schimbul unor renovări",
+    "shrnuti": "Dinu Iancu-Sălăjanu, președintele Consiliului Județean (CJ) Sălaj, s-a ales cu un nou dosar la Direcția Națională Anticorupție (DNA) și a fost plasat sub control judiciar, potrivit unui comunicat transmis de procurori marți, 15 decembrie.",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -5762,6 +7661,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-b27acc4749ae1b24",
+    "zachyceno": "2026-12-15T13:02:53.083Z",
+    "publikovano": "2026-12-15T10:44:49.000Z",
+    "zdroj": {
+      "nazev": "El Mundo (Španělsko)",
+      "url": "https://www.elmundo.es/cultura/musica/2026/12/15/6b2116bbe85ece58738b457d.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Bocelli desata la polémica por su actuación en la residencia de Trump: \"Canto porque lo han elegido los estadounidenses\"",
+    "shrnuti": "El italiano amenizó la cena que el presidente estadounidense organizó para sus homólogos del G20 en su residencia privada de Mar-a-Lago Leer",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-2617e33fb9b63e2c",
     "zachyceno": "2026-12-15T12:03:00.018Z",
     "publikovano": "2026-12-15T10:44:00.000Z",
@@ -6217,1924 +8132,6 @@
     "kategorie": [
       "rusko"
     ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2925c0eb9a21e2d4",
-    "zachyceno": "2026-12-15T11:00:22.669Z",
-    "publikovano": "2026-12-15T10:33:28.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/leuven-geeft-renteloze-lening-aan-uitbater-van-moskee-oppositie.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Leuven leent 3 miljoen euro renteloos aan religieuze vereniging Al Ihsaan, oppositie kritisch: \"Hiermee schept u een precedent\"",
-    "shrnuti": "De stad Leuven kende een renteloze lening toe aan de geloofsgemeenschap Al Ihsaan. Het gaat om een som van ruim 3 miljoen euro, waarmee de vzw een stadsgebouw aan de Kolonel Begaultlaan wil kopen. De overeenkomst riep tijdens de gemeenteraad heel wat vragen op bij de oppositie. \"Krijgen alle kerkfab",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1f5e4e521e2e7738",
-    "zachyceno": "2026-12-15T11:00:21.729Z",
-    "publikovano": "2026-12-15T10:33:12.000Z",
-    "zdroj": {
-      "nazev": "Tagesschau (Německo)",
-      "url": "https://www.tagesschau.de/ausland/amerika/g20-tag-zwei-zu-energie-handel-und-ki-100.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "G20-Gipfel in Florida endet - Energie und Innovation im Fokus",
-    "shrnuti": "Am zweiten Tag des Gipfeltreffens der G20 in Miami stehen zwei Arbeitssitzungen zu den Themen Energie und Innovation auf dem Plan. US-Präsident Trump wirbt dabei für Investitionen in fossile Brennstoffe.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-421d9bdf9ac1bcf7",
-    "zachyceno": "2026-12-15T11:00:21.658Z",
-    "publikovano": "2026-12-15T10:32:34.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/15/latvia-makes-enormous-u-turn-in-fight-against-russian-dirty-money",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Latvia makes 'enormous U-turn' in fight against Russian dirty money",
-    "shrnuti": "Latvia, once a haven for Russian money laundering, has undergone an \"enormous U-turn\" and now has one of the most robust law enforcement systems in the world for tackling financial crime, according to Vadim Kleiner, director of research at Hermitage Capital Management.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-49d663b23f24a5ff",
-    "zachyceno": "2026-12-15T11:00:21.960Z",
-    "publikovano": "2026-12-15T10:32:21.000Z",
-    "zdroj": {
-      "nazev": "Der Standard (Rakousko)",
-      "url": "https://www.derstandard.at/story/3000000352455/toxic-dreams-greifen-auf-1969-zurueck-mit-dionysus-in-26?ref=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Toxic Dreams greifen auf 1969 zurück – mit \"Dionysus in 26\"",
-    "shrnuti": "Prädikat wertvoll: Die Wiener Gruppe mischt Richard Schechners Bühnenvisionen zur Gemeinsamkeit neu auf – im Theater am Werk",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-80ab49fddc28d88d",
-    "zachyceno": "2026-12-15T11:00:22.043Z",
-    "publikovano": "2026-12-15T10:32:20.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/bratislava/c/obhajili-mandat-dostali-vyssi-plat-ako-si-bratislavski-starostovia-polepsili?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Obhájili mandát, dostali vyšší plat. Koľko zarábajú bratislavskí starostovia",
-    "shrnuti": "Pätnásť zo sedemnástich starostov sa udržalo vo funkcii.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b1e916fa4854f44f",
-    "zachyceno": "2026-12-15T11:00:22.053Z",
-    "publikovano": "2026-12-15T10:31:59.000Z",
-    "zdroj": {
-      "nazev": "Denník N (Slovensko)",
-      "url": "https://dennikn.sk/5911956/ako-sa-bulvar-podpisal-na-tom-co-nam-pripada-normalne-viac-nez-by-sme-chceli/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ako sa bulvár podpísal na tom, čo nám pripadá normálne? Viac, než by sme chceli",
-    "shrnuti": "Ako sme sa ocitli vo svete, kde natáčame podcasty o zločincoch, zverujeme sa na sieťach s najvnútornejšími skúsenosťami alebo si dáme platiť za nahé fotky? Odpoveď ponúka film Bulvár.",
-    "duvod": "vylouceno-tematem",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-4466d522402531d8",
-    "zachyceno": "2026-12-15T10:33:17.192Z",
-    "publikovano": "2026-12-15T10:31:30.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/dyplomacja/art45639051-potok-bezdusznych-klamstw-dziennik-z-usa-o-wladimirze-putinie-na-szczycie-g20",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "„Potok bezdusznych kłamstw”. Dziennik z USA o Władimirze Putinie na szczycie G20",
-    "shrnuti": "Donald Trump nie powinien „domagać się szacunku dla załganego rzeźnika Putina” - napisał dziennik „New York Post” w komentarzu redakcyjnym do trwającego w Miami szczytu G20.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-038d660312b5db66",
-    "zachyceno": "2026-12-15T10:33:19.207Z",
-    "publikovano": "2026-12-15T10:31:13.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/exclusiv-trei-mari-producatori-de-carne-de-porc-au-facut-scut-in-spatele-ministrului-florin-barbu-in-apararea-ordinului-ce-stabileste-garantia-carnii-proaspete-cine-sunt-proprietarii-ce-legaturi.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "EXCLUSIV | Trei mari producători de carne de porc au făcut scut în spatele ministrului Florin Barbu în apărarea ordinului ce stabilește garanția cărnii proaspete / Cine sunt proprietarii / Ce legături politice și de afaceri ies la iveală",
-    "shrnuti": "Ordinul dat de către ministrul Agriculturii, Florin Barbu (PSD), cu privire la comercializarea cărnii de porc și care prevede 8 zile de valabilitate pentru carnea proaspătă a fost contestat în instanță de Asociația Română a Cărnii și suspendat săptămâna trecută de Curtea de Apel București. Procesul ",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1029a082daf96338",
-    "zachyceno": "2026-12-15T11:00:22.045Z",
-    "publikovano": "2026-12-15T10:31:06.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/domov/c/slovensko-diskriminaciou-romskych-deti-vo-vzdelavani-porusilo-pravo-eu-rozhodol-luxemburg?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Slovensko diskrimináciou rómskych detí vo vzdelávaní porušilo právo EÚ, rozhodol Luxemburg",
-    "shrnuti": "Druhú časť žaloby Súdny dvor zamietol.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-47baacc39292edb9",
-    "zachyceno": "2026-12-15T12:03:00.020Z",
-    "publikovano": "2026-12-15T10:31:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067839/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Norway to allocate nearly US$20 million to strengthen safety at Ukrainian nuclear power plants",
-    "shrnuti": "Norway is providing nearly US$20 million to the IAEA to strengthen nuclear safety and secure power supplies at Ukrainian nuclear power plants amid Russian attacks.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "infrastruktura",
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-353b8e9570f3cd00",
-    "zachyceno": "2026-12-15T10:33:15.683Z",
-    "publikovano": "2026-12-15T10:31:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/domaci/oto-klempir-trestni-oznameni-pamatnik-lidice-eduard-stehlik.A261215_110630_domaci_ikro#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Klempíř podal trestní oznámení kvůli zakázkám Památníku Lidice",
-    "shrnuti": "Ministr kultury Oto Klempíř (Motoristé) podal trestní oznámení kvůli zakázkám zadávaným Památníkem Lidice. Podle analýzy ministerstva získala v letech 2020 až 2026 opakovaně zakázky za celkem 778 tisíc korun společnost, jejímž jediným vlastníkem a jednatelem má být syn nedávno odvolaného ředitele pa",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-ea181bb26a82ea59",
-    "zachyceno": "2026-12-15T10:33:16.888Z",
-    "publikovano": "2026-12-15T10:30:50.000Z",
-    "zdroj": {
-      "nazev": "Der Standard (Rakousko)",
-      "url": "https://www.derstandard.at/story/3000000354285/gesichert-rechtsextrem-afd-weist-verfassungsschutzgutachten-zurueck?ref=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "\"Gesichert rechtsextrem\": AfD weist Verfassungsschutzgutachten zurück",
-    "shrnuti": "Auf knapp 700 Seiten trug das Bundesamt für Verfassungsschutz Argumente für eine Einstufung der AfD als \"gesichert rechtsextremistisch\" zusammen. Co-Parteichef Chrupalla kündigte rechtliche Schritte an",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-757c4eb5f1aee9e2",
-    "zachyceno": "2026-12-15T10:33:16.733Z",
-    "publikovano": "2026-12-15T10:30:47.000Z",
-    "zdroj": {
-      "nazev": "ORF News (Rakousko)",
-      "url": "https://orf.at/stories/3451093/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "EU sieht Chance für Neustart der Beziehungen zu Israel",
-    "shrnuti": "",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-3a97166431f9c1a9",
-    "zachyceno": "2026-12-15T10:33:19.209Z",
-    "publikovano": "2026-12-15T10:30:47.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/bnr-calculeaza-ratele-de-referinta-robid-si-robor-in-regim-exceptional-bancile-comerciale-nu-mai-vor-sa-participe-la-stabilirea-cotatiilor.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "BNR calculează ratele de referință ROBID și ROBOR în regim excepțional / Băncile comerciale nu mai vor să participe la stabilirea cotațiilor",
-    "shrnuti": "Începând cu data de 15 decembrie 2026, ratele de referință ROBID și ROBOR sunt calculate potrivit Metodologiei de stabilire a ratelor de referință ROBID și ROBOR în situații excepționale și publicate la ora 14:00, transmite Banca Națională a României, potrivit Economedia. Metodologia de stabilire a ",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e82c5304ba873fb3",
-    "zachyceno": "2026-12-15T10:33:15.810Z",
-    "publikovano": "2026-12-15T10:30:23.000Z",
-    "zdroj": {
-      "nazev": "Deník N",
-      "url": "https://denikn.cz/2290492/evropane-se-pustili-do-putina-trump-jednani-g20-utal-a-rozjel-vecirek-trumpuv-svet-697-den/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Evropané se pustili do Putina, Trump jednání G20 uťal a rozjel večírek. Trumpův svět (697. den)",
-    "shrnuti": "Putinův videoprojev na G20 vyvolal ostrou reakci západních lídrů, Donald Trump ale zvolil jiný tón. Po napjatém jednání pozval Trump státníky i šéfy technologických firem na večeři do Mar-a-Laga. Pozornost vzbudilo i ubytování delegací v Trumpově floridském rezortu. Na okraji summitu oznámily USA ob",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-07832f7c05abeed9",
-    "zachyceno": "2026-12-15T10:33:17.194Z",
-    "publikovano": "2026-12-15T10:30:21.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://moto.rp.pl/jak-jezdzic/art45639061-koniec-waskiego-gardla-na-s19-z-lublina-do-rzeszowa-juz-po-dwoch-pasach",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Koniec wąskiego gardła na S19. Z Lublina do Rzeszowa już po dwóch pasach",
-    "shrnuti": "Kierowcy podróżujący między Lublinem a Rzeszowem mają już do dyspozycji po dwa pasy ruchu w każdym kierunku na całej trasie. Drogowcy zakończyli rozbudowę ostatniego jednojezdniowego odcinka ekspresówki S19 na trasie Lublin–Rzeszów.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-344a701ff66de550",
-    "zachyceno": "2026-12-15T10:33:15.813Z",
-    "publikovano": "2026-12-15T10:30:07.000Z",
-    "zdroj": {
-      "nazev": "Deník N",
-      "url": "https://denikn.cz/2287206/bezpecnost-zeme-po-roce-vlady-zeme-je-rukojmim-proruskych-volicu-spd-kabinet-sazi-na-kourovou-clonu/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Bezpečnost země po roce vlády: země je rukojmím proruských voličů SPD, kabinet sází na kouřovou clonu",
-    "shrnuti": "Česká vláda odmítla plnit alianční závazek. Ministerstvo obrany si jako čerstvou zásluhu přisvojuje kroky staré sedm let. Kupředu se příliš nehýbe ani šířeji pojatá bezpečnost země – i když klíčový dokument slibuje, že věci se změní. Pohled na směrování bezpečnosti země novou vládou nepůsobí příliš ",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-953c0ccba15c074c",
-    "zachyceno": "2026-12-15T11:00:20.821Z",
-    "publikovano": "2026-12-15T10:30:01.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/12522/6410695",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-BI: Warnung vor Fake Anrufen - Aktuelle Betrugswelle",
-    "shrnuti": "Bielefeld (ots) - HC/ Bielefeld- Stadtgebiet- Bielefelder melden seit gestern, 14.12.2026, wieder vermehrt Anrufe von Betrügern. Bislang blieben die Schockanrufe erfolglos. Gegen 14:05 Uhr rief ein Mann eine Bielefelderin an und behauptete, Anwalt ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f29fdb8a855fc5fb",
-    "zachyceno": "2026-12-15T11:33:42.551Z",
-    "publikovano": "2026-12-15T10:30:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/sport/ostatni-sporty/florbal-filip-zakonov-cesky-florbal-ms-ms-ve-florbale_2612151130_ssi",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zlaté florbalisty na letišti přivítalo tři sta fanoušků. ‚Je to bomba, furt mě to dojímá,‘ řekl Zakonov",
-    "shrnuti": "Zhruba tři stovky fanoušků, české vlajky, chorály a živá hudba. Takové přivítání čekalo na první české florbalové mistry světa na pražském letišti Václava Havla, kam přiletěli ze šampionátu ve finském Tampere. Atmosféru ještě doladila živá kapela. Na úvod jim zahrála klasickou poctu vítězům „We Are ",
-    "duvod": "jen-projev",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8665fc97e22b41d3",
-    "zachyceno": "2026-12-15T10:33:15.642Z",
-    "publikovano": "2026-12-15T10:30:00.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-deti-uprchly-pred-kimem-ted-maji-problem-i-v-soulu-322716",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Děti uprchly před Kimem, teď mají problém i v Soulu",
-    "shrnuti": "Jižní Korea má sjednocení poloostrova zakotvené v ústavě a věnuje mu samostatné ministerstvo. Jak daleko k sobě ale obě společnosti reálně mají, ukazuje spor, který se rozhořel kolem vzdělávání dětí severokorejských uprchlíků.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8bfc85d86825399a",
-    "zachyceno": "2026-12-15T10:33:17.596Z",
-    "publikovano": "2026-12-15T10:30:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/nakemys/art-2000012480395.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Muut lehdet | Sotaa käyvä Putin sai Trumpin tuella turhaa näkyvyyttä",
-    "shrnuti": "Palstalle kootaan kiinnostavia näkemyksiä muusta mediasta.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1b11eec53a3a7626",
-    "zachyceno": "2026-12-15T11:00:20.823Z",
-    "publikovano": "2026-12-15T10:29:43.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/126725/6410694",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "LPI-SHL: Ladendieb rastet aus",
-    "shrnuti": "Suhl (ots) - Montagabend entwendete ein 26-Jähriger trotz des bestehenden Hausverbots mehrere Nahrungs- und Genussmittel im Wert von ca. 30 Euro aus einem Einkaufsmarkt in der Würzburger Straße in Suhl. Als ihn eine Mitarbeiterin erneut auf das ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-03dc45576f6a77d3",
-    "zachyceno": "2026-12-15T10:33:18.676Z",
-    "publikovano": "2026-12-15T10:29:42.000Z",
-    "zdroj": {
-      "nazev": "El Mundo (Španělsko)",
-      "url": "https://www.elmundo.es/cultura/cine/2026/12/15/6b21054de4d4d8152b8b458c.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "La bola negra arrasa con 20 nominaciones en los Goya, incluidas las principales categorías: mejor película, director y actor",
-    "shrnuti": "La película de Javier Calvo y Javier Ambrossi tiene también siete nominaciones a los Globos de Oro, ya ganó en Cannes el premio a mejor dirección y representará a España en los Oscar Leer",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7f81f2dd76370251",
-    "zachyceno": "2026-12-15T10:33:19.212Z",
-    "publikovano": "2026-12-15T10:29:35.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/fostul-sef-al-fbi-james-comey-critic-al-lui-trump-scapa-de-acuzatiile-penale-un-judecator-american-a-respins-urmarirea-penala-a-acestuia.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Fostul şef al FBI James Comey, critic al lui Trump, scapă de acuzațiile penale / Un judecător american a respins urmărirea penală a acestuia",
-    "shrnuti": "Un judecător american a respins luni urmărirea penală împotriva lui James Comey, fostul director al FBI acuzat că a divulgat informaţii clasificate drept secret de apărare, al doilea eşec judiciar pentru administraţia Trump în faţa acestui critic al preşedintelui, notează agenția de știri AFP, citat",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-9e8ab444f1091958",
-    "zachyceno": "2026-12-15T10:33:19.401Z",
-    "publikovano": "2026-12-15T10:28:51.000Z",
-    "zdroj": {
-      "nazev": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/15/deadly-gas-explosion-partially-collapses-apartment-building-in-sverdlovsk-region-a812526",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Deadly Gas Explosion Partially Collapses Apartment Building in Sverdlovsk Region",
-    "shrnuti": "Local media reported that the five-story apartment building was constructed in 1968 and has not undergone major renovations since then.",
-    "duvod": "bez-mista",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e4b96965e50160ec",
-    "zachyceno": "2026-12-15T10:33:17.196Z",
-    "publikovano": "2026-12-15T10:28:29.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/sluzby/art45638991-straz-graniczna-zatrzymala-24-migrantow-czterech-obywateli-ukrainy-w-areszcie",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Straż Graniczna zatrzymała 24 migrantów. Czterech obywateli Ukrainy w areszcie",
-    "shrnuti": "Grupa migrantów próbowała ominąć kontrolę graniczną w Budzisku na granicy polsko-litewskiej. Cudzoziemców przekazano stronie litewskiej, a czterech organizatorów procederu usłyszało zarzuty i trafiło do aresztu.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-bbf52c38a7ad4f24",
-    "zachyceno": "2026-12-15T10:33:16.532Z",
-    "publikovano": "2026-12-15T10:28:23.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/15/mep-demands-increased-testing-of-autonomous-cars-in-europe",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "MEP demands increased testing of autonomous cars in Europe",
-    "shrnuti": "Italian Socialist and Democrats MEP Brando Benifei thinks the European Union needs to take a \"more clear European-wide approach\" when regulating over self-driven vehicles.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-890dd20b4993f7fa",
-    "zachyceno": "2026-12-15T10:33:15.686Z",
-    "publikovano": "2026-12-15T10:28:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/plzen/zpravy/psychiatricka-lecebna-plzensko-utek-nasilnik-policie.A261215_070150_plzen-zpravy_pluh#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Muž odsouzený za brutální útoky na ženy utekl z nemocnice, policisté ho zadrželi",
-    "shrnuti": "Z Psychiatrické nemocnice v Dobřanech na Plzeňsku utekl v pondělí nebezpečný násilník Miroslav P., který má soudně nařízené ochranné psychiatrické a sexuologické ústavní léčení. Zadržet se jej podařilo v úterý dopoledne.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-066d8a4752c431f1",
-    "zachyceno": "2026-12-15T12:02:59.162Z",
-    "publikovano": "2026-12-15T10:27:56.000Z",
-    "zdroj": {
-      "nazev": "Le Monde (Francie)",
-      "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-g20-de-miami-donald-trump-doit-s-adresser-a-la-presse-mardi-avant-un-diner-avec-xi-jinping-l-ia-au-menu-de-la-journee_6821562_3210.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "EN DIRECT, G20 de Miami : Vladimir Poutine a cessé de suivre les discours, et donc les critiques des Européens, au bout d’une « demi-heure », selon le Kremlin",
-    "shrnuti": "Donald Trump, qui reçoit en Floride 35 dirigeants issus des pays membres du G20 et de 15 pays invités, doit s’adresser à la presse mardi après-midi, avant un dîner avec Xi Jinping. L’IA et sa régulation seront au menu de cette seconde journée.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2cea26db5a73bee8",
-    "zachyceno": "2026-12-15T10:33:17.198Z",
-    "publikovano": "2026-12-15T10:27:39.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://radar.rp.pl/przemysl-obronny/art45638921-hydraulika-f-16-c-295-i-m-346-bedzie-serwisowana-w-polsce-podpisano-list-intencyjny",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Hydraulika F-16, C-295 i M-346 będzie serwisowana w Polsce. Podpisano list intencyjny",
-    "shrnuti": "Wojskowe Zakłady Lotnicze nr 2, amerykański Moog i Ponar Wadowice chcą stworzyć w Polsce zaplecze do napraw hydrauliki samolotów F-16, C-295 i M-346. Na razie podpisały list intencyjny i powołały grupę roboczą.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-33c9b2070a2e1a08",
-    "zachyceno": "2026-12-15T10:33:18.698Z",
-    "publikovano": "2026-12-15T10:27:39.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/actualitate/educatie/cum-vede-ministrul-educatiei-viitorul-scolii-excelenta-pentru-olimpici-dar-si-echitate-pentru-toti-elevii-4080285",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Cum vede ministrul Educației viitorul școlii: excelență pentru olimpici, dar și echitate pentru toți elevii",
-    "shrnuti": "Ministrul Educaţiei, Sorin Costreie, a afirmat marţi, la festivitatea de premiere a olimpicilor internaţionali, că educaţia trebuie aşezată pe doi piloni fundamentali şi anume excelenţă şi echitate. El a precizat că speră că România va merge pe acest drum al performanţei pentru că altfel nu vom pute",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-af098e3521234250",
-    "zachyceno": "2026-12-15T10:33:17.095Z",
-    "publikovano": "2026-12-15T10:27:34.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/index/c/mts-trade-ukrajina-municia-vysetrovanie?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ukrajinci podozrievajú firmu so slovenskými majiteľmi zo všimného za multimiliónovú zákazku na muníciu",
-    "shrnuti": "Česká MTS Trade so slovenskými majiteľmi dostala od Ukrajiny takmer 200 miliónov eur za muníciu.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-551eecd62450fa94",
-    "zachyceno": "2026-12-15T11:00:20.824Z",
-    "publikovano": "2026-12-15T10:27:10.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/6013/6410690",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-MFR: (1038) Zeugen nach Körperverletzung in der Nürnberger Innenstadt gesucht - eine Person schwer verletzt",
-    "shrnuti": "Nürnberg (ots) - Bereits am Abend des 28.11.2026 (Samstag) kam es in der Nürnberger Innenstadt zu einer Auseinandersetzung zwischen mehreren Personengruppen. In deren Verlauf traten bislang Unbekannte auf einen am Boden liegenden Mann ein und ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f2e0167d1cf2565f",
-    "zachyceno": "2026-12-15T10:33:17.302Z",
-    "publikovano": "2026-12-15T10:27:03.000Z",
-    "zdroj": {
-      "nazev": "HVG (Maďarsko)",
-      "url": "https://hvg.hu/kkv/20261215_ikea-futas-maraton-futoverseny",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Először tartottak maratoni futóversenyt egy IKEA-ban",
-    "shrnuti": "Végre lehettek emberek, akik direkt bolyongtak 42 kilométeren át egy IKEA-áruházban.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c08efec71832c24d",
-    "zachyceno": "2026-12-15T10:33:17.598Z",
-    "publikovano": "2026-12-15T10:27:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/urheilu/art-2000012478243.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Nyrkkeily | Nyrkkeilylegenda Katie Taylor joutui lapsena tekeytymään pojaksi päästäkseen kehään",
-    "shrnuti": "Nyrkkeilylegenda Katie Taylor paljasti uransa erikoisen alun.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-bc779eb46d5753fb",
-    "zachyceno": "2026-12-15T10:33:18.701Z",
-    "publikovano": "2026-12-15T10:26:58.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/alerta-majora-in-sistemul-de-termoficare-din-bucuresti-peste-3-000-de-blocuri-au-probleme-cu-apa-calda-si-caldura-4080301",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Alertă majoră în sistemul de termoficare din București. Peste 3.000 de blocuri au probleme cu apa caldă și căldura",
-    "shrnuti": "O nouă alertă în sistemul de termoficare din Capitală a fost transmisă marți dimineață de ELCEN, care semnalează o posibilă avarie de proporții în rețeaua de transport și distribuție a agentului termic. În prezent, peste 3.000 de blocuri din București, reprezentând aproximativ 40% din totalul celor ",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8420d8cd4e15e32d",
-    "zachyceno": "2026-12-15T10:33:15.815Z",
-    "publikovano": "2026-12-15T10:26:34.000Z",
-    "zdroj": {
-      "nazev": "Deník N",
-      "url": "https://denikn.cz/2289285/rozvedka-resi-kdo-stoji-za-tajemnou-firmou-ktera-dostala-miliardovy-tendr-v-syrii/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rozvědka řeší, kdo stojí za tajemnou firmou, která dostala miliardový tendr v Sýrii",
-    "shrnuti": "Měla to být vstupenka pro český byznys na syrský trh. O firmu, která tam získala lukrativní zakázku na opravu elektrárny za dvě miliardy, se ale teď zajímá česká zpravodajská služba.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-14e1c9799c1b8d18",
-    "zachyceno": "2026-12-15T11:00:20.826Z",
-    "publikovano": "2026-12-15T10:26:01.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/64017/6410689",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Bundespolizeidirektion München: Elf Monate Haft und 60 Gramm Cannabis/ Bundespolizei fasst mehrfach gesuchten Mann am Bahnhof Buchloe",
-    "shrnuti": "Buchloe (ots) - Am Montag (14. Dezember) hat die Bundespolizei am Bahnhof Buchloe einen per Haftbefehl gesuchten 50-Jährigen festgenommen. Gegen den Mann lagen gleich drei Haftbefehle sowie zwei Aufenthaltsermittlungen vor - zudem führte er eine ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b31c765a7332a1ee",
-    "zachyceno": "2026-12-15T10:33:18.221Z",
-    "publikovano": "2026-12-15T10:25:31.000Z",
-    "zdroj": {
-      "nazev": "ANSA (Itálie, anglicky)",
-      "url": "https://www.ansa.it/english/news/news_from_embassies/2026/12/15/italy-japan-agreement-to-resume-exports-of-prosciutto-crudo_671d9379-f3be-4d8d-bf51-c27034b431f2.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Italy-Japan Agreement to Resume Exports of Prosciutto Crudo",
-    "shrnuti": "(ANSA) - TOKYO, 15 DIC - After a four-year hiatus, Italian prosciutto is set to return to the Japanese market. A bilateral agreement has been reached on the health requirements for importing long-aged Italian pork products into Japan, which will take effect on December 16, 2026. Exports had been sus",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c3decd0124816480",
-    "zachyceno": "2026-12-15T10:33:16.534Z",
-    "publikovano": "2026-12-15T10:25:28.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/video/2026/12/15/china-earthquake-survivors-struggle-to-stay-warm-in-emergency-shelters",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "China: Earthquake survivors struggle to stay warm in emergency shelters",
-    "shrnuti": "Thousands of earthquake survivors are facing freezing temperatures in northwestern China as the death toll rises to 62. Authorities are rushing emergency supplies to devastated communities.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e72e636f04a10812",
-    "zachyceno": "2026-12-15T10:33:19.215Z",
-    "publikovano": "2026-12-15T10:25:20.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/ferrari-ar-trebui-sa-asculte-parerea-lui-hamilton-atunci-cand-alege-noul-sef-din-f1-spune-un-fost-pilot-din-marele-circ.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ferrari ar trebui să asculte părerea lui Hamilton atunci când alege noul șef din F1, spune un fost pilot din Marele Circ",
-    "shrnuti": "Karun Chandhok, fost pilot în Marele Circ, îi sfătuiește pe cei de la Ferrari să țină cont de părerea lui Lewis Hamilton atunci când vor alege noul șef, transmite Racingnews365. Fred Vasseur și-a dat demisia după patru ani de conducere, iar echipa de la Maranello caută un nou șef pentru Formula 1. K",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1f21a7ce8966c77a",
-    "zachyceno": "2026-12-15T10:33:19.217Z",
-    "publikovano": "2026-12-15T10:25:08.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/lucian-bode-iese-la-atac-impotriva-conducerii-pnl-perioada-de-peste-doi-ani-in-care-am-tacut-a-expirat-ii-acuza-pe-bolojan-si-motreanu-de-cheltuielile-facute-in-campania-electoral.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Lucian Bode iese la atac împotriva conducerii PNL: Perioada de peste doi ani în care „am tăcut” a expirat / Îi acuză pe Bolojan și Motreanu de cheltuielile făcute în campania electorală pentru Nicolae Ciucă, când el era secretar general al PNL",
-    "shrnuti": "Deputatul Lucian Bode, exclus din grupul parlamentar al PNL, a lansat, marți, un atac împotriva actualei conduceri ai PNL. Lucian Bode îi acuză pe Ilie Bolojan și pe Dan Motreanu pentru cheltuielile făcute în campania electorală pentru Nicolae Ciucă, când însă el era secretar general al PNL. PNL a r",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1db09b6551ae29a9",
-    "zachyceno": "2026-12-15T10:33:17.097Z",
-    "publikovano": "2026-12-15T10:25:07.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/index/c/rast-platov-sa-ocakava-v-ziadanych-profesiach?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rast platov sa očakáva v žiadaných profesiách",
-    "shrnuti": "Viac príležitostí môže postupne priniesť stavebníctvo a obranný priemysel.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7e69dcdf000a0ff6",
-    "zachyceno": "2026-12-15T10:33:18.089Z",
-    "publikovano": "2026-12-15T10:25:04.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/paul-delvauxmuseum-blijft-open-sint-idesbald-koksijde.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Paul Delvauxmuseum in Sint-Idesbald bij Koksijde gaat toch niet dicht: \"Een band die we blijven koesteren\"",
-    "shrnuti": "Het Paul Delvauxmuseum in Sint-Idesbald bij Koksijde sluit dan toch niet eind dit jaar, zoals eerder gepland. De gemeente Koksijde heeft daarover een overeenkomst met de Stichting Paul Delvaux: het museum blijft ook volgend jaar open. Tegelijk werken de gemeente en de Stichting scenario's uit om het",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6a131541894f4286",
-    "zachyceno": "2026-12-15T10:33:15.494Z",
-    "publikovano": "2026-12-15T10:25:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/ekonomika/obrazem-euro-bude-mit-za-par-let-nove-bankovky-vyobrazuji-evropske-ptactvo-a_2612151400_vdv",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "OBRAZEM: Euro bude mít za pár let nové bankovky. Vyobrazují evropské ptactvo a instituce",
-    "shrnuti": "Evropská centrální banka zveřejnila design nových eurových bankovek. Lidé si podobu zvolili v letošním veřejném hlasování, bankovky půjdou do oběhu po roce 2030. Motiv s názvem „Řeky a ptáci: odolnost v rozmanitosti“ vytvořili návrháři ve studiu Atelier Goppel-Toperngpong v německém Řeznu. Obrázky n",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-bfc16b5b2b11c696",
-    "zachyceno": "2026-12-15T10:33:15.497Z",
-    "publikovano": "2026-12-15T10:25:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-domov/studenti-v-humpolci-nesouhlasi-s-propustenim-oblibene-ucitelky-protestuji-za_2612151125_aru",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Studenti v Humpolci nesouhlasí s propuštěním oblíbené učitelky. Protestují za výměnu vedení školy",
-    "shrnuti": "Několik desítek studentů České zemědělské akademie v Humpolci v úterý protestuje před budovou školy. Chtějí podpořit jednu z učitelek, která musí školu opustit kvůli výpovědi. Také požadují výměnu vedení včetně ředitele Zdeňka Smištíka.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1a51682b0bf060ba",
-    "zachyceno": "2026-12-15T10:33:15.995Z",
-    "publikovano": "2026-12-15T10:25:00.000Z",
-    "zdroj": {
-      "nazev": "ERR News (Estonsko)",
-      "url": "https://news.err.ee/1610224702/direct-passenger-train-launches-between-tallinn-and-latvia-s-daugavpils",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Direct passenger train launches between Tallinn and Latvia's Daugavpils",
-    "shrnuti": "A direct passenger train has been launched between Tallinn and Daugavpils, the second-largest city in Latvia, by Elron and Latvian passenger train operator Vivi.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6bcbc3050e3d32e7",
-    "zachyceno": "2026-12-15T10:33:18.668Z",
-    "publikovano": "2026-12-15T10:24:43.000Z",
-    "zdroj": {
-      "nazev": "El Mundo (Španělsko)",
-      "url": "https://www.elmundo.es/espana/2026/12/15/6b211464fc6c83427b8b4578.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Chivite apoya desclasificar los documentos de los GAL para despejar la 'X' de Felipe González como pide Bildu",
-    "shrnuti": "La presidenta de Navarra asegura que \"todo el mundo merece conocer la verdad\" tras los papeles de Mitterrand y critica a González como expresidente, mientras García-Page rebaja las revelaciones a \"dimes y diretes\" Leer",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-408417f73e966959",
-    "zachyceno": "2026-12-15T10:33:17.132Z",
-    "publikovano": "2026-12-15T10:24:17.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/k4pLlkQ/na-letisku-v-bielorusku-pristalo-prve-lietadlo-s-ukrajinskymi-vojnovymi-zajatcami/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Na letisku v Bielorusku pristálo prvé lietadlo s ukrajinskými vojnovými zajatcami",
-    "shrnuti": "Na letisku v Homeli pristálo prvé lietadlo s ukrajinskými zajatcami. Začína sa najväčšia výmena vojnových zajatcov počas vojny medzi Ruskom a Ukrajinou, prebieha na území Bieloruska.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-3ccc2347c4b9f7a1",
-    "zachyceno": "2026-12-15T11:00:20.827Z",
-    "publikovano": "2026-12-15T10:23:54.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/70090/6410688",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-CLP: Einzelmeldung für den Landkreis Vechta",
-    "shrnuti": "Cloppenburg/Vechta (ots) - Steinfeld - Korrektur einer Pressemitteilung / Exhibitionistische Handlung im Imbiss / Hausverbot und Strafverfahren eingeleitet Am gestrigen Tag berichteten wir über eine exhibitionistische Handlung eines 46-jährigen ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7b0ad543cc113a0b",
-    "zachyceno": "2026-12-15T10:33:16.979Z",
-    "publikovano": "2026-12-15T10:23:43.000Z",
-    "zdroj": {
-      "nazev": "Der Standard (Rakousko)",
-      "url": "https://www.derstandard.at/story/3000000354287/andrea-bocelli-verteidigt-seinen-auftritt-fuer-us-praesident-trump?ref=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Andrea Bocelli verteidigt seinen Auftritt für US-Präsident Trump",
-    "shrnuti": "Der italienische Heldentenor meinte anlässlich seines Konzerts in Mar-a-Lago: \"Ich habe auch für Obama und den Papst gesungen\"",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-74068c95d026abad",
-    "zachyceno": "2026-12-15T11:33:44.814Z",
-    "publikovano": "2026-12-15T10:23:38.000Z",
-    "zdroj": {
-      "nazev": "la Repubblica (Itálie)",
-      "url": "https://www.repubblica.it/politica/2026/12/15/news/futuro_nazionale_vannacci_bryan_carelli_sospensione_carminati-425796633/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Fn, l’arresto del dirigente imbarazza Vannacci: “Sospendo Carelli dal partito”",
-    "shrnuti": "Nel mirino il vice coordinatore di Futuro nazionale a Roma, arrestato per estorsioni di stampo mafioso nell’ambito dell’inchiesta su Carminati",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e40161fad62a2ce2",
-    "zachyceno": "2026-12-15T11:00:20.829Z",
-    "publikovano": "2026-12-15T10:23:29.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/68437/6410687",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-CUX: Körperverletzung in Cuxhaven - Zeugenaufruf",
-    "shrnuti": "Cuxhaven (ots) - Cuxhaven. Bereits am 02.12.2026 kam es gegen 17:00 Uhr im Bereich der Bahnhofstraße vor dem dortigen Bistro zu einer Körperverletzung. Ein bislang unbekannter Mann hätte zwei 16-jährige Jugendliche mehrfach geschubst sowie am ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8f594b38a2f70b2b",
-    "zachyceno": "2026-12-15T10:33:18.091Z",
-    "publikovano": "2026-12-15T10:23:24.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/eeklo-3de-vertrouwenstemming-schepencollege-blijft-stand.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Schepencollege Eeklo overleeft derde vertrouwensstemming: 13 stemmen voor, 13 tegen",
-    "shrnuti": "Het schepencollege van Eeklo heeft voor de 3de keer een vertrouwensstemming doorstaan. De oppositie had die gevraagd na nieuwe kritiek op de werksfeer en het gedrag van het stadsbestuur tegenover het personeel. Ook de algemeen directeur, die ziek thuiszit, uitte opnieuw kritiek in een brief. De stem",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-18e9209552c591f4",
-    "zachyceno": "2026-12-15T10:33:15.730Z",
-    "publikovano": "2026-12-15T10:23:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/policie-v-plzni-vypatrala-pacienta-z-psychiatrie-z-dobran-odvolala-patrani-/2915783?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Policie v Plzni vypátrala pacienta z psychiatrie z Dobřan, odvolala pátrání",
-    "shrnuti": "Plzeň - Policie vypátrala v Plzni třiapadesátiletého pacienta Psychiatrické nemocnice v Dobřanech, který se v pondělí nevrátil z vycházky zpět do nemocnice. Policisté tak pátrání po něm odvolali. Muž...",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "vojsko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b5881697f6f10d60",
-    "zachyceno": "2026-12-15T10:33:19.268Z",
-    "publikovano": "2026-12-15T10:23:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-society/4195384-covid19-cases-rising-in-ukraine-doctor-explains-new-strain.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "COVID-19 cases rising in Ukraine: Doctor explains new strain",
-    "shrnuti": "Ukraine is seeing an increase in coronavirus infections.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-db91685f7071d073",
-    "zachyceno": "2026-12-15T11:00:20.830Z",
-    "publikovano": "2026-12-15T10:22:40.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/44143/6410685",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-NH: Einbrecher stehlen Hochprozentiges aus Gasthof: Kriminalpolizei sucht Zeugen in Eschwege",
-    "shrnuti": "Eschwege (ots) - Eschwege (Werra-Meißner-Kreis): Bislang unbekannte Einbrecher sind zwischen Sonntagabend, 21:00 Uhr, und dem gestrigen Montagabend, 18:00 Uhr, in das Lager eines Gasthofs in Eschwege eingestiegen. Die Täter hebelten ein Fenster ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-fbd7a058bbba95a2",
-    "zachyceno": "2026-12-15T11:00:20.832Z",
-    "publikovano": "2026-12-15T10:22:24.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/138521/6410684",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-HOM: Unfallflucht in Blieskastel-Mitte - Florianstraße",
-    "shrnuti": "Blieskastel (ots) - Am 11.12.2026, im Zeitraum zwischen 09:15 Uhr und 13:30 Uhr, kam es zu einer Verkehrsunfallflucht auf dem Parkplatzgelände zwischen der Florianstraße und der L113 in Blieskastel-Mitte. Hierbei beschädigte ein bislang ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-d67c25d2f1201d29",
-    "zachyceno": "2026-12-15T10:33:17.304Z",
-    "publikovano": "2026-12-15T10:22:24.000Z",
-    "zdroj": {
-      "nazev": "HVG (Maďarsko)",
-      "url": "https://hvg.hu/kkv/20261215_bank-osszeolvadas-cofidis-cetelem",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Végleg eltűnik egy magyarországi bank",
-    "shrnuti": "A végső lépéséhez érkezik a Magyar Cetelem Bank beolvasztása a Cofidisbe.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-3284c8fdca09d5c7",
-    "zachyceno": "2026-12-15T10:33:17.218Z",
-    "publikovano": "2026-12-15T10:21:37.000Z",
-    "zdroj": {
-      "nazev": "Telex (Maďarsko)",
-      "url": "https://telex.hu/belfold/2026/12/15/m1-es-autopalya-harom-auto-utkozott-biatorbagy-torlodas",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Három autó ütközött Biatorbágynál, több mint 8 kilométeres a torlódás az M1-esen",
-    "shrnuti": "Az ellenkező, Hegyeshalom felé vezető oldalon, a balesetnél a belső sávot is lezárták, emiatt az M0-s autóútig torlódnak a gépjárművek.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-485d88bba30ad3f4",
-    "zachyceno": "2026-12-15T11:33:43.812Z",
-    "publikovano": "2026-12-15T10:21:35.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/szczecin/sprawa-poszukiwanej-emilii-koprowskiej-prokuratura-ma-wyniki-badan-dna-st9388745?source=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Odnalezione ciało kobiety. Prokuratura już wie, czy to zwłoki Emilii Koprowskiej",
-    "shrnuti": "Do prokuratury wpłynęły wyniki badań DNA kobiety, której ciało znaleziono 15 listopada w okolicach miejscowości Palczewice (woj. zachodniopomorskie). Śledczy potwierdzają, że zwłoki należą do poszukiwanej Emilii Koprowskiej.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-a04a51ca952a9aa8",
-    "zachyceno": "2026-12-15T10:33:15.547Z",
-    "publikovano": "2026-12-15T10:21:26.000Z",
-    "zdroj": {
-      "nazev": "ČT24 — hlavní zprávy",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/ministerstvo-kultury-podalo-trestni-oznameni-na-stehlika-380488",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ministerstvo kultury podalo trestní oznámení na Stehlíka",
-    "shrnuti": "Auditní odbor ministerstva kultury v úterý na pokyn ministra kultury Oty Klempíře (za Motoristy) podal trestní oznámení na odvolaného ředitele Památníku Lidice Eduarda Stehlíka pro podezření ze spáchání trestného činu v souvislosti se zadáváním zakázek. Podle Klempíře existují závažné pochybnosti o ",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-91eb280ee3340098",
-    "zachyceno": "2026-12-15T10:33:17.600Z",
-    "publikovano": "2026-12-15T10:21:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/maailma/art-2000012477326.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "HS-analyysi | Tietääkö Trump enää, mitä kuukautta eletään?",
-    "shrnuti": "Asiantuntijat ovat varoittaneet Trumpin terveydentilasta jo vuosia. Kansasta yli puolet katsoo, ettei presidentti pärjää enää tehtävässään, kirjoittaa HS:n ulkomaan­toimittaja Pekka Mykkänen.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-be274ec8ff78bc4d",
-    "zachyceno": "2026-12-15T10:33:18.226Z",
-    "publikovano": "2026-12-15T10:20:58.000Z",
-    "zdroj": {
-      "nazev": "ANSA (Itálie, anglicky)",
-      "url": "https://www.ansa.it/english/news/business/2026/12/15/italys-public-debt-rose-to-3.2528-trillion-in-october_b4ce8eb7-f76d-4bd9-822c-8e6d9b57e041.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Italy's public debt rose to €3.2528 trillion in October",
-    "shrnuti": "(ANSA) - ROME, 15 DIC - Italy's public debt climbed to 3.2528 trillion euros in October, an increase of 41.2 billion compared to September, the Bank of Italy said on Tuesday. The central bank said the increase was driven by a public sector borrowing requirement of 22.4 billion and an increase in the",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8d82221d09dfa06e",
-    "zachyceno": "2026-12-15T10:33:18.663Z",
-    "publikovano": "2026-12-15T10:20:48.000Z",
-    "zdroj": {
-      "nazev": "El Mundo (Španělsko)",
-      "url": "https://www.elmundo.es/espana/2026/12/15/6b210faee9cf4a982d8b4593.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Decisión firme para García Ortiz: el Supremo obliga al ex fiscal general condenado a pagar 39.000 en costas",
-    "shrnuti": "El ex fiscal general del Estado tendrá que abonar la citada cuantía por los honorarios de la defensa de González Amador. Leer",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0eff4ea1acfec21a",
-    "zachyceno": "2026-12-15T10:33:18.674Z",
-    "publikovano": "2026-12-15T10:20:43.000Z",
-    "zdroj": {
-      "nazev": "El Mundo (Španělsko)",
-      "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/15/6b210b8d21efa085578b459d.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "El \"cártel\" del Puerto de Valencia infiltraba a narcos en la estiba a cambio de sobornos de hasta 90.000 euros",
-    "shrnuti": "El sistema \"corrupto\" para el enchufe de estibadores llevaría operando al menos desde el año 2016 Leer",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-60b8657f4f9e172e",
-    "zachyceno": "2026-12-15T10:33:15.647Z",
-    "publikovano": "2026-12-15T10:20:42.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-pres-220-lidi-bylo-predano-francouzske-justici-kvuli-rabovani-ze-17-rijna-322978",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Přes 220 lidí bylo předáno francouzské justici kvůli rabování ze 17. října",
-    "shrnuti": "Francouzská justice se zabývá případy více než dvou stovek lidí v souvislosti s říjnovým rabováním v Paříži. Protivládní protesty kvůli vysokým životním nákladům tehdy provázely násilnosti a rozsáhlé škody na majetku.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-774fdadb60c595a8",
-    "zachyceno": "2026-12-15T11:00:20.833Z",
-    "publikovano": "2026-12-15T10:20:16.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/4969/6410683",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-DA: Darmstadt: Mit Waffe bedroht und geflüchtet / Zeugen gesucht",
-    "shrnuti": "Darmstadt (ots) - Nachdem am Montagabend (14.12.) ein bislang unbekannter Mann einen 43-Jährigen im Junkersweg mit einer Waffe bedroht haben soll, ermittelt nun die Kriminalpolizei und sucht nach Zeugen. Gegen 21.45 Uhr informierten Zeugen die ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-4d4ebdabe2282f10",
-    "zachyceno": "2026-12-15T11:00:20.835Z",
-    "publikovano": "2026-12-15T10:20:10.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/110974/6410682",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-LB: Kornwestheim: mehrere Verstöße bei Kontrollen auf Flohmarkt festgestellt",
-    "shrnuti": "Ludwigsburg (ots) - Gemeinsam mit dem Hauptzollamt Heilbronn führten Einsatzkräfte des Arbeitsbereichs Gewerbe und Umwelt des Polizeipräsidiums Ludwigsburg am Samstag (12.12.2026) auf einem Flohmarkt in der Tambourstraße in Kornwestheim ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-bc30fe1fed6ecff1",
-    "zachyceno": "2026-12-15T10:33:17.220Z",
-    "publikovano": "2026-12-15T10:20:08.000Z",
-    "zdroj": {
-      "nazev": "Telex (Maďarsko)",
-      "url": "https://telex.hu/karakter/tamogatott-tartalom/2026/12/15/dragoman-gyorgy-szabo-t-anna-nem-ez-a-vegso",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Dragomán György és Szabó. T Anna – Két hang, egy út (?)",
-    "shrnuti": "",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-92d11c4e51e8c4e6",
-    "zachyceno": "2026-12-15T11:00:20.836Z",
-    "publikovano": "2026-12-15T10:20:07.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/65846/6410681",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-HF: Tageswohnungseinbruch - Einbrecher nutzen Abwesenheit der Bewohner aus",
-    "shrnuti": "Bünde (ots) - (um) Gestern (14.12.) stiegen bislang unbekannte Täter in ein Haus an der Meyerhofstraße in Spradow ein. Die Einbrecher durchwühlten in verschiedenen Räumen die Schränke und konnten so eine Geldkassette mit Bargeld entdecken. Die ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-5bc6b308a9f0fbe5",
-    "zachyceno": "2026-12-15T11:00:21.119Z",
-    "publikovano": "2026-12-15T10:20:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/stehlik-odmita-ze-porusil-zakon-kdyz-stal-v-cele-pamatniku-lidice-/2915878?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Stehlík odmítá, že porušil zákon, když stál v čele Památníku Lidice",
-    "shrnuti": "Praha - Odvolaný ředitel Památníku Lidice Eduard Stehlík odmítá podezření, že porušil zákon při hospodaření Památníku Lidice. Všechny kontroly byly v pořádku, řekl dnes ČTK. Auditní odbor ministerstva...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-5ba062a8eb0dc2d1",
-    "zachyceno": "2026-12-15T10:33:15.733Z",
-    "publikovano": "2026-12-15T10:20:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/ministerstvo-kultury-podalo-trestni-oznameni-na-eduarda-stehlika/2915878?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Ministerstvo kultury podalo trestní oznámení na Eduarda Stehlíka",
-    "shrnuti": "Praha - Auditní odbor ministerstva kultury dnes na pokyn ministra kultury Oty Klempíře (za Motoristy) podal trestní oznámení na odvolaného ředitele Památníku Lidice Eduarda Stehlíka pro podezření ze spáchání...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-dc37b5a2ec7a0303",
-    "zachyceno": "2026-12-15T10:33:19.220Z",
-    "publikovano": "2026-12-15T10:19:52.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/xi-jinping-ii-cere-lui-macron-ca-ue-si-china-sa-faca-alegerea-corecta-intr-un-moment-crucial-pentru-relatiile-bilaterale.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Xi Jinping îi cere lui Macron ca UE și China să facă „alegerea corectă” într-un „moment crucial” pentru relațiile bilaterale",
-    "shrnuti": "Președintele chinez Xi Jinping i-a transmis omologului său francez, Emmanuel Macron, că relațiile dintre China și Uniunea Europeană se află într-un „moment crucial” și că ambele părți trebuie să facă „alegerea corectă”, pe fondul tensiunilor comerciale dintre Beijing și Bruxelles. Cei doi lideri au ",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-880a794f81495343",
-    "zachyceno": "2026-12-15T11:00:20.838Z",
-    "publikovano": "2026-12-15T10:19:35.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/110976/6410680",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-RT: Brände; Verkehrsunfälle; Einbrüche; Fahndung",
-    "shrnuti": "Reutlingen (ots) - Fahrradakku löst Brand aus Feuerwehr, Rettungsdienst und Polizei sind am Montagmorgen in eine Firma in der Auchtertstraße geeilt. Gegen 8.30 Uhr geriet in einem Keller ein Fahrradakku in Brand. Ein Mitarbeiter zog sich beim ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8cfb65ec74f17bc7",
-    "zachyceno": "2026-12-15T11:00:20.839Z",
-    "publikovano": "2026-12-15T10:19:09.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/126719/6410679",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "LPI-EF: Schwerer Unfall im Erfurter Norden",
-    "shrnuti": "Erfurt (ots) - Bei einem Verkehrsunfall im Erfurter Norden wurde Montagvormittag (14.12.2026) ein Autofahrer schwer verletzt. Ein 52-jähriger Skoda-Fahrer war gegen 10:40 Uhr auf der August-Röbling-Straße in Richtung Mittelhausen unterwegs ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-38b5db7068300888",
-    "zachyceno": "2026-12-15T10:33:16.648Z",
-    "publikovano": "2026-12-15T10:19:02.000Z",
-    "zdroj": {
-      "nazev": "Tagesschau (Německo)",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
-    "shrnuti": "Bis auf eine Filiale schließen die restlichen Standorte der Elektronikmarktkette Saturn. Nach der Übernahme durch einen chinesischen Händler sind weitere Veränderungen bei dem Unternehmen zu erwarten, zu dem auch MediaMarkt gehört.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-a4b2bf9ac2f04cb7",
-    "zachyceno": "2026-12-15T10:33:18.223Z",
-    "publikovano": "2026-12-15T10:18:49.000Z",
-    "zdroj": {
-      "nazev": "ANSA (Itálie, anglicky)",
-      "url": "https://www.ansa.it/english/news/2026/12/15/italys-public-debt-rose-to-3.2528-trillion-in-october_6321f4a3-73b5-4ada-8466-7a1567b42702.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Italy's public debt rose to €3.2528 trillion in October",
-    "shrnuti": "(ANSA) - ROME, 15 DIC - Italy's public debt climbed to 3.2528 trillion euros in October, an increase of 41.2 billion compared to September, the Bank of Italy said on Tuesday. The central bank said the increase was driven by a public sector borrowing requirement of 22.4 billion and an increase in the",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-15b5db1cb2552d2d",
-    "zachyceno": "2026-12-15T10:33:19.223Z",
-    "publikovano": "2026-12-15T10:18:42.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/baiatul-de-17-ani-al-carui-tata-a-murit-in-explozia-de-la-simand-provocata-de-articolele-pirotehnice-confectionate-in-casa-familiei-a-fost-retinut-de-politisti.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Băiatul de 17 ani al cărui tată a murit în explozia de la Şimand, provocată de articolele pirotehnice confecţionate în casa familiei, a fost reţinut de poliţişti",
-    "shrnuti": "Băiatul de 17 ani al cărui tată a murit în explozia de la Şimand, provocată de articolele pirotehnice deţinute şi care ar fi fost confecţionate în casa familiei, a fost reţinut, luni seară, de poliţişti, în urma investigaţiilor care au avut loc în ultimele două săptămâni, scrie Agerpres. „În urma ce",
-    "duvod": "bez-mista",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e517cb7df04555ad",
-    "zachyceno": "2026-12-15T11:00:20.841Z",
-    "publikovano": "2026-12-15T10:18:11.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/138521/6410678",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-HOM: Unfallgeschehen im Bereich Am Forum / Zweibrücker Straße in Homburg",
-    "shrnuti": "Homburg (ots) - Am 14.12.2026, gegen 01:20 Uhr, kam es zu einem Verkehrsunfallgeschehen im Bereich der Straßen Am Forum/ Zweibrücker Straße in Homburg. Unfallbeteiligt war hierbei ein schwarzer 5er BMW mit Homburger Kreiskennzeichen. Personen die ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-121c88834d34617f",
-    "zachyceno": "2026-12-15T10:33:18.094Z",
-    "publikovano": "2026-12-15T10:17:57.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/anne-provoost-wordt-nieuwe-stadsdichter-van-antwerpen.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Anne Provoost wordt nieuwe stadsdichter van Antwerpen",
-    "shrnuti": "Schrijfster Anne Provoost wordt de nieuwe stadsdichter van Antwerpen, melden de stad en organisator VONK & Zonen. Provoost volgt Esohe Weyden op en vervult het mandaat in 2027 en 2028.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8133ae6405413d6c",
-    "zachyceno": "2026-12-15T10:33:18.096Z",
-    "publikovano": "2026-12-15T10:17:42.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/dankzij-kersttaxi-blijft-marc-onder-de-mensen-komen.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Dankzij de kersttaxi van Jordy blijft Marc (73) onder de mensen komen: \"Niet veel mensen zouden dat willen doen\"",
-    "shrnuti": "In de omgeving van Mesen kun je momenteel een echte kersttaxi zien rondrijden. Jordy De Cuyper plaatste 4.000 lichtjes in een oude Rover Auston Mini. Het autootje is een echte blikvanger bij het autobedrijf van De Cuyper, maar de vaste passagier is de 73-jarige Marc.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c718d12084733e1e",
-    "zachyceno": "2026-12-15T11:00:20.842Z",
-    "publikovano": "2026-12-15T10:17:41.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/24843/6410677",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-BOR: Ahaus - Unbekannter flüchtet nach Verkehrsunfall",
-    "shrnuti": "Ahaus (ots) - Unfallort: Ahaus, Schloßstraße; Unfallzeit: 14.12.2026, zwischen 14.45 Uhr und 16.00 Uhr; Einen Opel Corsa beschädigt hat ein bislang unbekannter Autofahrer in Ahaus. Der Wagen stand am Montag, zwischen 14.45 Uhr und 16.00 Uhr, auf ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f5f1d5a16d38037d",
-    "zachyceno": "2026-12-15T10:33:17.200Z",
-    "publikovano": "2026-12-15T10:17:00.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/praca-emerytury-i-renty/art45638961-szacowana-stopa-bezrobocia-wzrosla-w-listopadzie-w-polsce-jest-niemal-milion-bezrobotnych",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Szacowana stopa bezrobocia wzrosła w listopadzie. W Polsce jest niemal milion bezrobotnych",
-    "shrnuti": "Według szacunków opublikowanych przez resort pracy w Polsce jest obecnie prawie milion bezrobotnych. W listopadzie liczba zarejestrowanych osób bez pracy przekroczyła 900 tys., podnosząc stopę bezrobocia.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b5b0641ba45268e3",
-    "zachyceno": "2026-12-15T10:33:15.606Z",
-    "publikovano": "2026-12-15T10:16:44.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-merz-ugriloval-lavrova-na-setkani-skupiny-g20-40613911",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Merz ugriloval Lavrova na setkání skupiny G20",
-    "shrnuti": "Německý kancléř Friedrich Merz se na pondělním setkání skupiny G20 v Miami pustil do ruského ministra zahraničí Sergeje Lavrova. Připomněl mu, že na Ukrajině již padlo 700 tisíc vojáků a že Rusku se nedaří na frontě postupovat. Zeptal se ho také, kolik ruských vojáků ještě Moskva hodlá vyslat na smr",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "vojsko",
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-93d0381aeb4afc5e",
-    "zachyceno": "2026-12-15T10:33:17.784Z",
-    "publikovano": "2026-12-15T10:16:44.000Z",
-    "zdroj": {
-      "nazev": "SVT Nyheter (Švédsko)",
-      "url": "https://www.svt.se/nyheter/lokalt/stockholm/man-doms-for-dodsolycka-pa-ostermalm",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Man döms för dödsolycka på Östermalm",
-    "shrnuti": "En man i 20-årsåldern döms till rättspsykiatrisk vård för dödsolyckan på Östermalm i Stockholm i september.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-02c1bfe91aecd5f7",
-    "zachyceno": "2026-12-15T10:33:15.644Z",
-    "publikovano": "2026-12-15T10:16:23.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-podalo-trestni-oznameni-na-odvolaneho-reditele-pamatniku-lidice-322982",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ministerstvo podalo trestní oznámení na odvolaného ředitele Památníku Lidice",
-    "shrnuti": "Ministerstvo kultury dnes podalo trestní oznámení na odvolaného ředitele Památníku Lidice Eduarda Stehlíka kvůli podezření ze zjednání výhody při zadání veřejné zakázky.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8a6a79ae7f9484ef",
-    "zachyceno": "2026-12-15T10:33:17.134Z",
-    "publikovano": "2026-12-15T10:16:18.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/Oc25fsT/problemy-s-pitnou-vodou-sa-prehlbuju-hydrologovia-varuju-pred-ubytkom-zasob-podzemnych-vod/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Problémy s pitnou vodou sa prehlbujú. Hydrológovia varujú pred úbytkom zásob podzemných vôd",
-    "shrnuti": "Hladina podzemných vôd v niektorých regiónoch klesá aj napriek tomu, že zrážok na Slovensku neubúda. Teplejšie zimy a úbytok snehu zhoršujú prirodzenú obnovu zásob pitnej vody.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-775c6bbbe2f63a03",
-    "zachyceno": "2026-12-15T10:33:17.221Z",
-    "publikovano": "2026-12-15T10:15:59.000Z",
-    "zdroj": {
-      "nazev": "Telex (Maďarsko)",
-      "url": "https://telex.hu/belfold/2026/12/15/semmelweis-egyetem-varosmajori-sziv-es-ergyogyaszati-klinika-nyilt-level-merkely-bela-kiallas",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Nyílt levélben álltak ki Merkely Béla mellett a Városmajori Klinika szakdolgozói",
-    "shrnuti": "A klinikát vezető főnővér a Telex megkeresésére azt írta, nem a változások ellen, hanem a szakmai és emberi értékek megőrzése mellett foglalnak állást.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-df980f910f70551a",
-    "zachyceno": "2026-12-15T10:33:16.952Z",
-    "publikovano": "2026-12-15T10:15:46.000Z",
-    "zdroj": {
-      "nazev": "Der Standard (Rakousko)",
-      "url": "https://www.derstandard.at/story/3000000354274/liegest252tze-mit-98-jahren-rekord-f252r-britischen-mann?ref=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "98 Jahre alter Brite stellt Weltrekord mit Liegestütze auf",
-    "shrnuti": "Bill Kober schaffte 25 Ausführungen am Stück und sagt: \"Das klingt ein bisschen eingebildet, aber ich fand es leicht\"",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-40b7e2b19b5516c6",
-    "zachyceno": "2026-12-15T11:00:21.025Z",
-    "publikovano": "2026-12-15T10:15:18.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/domaci-trestni-oznameni-na-stehlika-40613914",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ministerstvo kultury podalo trestní oznámení na Stehlíka",
-    "shrnuti": "Ministerstvo kultury v úterý podalo trestní oznámení na odvolaného ředitele Památníku Lidice Eduarda Stehlíka kvůli údajnému zjednání výhody při zadání veřejné zakázky. Podle ministra kultury Ota Klempíře (Motoristé) existují v dané věci závažné pochybnosti o transparentnosti a hospodárnosti nakládá",
-    "duvod": "vylouceno-tematem",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c55a3e8a38a7917e",
-    "zachyceno": "2026-12-15T10:33:17.224Z",
-    "publikovano": "2026-12-15T10:15:15.000Z",
-    "zdroj": {
-      "nazev": "Telex (Maďarsko)",
-      "url": "https://telex.hu/belfold/2026/12/15/kozmedia-atalakitas-elso-szakasz-lezarult-tkkm-magyar-radio-es-televizio-mti-uj-vezetok",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Kulturális minisztérium: Lezárult a közmédia átalakításának első szakasza",
-    "shrnuti": "A további működés mostantól az új intézményrendszer és annak vezetőinek a felelőssége.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e9ac2874ff662694",
-    "zachyceno": "2026-12-15T12:02:58.724Z",
-    "publikovano": "2026-12-15T10:15:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/alueet/art-2000012480073.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Virolahti | Venäläinen miljonääri osti Zsar-ostoskeskuksen",
-    "shrnuti": "Konkurssipesän velkojat hyväksyivät ostotarjouksen jo vuosi sitten.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1aa6a4c13fa11feb",
-    "zachyceno": "2026-12-15T10:33:15.608Z",
-    "publikovano": "2026-12-15T10:15:00.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/kultura-tv-streaming-rytir-sedmi-kralovstvi-se-na-hbo-vrati-zkraje-pristiho-roku-40613087",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rytíř sedmi království se na HBO vrátí zkraje příštího roku",
-    "shrnuti": "Příhody sera Duncana Vysokého a jeho panoše Egga pokračují. HBO představilo trailer k druhé sérii západozemského seriálu Rytíř Sedmi království.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-83a6a383e85f262a",
-    "zachyceno": "2026-12-15T10:33:15.649Z",
-    "publikovano": "2026-12-15T10:15:00.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-zbrojari-stv-potichu-vstoupili-do-ukrajinskeho-dovozce-zbrani-322886",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zbrojaři STV potichu vstoupili do ukrajinského dovozce zbraní",
-    "shrnuti": "Největší český výrobce velkorážové munice STV Invest vstoupil do kyjevské firmy Encompass, která dováží, distribuuje a servisuje obranné technologie.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-225028d3aeee4604",
-    "zachyceno": "2026-12-15T10:33:17.202Z",
-    "publikovano": "2026-12-15T10:13:45.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/polityka/art45638931-tvp-info-nie-transmitowala-wystapienia-nawrockiego-krrit-zada-wyjasnien",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "TVP Info nie transmitowała wystąpienia Nawrockiego. KRRiT żąda wyjaśnień",
-    "shrnuti": "Przewodnicząca Krajowej Rady Radiofonii i Telewizji domaga się od władz Telewizji Polskiej wyjaśnień w sprawie braku transmisji na żywo wystąpienia prezydenta Karola Nawrockiego podczas szczytu G20.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-009a9cc7dd85ff00",
-    "zachyceno": "2026-12-15T10:33:15.499Z",
-    "publikovano": "2026-12-15T10:13:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/misto-garazi-polytechnika-ve-slanem-maji-nove-dilny-pro-studenty-gymnazia-i_2612151113_aru",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Místo garáží polytechnika. Ve Slaném mají nové dílny pro studenty gymnázia i zájmové kroužky",
-    "shrnuti": "Stolní vrtačka, soustruh i 3D tiskárna. To všechno je v nových polytechnických dílnách v areálu Gymnázia Václava Beneše Třebízského ve Slaném na Kladensku. Prostor využijí tamní studenti i Dům dětí a mládeže. Zájemci se tam mohou naučit například kreslit na počítači.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-9aea2428910068e1",
-    "zachyceno": "2026-12-15T10:33:17.785Z",
-    "publikovano": "2026-12-15T10:12:44.000Z",
-    "zdroj": {
-      "nazev": "SVT Nyheter (Švédsko)",
-      "url": "https://www.svt.se/nyheter/uutiset/svenska/stasse-soulis-det-har-ror-jag-inte-pa-mitt-finsk-grekiska-julbord",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Stasse Soulis: Det här rör jag inte på mitt finsk-grekiska julbord",
-    "shrnuti": "På film firar han gärna jul, men privat är Anastasios ”Stasse” Soulis ingen större julperson. Inför årets julhelg är den finsk-grekiske skådespelaren aktuell i Netflixfilmen Bara till jul. Samtidigt finns En underbar jävla jul från 2015 på SVT Play.",
-    "duvod": "vylouceno-tematem",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-a35258d46c2ef003",
-    "zachyceno": "2026-12-15T11:33:44.974Z",
-    "publikovano": "2026-12-15T10:12:33.000Z",
-    "zdroj": {
-      "nazev": "El Mundo (Španělsko)",
-      "url": "https://www.elmundo.es/andalucia/2026/12/15/6b210ea5e9cf4a1a7a8b458e.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Herida una conductora kamikaze en Sevilla que circulaba con el carnet suspendido y con el triple de tasa de alcohol",
-    "shrnuti": "La mujer condujo 9 kilómetros en sentido contrario hasta que chocó con un vehículo arcitulado Leer",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e83bcf4495b71c49",
-    "zachyceno": "2026-12-15T10:33:17.099Z",
-    "publikovano": "2026-12-15T10:11:52.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/index/c/zmenu-prace-v-nasledujucom-roku-pripusta-viac-ako-tretina-zamestnancov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zmenu práce v nasledujúcom roku pripúšťa viac ako tretina zamestnancov",
-    "shrnuti": "Výrazné rozdiely sa prejavili podľa veku.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-eabe1dfb35f7f989",
-    "zachyceno": "2026-12-15T10:33:17.157Z",
-    "publikovano": "2026-12-15T10:11:11.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/swiat/szczyt-g20-siergiej-lawrow-pogubil-sie-przy-donaldzie-trumpie-kamery-uchwycily-dziwna-scene-podczas-powitania-st9388586?source=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ławrow pogubił się przy Trumpie? \"Niezręczna\" scena",
-    "shrnuti": "Tuż po powitaniu przez Donalda Trumpa i pierwszą damę Melanię Trump rosyjski minister Siergiej Ławrow wyglądał na zdezorientowanego. Nie umknęło to uwadze światowych mediów. Na nagraniu widać, jak gestykuluje i dopiero pokierowany przez Trumpa rusza we właściwą stronę.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-10460408a1588532",
-    "zachyceno": "2026-12-15T10:33:17.159Z",
-    "publikovano": "2026-12-15T10:11:11.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/tvnmeteo/prognoza/prognoza-pogody-pogoda-na-swieta-niz-znad-atlantyku-niesie-cieplo-st9388465?source=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Atlantycki niż niesie ciepło. \"10 stopni wcale nie wykluczamy\"",
-    "shrnuti": "Do Polski dotarło ocieplenie. W kolejnych dniach temperatura znacznie wzrośnie, a miejscami może zrobić się nawet dwucyfrowa. Synoptyk i prezenter tvnmeteo.pl Tomasz Wasilewski przyjrzał się także prognozom na święta oraz ostrzegł przed marznącymi opadami.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-82f092b2630434f8",
-    "zachyceno": "2026-12-15T10:33:17.204Z",
-    "publikovano": "2026-12-15T10:10:50.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/dane-gospodarcze/art45638691-polska-coraz-wiecej-kupuje-za-granica-dziura-handlowa-siega-juz-38-mld-zl",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Polska coraz więcej kupuje za granicą. Dziura handlowa sięga już 38 mld zł",
-    "shrnuti": "Po październiku Polska odnotowała 37,6 mld zł deficytu na rachunku obrotów towarowych. Najwięcej kupujemy z Niemiec i Chin, a sprzedajemy do Niemiec i Czech.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-d9a9c20f3d4804d8",
-    "zachyceno": "2026-12-15T10:33:17.305Z",
-    "publikovano": "2026-12-15T10:10:11.000Z",
-    "zdroj": {
-      "nazev": "HVG (Maďarsko)",
-      "url": "https://hvg.hu/elet/20261215_pixar-film-fel-helium-ballon-haz-repules-kalifornia",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Pixar-film élőben: több mint 600 léggömb reptetett egy házat Kaliforniában",
-    "shrnuti": "A Fel című rajzfilmből sokaknak lehet ismerős, ami pénteken a valóságban is megtörtént. Világrekord ugyan nem lett belőle, de sok látványos felvétel igen.",
-    "duvod": "vylouceno-tematem",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-9f6750d9c2ba0e39",
-    "zachyceno": "2026-12-15T10:33:15.997Z",
-    "publikovano": "2026-12-15T10:10:00.000Z",
-    "zdroj": {
-      "nazev": "ERR News (Estonsko)",
-      "url": "https://news.err.ee/1610224690/new-birds-and-rivers-euro-design-popular-with-estonians-surveyed",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "New birds and rivers euro design popular with Estonians surveyed",
-    "shrnuti": "Colorful birds and rivers will feature on the next euro banknote series, a design choice that had strong support among Estonians surveyed by the European Central Bank (ECB).",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-22011d0b1748e63e",
-    "zachyceno": "2026-12-15T12:33:09.460Z",
-    "publikovano": "2026-12-15T10:09:29.000Z",
-    "zdroj": {
-      "nazev": "NZZ (Švýcarsko)",
-      "url": "https://www.nzz.ch/panorama/fahrer-nach-flixbus-unfall-mit-zwei-toten-in-untersuchungshaft-ld.10091094",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Flixbus-Unfall mit zwei Toten in Deutschland: Fahrer in Untersuchungshaft",
-    "shrnuti": "Bei einem Busunfall auf der schneebedeckten A 24 kommen zwei Personen ums Leben. Nun sitzt der 31-jährige Fahrer in Untersuchungshaft.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-ba33dc6493213bf8",
-    "zachyceno": "2026-12-15T10:33:16.536Z",
-    "publikovano": "2026-12-15T10:08:40.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/12/15/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-president-de-la-espriella-says",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Colombia cuts diplomatic ties with Cuba and Nicaragua, President de la Espriella says",
-    "shrnuti": "The announcement comes after Colombia said in September it had cut diplomatic ties with Iran, becoming the latest Washington ally in Latin America to sever links with the US arch-foe.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2edb784329c4d825",
-    "zachyceno": "2026-12-15T10:33:18.098Z",
-    "publikovano": "2026-12-15T10:08:40.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/harde-taal-europese-leiders-poetin.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "\"Opvallend\": EU-leiders zoeken tijdens G20-top confrontatie op met Poetin",
-    "shrnuti": "Van de Duitse bondskanselier Friedrich Merz, over de Britse premier Andy Burnham tot Europees Commissievoorzitter Ursula von der Leyen: zij en nog andere Europese leiders waren bijzonder scherp op de G20-top tegenover de Russische president Vladimir Poetin. \"Opvallend\", noemt Europa-expert Hendrik V",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-54163aefaba9a926",
-    "zachyceno": "2026-12-15T10:33:17.119Z",
-    "publikovano": "2026-12-15T10:08:39.000Z",
-    "zdroj": {
-      "nazev": "Denník N (Slovensko)",
-      "url": "https://dennikn.sk/5912089/pri-kysuckom-novom-meste-chysta-lokalny-developer-obytny-komplex-s-vyse-120-bytmi/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Pri Kysuckom Novom Meste chystá lokálny developer obytný komplex s vyše 120 bytmi",
-    "shrnuti": "Na severovýchodnom okraji mesta vyrastú dva bytové domy a jeden parkovací. Za projektom stoja aj spolumajitelia miestnej stavebno-developerskej skupiny Stavby Snov. Na severovýchodnom okraji Kysuckého Nového Mesta má vzniknúť nový obytný komplex s 123 bytmi. Projekt firmy Pri Lipke má vyrásť na poze",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-d0218562bdf917cc",
-    "zachyceno": "2026-12-15T10:33:15.688Z",
-    "publikovano": "2026-12-15T10:07:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/domaci/hodnoceni-rok-vlady-andrej-babis-ministri-spd-motoriste.A261215_100017_domaci_dyn#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Hodnocení prvního roku vlády. Čtenáři vyzdvihli Plagu, nejhorší Zůna s Klempířem",
-    "shrnuti": "Třetí vláda Andreje Babiše (ANO) má za sebou první rok svého mandátu. Přes 11 tisíc čtenářů iDNES.cz v anketě hodnotilo dosavadní práci všech členů kabinetu. Nejlépe hodnotí práci ministrů z ANO, naopak nejhůře ty z řad Motoristů sobě. Jako vůbec nejhorší skončili ministři obrany a kultury Jaromír Z",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7de6cb709756a057",
-    "zachyceno": "2026-12-15T10:33:19.311Z",
-    "publikovano": "2026-12-15T10:07:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/15/8067834/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Why most of the world's Christians don't celebrate Christmas on 7 January",
-    "shrnuti": "Most Orthodox churches, Catholics and Protestants celebrate Christmas on 25 December – not 7 January – and Ukraine aligned its calendar with the majority in 2023",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-11a4d99420afff98",
-    "zachyceno": "2026-12-15T10:33:18.703Z",
-    "publikovano": "2026-12-15T10:06:45.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/o-invatatoare-din-ucraina-mama-a-trei-copii-a-fost-ucisa-de-o-drona-ruseasca-in-timp-ce-le-preda-elevilor-o-lectie-online-4080243",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "O învățătoare din Ucraina, mamă a trei copii, a fost ucisă de o dronă rusească în timp ce le preda elevilor o lecție online",
-    "shrnuti": "O învățătoare din regiunea ucraineană Dnipropetrovsk a fost ucisă de o dronă rusească în timp ce susținea o lecție online pentru elevii clasei a IV-a. Oksana Holoveșkina avea peste trei decenii de experiență în învățământ și era mama a trei copii, relatează BBC News Ucraina.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "drony"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-35048da4db177d74",
-    "zachyceno": "2026-12-15T10:33:17.077Z",
-    "publikovano": "2026-12-15T10:06:40.000Z",
-    "zdroj": {
-      "nazev": "NZZ (Švýcarsko)",
-      "url": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "LIVE-TICKER - Iran-Krieg: Erneut Angriffe auf Schiffe in der Strasse von Hormuz",
-    "shrnuti": "Angriffe, Gegenangriffe und internationale Reaktionen: Der Krieg in Iran verändert die Lage im Nahen Osten. Die neuesten Entwicklungen im Ticker.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-4f72af796c3bd6b8",
-    "zachyceno": "2026-12-15T10:33:19.226Z",
-    "publikovano": "2026-12-15T10:06:06.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/honor-isi-extinde-oferta-de-smartwatch-uri-in-romania-cu-trei-modele-de-la-199-la-2-399-de-lei.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "HONOR își extinde oferta de smartwatch-uri în România cu trei modele, de la 199 la 2.399 de lei",
-    "shrnuti": "Compania a prezentat miercuri, 9 decembrie, trei ceasuri inteligente cu funcții de monitorizare a activității fizice și a indicatorilor de sănătate. HONOR a lansat în România modelele Watch 6 Pro, Watch Fit 6 și Watch X5 Play, potrivit informațiilor comunicate de companie. Diferențele dintre cele tr",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e3fc45255f71b015",
-    "zachyceno": "2026-12-15T10:33:17.161Z",
-    "publikovano": "2026-12-15T10:05:06.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/lodz/lodzkie-a1-autostrada-zablokowana-po-zderzeniu-ciezarowek-st9388659?source=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Autostrada zablokowana po zderzeniu ciężarówek",
-    "shrnuti": "Zderzenie ciężarówek na autostradzie A1 między węzłami Piątek i Łódź Północ. Trasa w kierunku Katowic jest zablokowana. Wyznaczono objazdy.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0e460416fc18da3b",
-    "zachyceno": "2026-12-15T10:33:15.691Z",
-    "publikovano": "2026-12-15T10:05:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/ostrava/zpravy/bruntalsko-zlodej-zasilkove-boxy-policie-svobodne-hermanice.A261215_083613_ostrava-zpravy_jog#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zloději s páčidlem rabovali zásilkový box, všímavý svědek přivolal policisty",
-    "shrnuti": "Policisté na Bruntálsku zadrželi trojici mužů, kteří rabovali zásilkový box v obci Svobodné Heřmanice na Bruntálsku. Předtím si tam nechali zaslat mobilní telefony, ale místo zaplacení použili páčidlo. Jenže jejich počínání si někdo všiml a přivolal policii.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-a4c289baf89ac1fc",
-    "zachyceno": "2026-12-15T10:33:17.787Z",
-    "publikovano": "2026-12-15T10:04:50.000Z",
-    "zdroj": {
-      "nazev": "SVT Nyheter (Švédsko)",
-      "url": "https://www.svt.se/nyheter/lokalt/vasterbotten/familjehemspappa-i-umea-doms-for-grovt-sexuellt-overgrepp-mot-barn",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Familjehemspappa i Umeå döms för grovt sexuellt övergrepp mot barn",
-    "shrnuti": "En man från Umeå, som varit familjehemspappa åt tre barn under många år, döms till fängelse i 2 år och 6 månader för grovts sexuellt övergrepp mot barn samt grovt barnfridsbrott.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-a79c43cba61c9788",
-    "zachyceno": "2026-12-15T10:33:16.538Z",
-    "publikovano": "2026-12-15T10:04:30.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/12/15/soul-legend-dionne-warwick-announces-retirement-at-86-years-old-my-feet-are-getting-a-litt",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Soul legend Dionne Warwick announces retirement at 86 years old: ‘My feet are getting a little tired’",
-    "shrnuti": "“It’s been close to 66 years that I have been walking on those boards called the stage. And my feet are getting a little tired.\" The 'Walk On By' and 'I Say A Little Prayer' singer is officially retiring from live performances at the age of 86.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
     "posouzeni": null
   }
 ]
