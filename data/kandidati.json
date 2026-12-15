@@ -1683,6 +1683,41 @@
     }
   },
   {
+    "id": "k-0bdbf1ccc1610905",
+    "zachyceno": "2026-12-15T21:03:18.961Z",
+    "publikovano": "2026-12-15T20:45:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/usa-nezahrne-ukrajinu-do-zaverecne-deklarace-g20-chapou-prvotni-priciny_2612152145_elv",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "USA nezahrne Ukrajinu do závěrečné deklarace G20. ‚Chápou prvotní příčiny konfliktu,‘ ocenil Lavrov",
+    "titulekPuvodni": "USA nezahrne Ukrajinu do závěrečné deklarace G20. ‚Chápou prvotní příčiny konfliktu,‘ ocenil Lavrov",
+    "shrnuti": "Spojené státy odmítly evropské snahy zahrnout do závěrečné deklarace G20 Ukrajinu, řekl ruský ministr zahraničí Sergej Lavrov, který na dvoudenním summitu skupiny zemí G20 na Floridě zastupuje Rusko. Lavrov dále uvedl, že Moskva podporuje americký přístup k jednání G20, včetně poměrně jasného odmítn",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "lavrov+evrop+konflikt",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-15T21:03:22.790Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-3db196fc348b4c7a",
     "zachyceno": "2026-12-15T20:32:57.801Z",
     "publikovano": "2026-12-15T20:15:00.000Z",
@@ -10443,40 +10478,6 @@
     "vyrez": {
       "text": "Attacchi ibridi russi raddoppiati: nel mirino Polonia e Germania - la Repubblica\n\r\n\r\n\r\nPromo Natale\nOfferta 2x1\nScarica l'app\nMenu\nRicerca\nNotifiche\nPromo Natale\nOfferta 2x1\nPromo Natale\nOfferta 2x1\nEdicola\nRedazione\nScriveteci\n14 Dicembre 2026 alle 01:00\n2 minuti di lettura\nAbbonati per leggere anche\nLeggi i commenti",
       "stazeno": "2026-12-14T01:33:16.503Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-e14c07769a1462b9",
-    "zachyceno": "2026-12-14T00:02:55.404Z",
-    "publikovano": "2026-12-13T23:27:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4194708-partisans-destroy-russian-freight-locomotive-in-rostov-disrupting-supplies-to-zaporizhzhia-front.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Partisans destroy Russian freight locomotive in Rostov, disrupting supplies to Zaporizhzhia front",
-    "titulekPuvodni": "Partisans destroy Russian freight locomotive in Rostov, disrupting supplies to Zaporizhzhia front",
-    "shrnuti": "Agents of the Atesh partisan movement carried out a successful sabotage operation in Rostov, setting a freight locomotive on fire and disrupting supplies to Russian forces on the Zaporizhzhia front.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotage",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Partisans destroy Russian freight locomotive in Rostov, disrupting supplies to Zaporizhzhia front\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nMonday, 14 December 2026, 02:02\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nAgents of the Atesh partisan movement carried out a successful sabotage operation in Rostov, setting a freight locomotive on fire and disrupting supplies to Russian forces on the Zaporizhzhia front.\nAccording to Ukrinform, Atesh reported this on Telegram .\n\r\n\r\nThe locomotive was completely disabled, the partisans said. The train had been prepared for dispatch to the Zaporizhzhia front to supply Russia&rsquo;s 70th, 71st and 291st Motor Rifle Regiments.\n\r\n\r\nThe Rostov railway hub is a key rear supply artery for…",
-      "stazeno": "2026-12-14T00:02:55.602Z",
       "stav": 200
     }
   }
