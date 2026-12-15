@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-15T17:30:41.765Z",
+  "kdy": "2026-12-15T18:00:49.413Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -83,10 +83,11 @@
     },
     {
       "klic": "ote",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "sshr",
@@ -246,7 +247,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 8,
+      "pocetPolozek": 9,
       "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
