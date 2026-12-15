@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-15T18:03:35.553Z",
+  "aktualizovano": "2026-12-15T18:33:03.585Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -23,7 +23,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-15T18:03:35.553Z",
+      "zkontrolovano": "2026-12-15T18:33:03.585Z",
       "chyba": null
     },
     {
@@ -32,16 +32,16 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
-          "nazev": "A Subset of users experiencing Issues with Inbound Calls for Zoom Contact Center in US region",
+          "nazev": "Service Degradation Affecting Inbound Calls for Zoom Contact Center",
           "odkaz": "https://stspg.io/4tpr1q19vhv8",
-          "aktualizovano": "2026-12-15T09:48:06.126-08:00"
+          "aktualizovano": "2026-12-15T10:26:27.175-08:00"
         }
       ],
       "postizene": [
         "Zoom Contact Center",
         "Zoom CX - NORTH AMERICA"
       ],
-      "zkontrolovano": "2026-12-15T18:03:35.553Z",
+      "zkontrolovano": "2026-12-15T18:33:03.585Z",
       "chyba": null
     },
     {
@@ -50,7 +50,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-15T18:03:35.553Z",
+      "zkontrolovano": "2026-12-15T18:33:03.585Z",
       "chyba": null
     }
   ]
