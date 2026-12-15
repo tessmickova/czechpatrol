@@ -1,5 +1,45 @@
 [
   {
+    "id": "k-9a4629cfc9f34f1a",
+    "zachyceno": "2026-12-15T22:32:39.905Z",
+    "publikovano": "2026-12-15T22:18:16.000Z",
+    "zdroj": {
+      "nazev": "Meduza (anglicky)",
+      "url": "https://meduza.io/en/feature/2026/12/16/russian-appeals-court-upholds-the-16-year-treason-sentence-for-the-belgian-russian-motorcyclist-who-rode-to-st-petersburg-to-visit-his-sick-father-these-are-his-letters-from-jail",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russian appeals court upholds the 16-year treason sentence for the Belgian–Russian motorcyclist who rode to St. Petersburg to visit his sick father. These are his letters from jail.",
+    "titulekPuvodni": "Russian appeals court upholds the 16-year treason sentence for the Belgian–Russian motorcyclist who rode to St. Petersburg to visit his sick father. These are his letters from jail.",
+    "shrnuti": "In the summer of 2025, Mikhail Loshchinin set out by motorcycle from Germany for St. Petersburg to visit his father, who had suffered a heart attack. Loshchinin was detained on July 1 at the border between Latvia and Russia and sent to a pretrial detention center in the city of Stary Oskol, where ma",
+    "kodZeme": "BE",
+    "zeme": "Belgie",
+    "kategorie": [
+      "zpravodajske",
+      "hranice",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "charged with+russia",
+      "border",
+      "russia"
+    ],
+    "naliehave": {
+      "druh": "hranice-nato",
+      "stupen": 2,
+      "proc": "sent+border"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian appeals court upholds the 16-year treason sentence for the Belgian–Russian motorcyclist who rode to St. Petersburg to visit his sick father. These are his letters from jail. — Meduza\nSkip to main content\nstories\nRussian appeals court upholds the 16-year treason sentence for the Belgian–Russian motorcyclist who rode to St. Petersburg to visit his sick father. These are his letters from jail.\nDecember 15, 2026, 10:18 pm\nSource: Meduza\nMikhail Loshchinin family archive\nIn the summer of 2025, Mikhail Loshchinin set out by motorcycle from Germany for St. Petersburg to visit his father, who had suffered a heart attack. Loshchinin was detained on July 1 at the border between Latvia and Russia and sent to a pretrial detention center in the city of Stary Oskol, where many Ukrainian civilians and prisoners of war are held . In August, he was charged with “treason” over messages he exchanged with a Ukrainian ex-girlfriend. Her profile picture featured Ukrainian symbols, and investigators say he sent her money. He faces a sentence of 12 years to life. Russian courts do not acquit defendants on this charge. Loshchinin has now spent nearly eight months in a pretrial detention center…",
+      "stazeno": "2026-12-15T22:32:40.062Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-b9104d2a5f05147d",
     "zachyceno": "2026-12-15T22:02:52.333Z",
     "publikovano": "2026-12-15T21:38:25.000Z",
@@ -10444,44 +10484,6 @@
       "stazeno": "2026-12-14T05:03:26.585Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-f6e8f78944565248",
-    "zachyceno": "2026-12-14T07:33:08.221Z",
-    "publikovano": "2026-12-14T04:40:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/14/8067610/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russia's Taganrog attacked by drones: fire near Rostec aircraft factory – photos",
-    "titulekPuvodni": "Russia's Taganrog attacked by drones: fire near Rostec aircraft factory – photos",
-    "shrnuti": "Explosions and fires were reported in Taganrog, Rostov Oblast, following an overnight attack. Reports also indicate possible detonations of ammunition near a military facility, while the governor confirmed several fires across the city.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "sabotaz",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explosion",
-      "fire+ammunition",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Drone attack on Russia's Taganrog sparks fires near Rostec aircraft plant and airport | Ukrainska Pravda\nA fire. Photo: Supernova+\nDrones have attacked an aircraft plant belonging to Russia's state-owned defence conglomerate Rostec, an airport, a military ammunition depot and another factory in Taganrog in Rostov Oblast. The attack sparked a large-scale fire in the city and possibly triggered the detonation of ammunition.\nSource: Ukrainian monitoring Telegram channels Supernova+ and Exilenova+ ; Russian media outlet Astra ; Rostov Oblast Governor Yuri Slyusar\nQuote from Astra: \"Taganrog in Rostov Oblast has been attacked by missiles and UAVs, with a fire breaking out in the direction of the Beriev Taganrog Aviation Scientific Technical Complex and the Presmash plant.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: Local monitoring Telegram channels reported a fire overnight, possibly caused by debris from downed drones, while residents reported explosions and air defence activity.\nAn Astra OSINT analyst examined photographs from Taganrog and concluded that the fire had broken out in the vicinity of the Presmash plant, the Beriev Taganrog Aviation Scientific Technical Complex and…",
-      "stazeno": "2026-12-14T07:33:09.336Z",
-      "stav": 200
     }
   }
 ]
