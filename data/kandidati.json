@@ -1720,47 +1720,104 @@
     }
   },
   {
-    "id": "k-9c53e5c4c0b02d37",
-    "zachyceno": "2026-11-24T12:02:45.813Z",
-    "publikovano": "2026-11-24T11:29:15.000Z",
+    "id": "k-9642662708118575",
+    "zachyceno": "2026-12-15T11:33:43.020Z",
+    "publikovano": null,
     "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/world/live/2026/nov/24/russia-ukraine-poland-drone-patriots-latest-news-updates",
+      "nazev": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/international-operation-disrupts-prolific-russian-ransomware-group-akira/",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Russian drone violates Polish airspace days after cruise missiles fell on country – Europe live",
-    "titulekPuvodni": "Russian drone violates Polish airspace days after cruise missiles fell on country – Europe live",
-    "shrnuti": "Authorities investigating ‘intentional activity’ amid growing tensions between Moscow and countries on Nato’s eastern flank Ukraine’s president Volodymyr Zelenskyy ⁠has confirmed that Ukraine was ⁠responsible for ⁠Saturday’s ​drone strike on a Russian cargo ⁠ship in the Gulf of ⁠Finland, Bloomberg N",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "International operation disrupts prolific Russian ransomware group Akira.",
+    "titulekPuvodni": "International operation disrupts prolific Russian ransomware group Akira.",
+    "shrnuti": "",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
     "kategorie": [
-      "drony",
-      "nato",
+      "kyber",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "violat+airspace",
-      "dron+fell",
-      "dron",
-      "drone",
-      "airspace",
-      "nato",
-      "eastern flank",
+      "ransomware",
       "russia"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "violates+airspace"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Russian drone violates Polish airspace days after cruise missiles fell on country – Europe live | Russia | The Guardian\nSkip to main content Skip to navigation\nSkip to key events\nEurope live with Jakub Krupa Russia\nRussian drone violates Polish airspace days after cruise missiles fell on country – Europe live\nAuthorities investigating ‘intentional activity’ amid growing tensions between Moscow and countries on Nato’s eastern flank\nLIVE  Updated  33m ago\nJakub Krupa\nTue 24 Nov 2026 06.29 EST First published on Tue 24 Nov 2026 03.32 EST\nShare\nKey events\n33m ago\nZelenskyy confirms Ukraine hit Russian cargo ship in Gulf of Finland\n1h ago\nNato's Rutte to meet US president Trump on Wednesday\n2h ago\n'Situation with power supply is difficult,' Zelenskyy says as Russian strikes continue\n2h ago\nSweden remains stuck in government talks as 'no conditions' to from centre-left administration\n3h ago\nHungary's Magyar to meet Zelenskyy, visit Ukraine border region inhabited by ethnic Hungarians\n3h ago\nUS delaying delivery of much-needed Patriot air defence missiles - media report\n3h ago\nMorning opening: Poland investigating (another) brief airspace violation by Russian drone\nA Polish police…",
-      "stazeno": "2026-11-24T12:02:48.940Z",
+      "text": "International operation disrupts prolific Russian ransomware group Akira\nRussia International operation disrupts prolific Russian ransomware group Akira\nDecember 15, 2026 11:16 am • 2 min read\nPrefer on Google\nby Yevgeniya Doluda\nInternational \"Operation Dystopia\" officially disrupted one of the world's largest ransomware groups with suggestive Russian ties on Dec. 14, 2026. (Office of Public Affairs/U.S. Department of Justice)\nThirteen law enforcement agencies targeted one of the world's largest ransomware groups responsible for extorting over 355 million euros ($381 million) since 2023, Europol said on Dec. 14.\nThe group — known as Akira — is likely based in Russia as its members include former Russian law enforcement officials who evaded compulsory military service and taxes through bribes, according to the law enforcement agency.\nA suspect believed to have provided bulletproof hosting services to Akira and other cybercriminal groups was arrested in Romania in the coordinated law enforcement effort.\nSince 2023, Akira targeted over 12,000 organizations worldwide, including businesses, hospitals, educational institutions and government organizations.\nAkira used a hierarchical…",
+      "stazeno": "2026-12-15T11:33:45.636Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-e004036b3aaf1cc5",
+    "zachyceno": "2026-12-15T11:33:45.557Z",
+    "publikovano": "2026-12-15T11:18:06.000Z",
+    "zdroj": {
+      "nazev": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/15/american-man-jailed-7-5-years-in-russia-for-drug-smuggling-a812527",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "American Man Jailed 7.5 Years in Russia for Drug Smuggling",
+    "titulekPuvodni": "American Man Jailed 7.5 Years in Russia for Drug Smuggling",
+    "shrnuti": "Jonathan Ditmer was arrested at Vnukovo International Airport in Moscow in April after customs officials discovered he was carrying methamphetamine tablets, Russian media reported.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "arrested+russia",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "American Man Jailed 7.5 Years in Russia for Drug Smuggling — The Moscow Times Skip to main content\nJonathan Ditmer appears in a Moscow court.\n@moscowcourts / Telegram\nA court in Moscow has sentenced a U.S. citizen to 7.5 years in prison after he was found guilty of trying to smuggle drugs into the country, marking the second verdict of its kind against an American this month.\nJonathan Ditmer was arrested at Vnukovo International Airport in Moscow in April after customs officials discovered he was carrying methamphetamine tablets, the Interfax news agency reported on Tuesday.\nA judge sentenced Ditmer to prison on Dec. 1, according to the Solntsevo District Court’s website, just one day before another American, Henry Joseph Ramos, was also jailed for drug smuggling by the same court.\nIt was not immediately clear how Ditmer pleaded to the charges.\nRamos was also arrested at Vnukovo airport in March while trying to enter Russia with psychotropic substances, officials said.\nBesides Ditmer and Ramos, at least nine other U.S. citizens are known to have been jailed in Russia, although the actual number may be higher.\nIn September, Russia freed U.S. Marine Robert Gilman after he was…",
+      "stazeno": "2026-12-15T11:33:46.136Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-c62b72439a9b37f4",
+    "zachyceno": "2026-12-15T11:33:43.267Z",
+    "publikovano": "2026-12-15T11:11:55.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+    "titulekPuvodni": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
+    "shrnuti": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyberattacks and biological weapons UK politics live – latest updates Business live – latest updates Demis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to ",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberattack",
+      "cyber-attack",
+      "cyber"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Google DeepMind chief urges No 10 to expand use of AI in UK defence | Defence policy | The Guardian\nSkip to main content Skip to navigation\nThe UK government has blamed Russia for a cyber-attack targeting Britain’s energy sector in June. Photograph: Dado Ruvić/Reuters\nView image in fullscreen\nThe UK government has blamed Russia for a cyber-attack targeting Britain’s energy sector in June. Photograph: Dado Ruvić/Reuters\nGoogle DeepMind chief urges No 10 to expand use of AI in UK defence\nExclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons\nUK politics live – latest updates\nBusiness live – latest updates\nDemis Hassabis, the Nobel prize-winning co-founder of Google DeepMind , has privately urged Downing Street to increase the use of AI in Britain’s defence.\n‘A line in the sand’: how Andy Burnham woke up to AI risks\nRead more\nAmid rising concern over the fast-advancing technology’s potential to cause widespread damage through cyber-attacks and biological weapons, Hassabis has raised the issue directly with the cabinet secretary, Antonia Romeo.\nAt a meeting this month, the Guardian understands, Hassabis argued…",
+      "stazeno": "2026-12-15T11:33:46.170Z",
       "stav": 200
     }
   },
@@ -10374,72 +10431,6 @@
     "vyrez": {
       "text": "Tragédia v Srbsku: Po mohutných výbuchoch v továrni našli ďalšie obete | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n-1 °C -\nBratislava\nnedeľa 13. 12.\n13. 12.\nLucia\nSprávy dnes 13. Dec 2026 o 12:40 akt. dnes 13. Dec 2026 o 12:59\n2 min. čítania\nPridať do Google\nTragédia v Srbsku: Po mohutných výbuchoch v továrni našli ďalšie obete\n1 fotka v galérii\nVýbuch v areáli chemického priemyselného komplexu v Bariči v Srbsku Zdroj: Reuters\nTASR\nAktuality.sk\nUložiť článok\nPočet obetí po výbuchoch v továrni na výbušniny v srbskom Bariči stúpol na 13. Záchranári našli ďalšie dve telá.\nV nedeľu našli v obci Barič ďalšie dve telá, čím počet obetí po mohutných výbuchoch v tamojšej továrni na výbušniny stúpol na 13. Séria explózií v sobotu ráno zdevastovala celú obec a zranila takmer 1 800 ľudí. TASR o tom píše podľa agentúr AFP a Hina.\n„Našli sme ďalších dvoch ľudí, ktorí prišli o život. Nachádzali sa v domoch v bezprostrednej blízkosti továrne,“ uviedol vo videovyhlásení vedúci oddelenia hasičských a záchranných zložiek Dragan Mikovič.\nPovedal, že hasiči a záchranári budú pokračovať v prehľadávaní všetkých budov v okolí, hoci naďalej pretrváva riziko ďalších…",
       "stazeno": "2026-12-13T12:03:58.673Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-859b22736e6097bf",
-    "zachyceno": "2026-12-13T11:33:15.846Z",
-    "publikovano": null,
-    "zdroj": {
-      "nazev": "TASR (Slovensko)",
-      "url": "https://www.tasr.sk/tasr-clanok/TASR:2026121300000117",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "dnes 12:17 Srbsko: Po výbuchoch v Bariči našli ďalšie dve telá, počet obetí stúpol na 13",
-    "titulekPuvodni": "dnes 12:17 Srbsko: Po výbuchoch v Bariči našli ďalšie dve telá, počet obetí stúpol na 13",
-    "shrnuti": "",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Tlačová agentúra Slovenskej republiky - TASR.sk\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nNedeľa bude oblačná, na viacerých miestach nasneží\nVIDEO: Nový žilinský biskup P. Beňo si slávnostne prevzal úrad\nVýbuch muničnej továrne zranil vyše 1300 ľudí, potvrdených je 7 obetí\nVlaky budú od 13. decembra jazdiť podľa nového cestovného poriadku\nSSC: Na cestách je potrebné rátať s poľadovicou i snežením a hmlou\nJoshua sa stal tretíkrát v kariére majstrom sveta WBA: „Bol som lepší“\nV lese neďaleko Zlatých pieskov objavili mŕtveho muža\n\r\n\r\n\r\n\r \r\r\r\n\r \r \r \r \r Teraz\n\r TASR TV\n\r Webmagazín\n\r Vtedy.sk\n\r \r FOTOBANKA TASR\n\r Webreport\n\r Školské\n\r \r\r \r\n\r\n\r\n\r \r\r\n\r\n\r\n\r \r \r\n\r Úvod\nO agentúre\nProdukty a služby\nKontakty\nPodporujeme\n\r\n\r \r\n\r \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSrbsko: Po výbuchoch v Bariči našli ďalšie dve telá, počet obetí stúpol na 13\ndnes 12:17\nBarič 13. decembra 2026 (TASR) – V nedeľu našli v obci Barič ďalšie dve telá, čím počet obetí po mohutných výbuchoch v tamojšej továrni na výbušniny stúpol na 13. Séria explózii v sobotu ráno zdevastovala celú obec a zranila takmer 1800 ľudí. TASR o tom píše podľa gentúry AFP.\n„Našli sme ďalších dvoch ľudí, ktorí prišli o život. Nachádzali sa v domoch v bezprostrednej blízkosti továrne,“…",
-      "stazeno": "2026-12-13T11:33:18.217Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-d34d43bdf86c1581",
-    "zachyceno": "2026-12-13T11:33:15.509Z",
-    "publikovano": null,
-    "zdroj": {
-      "nazev": "CZ Defence",
-      "url": "https://www.czdefence.cz/clanek/ukrajinske-gripeny-ponesou-strely-meteor-hlavnim-cilem-budou-ruske-nosice-klouzavych-bomb",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ukrajinské Gripeny ponesou střely Meteor – hlavním cílem budou ruské nosiče klouzavých bomb",
-    "titulekPuvodni": "Ukrajinské Gripeny ponesou střely Meteor – hlavním cílem budou ruské nosiče klouzavých bomb",
-    "shrnuti": "",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ukrajinské Gripeny ponesou střely Meteor – hlavním cílem budou ruské nosiče klouzavých bomb | CZDEFENCE - czech army and defence magazine\nMenu\nČlánky Armáda ČR\nAktivní zálohy\nHistorie\nVýstavy/veletrhy/konference\nUdálosti\nRozhovory\nVojenská technika\nTéma\nKatalog firem\nAkce / výstavy\nPodcast CZ DEFENCE\nČasopis CZ DEFENCE\nProjekt FFF Novinky\nRegistrace\nUžitečné informace\nFuture Advanced Technologies\nCEVRO ARENA\nKontakt\nNejoblíbenější články\nCSG představila nový tank CFL-120 Karpat. Firmy podepsaly memorandum o spolupráci CV90 pro českou armádu: Moderní bojové vozidlo přináší nové schopnosti, digitalizaci i ochranu proti dronům Ukrajinské Gripeny ponesou střely Meteor – hlavním cílem budou ruské nosiče klouzavých bomb Česká protivzdušná obrana – návrat ke schopné PVO a PVOS\nNejnavštěvovanější firmy\nČESKÁ ZBROJOVKA a.s. EXCALIBUR ARMY s.r.o. TATRA TRUCKS a.s. SVOS s.r.o.\nUkrajinské Gripeny ponesou střely Meteor – hlavním cílem budou ruské nosiče klouzavých bomb\n20. 11. 2026\nkategorie: Události\nV úterý 17. listopadu 2026 podepsali v Bruselu ukrajinský ministr obrany Jevgenij Chmara, švédský ministr obrany Pål Jonson a britský ministr obrany Wes Streeting prohlášení o záměru týkající se…",
-      "stazeno": "2026-12-13T11:33:18.492Z",
       "stav": 200
     }
   }
