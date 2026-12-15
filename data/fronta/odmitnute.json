@@ -1,5 +1,85 @@
 [
   {
+    "id": "k-9f9fc089db750e46",
+    "zachyceno": "2026-12-15T02:03:04.077Z",
+    "publikovano": "2026-12-15T02:00:00.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/podcasty/c/dobre-rano-kedy-sa-bude-v-parlamente-konecne-fukat?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Dobré ráno: Kedy sa bude v parlamente konečne fúkať?",
+    "shrnuti": "Koalícia opakuje pri zmene Trestného zákona tie isté chyby.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-fa7bcb90491542d4",
+    "zachyceno": "2026-12-15T02:03:03.704Z",
+    "publikovano": "2026-12-15T01:42:16.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+    "shrnuti": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e02a3001f186916b",
+    "zachyceno": "2026-12-15T02:03:03.784Z",
+    "publikovano": "2026-12-15T01:33:16.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3451064/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Verletzte bei Angriff auf Saporischschja",
+    "shrnuti": "",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8e2747d22691d522",
+    "zachyceno": "2026-12-15T02:03:02.719Z",
+    "publikovano": "2026-12-15T01:29:48.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117688/6410256",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-PDLU: Zigarette setzt Couch in Brand",
+    "shrnuti": "Ludwigshafen (ots) - Am Montagabend kam es gegen 21:45 Uhr zu einem größeren Feuerwehr- und Polizeieinsatz in der Ludwigstraße in Ludwigshafen. Durch eine Zigarette geriet eine Couch in einer Wohnung im 3.Obergeschoss eines Mehrfamilienhauses in ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-25dcba209605b56b",
+    "zachyceno": "2026-12-15T02:03:04.057Z",
+    "publikovano": "2026-12-15T01:28:40.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/technologie/open-ai-kann-nun-auch-unsere-computer-steuern-ld.10092227",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Open AI kann nun auch unsere Computer steuern",
+    "shrnuti": "Die Firma hinter Chat-GPT stellt eine neue Schnittstelle vor, mit der die KI unsere Computerbildschirme sehen und rasend schnell steuern kann. Körperlich behinderte Menschen dürften davon profitieren – ebenso wie jeder, der schon einmal mit seinem Computer gerungen hat.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-68780e6485a430c2",
     "zachyceno": "2026-12-15T01:32:51.365Z",
     "publikovano": "2026-12-15T01:27:47.000Z",
@@ -94,6 +174,22 @@
     },
     "titulek": "La Corée du Nord veut accélérer son programme nucléaire face aux menaces ennemies",
     "shrnuti": "Dénonçant les pressions de Washington, Séoul et Tokyo, et malgré les sanctions de l’ONU, Pyongyang entend approfondir son développement d’armes nucléaires.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-be8173ca9f804199",
+    "zachyceno": "2026-12-15T02:03:03.724Z",
+    "publikovano": "2026-12-15T00:55:31.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
+    "shrnuti": "Die USA drohen einem Bericht zufolge mit einer Intervention in Kuba und drängen zugleich die Spitze des sozialistischen Staates ins Exil. Davon lässt sich Havanna angeblich wenig beeindrucken. Von Jenny Barke.",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -8071,104 +8167,6 @@
     "kategorie": [
       "rusko"
     ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-d948021b91ec9da3",
-    "zachyceno": "2026-12-14T18:02:40.322Z",
-    "publikovano": "2026-12-14T17:46:57.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/14/bekijk-dit-zijn-de-nieuwe-euro-bankbiljetten.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Bekijk: dit zijn de nieuwe eurobankbiljetten",
-    "shrnuti": "De Europese Centrale Bank heeft de winnende ontwerpen bekend gemaakt van de nieuwe eurobiljetten. Atelier Goppel-Toperngpong schoot de hoofdvogel af met een ontwerpreeks in het thema 'rivieren en vogels'. Het zal wel nog even duren voor je er ook mee kan betalen: de eerste bankbiljetten worden in de",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b296087fc8b33c74",
-    "zachyceno": "2026-12-14T18:02:38.039Z",
-    "publikovano": "2026-12-14T17:45:39.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/vtipy-kam-az-povede-posedlost-andreje-babise-veverkami-40613834",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Kam až povede posedlost Andreje Babiše veverkami?",
-    "shrnuti": "",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2015961e57f4d528",
-    "zachyceno": "2026-12-14T18:02:37.936Z",
-    "publikovano": "2026-12-14T17:45:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zivotni-styl/spolecnost/kazde-kolo-si-lide-pujci-sestkrat-denne-v-prerove-se-sdilena-kola-pouzivaji_2612141845_raf",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Každé kolo si lidé půjčí šestkrát denně. V Přerově se sdílená kola používají nejvíce v celé republice",
-    "shrnuti": "Přerov vede český žebříček využívání sdílených kol, každé se půjčí téměř šestkrát denně. Vyplývá to ze statistik společnosti nextbike, která kola ve městě provozuje. Město podle nich předstihlo Trutnov a Hradec Králové. Za devět měsíců letošního provozu zaznamenala služba ve městě 240 810 výpůjček, ",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-41979437b069e11e",
-    "zachyceno": "2026-12-14T18:02:41.478Z",
-    "publikovano": "2026-12-14T17:44:44.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/cards/russia-s-telecom-industry-expects-the-digital-development-ministry-s-anti-vpn-bill-to-raise-internet-prices-and-further-degrade-service",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russia’s telecom industry expects the Digital Development Ministry’s anti-VPN bill to raise internet prices and further degrade service",
-    "shrnuti": "Russian authorities may soon pass a law that would make internet service more expensive for consumers and could degrade the country’s entire network infrastructure, the newspaper Kommersant reported on December 14.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2a861a9a82d64d0d",
-    "zachyceno": "2026-12-14T18:02:40.898Z",
-    "publikovano": "2026-12-14T17:43:58.000Z",
-    "zdroj": {
-      "nazev": "El Mundo (Španělsko)",
-      "url": "https://www.elmundo.es/andalucia/2026/12/14/6b201ec6fdddffb17d8b4596.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Moreno avala la gestión de la dirección andaluza del PP en la crisis por los presuntos abusos sexuales del ex alcalde de Algeciras: \"Hemos actuado como nos pidió la víctima\"",
-    "shrnuti": "El presidente de la Junta asegura que el objetivo de su partido era \"proteger y amparar\" a la senadora que denunció los hechos Leer",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-946fc955808fbe11",
-    "zachyceno": "2026-12-14T18:02:39.502Z",
-    "publikovano": "2026-12-14T17:43:04.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/spoleczenstwo/art45636711-maria-sklodowska-curie-nie-trafi-na-banknot-20-euro-ebc-wybral-zolny",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Maria Skłodowska-Curie nie trafi na banknot 20 euro. EBC wybrał żołny",
-    "shrnuti": "Motywy przyrodnicze wygrały w konkursie na nowe banknoty euro z motywami kulturalnymi - ogłosiła w poniedziałek prezeska Europejskiego Banku Centralnego (EBC) Christine Lagarde. To oznacza, że zamiast Marii Skłodowskiej-Curie na banknocie o nominale 20 euro pojawią się ptaki żołny.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
     "posouzeni": null
   }
 ]
