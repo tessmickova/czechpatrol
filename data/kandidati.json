@@ -1697,6 +1697,40 @@
     }
   },
   {
+    "id": "k-4298143962336737",
+    "zachyceno": "2026-12-16T21:32:56.974Z",
+    "publikovano": "2026-12-16T20:58:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4196090-russian-attack-sparks-two-fires-in-kharkiv-killing-one-and-injuring-four.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian attack sparks two fires in Kharkiv, killing one and injuring four",
+    "titulekPuvodni": "Russian attack sparks two fires in Kharkiv, killing one and injuring four",
+    "shrnuti": "In the Kyiv district of Kharkiv, emergency services extinguished two fires caused by a Russian attack on 16 December; one person was killed and four were injured.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attack sparks two fires in Kharkiv, killing one and injuring four\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 16 December 2026, 23:32\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nIn the Kyiv district of Kharkiv, emergency services extinguished two fires caused by a Russian attack on 16 December; one person was killed and four were injured.\nAccording to Ukrinform, the State Emergency Service reported this on Facebook .\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n&ldquo;Kyiv district of Kharkiv: two fires have been extinguished in a three-storey building covering an area of 250 square metres and a nine-storey residential block covering an area of 120 square metres. One person died and four others were injured at these addresses,&rdquo; the…",
+      "stazeno": "2026-12-16T21:32:57.184Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-d7f66065285ced3a",
     "zachyceno": "2026-12-16T20:32:47.730Z",
     "publikovano": "2026-12-16T20:16:46.000Z",
@@ -10368,39 +10402,6 @@
       "text": "Russia hits trains, hospitals in Ukraine; Ukraine strikes depots in Taganrog, Voronezh | Euronews\nAdvertisement\nBy&nbsp Serhiy Dubyna\nPublished on\n14 December 2026 - 13:08 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nBritish intelligence chiefs say Russia is likely to escalate its war in Ukraine and step up hybrid attacks across Europe in 2027 while avoiding open war with the West, as London blames Moscow for a cyberattack on its energy sector.\nOvernight into Monday 14 December, Russian forces launched 123 drones at Ukraine. They included Iranian-designed Shahed attack drones and Gerbera decoys, which are used to overwhelm air defences. Ukraine's air force said (source in Russian) it shot down or jammed 93 of them, 73 of which were jet-powered. Drones hit 21 sites, and debris fell in seven other places.\nADVERTISEMENT\nADVERTISEMENT\nA Russian attack on a suburban train in Ukraine's Dnipropetrovsk region killed a woman and injured two people. Later, two more people were reported killed and seven wounded in Dnipro, the regional capital.\n\"We once again stress: the enemy is deliberately shelling transport... Commuter trains,…",
       "stazeno": "2026-12-14T12:33:19.447Z",
       "stav": 200
-    }
-  },
-  {
-    "id": "k-14822d0612729c2e",
-    "zachyceno": "2026-12-14T12:33:14.690Z",
-    "publikovano": "2026-12-14T12:07:32.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/europe-chyba-tnt-znicenie-srbskej-tovarne-stazi-vyrobu-municie-a-zvysi-zavislost-od-dovozu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Európe chýba TNT. Zničenie srbskej továrne sťaží výrobu munície a zvýši závislosť od dovozu",
-    "titulekPuvodni": "Európe chýba TNT. Zničenie srbskej továrne sťaží výrobu munície a zvýši závislosť od dovozu",
-    "shrnuti": "Mohlo ísť o nedbalosť aj sabotáž, vravia úrady.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotaz"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-14T12:33:19.479Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
     }
   }
 ]
