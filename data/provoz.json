@@ -32,9 +32,9 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-15T23:30:55.978Z",
+      "zkontrolovano": "2026-12-16T00:00:41.088Z",
       "pokryti": "nedostupne",
-      "pokrytiDuvod": "nepodařilo se přečíst: mvcr"
+      "pokrytiDuvod": "nepodařilo se přečíst: mvcr, bundespolizei"
     },
     {
       "klic": "hranice",
@@ -67,9 +67,9 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-15T23:30:55.978Z",
+      "zkontrolovano": "2026-12-16T00:00:41.088Z",
       "pokryti": "nedostupne",
-      "pokrytiDuvod": "nepodařilo se přečíst: mvcr, policie"
+      "pokrytiDuvod": "nepodařilo se přečíst: mvcr, policie, bundespolizei"
     },
     {
       "klic": "palivo",
@@ -102,7 +102,7 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-15T23:30:55.978Z",
+      "zkontrolovano": "2026-12-16T00:00:41.088Z",
       "pokryti": "orientacni",
       "pokrytiDuvod": "přečteno vlada, mpo; žádný z nich není úplný seznam, zápor z nich neplyne"
     },
@@ -137,9 +137,9 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-15T23:30:55.978Z",
-      "pokryti": "nedostupne",
-      "pokrytiDuvod": "nepodařilo se přečíst: sujb"
+      "zkontrolovano": "2026-12-16T00:00:41.088Z",
+      "pokryti": "orientacni",
+      "pokrytiDuvod": "přečteno ceps, eru, ote, mpo, sujb; žádný z nich není úplný seznam, zápor z nich neplyne"
     },
     {
       "klic": "plyn",
@@ -163,7 +163,7 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-15T23:30:55.978Z",
+      "zkontrolovano": "2026-12-16T00:00:41.088Z",
       "pokryti": "orientacni",
       "pokrytiDuvod": "přečteno eru, ote, mpo; žádný z nich není úplný seznam, zápor z nich neplyne"
     },
@@ -190,7 +190,7 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-15T23:30:55.978Z",
+      "zkontrolovano": "2026-12-16T00:00:41.088Z",
       "pokryti": "orientacni",
       "pokrytiDuvod": "přečteno vlada, cnb; žádný z nich není úplný seznam, zápor z nich neplyne"
     },
@@ -225,9 +225,9 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-15T23:30:55.978Z",
-      "pokryti": "nedostupne",
-      "pokrytiDuvod": "nepodařilo se přečíst: ctu"
+      "zkontrolovano": "2026-12-16T00:00:41.088Z",
+      "pokryti": "orientacni",
+      "pokrytiDuvod": "přečteno ctu, nukib; žádný z nich není úplný seznam, zápor z nich neplyne"
     },
     {
       "klic": "bezny-zivot",
@@ -259,9 +259,9 @@
           "jazyk": "cs"
         }
       ],
-      "zkontrolovano": "2026-12-15T23:30:55.978Z",
+      "zkontrolovano": "2026-12-16T00:00:41.088Z",
       "pokryti": "nedostupne",
-      "pokrytiDuvod": "nepodařilo se přečíst: hzs, sprava-zeleznic, sujb"
+      "pokrytiDuvod": "nepodařilo se přečíst: hzs, sprava-zeleznic"
     }
   ],
   "zkontrolovano": "2026-09-15T06:31:32.570Z"
