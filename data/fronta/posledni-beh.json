@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-16T22:30:47.380Z",
+  "kdy": "2026-12-16T22:58:45.396Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -76,11 +76,10 @@
     },
     {
       "klic": "eru",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "ote",
