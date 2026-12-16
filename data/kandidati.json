@@ -1763,6 +1763,40 @@
     }
   },
   {
+    "id": "k-7f725b6deb85d072",
+    "zachyceno": "2026-12-16T04:32:39.700Z",
+    "publikovano": "2026-12-16T04:20:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15",
+    "titulekPuvodni": "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15",
+    "shrnuti": "Seven people have been killed and at least 10 injured in a missile attack on Kyiv, including four children among the casualties.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 16 December 2026, 06:32\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nSeven people have been killed and at least 10 injured in a missile attack on Kyiv, including four children among the casualties.\nUkrinform reports this with reference to the Kyiv branch of the State Emergency Service of Ukraine (SES) on Telegram.\n\r\n\r\n&ldquo;Five people were killed and at least six injured in the Russian attack on the city,&rdquo; the post said.\n\r\n\r\nIn the Obolonskyi district, two cars and a public transport stop caught fire. The blast wave damaged the glazing and facade of a nearby building. During a search operation, rescuers…",
+      "stazeno": "2026-12-16T04:32:39.891Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-ec30145a1a8df21d",
     "zachyceno": "2026-12-16T02:33:07.653Z",
     "publikovano": "2026-12-16T02:30:00.000Z",
@@ -10448,39 +10482,6 @@
     "vyrez": {
       "text": "Evropa je nebezpečná, studujte radši v Íránu. Ředitel školy v Mnichově zaskočil Rusku - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nEvropa je nebezpečná, studujte radši v Íránu. Ředitel školy v Mnichově zaskočil Rusku\nFilip Šára\n2:13\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 14. 12., 7:38\nŘeditel programu Mnichovské mezinárodní letní univerzity při Univerzitě Ludvíka Maxmiliána (LMU) v Mnichově Kai Wede doporučil ruské uchazečce, aby se neúčastnila letní školy konané příští rok. Program zahrnuje studijní kurzy ve Vídni, Mnichově i Praze. Wede své doporučení zdůvodnil tvrzením ruského prezidenta Vladimira Putina, že Evropa plánuje útok na Rusko. A sám dodal, že v evropských zemích prý nefunguje právní stát.\nFoto: Photon-Photos, Getty Images\nFontána na nádvoří Ludwig-Maximilians-Universität (LMU) v Mnichově před historickou univerzitní budovou\nČlánek\n„Jak jste se dozvěděla od svého prezidenta, Evropa plánuje útok na Rusko. Vzhledem k tomu, že Rusko má silnou armádu, byl by případný protiútok pro Evropu ničivý. Navíc si můžete ve svých novinách přečíst, že Evropa je v obtížné ekonomické situaci a že zde neexistuje právní stát. Rádi bychom Vás uchránili před…",
       "stazeno": "2026-12-14T07:03:00.721Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-a722d92c8f682f17",
-    "zachyceno": "2026-12-14T07:02:56.022Z",
-    "publikovano": "2026-12-14T06:37:18.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/mapamond/explozia-din-serbia-14-morti-mii-de-stramutati-si-pericol-de-poluare-cu-formaldehida-in-aer-4077935",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Explozia din Serbia: bilanțul crește la14 morți. Avertisment privind poluarea cu formaldehidă în aer, pești morți în râul Sava",
-    "titulekPuvodni": "Explozia din Serbia: bilanțul crește la14 morți. Avertisment privind poluarea cu formaldehidă în aer, pești morți în râul Sava",
-    "shrnuti": "Numărul victimelor exploziei de la o fabrică de explozivi din Serbia a ajuns la 14 persoane, în timp ce peste 6.000 de locuitori rămân strămutați din casele lor, potrivit autorităților citate de BBC News. Cauza incidentului de sâmbătă din Barič, lângă capitala Belgrad, care a rănit peste 1.700 de pe",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explozi",
-      "explozia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Explozia din Serbia: bilanțul crește la14 morți. Avertisment privind poluarea cu formaldehidă în aer, pești morți în râul Sava | Digi24\nHOME\nȘtiri\nExterne\nMapamond\nExplozia din Serbia: bilanțul crește la14 morți. Avertisment privind poluarea cu formaldehidă în aer, pești morți în râul Sava\nExplozia din Serbia: bilanțul crește la14 morți. Avertisment privind poluarea cu formaldehidă în aer, pești morți în râul Sava\nData actualizării: 14.12.2026 08:37 Data publicării: 14.12.2026 08:35\nExploziile de la fabrica de explozibili din Serbia. Foto: Profimedia Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nDin articol\nSituația apei potabile Pești morți în râul Sava Cursuri suspendate în școli\nNumărul victimelor exploziei de la o fabrică de explozivi din Serbia a ajuns la 14 persoane, în timp ce peste 6.000 de locuitori rămân strămutați din casele lor, potrivit autorităților citate de BBC News. Cauza incidentului de sâmbătă din Barič, lângă capitala Belgrad, care a rănit peste 1.700 de persoane, rămâne încă neclară, iar autoritățile au avertizat împotriva speculațiilor. Institutul de Sănătate Publică din Belgrad a confirmat, duminică seara, într-un comunicat,…",
-      "stazeno": "2026-12-14T07:03:01.283Z",
       "stav": 200
     }
   }
