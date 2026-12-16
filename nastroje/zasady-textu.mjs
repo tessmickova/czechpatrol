@@ -82,11 +82,84 @@ function normal(t) { return (t ?? "").toLowerCase().normalize("NFC"); }
 const VEDENI_PROTIVNIKA = /putin|kreml|kremlin|lavrov|medvěděv|medvedev|peskov|lukašenk|lukashenk|šojgu|shoigu|zacharov|zakharova/;
 const SLEDOVANE = /pobalt|baltic|eston|lotyš|latvi|litv|lithuan|polsk|poland|polish|finsk|finland|moldav|nato|evrop|europ|česk|czech|německ|german|rumun|romania|švédsk|sweden/;
 
-/** Titulek je jen řeč (projev, výzva, varování) bez činu. */
+/*
+  Politické názory, spory a očerňování (16. 12. 2026, provozovatelka:
+  „hlavní pravidlo očistit od politických šarvátek — chceme vědět, co, kde,
+  jak, proč, a ne politické názory a souboje a očerňování“).
+
+  Ve sloupci Signály stálo „Babiš: Ministerstvo vnitra kyberútok řeší
+  dobře“, „Hayato Okamura: Nevím, jestli SPD nesabotuje přípravu na krize“,
+  „Útoky zrychlí… Stát není připravený, varuje expert“ nebo „Česko nabízí
+  Srbsku pomoc… Babiš i Pavel napsali stejná slova soucitu“. Pravidlo
+  o projevech je nechytilo: nemají sloveso řeči, a „kyberútok“ v titulku
+  vypadal jako skutek.
+
+  Tři poznávací znamení:
+  1. hodnocení, spor, stranická politika, gesto (slova níž),
+  2. komentář nebo odhad „experta“ („říká expert“, „Expert ke kyberútokům:“),
+  3. výrok ve tvaru „Jméno: …“ bez slovesa, které říká, co se stalo
+     („Metnar: Systémy vnitra jsou plně obnoveny“ projde — „obnoveny“).
+*/
+const NAZOR = [
+  // hodnocení, spor, očerňování
+  "řeší dobře", "řeší špatně", "zvládl", "nezvládl", "selhal", "selhala", "selhání", "ostuda", "skandál", "lže", "lhal", "lhala",
+  "pozdě?", "optimální", "není připraven", "nejsou připraven", "nepřipraven", "něco jiného", "tvrdí opak",
+  "kritizuje", "kritizoval", "kritizovala", "kritika", "obviňuje", "očerň", "odstoupení", "rezignaci", "demisi", "nedůvěr", "hádk", "spor o", "přestřelk", "vysmál", "posmív",
+  "nesabotuje", "sabotuje přípravu", "spory mezi", "spor mezi", "nést odpovědnost", "nechce nést",
+  /*
+    Stranická politika. Sněmovna, poslanci ani volby tu nejsou: „Poslanci
+    schválili vojenské mise“ je rozhodnutí a „Rusko ovlivňovalo volby
+    v Moldavsku“ hybridní útok — obojí čtenář vidět má.
+  */
+  "spd", "hnutí ano", "ods", "stan", "piráti", "pirátů", "top 09", "kdu-čsl", "stačilo!", "opozic", "předvoleb", "stranick",
+  // gesta, soustrast, žebříčky
+  "slova soucitu", "kondolenc", "soustrast", "nejvlivnější osobnost",
+  // anglicky
+  "slammed", "blasted", "criticised", "criticized", "opposition", "lawmaker", "op-ed",
+];
+/* Krátká a stranická slova jen jako celé slovo: „ods“ nesmí najít „odstavil“, „stan“ „stanice“. */
+const NAZOR_VZOR = new RegExp(`(^|[^\\p{L}0-9])(${NAZOR.map((s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "u");
+const CELA_SLOVA = new Set(["spd", "ods", "stan", "lže"]);
+const KOMENTAR_EXPERTA = /(říká|varuje|tvrdí|míní|soudí|odhaduje|says|warns)\s+(\p{L}+\s+){0,3}(expert|expertka|analytik|analytička|odborník|odbornice|politolog|novinář|novinářka|komentátor)|^(expert|expertka|analytik|odborník|politolog)\p{L}*\b/u;
+/* „Expertka analyzuje kyberútok…“ — komentátor jako podmět, a nic o tom, co se stalo (16. 12. 2026). */
+const KOMENTATOR = /(^|[^\p{L}])(expert|expertka|analytik|analytička|politolog|politoložka|komentátor|komentátorka|novinář|novinářka)([^\p{L}]|$)/u;
+/* „Jméno: výrok“ — jedno až tři slova s velkým písmenem a malými za ním, pak dvojtečka. Rubriky velkými písmeny (PŘEHLEDNĚ:, BBC:) ne. */
+const VYROK = /^(\p{Lu}\p{Ll}+(\s+\p{Lu}\p{Ll}+){0,2}):\s/u;
+const RUBRIKY = /^(online|živě|zive|video|foto|přehled|aktuálně|reportáž)|today|news|live/u;
+/* Země a oblasti před dvojtečkou jsou místo, ne mluvčí („Russia: What really happened…“, „Serbia: residents return“). */
+const MISTA = /^(rusk|russia|srbsk|serbia|ukraj|ukrain|polsk|poland|evrop|europe|česk|czech|nato|němec|german|franc|britá|brita|lithua|litv|latvi|lotyš|eston|finsk|finland|moldav|rumun|romania|sloven|slovak|maďar|hungar|rakous|austria|bělorus|belarus|pobalt|baltic|kaliningrad|izrael|israel|írán|iran|čína|china|usa|spojené státy|amerik)/u;
+/* Co se stalo nebo jak to je teď — tyhle výroky jsou zpráva, ne názor. */
+const STAV = ["obnoven", "zprovozn", "funguj", "nefunguj", "nesouvis", "souvisí", "zasáhl", "zadržel", "zadržen", "evakuov", "uzavřel", "uzavřen", "vyhlásil", "nařídil", "zemřel", "zraněn", "mrtv", "hoří", "explod", "vybuchl", "sestřel", "narušil"];
+
+/** Titulek je politický názor, spor, hodnocení nebo komentář — ne to, co se stalo. */
+export function jePolitickyNazor(titulek) {
+  const t = normal(titulek);
+  if (!t) return false;
+  if (VEDENI_PROTIVNIKA.test(t) && SLEDOVANE.test(t)) return false;
+  const m = t.match(NAZOR_VZOR);
+  if (m && (!CELA_SLOVA.has(m[2]) || new RegExp(`(^|[^\\p{L}])${m[2]}([^\\p{L}]|$)`, "u").test(t))) return true;
+  if (KOMENTAR_EXPERTA.test(t)) return true;
+  if (KOMENTATOR.test(t) && !STAV.some((s) => t.includes(s))) return true;
+  /*
+    Výrok „Jméno: …“ je názor, jen když za dvojtečkou není nic o tom, co se
+    stalo. „Burnham: Rusové stojí za útokem na britskou energetiku“ (kdo za
+    tím je) a „Klučka: Kyberútok přišel přes aplikaci odborů“ (jak) projdou;
+    „Zůna: Nová technika je odolná“ ne.
+  */
+  const v = String(titulek ?? "").trim().match(VYROK);
+  if (v && !RUBRIKY.test(normal(v[1])) && !MISTA.test(normal(v[1]))) {
+    const zbytek = t.slice(v[0].length);
+    if (!STAV.some((s) => zbytek.includes(s)) && !SLOVESA_CINU.some((s) => zbytek.includes(s))) return true;
+  }
+  return false;
+}
+
+/** Titulek je jen řeč (projev, výzva, varování, názor, spor) bez činu. */
 export function jeJenProjev(titulek) {
   const t = normal(titulek);
   if (!t) return false;
   if (VEDENI_PROTIVNIKA.test(t) && SLEDOVANE.test(t)) return false;
+  if (jePolitickyNazor(titulek)) return true;
   const rec = SLOVESA_RECI.some((s) => t.includes(s));
   if (!rec) return false;
   return !SLOVESA_CINU.some((s) => t.includes(s));

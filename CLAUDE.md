@@ -429,6 +429,19 @@ titulky odkládá s důvodem `jen-projev` (`nastroje/zasady-textu.mjs`,
 Důvod: web měří, co se stalo, ne co kdo řekl; řeči politiků ho dělají
 stranickým a nudným zároveň.
 
+**Hlavní pravidlo — bez politických šarvátek (16. 12. 2026, provozovatelka:
+„chceme vědět, co kde jak proč, a ne politické názory a souboje
+a očerňování“).** Stejně jako projev se nezařazuje a na webu ani v kanálu
+neukazuje: hodnocení („řeší dobře“, „selhal“, „stát není připravený“), spor
+vlády s opozicí, stranická politika, gesto soustrasti, komentář nebo odhad
+„experta“ a výrok ve tvaru „Jméno: …“, který neříká, co se stalo
+(`jePolitickyNazor` tamtéž). Projde: co se stalo a jak to je teď („Metnar:
+Systémy jsou obnoveny“), jak („Kyberútok přišel přes aplikaci odborů“), kdo
+za tím je podle úřadu („Rusové stojí za útokem na energetiku“), rozhodnutí
+(„Poslanci schválili mise“) a hybridní zásah do politiky („Rusko ovlivňovalo
+volby v Moldavsku“). Pod hlavní událostí se politické výroky nevypisují ani
+nepočítají.
+
 **Výjimka (25. 9. 2026):** výroky vedení Ruska nebo Běloruska o sledovaných
 zemích (hrozby, „ochrana krajanů“, „porušování práv ruských menšin“ v Pobaltí)
 se zachytí a zapisují jako druh „reakce“. Je to signál pro čtenáře, ne řeč

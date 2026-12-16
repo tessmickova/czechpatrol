@@ -6,12 +6,13 @@ import { datumCasPraha, datumPraha, predKolika } from "@/lib/cas";
 import { useZiveHodiny } from "@/lib/cas-klient";
 import { kdyZjisteno, type Zaznam } from "@/lib/agregace";
 import { jeCesky } from "@/lib/jazyk";
+import { jeJenProjev } from "../../nastroje/zasady-textu.mjs";
 import { vetaPrekladu } from "@/lib/preklad";
 import { ZnackaOdchylky, VYZNAM_ODCHYLKY } from "./odchylka";
 import { PoznamkaPrekladu } from "./poznamka-prekladu";
 import type { OdchylkaKandidata } from "@/lib/odchylky";
 import { naliehavaBezRedakci, naliehavaDo, naliehavostSkupiny, nazevNaliehave, type NaliehavostSkupiny } from "@/lib/naliehave";
-import { jeSignal, pocetZdroju, seskupSignaly, seskupUdalosti, type SkupinaSignalu } from "@/lib/signaly";
+import { jeSignal, jeVecnaVeta, pocetZdroju, seskupSignaly, seskupUdalosti, type SkupinaSignalu } from "@/lib/signaly";
 import { KATEGORIE } from "@/lib/kategorie";
 import { JISTOTY, PASMA, UROVNE } from "@/lib/skala";
 import type { Kandidat, Kategorie } from "@/lib/typy";
@@ -330,11 +331,17 @@ function odchylkaRadku(k: Kandidat, polozky: readonly Kandidat[]): Pick<Radek, "
   };
 }
 
-/** Navazující zprávy pod řádek: česky psané jako věta, ostatní jen počtem. Řádek nese čas poslední z nich. */
-function sVnorenymi(r: Radek, skupiny: readonly SkupinaSignalu<Kandidat>[]): Radek {
+/**
+ * Navazující zprávy pod řádek: česky psané věcné jako věta, ostatní jen počtem.
+ * Politické výroky, spory a komentáře se nevypisují ani nepočítají (16. 12. 2026,
+ * provozovatelka: „co kde jak proč, ne politické názory a souboje a očerňování“).
+ * Řádek nese čas poslední zprávy.
+ */
+function sVnorenymi(r: Radek, vsechny: readonly SkupinaSignalu<Kandidat>[]): Radek {
+  const skupiny = vsechny.filter((g) => g.polozky.some((p) => !jeJenProjev(p.titulek)));
   if (!skupiny.length) return r;
   const vety = skupiny
-    .map((g) => g.polozky.find((p) => jeCesky(p.titulek)) ?? null)
+    .map((g) => g.polozky.find((p) => jeVecnaVeta(p.titulek)) ?? null)
     .filter((p): p is Kandidat => p !== null)
     .map((p) => ({ klic: `v-${p.id}`, titulek: p.titulek, url: p.zdroj.url, kdy: p.publikovano ?? p.zachyceno, nazev: p.zdroj.nazev }));
   const posledni = new Date(Math.max(...skupiny.map((g) => new Date(g.polozky[0].publikovano ?? g.polozky[0].zachyceno).getTime()))).toISOString();

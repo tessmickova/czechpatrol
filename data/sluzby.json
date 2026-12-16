@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-15T12:33:16.581Z",
+  "aktualizovano": "2026-12-16T07:02:17.731Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -16,18 +16,27 @@
         "Cloudflare Sites and Services",
         "Ahmedabad, India - (AMD)",
         "Albuquerque, United States - (ABQ)",
-        "Arica, Chile - (ARI)"
+        "Athens, Greece - (ATH)"
       ],
-      "zkontrolovano": "2026-12-15T12:33:16.581Z",
+      "zkontrolovano": "2026-12-16T07:02:17.731Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
-      "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-15T12:33:16.581Z",
+      "stav": "omezeni",
+      "popis": "Partially Degraded Service",
+      "incidenty": [
+        {
+          "nazev": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+          "odkaz": "https://stspg.io/4tpr1q19vhv8",
+          "aktualizovano": "2026-12-15T11:45:15.565-08:00"
+        }
+      ],
+      "postizene": [
+        "Zoom Contact Center",
+        "Zoom CX - NORTH AMERICA"
+      ],
+      "zkontrolovano": "2026-12-16T07:02:17.731Z",
       "chyba": null
     },
     {
@@ -36,7 +45,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-15T12:33:16.581Z",
+      "zkontrolovano": "2026-12-16T07:02:17.731Z",
       "chyba": null
     }
   ]

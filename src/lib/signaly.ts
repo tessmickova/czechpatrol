@@ -43,6 +43,13 @@ export function jeSignal(k: Zachycena): boolean {
 /** Cizojazyčné, které se do sloupce nedostaly — na úvodu jen jako počet s odkazem do fronty. */
 export const jeCiziVeFronte = (k: Zachycena): boolean => !k.naliehave && !jeCesky(k.titulek);
 
+/*
+  Věta pod hlavní událostí (13. a 16. 12. 2026): jen česky psaný titulek
+  o tom, co se stalo, kde, jak a proč — ne výrok, spor, hodnocení ani
+  komentář (nastroje/zasady-textu.mjs, jeJenProjev a jePolitickyNazor).
+*/
+export const jeVecnaVeta = (titulek: string): boolean => jeCesky(titulek) && !jeJenProjev(titulek);
+
 /* ---------- jedna událost, víc zpráv ---------- */
 
 import { kmenyTitulku } from "../../nastroje/podobna-udalost.mjs";
