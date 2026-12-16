@@ -1763,6 +1763,43 @@
     }
   },
   {
+    "id": "k-2bdaac7d4f4405e2",
+    "zachyceno": "2026-12-16T05:32:56.359Z",
+    "publikovano": "2026-12-16T05:00:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-domov/sabotaz-spionaz-expertka-analyzuje-kyberutok-na-cesko-i-jak-se-stava-ai_2612160600_cen",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Sabotáž, špionáž...? Expertka analyzuje kyberútok na Česko i to, jak se stává AI komplicem hackerů",
+    "titulekPuvodni": "Sabotáž, špionáž...? Expertka analyzuje kyberútok na Česko i to, jak se stává AI komplicem hackerů",
+    "shrnuti": "Hodiny od totální paralýzy – slova premiéra Babiše. Česku zavařili hackeři. Co způsobili? Jak při podobných útocích pomáhá AI? A co s tím?",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "sabotaz",
+      "kyber",
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotaz",
+      "kyberutok",
+      "spionaz"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-16T05:32:59.584Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-c98258379f5ace95",
     "zachyceno": "2026-12-16T05:00:43.493Z",
     "publikovano": "2026-12-16T04:59:01.000Z",
@@ -10440,45 +10477,6 @@
     "vyrez": {
       "text": "Britain concludes Russian intelligence conducted cyberattack on UK energy sector  – POLITICO\nSkip to main content\nAdvertisement\nMIAMI, Florida — Britain says Russia’s state intelligence agency was behind a cyberattack on the U.K. energy sector earlier this year, the second of its kind alleged to have been undertaken by the same unit after a similar episode in Poland.\nPrime Minister Andy Burnham said the U.K. was “almost certain” that the attack in June 2026 was carried out by Centre 16, the cyber espionage unit of Russia’s Federal Security Service (FSB).\nHe told reporters traveling with him to the G20 summit in Miami: “This is the first Russian state-inspired attack on U.K. energy infrastructure.”\nAdvertisement\nThe U.K. government gave few details about the nature of the cyberattack, which it described as being “against a target in Britain's energy sector.” A person with knowledge of the incident said it did not involve nuclear infrastructure and targeted a “small-scale energy generation asset.” This person added there was never any risk of blackouts or disruption to supply.\nIn a statement, the U.K. government said: “The impact was limited, and at no point threatened Britain’s…",
       "stazeno": "2026-12-14T07:33:09.198Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-758949de3a42620c",
-    "zachyceno": "2026-12-14T07:33:05.520Z",
-    "publikovano": "2026-12-14T07:00:28.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "UK accuses Russia of launching major cyber-attack on energy sector",
-    "titulekPuvodni": "UK accuses Russia of launching major cyber-attack on energy sector",
-    "shrnuti": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK The UK has accused Russia of launching a major cyber-attack on its energy systems, the first known strike of its kind agai",
-    "kodZeme": "GB",
-    "zeme": "Spojené království",
-    "kategorie": [
-      "kyber",
-      "hybridni",
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "cyber-attack",
-      "attack on",
-      "cyber",
-      "fsb",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "UK accuses Russia of launching major cyber-attack on energy sector | Cyberwar | The Guardian\nSkip to main content Skip to navigation\nThe UK prime minister, Andy Burnham, talking to Air Chief Marshal Sir Harvey Smyth during a visit to RAF Brize Norton on Friday. Photograph: WPA/Getty Images\nView image in fullscreen\nThe UK prime minister, Andy Burnham, talking to Air Chief Marshal Sir Harvey Smyth during a visit to RAF Brize Norton on Friday. Photograph: WPA/Getty Images\nUK accuses Russia of launching major cyber-attack on energy sector\nPM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB\nHow ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK\nThe UK has accused Russia of launching a major cyber-attack on its energy systems, the first known strike of its kind against the UK by a state-sponsored hacking group linked to Russian intelligence.\nAndy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June, promising a “robust response” to the attack.\nUK officials said the attack had not succeeded in risking the UK energy supply but that the sector had been…",
-      "stazeno": "2026-12-14T07:33:09.229Z",
       "stav": 200
     }
   }
