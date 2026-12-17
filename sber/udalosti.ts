@@ -744,6 +744,12 @@ const ZEME: { kod: string; nazev: string; slova: string[]; presna?: string[] }[]
   { kod: "CY", nazev: "Kypr", slova: ["cyprus", "kypr", "nicosia", "nikosi"] },
   { kod: "MT", nazev: "Malta", slova: ["malta", "maltese", "maltsk"] },
   { kod: "IS", nazev: "Island", slova: ["iceland", "islandsk", "reykjav"] },
+  /*
+    USA (17. 12. 2026): „Hackeři napadli 65 institucí v USA, mezi oběťmi je
+    i NASA“ nesla českou vlajku a stála pod kyberútokem na vnitro. Jen
+    celé „usa“ — anglické „us“ je zájmeno.
+  */
+  { kod: "US", nazev: "USA", slova: ["spojene staty", "spojenych statu", "spojenych statech", "americk", "united states", "washington", "pentagon"], presna: ["usa"] },
   { kod: "EU", nazev: "EU", slova: ["european union", "european commission", "evropska unie", "evropska komise"], presna: ["eu"] },
 ];
 

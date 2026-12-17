@@ -122,12 +122,13 @@ const NAZOR_VZOR = new RegExp(`(^|[^\\p{L}0-9])(${NAZOR.map((s) => s.replace(/[.
 const CELA_SLOVA = new Set(["spd", "ods", "stan", "lže"]);
 const KOMENTAR_EXPERTA = /(říká|varuje|tvrdí|míní|soudí|odhaduje|says|warns)\s+(\p{L}+\s+){0,3}(expert|expertka|analytik|analytička|odborník|odbornice|politolog|novinář|novinářka|komentátor)|^(expert|expertka|analytik|odborník|politolog)\p{L}*\b/u;
 /* „Expertka analyzuje kyberútok…“ — komentátor jako podmět, a nic o tom, co se stalo (16. 12. 2026). */
-const KOMENTATOR = /(^|[^\p{L}])(expert|expertka|analytik|analytička|politolog|politoložka|komentátor|komentátorka|novinář|novinářka)([^\p{L}]|$)/u;
+const KOMENTATOR = /(^|[^\p{L}])(expert|expertka|experti|expertky|analytik|analytička|analytici|politolog|politoložka|politologové|komentátor|komentátorka|novinář|novinářka)([^\p{L}]|$)/u;
 /* „Jméno: výrok“ — jedno až tři slova s velkým písmenem a malými za ním, pak dvojtečka. Rubriky velkými písmeny (PŘEHLEDNĚ:, BBC:) ne. */
 const VYROK = /^(\p{Lu}\p{Ll}+(\s+\p{Lu}\p{Ll}+){0,2}):\s/u;
 const RUBRIKY = /^(online|živě|zive|video|foto|přehled|aktuálně|reportáž)|today|news|live/u;
 /* Země a oblasti před dvojtečkou jsou místo, ne mluvčí („Russia: What really happened…“, „Serbia: residents return“). */
 const MISTA = /^(rusk|russia|srbsk|serbia|ukraj|ukrain|polsk|poland|evrop|europe|česk|czech|nato|němec|german|franc|britá|brita|lithua|litv|latvi|lotyš|eston|finsk|finland|moldav|rumun|romania|sloven|slovak|maďar|hungar|rakous|austria|bělorus|belarus|pobalt|baltic|kaliningrad|izrael|israel|írán|iran|čína|china|usa|spojené státy|amerik)/u;
+const KOMENTATOR_ROZBOR = /(expert|expertka|experti|expertky|analytik|analytička|analytici|politolog|komentátor|novinář)\p{L}*\s+(\p{L}+\s+)?(rozebír|analyz|hodnot|vysvětl|komentuj|radí|odhaduj)/u;
 /* Co se stalo nebo jak to je teď — tyhle výroky jsou zpráva, ne názor. */
 const STAV = ["obnoven", "zprovozn", "funguj", "nefunguj", "nesouvis", "souvisí", "zasáhl", "zadržel", "zadržen", "evakuov", "uzavřel", "uzavřen", "vyhlásil", "nařídil", "zemřel", "zraněn", "mrtv", "hoří", "explod", "vybuchl", "sestřel", "narušil"];
 
@@ -140,6 +141,8 @@ export function jePolitickyNazor(titulek) {
   if (m && (!CELA_SLOVA.has(m[2]) || new RegExp(`(^|[^\\p{L}])${m[2]}([^\\p{L}]|$)`, "u").test(t))) return true;
   if (KOMENTAR_EXPERTA.test(t)) return true;
   if (KOMENTATOR.test(t) && !STAV.some((s) => t.includes(s))) return true;
+  /* „Experti rozebírají útok na vnitro“: komentátor, který rozebírá, je komentář, i když titulek jinde zmíní stav („obnovením služeb“). */
+  if (KOMENTATOR_ROZBOR.test(t)) return true;
   /*
     Výrok „Jméno: …“ je názor, jen když za dvojtečkou není nic o tom, co se
     stalo. „Burnham: Rusové stojí za útokem na britskou energetiku“ (kdo za

@@ -575,6 +575,15 @@ pokud je k události něco zásadního pro bezpečnost, může to být zvlášť
   z jiné země, která tu druhou jmenuje („Česko nabízí Srbsku pomoc po
   výbuchu“), patří k ní. Hlavní je první česky psaný signál — ten bývá
   o tom, co se stalo.
+- **Předmět, ne druh (17. 12. 2026):** „Kyberútok na Orlen“ stál pod
+  kyberútokem na vnitro, protože obě zprávy sdílely „kyberútok“. Slova
+  o druhu věci (kyberútok, výbuch, drony, útok, zranění, armáda, ministerstvo,
+  systémy…) a jména zemí se mezi společná slova nepočítají (`DRUHOVA_SLOVA`,
+  `JMENA_ZEMI`). Připojit smí jen předmět: kdo nebo co bylo zasaženo a kde.
+  Pojistka: jméno ve zprávě, které v záznamu nepadne („Unipetrol“, „Trump“),
+  znamená jiný předmět — připojí se jen při třech společných věcných slovech.
+  Při nejistotě zůstane zpráva samostatně: chybějící vnoření je menší chyba
+  než špatné. Každá chyba z provozu má test v `testy/signaly.test.ts`.
 - **Pod řádkem** nejvýš tři navazující titulky, zbytek počtem („+ 31 dalších
   zpráv k téže události“). Naléhavá zpráva se nikdy nevnořuje.
 - **Pořadí**: naléhavé, pak důležité za 48 hodin (záznam s novými zprávami,

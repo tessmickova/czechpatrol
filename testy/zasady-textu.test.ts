@@ -46,6 +46,7 @@ describe("politické názory, spory a komentáře nejsou zpráva", () => {
       "Zůna: Nová armádní technika je odolná proti kybernetickému napadení",
       "Sabotáž, špionáž...? Expertka analyzuje kyberútok na Česko i to, jak se stává AI komplicem hackerů",
       "Babiš nechce nést odpovědnost, ale vládne už rok, říká novinář ke kyberútoku",
+      "Obnovením služeb nebezpečí pro Česko nekončí. Experti rozebírají útok na vnitro",
     ]) {
       expect(jePolitickyNazor(t)).toBe(true);
       expect(jeJenProjev(t)).toBe(true);
