@@ -149,13 +149,13 @@ describe("navazující zprávy pod hlavní událostí", () => {
     kodZeme: "RU", zeme: "Rusko", datumUdalosti: "2026-12-10T00:00:00Z", datumZjisteni: "2026-12-12T00:00:00Z", aktualizovano: "2026-12-12T10:00:00Z",
   };
 
-  it("zprávy o kyberútoku jsou pod záznamem, pomoc Srbsku k výbuchu v Srbsku", () => {
+  it("zprávy o kyberútoku jsou pod záznamem; zprávy o výbuchu v Srbsku jsou jedna událost", () => {
     const zpravy = [
       zp("Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady", "CZ", "Česko", ["kyber"], "2026-12-12T18:46:00Z"),
       zp("Metnar: Problémy pražského systému parkování s kyberútoky na MV nesouvisí", "CZ", "Česko", ["kyber"], "2026-12-12T15:00:00Z"),
-      zp("Mohutné exploze u Bělehradu. Zranilo se 1300 lidí, sedm zemřelo", "RS", "Srbsko", ["sabotaz"], "2026-12-12T08:00:00Z"),
-      zp("BBC: Svědci popsali okamžiky po výbuchu v srbském Bariči", "RS", "Srbsko", ["sabotaz"], "2026-12-13T05:00:00Z"),
-      zp("Česko nabízí Srbsku pomoc po výbuchu. Babiš i Pavel napsali stejná slova soucitu", "CZ", "Česko", ["sabotaz"], "2026-12-12T12:00:00Z"),
+      zp("Exploze v továrně na výbušniny u Bělehradu mají přes tisíc zraněných i oběti", "RS", "Srbsko", ["sabotaz"], "2026-12-12T08:00:00Z"),
+      zp("Mohutné exploze u Bělehradu. Zranilo se 1300 lidí, sedm zemřelo", "RS", "Srbsko", ["sabotaz"], "2026-12-12T09:00:00Z"),
+      zp("Séria výbuchov v továrni na výbušniny v srbskom Bariči má 15. obeť", "RS", "Srbsko", ["sabotaz"], "2026-12-14T09:00:00Z"),
     ];
     const u = seskupUdalosti(seskupSignaly(zpravy), [kyber, kaliningrad]);
     const kZaznamu = u.find((x) => x.zaznam?.id === "z-kyber")!;
@@ -163,13 +163,21 @@ describe("navazující zprávy pod hlavní událostí", () => {
       "Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady",
       "Metnar: Problémy pražského systému parkování s kyberútoky na MV nesouvisí",
     ]);
-    const srbsko = u.find((x) => x.hlavni?.hlavni.kodZeme === "RS")!;
-    // Hlavní je první česká zpráva o tom, co se stalo; reakce a svědectví jsou pod ní.
-    expect(srbsko.hlavni!.hlavni.titulek).toMatch(/^Mohutné exploze/);
-    expect(srbsko.vnorene.map((g) => g.hlavni.titulek).sort()).toEqual([
-      "BBC: Svědci popsali okamžiky po výbuchu v srbském Bariči",
-      "Česko nabízí Srbsku pomoc po výbuchu. Babiš i Pavel napsali stejná slova soucitu",
-    ]);
+    const srbsko = u.filter((x) => x.hlavni?.hlavni.kodZeme === "RS");
+    expect(srbsko).toHaveLength(1);
+    // Hlavní je první česká zpráva o tom, co se stalo; další jsou pod ní.
+    expect(srbsko[0].hlavni!.hlavni.titulek).toMatch(/^Exploze v továrně/);
+    expect(srbsko[0].vnorene).toHaveLength(2);
+  });
+
+  it("zpráva z jiné země patří k události, když ji jmenuje a sdílí předmět", () => {
+    const zpravy = [
+      zp("Srbsko po výbuchu v Bariči aktivovalo unijní mechanismus civilní ochrany", "RS", "Srbsko", ["sabotaz"], "2026-12-13T08:00:00Z"),
+      zp("Česko pošle do Srbska hasiče na pomoc po výbuchu v Bariči", "CZ", "Česko", ["sabotaz"], "2026-12-13T10:00:00Z"),
+    ];
+    const u = seskupUdalosti(seskupSignaly(zpravy), []);
+    expect(u).toHaveLength(1);
+    expect(u[0].vnorene).toHaveLength(1);
   });
 
   it("obecná slova ani jméno země zprávu k záznamu nepřipojí", () => {
@@ -184,5 +192,57 @@ describe("navazující zprávy pod hlavní událostí", () => {
     expect(u).toHaveLength(1);
     expect(u[0].zaznam).toBeNull();
     expect(u[0].vnorene).toHaveLength(0);
+  });
+});
+
+/* Chyby z provozu (17. 12. 2026): zpráva musí sdílet PŘEDMĚT události, ne jen druh útoku. */
+describe("navazující zprávy — skutečné chyby z provozu", () => {
+  let n = 100;
+  const zp = (titulek: string, kodZeme: string, zeme: string, kategorie: string[], kdy: string) => ({
+    id: `r-${++n}`, titulek, titulekPuvodni: titulek, kodZeme, zeme, kategorie, zachyceno: kdy, publikovano: kdy,
+    zdroj: { nazev: `Redakce ${n}`, url: `https://example.cz/r${n}` }, naliehave: null,
+  });
+  const vnitro = {
+    id: "z-vnitro", slug: "vnitro", titulek: "Česko: po kybernetickém útoku na ministerstvo vnitra jsou systémy pro doklady a evidenci obyvatel znovu v provozu; Portál občana, Portál veřejné správy a eDoklady se postupně zpřístupňují",
+    kratkyTitulek: "Kyberútok na vnitro: doklady se znovu vyřizují, portály se postupně obnovují", fakta: ["V sobotu 12. 12. ministr Metnar oznámil, že systémy evidence obyvatel jsou plně obnoveny; Portál občana a eDoklady postupně zpřístupňuje DIA."],
+    kategorie: ["kyber", "cr"], kodZeme: "CZ", zeme: "Česko", datumUdalosti: "2026-12-10T00:00:00Z", datumZjisteni: "2026-12-10T00:00:00Z", aktualizovano: "2026-12-13T07:00:00Z",
+  };
+  const kaliningrad = {
+    id: "z-kal2", slug: "kal2", titulek: "Rusko: Putin oznámil posílení vojenské obrany Kaliningradské oblasti, Zelenskyj podle ukrajinské rozvědky mluví o plánu armády s více než 40 000 vojáky",
+    kratkyTitulek: "Kaliningrad: Rusko ohlásilo posílení armády", fakta: ["Vladimir Putin oznámil, že Rusko posílí vojenskou obranu Kaliningradské oblasti."],
+    kategorie: ["rusko", "nato"], kodZeme: "RU", zeme: "Rusko", datumUdalosti: "2026-12-10T00:00:00Z", datumZjisteni: "2026-12-12T00:00:00Z", aktualizovano: "2026-12-12T10:00:00Z",
+  };
+  const kdy = "2026-12-15T10:00:00Z";
+
+  it("kyberútok na Orlen ani útok na instituce v USA nejsou pod kyberútokem na vnitro", () => {
+    const zpravy = [
+      zp("Orlen Unipetrol čelí kybernetickému útoku, na pumpách má paliv zatím dost", "CZ", "Česko", ["kyber"], kdy),
+      zp("Kyberútok na Orlen je závažný. Zásah do řízení výroby zatím nic nenasvědčuje", "CZ", "Česko", ["kyber"], kdy),
+      zp("Hackeři napadli 65 institucí v USA za 13 hodin. Mezi oběťmi je i NASA", "US", "USA", ["kyber"], kdy),
+      zp("Odbavování cizinců zamrzlo. Vnitro po kyberútoku otevře krizové pracoviště", "CZ", "Česko", ["kyber"], kdy),
+      zp("Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady", "CZ", "Česko", ["kyber"], kdy),
+    ];
+    const u = seskupUdalosti(seskupSignaly(zpravy), [vnitro]);
+    const pod = u.find((x) => x.zaznam)!.vnorene.flatMap((g) => g.polozky.map((p) => p.titulek));
+    expect(pod.some((t) => /Orlen|NASA/.test(t))).toBe(false);
+    expect(pod).toContain("Odbavování cizinců zamrzlo. Vnitro po kyberútoku otevře krizové pracoviště");
+    expect(pod).toContain("Po kyberútoku se zpřístupňují portály občana, veřejné správy či eDoklady");
+    // Orlen je jedna samostatná událost.
+    const orlen = u.filter((x) => !x.zaznam && [x.hlavni!, ...x.vnorene].some((g) => g.hlavni.titulek.includes("Orlen")));
+    expect(orlen).toHaveLength(1);
+  });
+
+  it("spor Zelenskyj–Trump není pod posílením Kaliningradu", () => {
+    const z = zp("Zelenskyj obvinil Trumpa, že podporuje Rusko. Ostře odmítl jeho slova", "RU", "Rusko", ["zpravodajske", "rusko"], "2026-12-14T10:00:00Z");
+    expect(seskupUdalosti(seskupSignaly([z]), [kaliningrad]).find((x) => x.zaznam)).toBeUndefined();
+  });
+
+  it("různá „hybridní“ témata téže malé země se neslijí", () => {
+    const zpravy = [
+      zp("Tajná síť Legoland: Evropané bojují proti ruské agresi aktivněji, než bylo známo", "NL", "Nizozemsko", ["hybridni"], "2026-12-15T08:00:00Z"),
+      zp("Dutch watchdog warns AI driving 500 data breaches per week", "NL", "Nizozemsko", ["kyber", "hybridni"], "2026-12-15T09:00:00Z"),
+      zp("Helft Nederlanders ervaart hybride oorlog, maar angstgevoel is gematigd", "NL", "Nizozemsko", ["hybridni"], "2026-12-15T10:00:00Z"),
+    ];
+    expect(seskupUdalosti(seskupSignaly(zpravy), []).filter((x) => x.vnorene.length)).toHaveLength(0);
   });
 });

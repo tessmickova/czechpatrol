@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-17T16:33:04.380Z",
+  "aktualizovano": "2026-12-17T22:03:13.569Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "Increased HTTP Response Times",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+          "aktualizovano": "2026-12-17T18:03:18.977Z"
+        },
         {
           "nazev": "Network Performance Issues in Asia Pacific",
           "odkaz": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
@@ -19,11 +24,11 @@
       ],
       "postizene": [
         "Cloudflare Sites and Services",
+        "CDN/Cache",
         "Ahmedabad, India - (AMD)",
-        "Albuquerque, United States - (ABQ)",
-        "Arica, Chile - (ARI)"
+        "Albuquerque, United States - (ABQ)"
       ],
-      "zkontrolovano": "2026-12-17T16:33:04.380Z",
+      "zkontrolovano": "2026-12-17T22:03:13.569Z",
       "chyba": null
     },
     {
@@ -43,7 +48,7 @@
         "Zoom CX - Global",
         "Zoom CX - NORTH AMERICA"
       ],
-      "zkontrolovano": "2026-12-17T16:33:04.380Z",
+      "zkontrolovano": "2026-12-17T22:03:13.569Z",
       "chyba": null
     },
     {
@@ -52,7 +57,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-17T16:33:04.380Z",
+      "zkontrolovano": "2026-12-17T22:03:13.569Z",
       "chyba": null
     }
   ]
