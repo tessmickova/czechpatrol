@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-17T09:00:44.803Z",
+  "kdy": "2026-12-17T09:30:50.559Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -231,16 +231,17 @@
     },
     {
       "klic": "minv-sk",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "chmi-cap",
       "ok": true,
       "stav": 200,
-      "pocetPolozek": 0,
+      "pocetPolozek": 1,
       "vysledek": "ok"
     },
     {
@@ -248,7 +249,7 @@
       "ok": true,
       "stav": null,
       "pocetPolozek": 1,
-      "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
+      "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat); lupa: HTTP 503",
       "vysledek": "ok"
     },
     {
