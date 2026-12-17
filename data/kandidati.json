@@ -1934,6 +1934,40 @@
     }
   },
   {
+    "id": "k-b69e01aa72209c7a",
+    "zachyceno": "2026-12-17T21:03:31.618Z",
+    "publikovano": "2026-12-17T19:27:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068276/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Romania uncovers Russian attempts to attack defence and energy facilities",
+    "titulekPuvodni": "Romania uncovers Russian attempts to attack defence and energy facilities",
+    "shrnuti": "Romania's Defence Ministry has reported multiple Russian-coordinated attempts at sabotage targeting military, energy and civilian commercial facilities.",
+    "kodZeme": "RO",
+    "zeme": "Rumunsko",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotage",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Romania exposes Russian attempts at sabotage on key facilities | Ukrainska Pravda\nStock photo: Getty Images\nThe Romanian government says it has uncovered numerous attempts at sabotage targeting strategic sites of military importance, elements of energy infrastructure, and commercial companies in the civilian sector.\nSource: European Pravda, citing Romania's Defence Ministry\nDetails: Romania said the hostile actions were coordinated from Russia and carried out in ways that are constantly evolving in terms of recruitment, financing and execution.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe recruitment process was overseen by coordinators linked to Russian circles or operating from Russia, while the saboteurs were mostly foreign nationals who were struggling financially or battling addiction. Initial contact was usually made on social media platforms such as Telegram.\nIn late November, Romania detected and documented fresh attempts being made on its territory to recruit individuals to carry out preparatory actions prior to sabotage targeting the Mihail Kogălniceanu Airbase, a facility of strategic military importance.\nAs in previous cases, contact was established via Telegram channels for…",
+      "stazeno": "2026-12-17T21:03:31.747Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-2db8cfc2a5f67a7b",
     "zachyceno": "2026-12-17T19:32:56.883Z",
     "publikovano": "2026-12-17T19:25:01.000Z",
@@ -7688,8 +7722,8 @@
     "titulek": "USA odmítly evropské snahy zahrnout do deklarace z G20 Ukrajinu, řekl Lavrov",
     "titulekPuvodni": "USA odmítly evropské snahy zahrnout do deklarace z G20 Ukrajinu, řekl Lavrov",
     "shrnuti": "Ruský ministr zahraničí Sergej Lavrov současně pochválil americkou stranu, že se podle něj na rozdíl od Evropanů snaží pochopit takzvané prvotní příčiny konfliktu.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
+    "kodZeme": "US",
+    "zeme": "USA",
     "kategorie": [
       "hybridni",
       "rusko"
@@ -7756,8 +7790,8 @@
     "titulek": "USA nezahrne Ukrajinu do závěrečné deklarace G20. ‚Chápou prvotní příčiny konfliktu,‘ ocenil Lavrov",
     "titulekPuvodni": "USA nezahrne Ukrajinu do závěrečné deklarace G20. ‚Chápou prvotní příčiny konfliktu,‘ ocenil Lavrov",
     "shrnuti": "Spojené státy odmítly evropské snahy zahrnout do závěrečné deklarace G20 Ukrajinu, řekl ruský ministr zahraničí Sergej Lavrov, který na dvoudenním summitu skupiny zemí G20 na Floridě zastupuje Rusko. Lavrov dále uvedl, že Moskva podporuje americký přístup k jednání G20, včetně poměrně jasného odmítn",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
+    "kodZeme": "US",
+    "zeme": "USA",
     "kategorie": [
       "hybridni",
       "rusko"
@@ -7897,8 +7931,8 @@
     "titulek": "USA žalují muže, že pomohl ruské bance ovládnout českou ocelárnu a obejít sankce",
     "titulekPuvodni": "USA žalují muže, že pomohl ruské bance ovládnout českou ocelárnu a obejít sankce",
     "shrnuti": "Americká velká porota obžalovala ruského a amerického občana Antona Zalesova, který podle ní pomáhal ruské státní bance VEB skrytě ovládnout českou ocelářskou firmu. Oznámilo to v pondělí americké ministerstvo spravedlnosti, českou společnost ve zprávě nejmenovalo. Firma podle něj získala od evropsk",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
+    "kodZeme": "US",
+    "zeme": "USA",
     "kategorie": [
       "zpravodajske",
       "rusko"
@@ -8199,8 +8233,8 @@
     "titulek": "Hackeři napadli 65 institucí v USA za 13 hodin. Mezi oběťmi je i NASA",
     "titulekPuvodni": "Hackeři napadli 65 institucí v USA za 13 hodin. Mezi oběťmi je i NASA",
     "shrnuti": "Česko se nyní potýká s následky rozsáhlého kybernetického útoku, který omezil chod úřadů i elektronické služby státu. Rozhodně ale není jediné. Podobné problémy řeší také Američané, kde hackeři s pomocí umělé inteligence napadli desítky úřadů a dalších veřejných institucí. Mezi oběťmi je podle zjišt",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
+    "kodZeme": "US",
+    "zeme": "USA",
     "kategorie": [
       "kyber"
     ],
@@ -8434,8 +8468,8 @@
     "titulek": "Polonia a inaugurat un adăpost subteran rezistent la explozii aproape de Kaliningrad. „Pericolul ar putea să ne bată la ușă”",
     "titulekPuvodni": "Polonia a inaugurat un adăpost subteran rezistent la explozii aproape de Kaliningrad. „Pericolul ar putea să ne bată la ușă”",
     "shrnuti": "Polonia a inaugurat primul său adăpost subteran nou și complet funcțional, în cadrul planului național de modernizare a apărării civile, pe măsură ce această țară situată pe linia frontului NATO își intensifică pregătirile pentru o eventuală extindere a războiului purtat de Rusia în țara vecină, Ucr",
-    "kodZeme": null,
-    "zeme": null,
+    "kodZeme": "US",
+    "zeme": "USA",
     "kategorie": [
       "sabotaz",
       "nato"
@@ -10334,40 +10368,6 @@
     "vyrez": {
       "text": "Bezpečnostní rada státu jedná o kybernetickém útoku na vnitro | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nBezpečnostní rada státu jedná o kybernetickém útoku na vnitro\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n15.12.2026, 09:40 \r\n● aktualizace 15.12., 9:45 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nZasedání Bezpečnostní rady státu za účasti prezidenta Petra Pavla, 15. prosince 2026, Praha. Na snímku přichází náčelník Generálního štábu Miroslav Hlaváč. \r\nCTK/Deml Ondřej \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - Na úřadu vlády začala za účasti prezidenta Petra Pavla jednat Bezpečnostní rada státu. Věnovat se bude především kybernetickému útoku na ministerstvo vnitra. Premiér Andrej Babiš (ANO) předem uvedl, že půjde o konfrontaci všech…",
       "stazeno": "2026-12-15T09:02:31.241Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ad35f9227cddcf62",
-    "zachyceno": "2026-12-15T08:02:50.961Z",
-    "publikovano": "2026-12-15T07:43:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4195302-russian-forces-attack-industrial-facility-in-chernihiv-region-overnight.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian forces attack industrial facility in Chernihiv region overnight",
-    "titulekPuvodni": "Russian forces attack industrial facility in Chernihiv region overnight",
-    "shrnuti": "Firefighters extinguished a blaze at a warehouse following a Russian attack on an industrial facility in the Novhorod-Siverskyi district of the Chernihiv region overnight on December 15.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian forces attack industrial facility in Chernihiv region overnight\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 15 December 2026, 10:02\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nFirefighters extinguished a blaze at a warehouse following a Russian attack on an industrial facility in the Novhorod-Siverskyi district of the Chernihiv region overnight on December 15.\nAccording to Ukrinform, the State Emergency Service of Ukraine (SES) reported this on Facebook .\n\r\n\r\n\r\n\r\n\r\n\r\n\"Russian troops struck the Novhorod-Siverskyi district overnight, causing a fire in a warehouse building on the premises of an industrial facility,\" the statement said.\n\r\n\r\nRead also: Russian forces attack Novhorod-Siverskyi with jet-powered drones \r\n\r\nSES…",
-      "stazeno": "2026-12-15T08:02:51.193Z",
       "stav": 200
     }
   }
