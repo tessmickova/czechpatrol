@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-17T12:02:53.669Z",
+  "aktualizovano": "2026-12-17T12:32:32.986Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "Network Performance Issues in Asia Pacific",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
+          "aktualizovano": "2026-12-17T12:29:54.919Z"
+        },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "odkaz": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
@@ -18,7 +23,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-17T12:02:53.669Z",
+      "zkontrolovano": "2026-12-17T12:32:32.986Z",
       "chyba": null
     },
     {
@@ -38,7 +43,7 @@
         "Zoom CX - Global",
         "Zoom CX - NORTH AMERICA"
       ],
-      "zkontrolovano": "2026-12-17T12:02:53.669Z",
+      "zkontrolovano": "2026-12-17T12:32:32.986Z",
       "chyba": null
     },
     {
@@ -47,7 +52,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-17T12:02:53.669Z",
+      "zkontrolovano": "2026-12-17T12:32:32.986Z",
       "chyba": null
     }
   ]
