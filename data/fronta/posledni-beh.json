@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-17T19:30:41.085Z",
+  "kdy": "2026-12-17T20:00:57.932Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -248,7 +248,7 @@
       "ok": true,
       "stav": null,
       "pocetPolozek": 5,
-      "chyba": "nukib-rss: robots.txt nedostupný (RFC 9309: nestahovat); policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
+      "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
     {

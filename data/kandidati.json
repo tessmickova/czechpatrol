@@ -1660,6 +1660,74 @@
     }
   },
   {
+    "id": "k-ba65663c4454d1a1",
+    "zachyceno": "2026-12-17T20:03:30.765Z",
+    "publikovano": "2026-12-17T19:54:34.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-evropska-unie-po-explozich-poskytne-srbsku-60-milionu-eur-323263",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Evropská unie po explozích poskytne Srbsku 60 milionů eur",
+    "titulekPuvodni": "Evropská unie po explozích poskytne Srbsku 60 milionů eur",
+    "shrnuti": "Srbsko dostane od Evropské unie po výbuchu v továrně na munici finanční podporu na vyčištění oblastí a opětovné vybudování infrastruktury.",
+    "kodZeme": "EU",
+    "zeme": "EU",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch",
+      "explozi",
+      "explozich",
+      "vybuch+munic"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Evropská unie po explozích poskytne Srbsku 60 milionů eur - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nEvropská unie po explozích poskytne Srbsku 60 milionů eur\nČTK\n1:40\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Reuters\nVýbuchy ve městě Barič zabily 14 lidí a více než 1800 osob zranily.\n20:54\nSrbsko dostane od Evropské unie po výbuchu v továrně na munici finanční podporu na vyčištění oblastí a opětovné vybudování infrastruktury.\nČlánek\nEvropská unie poskytne Srbsku 60 milionů eur (téměř 1,5 miliardy korun) na odstranění následků po sobotních explozích v továrně na výbušniny, řekla podle agentury AFP při návštěvě zasažené země předsedkyně Evropské komise Ursula von der Leyenová. Výbuchy ve městě Barič zabily 14 lidí a více než 1800 osob zranily.\nReklama\nVon der Leyenová již dříve informovala, že Srbsko po tragédii aktivovalo unijní mechanismus civilní ochrany, který umožňuje státům Evropské unie a zapojeným zemím vzájemně si pomáhat při katastrofách a mimořádných událostech.\n„Uvolníme 60 milionů eur na vyčištění postižených oblastí, na opětovné vybudování poškozené infrastruktury a na podporu pracovníků, které tragédie zasáhla, a jejich rodin,“ uvedla…",
+      "stazeno": "2026-12-17T20:03:34.792Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-98172d24ff0d8e45",
+    "zachyceno": "2026-12-17T20:03:32.180Z",
+    "publikovano": "2026-12-17T19:49:56.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/unia-vycleni-pre-srbsko-285-milionov-eur-na-reformy-a-obnovu-po-vybuchu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Únia vyčlení pre Srbsko 285 miliónov eur na reformy a obnovu po výbuchu",
+    "titulekPuvodni": "Únia vyčlení pre Srbsko 285 miliónov eur na reformy a obnovu po výbuchu",
+    "shrnuti": "Výbuch nastal v továrni Prva Iskra.",
+    "kodZeme": "RS",
+    "zeme": "Srbsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-17T20:03:35.640Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-69770077f0818a9e",
     "zachyceno": "2026-12-17T19:32:53.579Z",
     "publikovano": "2026-12-17T19:30:34.000Z",
@@ -10294,74 +10362,6 @@
       "stazeno": "2026-12-15T07:32:15.129Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-ec5e77e7dfd6724c",
-    "zachyceno": "2026-12-15T07:02:50.832Z",
-    "publikovano": "2026-12-15T06:57:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4195272-air-defences-shoot-down-113-russian-drones-launched-against-ukraine-since-evening.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Air defences shoot down 113 Russian drones launched against Ukraine since evening",
-    "titulekPuvodni": "Air defences shoot down 113 Russian drones launched against Ukraine since evening",
-    "shrnuti": "Air defence forces have shot down 113 drones used by Russian invaders to attack Ukraine since the evening of 14 December.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "shot down",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Air defences shoot down 113 Russian drones launched against Ukraine since evening\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 15 December 2026, 09:02\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nAir defence forces have shot down 113 drones used by Russian invaders to attack Ukraine since the evening of 14 December.\nAccording to Ukrinform, the Ukrainian Air Force reported this on Telegram .\n\r\n\r\n\r\n\r\n\r\n\r\nAccording to military sources, from 18:00 on Monday, 14 December, the enemy launched 131 attacks using Shahed-type strike UAVs (102 of which were jet-powered), &lsquo;Gerbera&rsquo; drones and &lsquo;Parodia&rsquo;-type decoy drones from the following directions: Orel, Millerovo, Shatalovo (Russian Federation) and Hvardiyske…",
-      "stazeno": "2026-12-15T07:02:51.066Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c5d2f9fee6baf9f7",
-    "zachyceno": "2026-12-15T06:02:46.371Z",
-    "publikovano": "2026-12-15T05:58:53.000Z",
-    "zdroj": {
-      "nazev": "Le Monde (Francie)",
-      "url": "https://www.lemonde.fr/international/live/2026/12/15/en-direct-guerre-en-ukraine-des-bombardements-sur-zaporijia-font-au-moins-neuf-blesses_6821338_3210.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "EN DIRECT, guerre en Ukraine : des bombardements sur Zaporijia font au moins neuf blessés",
-    "titulekPuvodni": "EN DIRECT, guerre en Ukraine : des bombardements sur Zaporijia font au moins neuf blessés",
-    "shrnuti": "Les armées russe et ukrainienne vont observer trois trêves à Noël, pour le jour de l’An et à l’occasion du Noël orthodoxe russe, dans le prolongement des annonces de Donald Trump faites la semaine dernière.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
-      "stazeno": "2026-12-15T06:02:47.409Z",
-      "stav": 200
     }
   }
 ]
