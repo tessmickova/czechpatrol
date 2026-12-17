@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-17T18:30:59.593Z",
+  "kdy": "2026-12-17T19:00:52.367Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -165,11 +165,10 @@
     },
     {
       "klic": "letiste-praha",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "celni-sprava",
