@@ -1,15 +1,33 @@
 {
-  "aktualizovano": "2026-12-17T08:30:41.490Z",
-  "nacteno": "2026-12-17T08:30:41.490Z",
-  "stav": "klid",
+  "aktualizovano": "2026-12-17T16:30:50.945Z",
+  "nacteno": "2026-12-17T16:30:50.945Z",
+  "stav": "pozor",
   "zpravy": [
     {
-      "id": "obrana-navrhne-nasazeni-az-70-vojaku-kvuli-kyberutoku-na-sta",
+      "id": "polsky-orlen-zasahl-kyberutok-rafinerie-v-plocku-odpojila-it",
       "druh": "utok",
-      "titulek": "Obrana navrhne nasazení až 70 vojáků kvůli kyberútoku na státní správu",
-      "vydavatel": "ČTK",
-      "odkaz": "https://www.ceskenoviny.cz/zpravy/obrana-navrhne-nasazeni-az-70-vojaku-kvuli-kyberutoku-na-statni-spravu/2916493?utm_source=rss&utm_medium=feed",
-      "kdy": "2026-12-16T12:24:00.000Z",
+      "titulek": "Polský Orlen zasáhl kyberútok, rafinerie v Plocku odpojila IT systémy",
+      "vydavatel": "iDNES.cz",
+      "odkaz": "https://www.idnes.cz/ekonomika/podniky/polsky-orlen-zasahl-kyberutok-rafinerie-v-plocku-odpojila-it-systemy.A261217_150938_ekonomika_hyk#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "kdy": "2026-12-17T16:02:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "orlen-celil-kyberutoku-polska-rafinerie-musela-odpojit-sve-s",
+      "druh": "utok",
+      "titulek": "Orlen čelil kyberútoku, polská rafinerie musela odpojit své systémy",
+      "vydavatel": "Seznam Zprávy",
+      "odkaz": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-orlen-celil-kyberutoku-polska-rafinerie-musela-odpojit-sve-systemy-323243",
+      "kdy": "2026-12-17T14:24:38.000Z",
+      "uredni": false
+    },
+    {
+      "id": "orlen-unipetrol-celi-kybernetickemu-utoku-na-pumpach-ma-pali",
+      "druh": "utok",
+      "titulek": "Orlen Unipetrol čelí kybernetickému útoku, na pumpách má paliv zatím dost",
+      "vydavatel": "iROZHLAS",
+      "odkaz": "https://www.irozhlas.cz/ekonomika/orlen-unipetrol-celi-kybernetickemu-utoku-na-pumpach-ma-paliv-zatim-dost_2612171501_cen",
+      "kdy": "2026-12-17T14:01:00.000Z",
       "uredni": false
     }
   ]
