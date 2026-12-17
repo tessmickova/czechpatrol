@@ -1,6 +1,25 @@
 {
-  "aktualizovano": "2026-12-17T13:30:42.726Z",
-  "nacteno": "2026-12-17T13:30:42.726Z",
-  "stav": "klid",
-  "zpravy": []
+  "aktualizovano": "2026-12-17T14:00:48.236Z",
+  "nacteno": "2026-12-17T14:00:48.236Z",
+  "stav": "pozor",
+  "zpravy": [
+    {
+      "id": "orlen-unipetrol-celi-kybernetickemu-utoku-na-pumpach-ma-pali",
+      "druh": "utok",
+      "titulek": "Orlen Unipetrol čelí kybernetickému útoku, na pumpách má paliv zatím dost",
+      "vydavatel": "ČTK",
+      "odkaz": "https://www.ceskenoviny.cz/zpravy/orlen-unipetrol-celi-kybernetickemu-utoku-na-pumpach-ma-paliv-zatim-dost/2917114?utm_source=rss&utm_medium=feed",
+      "kdy": "2026-12-17T13:53:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "orlen-unipetrol-celi-kyberutoku",
+      "druh": "utok",
+      "titulek": "Orlen Unipetrol čelí kyberútoku",
+      "vydavatel": "Novinky.cz",
+      "odkaz": "https://www.novinky.cz/clanek/ekonomika-orlen-unipetrol-celi-kyberutoku-40614457",
+      "kdy": "2026-12-17T13:46:29.000Z",
+      "uredni": false
+    }
+  ]
 }
