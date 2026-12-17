@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-17T17:30:46.695Z",
+  "kdy": "2026-12-17T18:00:43.329Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -172,11 +172,10 @@
     },
     {
       "klic": "celni-sprava",
-      "ok": false,
-      "stav": 503,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "HTTP 503",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "sujb",
@@ -254,11 +253,10 @@
     },
     {
       "klic": "pizza-index",
-      "ok": false,
+      "ok": true,
       "stav": null,
-      "pocetPolozek": 0,
-      "chyba": "robots.txt nepovoluje",
-      "vysledek": "chyba"
+      "pocetPolozek": 1,
+      "vysledek": "ok"
     }
   ],
   "novychVeFronte": 0
