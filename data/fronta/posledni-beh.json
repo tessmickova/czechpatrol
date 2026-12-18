@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-18T09:00:48.051Z",
+  "kdy": "2026-12-18T09:30:49.204Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -230,11 +230,10 @@
     },
     {
       "klic": "minv-sk",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "chmi-cap",
@@ -253,10 +252,11 @@
     },
     {
       "klic": "pizza-index",
-      "ok": true,
+      "ok": false,
       "stav": null,
-      "pocetPolozek": 1,
-      "vysledek": "ok"
+      "pocetPolozek": 0,
+      "chyba": "HTTP 402",
+      "vysledek": "chyba"
     }
   ],
   "novychVeFronte": 0
