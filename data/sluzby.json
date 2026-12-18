@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-18T05:02:37.707Z",
+  "aktualizovano": "2026-12-18T05:32:44.387Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -10,11 +10,6 @@
           "nazev": "Increased HTTP Response Times",
           "odkaz": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
           "aktualizovano": "2026-12-18T02:33:55.964Z"
-        },
-        {
-          "nazev": "Network Performance Issues in Asia Pacific",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
-          "aktualizovano": "2026-12-17T12:52:27.246Z"
         },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -28,7 +23,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-18T05:02:37.707Z",
+      "zkontrolovano": "2026-12-18T05:32:44.387Z",
       "chyba": null
     },
     {
@@ -53,7 +48,7 @@
         "Zoom Contact Center",
         "Calling (Inbound/Outbound)"
       ],
-      "zkontrolovano": "2026-12-18T05:02:37.707Z",
+      "zkontrolovano": "2026-12-18T05:32:44.387Z",
       "chyba": null
     },
     {
@@ -62,7 +57,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-18T05:02:37.707Z",
+      "zkontrolovano": "2026-12-18T05:32:44.387Z",
       "chyba": null
     }
   ]
