@@ -1,24 +1,33 @@
 {
-  "aktualizovano": "2026-12-18T08:00:38.713Z",
-  "nacteno": "2026-12-18T08:00:38.713Z",
+  "aktualizovano": "2026-12-18T16:01:01.506Z",
+  "nacteno": "2026-12-18T16:01:01.506Z",
   "stav": "pozor",
   "zpravy": [
     {
-      "id": "metnar-o-kyberutoku-rakusan-mu-mohl-zabranit-resili-jen-repu",
+      "id": "po-kyberutoku-na-koncerny-orlen-a-tauron-chteli-hackeri-vyku",
       "druh": "utok",
-      "titulek": "Metnar o kyberútoku: Rakušan mu mohl zabránit, řešili jen reputaci před volbami",
+      "titulek": "Po kyberútoku na koncerny Orlen a Tauron chtěli hackeři výkupné",
       "vydavatel": "iDNES.cz",
-      "odkaz": "https://www.idnes.cz/zpravy/domaci/kyberneticky-utok-ministerstvo-vnitra-vit-rakusan-lubomir-metnar.A261217_191920_domaci_krou#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "kdy": "2026-12-17T23:00:00.000Z",
+      "odkaz": "https://www.idnes.cz/ekonomika/zahranicni/orlen-tauron-kyberutok-hackeri-polsko-ekonomika.A261218_155426_eko-zahranicni_tmps#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "kdy": "2026-12-18T15:33:00.000Z",
       "uredni": false
     },
     {
-      "id": "orlen-zasahl-kyberutok-na-slovensku-zavrel-vsechny-sve-cerpa",
+      "id": "vychova-hackeru-v-kldr-zacina-se-na-zakladni-skole",
       "druh": "utok",
-      "titulek": "Orlen zasáhl kyberútok. Na Slovensku zavřel všechny své čerpací stanice",
-      "vydavatel": "iDNES.cz",
-      "odkaz": "https://www.idnes.cz/ekonomika/podniky/polsky-orlen-zasahl-kyberutok-rafinerie-v-plocku-odpojila-it-systemy.A261217_150938_ekonomika_hyk#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "kdy": "2026-12-17T20:13:00.000Z",
+      "titulek": "Výchova hackerů v KLDR. Začíná se na základní škole",
+      "vydavatel": "Seznam Zprávy",
+      "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-kim-hleda-budouci-hackery-mezi-skolaky-jeho-kyberarmada-pak-krade-miliardy-323305",
+      "kdy": "2026-12-18T13:00:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "obnoveni-vnitrnich-systemu-vnitra-po-kyberutoku-potrva-tydny",
+      "druh": "utok",
+      "titulek": "Obnovení vnitřních systémů vnitra po kyberútoku potrvá týdny až měsíce, uvedl Metnar",
+      "vydavatel": "ČT24",
+      "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/obnoveni-vnitrnich-systemu-vnitra-po-kyberutoku-potrva-tydny-az-mesice-uvedl-metnar-380585",
+      "kdy": "2026-12-18T08:13:36.000Z",
       "uredni": false
     },
     {
@@ -28,24 +37,6 @@
       "vydavatel": "ČT24",
       "odkaz": "https://ct24.ceskatelevize.cz/clanek/svet/orlen-kvuli-kybernetickemu-utoku-uzavrel-cerpaci-stanice-na-slovensku-380577",
       "kdy": "2026-12-17T19:30:34.000Z",
-      "uredni": false
-    },
-    {
-      "id": "orlen-unipetrol-celi-kyberutoku-uzavrel-cerpaci-stanice-na-s",
-      "druh": "utok",
-      "titulek": "Orlen Unipetrol čelí kyberútoku, uzavřel čerpací stanice na Slovensku",
-      "vydavatel": "ČTK",
-      "odkaz": "https://www.ceskenoviny.cz/zpravy/orlen-unipetrol-celi-kyberutoku-uzavrel-cerpaci-stanice-na-slovensku/2917114?utm_source=rss&utm_medium=feed",
-      "kdy": "2026-12-17T19:30:00.000Z",
-      "uredni": false
-    },
-    {
-      "id": "orlen-celi-kyberutoku-na-slovensku-zavrel-vsechny-cerpaci-st",
-      "druh": "utok",
-      "titulek": "Orlen čelí kyberútoku, na Slovensku zavřel všechny čerpací stanice",
-      "vydavatel": "Seznam Zprávy",
-      "odkaz": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-orlen-celil-kyberutoku-polska-rafinerie-musela-odpojit-sve-systemy-323243",
-      "kdy": "2026-12-17T14:24:38.000Z",
       "uredni": false
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-18T08:03:06.578Z",
+  "aktualizovano": "2026-12-18T16:03:12.969Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -28,7 +28,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-18T08:03:06.578Z",
+      "zkontrolovano": "2026-12-18T16:03:12.969Z",
       "chyba": null
     },
     {
@@ -37,6 +37,11 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
+          "nazev": "Service Degradation Affecting Zoom Simulive Webinar",
+          "odkaz": "https://stspg.io/zbrxcnzrgn0k",
+          "aktualizovano": "2026-12-18T03:56:54.525-08:00"
+        },
+        {
           "nazev": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
           "odkaz": "https://stspg.io/4tpr1q19vhv8",
           "aktualizovano": "2026-12-17T19:29:31.220-08:00"
@@ -44,9 +49,11 @@
       ],
       "postizene": [
         "Zoom Contact Center",
-        "Zoom CX - NORTH AMERICA"
+        "Zoom Phone",
+        "Zoom Contact Center",
+        "Zoom CX - APAC"
       ],
-      "zkontrolovano": "2026-12-18T08:03:06.578Z",
+      "zkontrolovano": "2026-12-18T16:03:12.969Z",
       "chyba": null
     },
     {
@@ -55,7 +62,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-18T08:03:06.578Z",
+      "zkontrolovano": "2026-12-18T16:03:12.969Z",
       "chyba": null
     }
   ]

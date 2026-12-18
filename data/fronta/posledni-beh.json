@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-18T08:00:38.713Z",
+  "kdy": "2026-12-18T16:01:01.506Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -18,11 +18,10 @@
     },
     {
       "klic": "psp",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "senat",
@@ -113,10 +112,11 @@
     },
     {
       "klic": "ctu",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": 403,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "HTTP 403",
+      "vysledek": "chyba"
     },
     {
       "klic": "nukib",
@@ -231,11 +231,10 @@
     },
     {
       "klic": "minv-sk",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "chmi-cap",
@@ -248,16 +247,17 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 5,
+      "pocetPolozek": 4,
       "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
     {
       "klic": "pizza-index",
-      "ok": true,
+      "ok": false,
       "stav": null,
-      "pocetPolozek": 1,
-      "vysledek": "ok"
+      "pocetPolozek": 0,
+      "chyba": "HTTP 402",
+      "vysledek": "chyba"
     }
   ],
   "novychVeFronte": 0
