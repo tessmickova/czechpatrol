@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-18T01:33:10.912Z",
+  "aktualizovano": "2026-12-18T08:03:06.578Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -7,14 +7,14 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
-          "nazev": "Increased HTTP Response Times",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
-          "aktualizovano": "2026-12-17T18:03:18.977Z"
+          "nazev": "Incorrect geo location for some Cloudflare WARP users",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
+          "aktualizovano": "2026-12-18T07:26:16.371Z"
         },
         {
-          "nazev": "Network Performance Issues in Asia Pacific",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
-          "aktualizovano": "2026-12-17T12:52:27.246Z"
+          "nazev": "Increased HTTP Response Times",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
+          "aktualizovano": "2026-12-18T02:33:55.964Z"
         },
         {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -28,7 +28,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-18T01:33:10.912Z",
+      "zkontrolovano": "2026-12-18T08:03:06.578Z",
       "chyba": null
     },
     {
@@ -37,23 +37,16 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
-          "nazev": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
-          "odkaz": "https://stspg.io/vj2qm6rfhj96",
-          "aktualizovano": "2026-12-17T16:48:25.894-08:00"
-        },
-        {
           "nazev": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
           "odkaz": "https://stspg.io/4tpr1q19vhv8",
-          "aktualizovano": "2026-12-17T16:09:36.694-08:00"
+          "aktualizovano": "2026-12-17T19:29:31.220-08:00"
         }
       ],
       "postizene": [
         "Zoom Contact Center",
-        "Zoom Phone",
-        "Zoom Contact Center",
-        "Zoom Contact Center"
+        "Zoom CX - NORTH AMERICA"
       ],
-      "zkontrolovano": "2026-12-18T01:33:10.912Z",
+      "zkontrolovano": "2026-12-18T08:03:06.578Z",
       "chyba": null
     },
     {
@@ -62,7 +55,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-18T01:33:10.912Z",
+      "zkontrolovano": "2026-12-18T08:03:06.578Z",
       "chyba": null
     }
   ]
