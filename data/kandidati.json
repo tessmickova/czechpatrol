@@ -1660,6 +1660,39 @@
     }
   },
   {
+    "id": "k-526e52b779aebe85",
+    "zachyceno": "2026-12-18T04:33:14.594Z",
+    "publikovano": "2026-12-18T04:30:00.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/pro/in-der-operation-legoland-helfen-europaeische-geheimdienste-der-ukraine-mit-zieldaten-und-cyberangriffen-ld.10095299",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "In der Operation «Legoland» helfen europäische Geheimdienste der Ukraine – mit Zieldaten und Cyberangriffen",
+    "titulekPuvodni": "In der Operation «Legoland» helfen europäische Geheimdienste der Ukraine – mit Zieldaten und Cyberangriffen",
+    "shrnuti": "Ein Netzwerk von europäischen Nachrichtendiensten geht aktiv gegen Russland vor. Nicht nur mit Spionage, sondern auch mit Cybersabotage. Das passt zur Eskalation des Konflikts.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberangriff",
+      "cyber"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Operation «Legoland»: Europäische Geheimdienste schwächen Putins Armee\nPro Artikel\nIn der Operation «Legoland» helfen europäische Geheimdienste der Ukraine – mit Zieldaten und Cyberangriffen\nEin Netzwerk von europäischen Nachrichtendiensten geht aktiv gegen Russland vor. Nicht nur mit Spionage, sondern auch mit Cybersabotage. Das passt zur Eskalation des Konflikts.\nLukas Mäder\n18.12.2026, 05.30 Uhr 5 Leseminuten\nKommentieren\nKommentieren Zusammenfassung\nKontext zum Artikel Teilen\nArtikel teilen\nMerken\nIn Sammlung speichern\nEin russischer Drohnenangriff hat ein Fahrzeug der ukrainischen Armee in Kramatorsk zerstört: Mit Cyberangriffen sollen europäische Geheimdienste der Ukraine helfen, Angriffe Russlands abzuwehren.\nPressestelle der 93. separaten mechanisierten Brigade der ukrainischen Streitkräfte via EPA\nIn Europa hat sich unter den Nachrichtendiensten eine Koalition der Willigen gebildet. Mehrere gleichgesinnte Dienste haben sich zusammengeschlossen, um der Ukraine mit verdeckten Operationen gegen Russland zu helfen. Das zeigt eine Recherche der niederländischen Zeitung «De Volkskrant» von dieser Woche.\nOptimieren Sie Ihre Browsereinstellungen\nNZZ.ch benötigt JavaScript für…",
+      "stazeno": "2026-12-18T04:33:16.757Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-80428c5223b5bb2c",
     "zachyceno": "2026-12-18T03:02:39.475Z",
     "publikovano": "2026-12-18T02:25:00.000Z",
@@ -10325,38 +10358,6 @@
     "vyrez": {
       "text": "Piorun albo sabotaż. Dwie hipotezy dotyczące eksplozji fabryki materiałów wybuchowych w Serbii - rp.pl\n\r\nReklama\nWydarzenia\nŚwiat\nWypadki\nEksplozja fabryki materiałów wybuchowych w Serbii. To mógł być piorun\nDo sobotnich eksplozji w fabryce Prva Iskra Namenska w Bariczu pod Belgradem mogło dojść jedynie w wyniku uderzenia pioruna lub sabotażu – uważa dyrektor tego zakładu, Stanoje Bioczanin.\nAktualizacja:\n15.12.2026 10:56\nPublikacja:\n15.12.2026 10:37\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nSeria eksplozji całkowicie zniszczyła fabrykę materiałów wybuchowych pod Belgradem\nFoto: REUTERS\nReklama\nReklama\nReklama\nPAP, oprac.\nArtur Bartkiewicz\nBioczanin, dyrektor fabryki produkującej materiały wybuchowe, która wyleciała w powietrze w nocy z 11 na 12 grudnia w serii eksplozji mówił na antenie telewizji Blic, że „nie uchyla się od odpowiedzialności bez względu na wszystko”.\nReklama\nReklama\nDyrektor fabryki materiałów wybuchowych w Bariczu: Tylko dwie możliwe przyczyny wypadku\n– Towar był bezpiecznie zapakowany w kontenery. Materiały wybuchowe przygotowane dla odbiorców nie mogły eksplodować same z siebie. Do takiego wypadku mogło dojść jedynie wskutek…",
       "stazeno": "2026-12-15T10:03:23.800Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-2f6b1dd9600a4a68",
-    "zachyceno": "2026-12-15T09:32:52.468Z",
-    "publikovano": "2026-12-15T09:30:37.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-politika-cesko-krucek-od-paralyzace-cekame-na-brifink-po-bezpecnostni-rade-322969",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Česko „krůček od paralyzace“. Čekáme na brífink po bezpečnostní radě státu",
-    "titulekPuvodni": "Česko „krůček od paralyzace“. Čekáme na brífink po bezpečnostní radě státu",
-    "shrnuti": "Bezpečnostní rada státu se v úterý zabývala hackerskými útoky. Členové vlády už dříve připustili, že útoky na ministerstvo vnitra znamenají zásadní ohrožení státu. Obnova systémů zabere týdny, přiznal šéf resortu Lubomír Metnar.",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "diplomacie"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bezpecnostni rada statu"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Česko „krůček od paralyzace“. Čekáme na brífink po bezpečnostní radě státu - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nČesko „krůček od paralyzace“. Čekáme na brífink po bezpečnostní radě státu\nBarbora Kučerová\neBook\nSdílet\nBrífink po jednání Bezpečnostní rady státu, na kterou dorazil i prezident Petr Pavel. Video: ČTK\n10:30\nživě\nBezpečnostní rada státu se v úterý zabývala hackerskými útoky. Členové vlády už dříve připustili, že útoky na ministerstvo vnitra znamenají zásadní ohrožení státu. Obnova systémů zabere týdny, přiznal šéf resortu Lubomír Metnar.\nČlánek\nKybernetický útok na ministerstvo vnitra vyděsil vládní politiky. Samotná náprava škod může podle šéfa resortu Lubomíra Metnara (ANO) trvat týdny.\nReklama\n„Nebyla narušena jakákoliv činnost policie, hasičského záchranného sboru či průběh trestních řízení. Činnost ministerstva vnitra je omezena, nefunguje nám e-mail, web a tak dále. Nefungují také vnitřní systémy EKIS, GINIS a ISOS,“ přiblížil už v pondělí po jednání vlády Metnar.\nZároveň zmínil, že systémy jako eDoklady v provozu jsou. „Byli jsme krůček od paralyzace státu a jeho systémů,“ potvrdil závažnost Metnar v pondělí na tiskové konferenci vlády. Podobně…",
-      "stazeno": "2026-12-15T09:32:56.540Z",
       "stav": 200
     }
   }
