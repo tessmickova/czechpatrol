@@ -1546,6 +1546,108 @@
     }
   },
   {
+    "id": "k-bf45f36fc9bfcba3",
+    "zachyceno": "2026-12-18T13:33:09.652Z",
+    "publikovano": "2026-12-18T13:06:18.000Z",
+    "zdroj": {
+      "nazev": "Denník N (Slovensko)",
+      "url": "https://dennikn.sk/5918062/vyvoj-bojov-1758-den-krymsky-most-ma-po-novom-nalete-viditelne-poskodeny-aj-druhy-obluk/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Vývoj bojov (1758. deň): Krymský most má po novom nálete viditeľne poškodený aj druhý oblúk",
+    "titulekPuvodni": "Vývoj bojov (1758. deň): Krymský most má po novom nálete viditeľne poškodený aj druhý oblúk",
+    "shrnuti": "Rovnaká taktika, podobný výsledok – masívny nálet vo viacerých vlnách sa skončil podobne ako prvý útok na cestnú časť mosta. Rusi opäť prenikajú do Orichiva. Ako terén určuje smery ruských útokov a ako sa to dá odčítať zo satelitov. Ukrajinci tvrdia, že obmedzili produkciu Iskanderov na štyri mesiac",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "utok na",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-18T13:33:12.560Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-4a6e21aee0044f5c",
+    "zachyceno": "2026-12-18T13:33:09.669Z",
+    "publikovano": "2026-12-18T13:05:37.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/SIQTell/nbu-hlasi-extremny-narast-kyberutokov-na-slovensku-utocnici-uz-vyuzivaju-aj-umelu-inteligenciu/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "NBÚ hlási extrémny nárast kyberútokov na Slovensku. Útočníci už využívajú aj umelú inteligenciu",
+    "titulekPuvodni": "NBÚ hlási extrémny nárast kyberútokov na Slovensku. Útočníci už využívajú aj umelú inteligenciu",
+    "shrnuti": "Útočníci s podporou umelej inteligencie zneužívajú zraniteľnosti ešte pred ich zverejnením. NBÚ preto žiada firmy, aby okamžite prehodnotili prevádzku svojich systémov.",
+    "kodZeme": "SK",
+    "zeme": "Slovensko",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberutok"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "NBÚ hlási extrémny nárast kyberútokov na Slovensku. Útočníci už využívajú aj umelú inteligenciu | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n10 °C -\nBratislava\npiatok 18. 12.\n18. 12.\nSlávka\nSláva\nSlovensko dnes 18. Dec 2026 o 14:05\n2 min. čítania\nPridať do Google\nNBÚ hlási extrémny nárast kyberútokov na Slovensku. Útočníci už využívajú aj umelú inteligenciu\n1 fotka v galérii\nKybernetický útok Zdroj: istock\nTASR\nAktuality.sk\nUložiť článok\nÚtočníci s podporou umelej inteligencie zneužívajú zraniteľnosti ešte pred ich zverejnením. NBÚ preto žiada firmy, aby okamžite prehodnotili prevádzku svojich systémov.\nNárodný bezpečnostný úrad (NBÚ) v poslednom období a aj v súčasnosti registruje vysoké množstvo kybernetických útokov. Zvyšuje sa pri nich aj miera využívania umelej inteligencie. Útoky sú stále rýchlejšie a v niektorých prípadoch dokonca dochádza k zneužitiu zraniteľnosti systému ešte pred jej zverejnením. Úrad preto vyzýva prevádzkovateľov prehodnotiť nevyhnutnosť prevádzky jednotlivých systémov a služieb. TASR o tom informovala hovorkyňa NBÚ Kristína Petro Garaiová.\nNBÚ zaznamenáva nárast kybernetických útokov s využitím AI.\nÚtoky sú rýchlejšie a…",
+      "stazeno": "2026-12-18T13:33:12.747Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-0f1978bf46f2c22a",
+    "zachyceno": "2026-12-18T13:33:09.792Z",
+    "publikovano": "2026-12-18T13:05:00.000Z",
+    "zdroj": {
+      "nazev": "Rzeczpospolita (Polsko)",
+      "url": "https://www.rp.pl/bezpieczenstwo/art45658451-hakerzy-ktorzy-zaatakowali-polskie-koncerny-energetyczne-zadaja-okupu",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Hakerzy, którzy zaatakowali polskie koncerny energetyczne, żądają okupu",
+    "titulekPuvodni": "Hakerzy, którzy zaatakowali polskie koncerny energetyczne, żądają okupu",
+    "shrnuti": "Sprawcy czwartkowego cyberataku na polskie koncerny energetyczne zażądali okupu od Tauronu – nieoficjalnie ustaliła „Rzeczpospolita”. Choć skutki ataków na Grupę Orlen i Grupę Tauron udało się opanować, spółki wciąż mierzą się z ich konsekwencjami. Najtrudniej jest w Tauronie, który ostrzegł klientó",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "kyber",
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberatak",
+      "cyber",
+      "gru"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Cyberatak na Tauron i Orlen. Hakerzy żądają okupu od Tauronu - rp.pl\nReklama\nWydarzenia\nKraj\nBezpieczeństwo\nHakerzy, którzy zaatakowali polskie koncerny energetyczne, żądają okupu\nSprawcy czwartkowego cyberataku na polskie koncerny energetyczne zażądali okupu od Tauronu – nieoficjalnie ustaliła „Rzeczpospolita”. Choć skutki ataków na Grupę Orlen i Grupę Tauron udało się opanować, spółki wciąż mierzą się z ich konsekwencjami. Najtrudniej jest w Tauronie, który ostrzegł klientów przed możliwym wyciekiem danych osobowych.\nAktualizacja:\n18.12.2026 14:17\nPublikacja:\n18.12.2026 14:05\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nTauron\nFoto: Adobe Stock\nReklama\nReklama\nReklama\nBartłomiej Sawicki\nCezary Szymanek\nJak nieoficjalnie dowiedziała się „Rzeczpospolita”, sprawcy czwartkowego cyberataku na polskie firmy energetyczne zażądali okupu od koncernu Tauron.\nReklama\nReklama\nCzytaj więcej\nBezpieczeństwo\nCyberatak na rządowy portal. Dane 5 tys. osób mogły trafić w ręce przestępców\nMinisterstwo Rozwoju i Technologii poinformowało o cyberataku na portal Biznes.gov.pl. W ręce cyberprzestępców mogły trafić dane około 5 tys. osób,...\nKoncern na razie sprawy nie komentuje…",
+      "stazeno": "2026-12-18T13:33:14.191Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-7f906010a777ee86",
     "zachyceno": "2026-12-18T13:03:03.739Z",
     "publikovano": "2026-12-18T12:39:00.000Z",
@@ -10240,113 +10342,6 @@
     "vyrez": {
       "text": "Srbské úřady varovaly před nebezpečím výbuchu v Bariči rok před tragédií, píše BIRN — ČT24 — Česká televize\nŽivé vysílání\nTV program\nPočasí\nTeletext\nE-shop\nVše o ČT\nTV poplatky\nKontakty\nSpravovat účet\nOblíbené pořady\nRozkoukaná videa\nPřihlásit se do TV\nOdhlásit se\nSrbské úřady varovaly před nebezpečím výbuchu v Bariči rok před tragédií, píše BIRN\nČTK\n, afi\npřed 6 m minutami | Zdroj: ČTK\nNásledky exploze v srbském Bariči\nZdroj: Reuters/Serbian Interior Ministry\nInspekce srbského ministerstva vnitra v loňském roce zjistila v továrně Prva Iskra v Bariči stovky tun nesprávně skladované výbušniny, hrozící bezprostřední nebezpečí exploze a zakázala používat několik objektů v areálu. Uvedla to investigativní novinářská síť BIRN s tím, že není jasné, zda byly tyto zjištěné nedostatky někdy napraveny.\nSérie explozí v podniku Prva Iskra nastala z dosud neznámých příčin v sobotu nad ránem. Zahynulo nejméně čtrnáct lidí a dalších bezmála osmnáct set bylo zraněno. Velká část městečka Barić, které má přes šest tisíc obyvatel, se v důsledku detonací ocitla v rozvalinách.\nDůvod tragédie je dosud předmětem vyšetřování, které vede státní zastupitelství pro organizovaný zločin. Prozatímní prezident…",
       "stazeno": "2026-12-15T16:33:09.011Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c294e33b9853767e",
-    "zachyceno": "2026-12-15T16:33:05.087Z",
-    "publikovano": "2026-12-15T16:07:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/veda-technologie/technologie/expert-o-utoku-na-ministerstvo-nektera-selhani-byla-kriticka-kyberbezpecnost-je_2612151707_dci",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Expert o útoku na ministerstvo: Některá selhání byla kritická. Kyberbezpečnost je top priorita",
-    "titulekPuvodni": "Expert o útoku na ministerstvo: Některá selhání byla kritická. Kyberbezpečnost je top priorita",
-    "shrnuti": "Bezpečnostní rada státu v úterý jedná o kybernetickém útoku na systémy ministerstva vnitra. Podle resortu se hackeři do systému dostali přes aplikaci odborového svazu. „Některá selhání byla opravdu kritická a vyloženě ulehčila útočníkovi pohybovat se v síti ministerstva vnitra,“ poukazuje ve vysílán",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber",
-      "diplomacie",
-      "cr"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kybernetickem utok",
-      "bezpecnostni rada statu",
-      "kybernetick",
-      "ceskeho rozhlasu",
-      "rozhlas"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-15T16:33:10.106Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-8c75ed75ec88044f",
-    "zachyceno": "2026-12-15T16:03:08.317Z",
-    "publikovano": null,
-    "zdroj": {
-      "nazev": "RTL Today (Lucembursko)",
-      "url": "https://today.rtl.lu/news/luxembourg/luxembourg-confirms-attack-on-state-servers-1008982061",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Cybersecurity incident Luxembourg confirms attack on state servers",
-    "titulekPuvodni": "Cybersecurity incident Luxembourg confirms attack on state servers",
-    "shrnuti": "",
-    "kodZeme": "LU",
-    "zeme": "Lucembursko",
-    "kategorie": [
-      "hybridni",
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "cyber"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Cybersecurity incident: Luxembourg confirms attack on state servers - RTL Today\nCybersecurity incident Luxembourg confirms attack on state servers\nRTL Lëtzebuerg\nadapted for RTL Today\nA cyberattack targeting state servers on 9 December was detected and stopped before it could spread, Luxembourg authorities have confirmed.\nPublished: 15.12.26 16:46 , Update: 15.12.26 16:50\n© Tima Miroshnichenko\nLuxembourg authorities have confirmed that state servers were targeted in a cyberattack on 9 December,︅ though the intrusion was swiftly detected and neutralised.⁪ The Cyber Risk Assessment Unit disclosed the incident during its latest meeting on Tuesday.‌\nAccording to the unit,﻿ the attacker exploited a critical vulnerability in Microsoft software to compromise an internet-facing server belonging to the General Inspectorate of Social Security (IGSS). From this initial point of entry,︎ the intruder gained access to additional IGSS servers before eventually reaching a technical server within the broader state IT network.⁤\nUpon detecting the breach,‪ rapid response teams from GOVCERT,︌ the Government IT Centre (CTIE), and the IGSS were immediately mobilised.⁪ Their efforts focused on…",
-      "stazeno": "2026-12-15T16:03:11.684Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-28f1465ad759de36",
-    "zachyceno": "2026-12-15T16:33:08.779Z",
-    "publikovano": "2026-12-15T15:58:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4195546-lithuania-delivers-protest-note-to-russia-over-attack-on-transport-in-zaporizhzhia.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Lithuania delivers protest note to Russia over attack on transport in Zaporizhzhia",
-    "titulekPuvodni": "Lithuania delivers protest note to Russia over attack on transport in Zaporizhzhia",
-    "shrnuti": "The Ministry of Foreign Affairs of the Republic of Lithuania has lodged a written protest with the Russian Federation’s diplomatic mission in Vilnius over Russian attacks on the civilian population of Ukraine.",
-    "kodZeme": "LT",
-    "zeme": "Litva",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Lithuania delivers protest note to Russia over attack on transport in Zaporizhzhia\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 15 December 2026, 18:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThe Ministry of Foreign Affairs of the Republic of Lithuania has lodged a written protest with the Russian Federation&rsquo;s diplomatic mission in Vilnius over Russian attacks on the civilian population of Ukraine.\nThe Lithuanian Foreign Ministry posted this on the social media platform X , according to Ukrinform.\n\r\n\r\n\r\n\r\n\r\n\r\n&ldquo;We have submitted a note of protest to the Russian Embassy in connection with the Russian attacks on Ukraine,&rdquo; the statement from the Lithuanian diplomats reads.\n\r\n\r\n\r\n\r\n\r\n\r\nIt is noted that at least…",
-      "stazeno": "2026-12-15T16:33:10.242Z",
       "stav": 200
     }
   }
