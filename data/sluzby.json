@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-18T07:02:56.578Z",
+  "aktualizovano": "2026-12-18T07:33:02.170Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "Incorrect geo location for some Cloudflare WARP users",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
+          "aktualizovano": "2026-12-18T07:26:16.371Z"
+        },
         {
           "nazev": "Increased HTTP Response Times",
           "odkaz": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
@@ -23,7 +28,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-18T07:02:56.578Z",
+      "zkontrolovano": "2026-12-18T07:33:02.170Z",
       "chyba": null
     },
     {
@@ -41,7 +46,7 @@
         "Zoom Contact Center",
         "Zoom CX - NORTH AMERICA"
       ],
-      "zkontrolovano": "2026-12-18T07:02:56.578Z",
+      "zkontrolovano": "2026-12-18T07:33:02.170Z",
       "chyba": null
     },
     {
@@ -50,7 +55,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-18T07:02:56.578Z",
+      "zkontrolovano": "2026-12-18T07:33:02.170Z",
       "chyba": null
     }
   ]
