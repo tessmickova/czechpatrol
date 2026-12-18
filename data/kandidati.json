@@ -1582,38 +1582,104 @@
     }
   },
   {
-    "id": "k-9a87651a4d09b16b",
-    "zachyceno": "2026-11-27T08:03:29.334Z",
-    "publikovano": "2026-11-27T06:36:03.000Z",
+    "id": "k-c0672739efeecdd9",
+    "zachyceno": "2026-12-18T07:02:53.012Z",
+    "publikovano": "2026-12-18T06:59:58.000Z",
     "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/spoleczenstwo/art45551371-rosyjskie-rakiety-nad-polska-polacy-wskazali-co-powinno-zrobic-wojsko",
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Rosyjskie rakiety nad Polską. Polacy wskazali, co powinno zrobić wojsko",
-    "titulekPuvodni": "Rosyjskie rakiety nad Polską. Polacy wskazali, co powinno zrobić wojsko",
-    "shrnuti": "Czy Polska powinna zestrzeliwać rosyjskie rakiety, zanim naruszą naszą przestrzeń powietrzną? Ponad połowa Polaków popiera takie rozwiązanie – wynika z sondażu Instytutu Badań Pollster dla „Super Expressu”.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "Three killed in Ukrainian strike on occupied territory as explosions heard near Crimean Bridge",
+    "titulekPuvodni": "Three killed in Ukrainian strike on occupied territory as explosions heard near Crimean Bridge",
+    "shrnuti": "Ukrainian forces carried out major strikes against the Crimean Bridge in November, hitting both the road and rail sections and causing part of the structure to collapse.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
     "kategorie": [
-      "drony"
+      "sabotaz"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "narusz+przestrzen powietrzn"
+      "explosion"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "narusz+przestrzen powietrzn"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Czy Polska powinna zestrzeliwać rosyjskie rakiety nad Ukrainą? Jest sondaż - rp.pl\n⏎\nReklama\nWydarzenia\nKraj\nSpołeczeństwo\nRosyjskie rakiety nad Polską. Polacy wskazali, co powinno zrobić wojsko\nCzy Polska powinna zestrzeliwać rosyjskie rakiety, zanim naruszą naszą przestrzeń powietrzną? Ponad połowa Polaków popiera takie rozwiązanie – wynika z sondażu Instytutu Badań Pollster dla „Super Expressu”.\nAktualizacja:\n27.11.2026 08:52\nPublikacja:\n27.11.2026 07:36\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nBaterie systemu obrony przeciwlotniczej\nFoto: PAP/Leszek Szymański\nReklama\nReklama\nReklama\nmat\nW ubiegły piątek, we wczesnych godzinach porannych, podczas jednego z największych rosyjskich ataków na zachodnią Ukrainę, trzy obiekty naruszyły polską przestrzeń powietrzną w południowo-wschodniej części kraju. Jak ustalono, były to rosyjskie pociski manewrujące Ch-101. Ich uderzenia odnotowano w trzech miejscowościach: Nowym Lipowcu w województwie lubelskim oraz Rudniku i Mołodyczu na Podkarpaciu.\nReklama\nReklama\nPojawiły się pytania, dlaczego żaden z obiektów nie został zestrzelony, choć szwedzki pilot otrzymał od NATO zgodę na użycie uzbrojenia. Dowódca…",
-      "stazeno": "2026-11-27T08:03:32.446Z",
+      "text": "Three killed in Ukrainian strike on occupied territory as explosions heard near Crimean Bridge | Euronews\nAdvertisement\nBy&nbsp Nathan Rennolds\nPublished on 18 December 2026 - 7:59 GMT+1 , Updated\n8:01\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nUkrainian forces carried out major strikes against the Crimean Bridge in November, hitting both the road and rail sections and causing part of the structure to collapse.\nThree people were killed following a Ukrainian attack on the Russian-controlled Luhansk Oblast of eastern Ukraine on Friday morning, the pro-Russian regional leader said.\nADVERTISEMENT\nADVERTISEMENT\nThe strike occurred during \"rush hour\" and targeted a \"public minibus,\" Leonid Pasechnik wrote in a post on Telegram.\n\"According to preliminary information, three people have been killed and eight others wounded. Emergency services are providing assistance to the victims,\" he added.\nThe Crimean Bridge is also believed to have come under attack overnight, with reports of explosions in the area.\nTrain services have been suspended across the bridge on Friday. The Southern Suburban Passenger Company did not provide a reason…",
+      "stazeno": "2026-12-18T07:02:55.601Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-42f8270c2173d6a7",
+    "zachyceno": "2026-12-18T07:02:53.455Z",
+    "publikovano": "2026-12-18T06:51:35.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/nemecko-schvalilo-zakon-zavadzajuci-povinny-vycvik-pre-zaloznikov?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nemecko schválilo zákon zavádzajúci povinný výcvik pre záložníkov",
+    "titulekPuvodni": "Nemecko schválilo zákon zavádzajúci povinný výcvik pre záložníkov",
+    "shrnuti": "Vláda plánuje do roku 2033 rozšíriť zálohy armády.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "pravo"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "zalozn+rozsir"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-18T07:02:55.633Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-2f1ed6cc3f48df15",
+    "zachyceno": "2026-12-18T07:02:52.323Z",
+    "publikovano": "2026-12-18T06:19:35.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-krymsky-most-se-zrejme-opet-stal-cilem-utoku-nejezdi-po-nem-vlaky-40614526",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukrajina udeřila na Krymský most",
+    "titulekPuvodni": "Ukrajina udeřila na Krymský most",
+    "shrnuti": "Ukrajinská armáda v noci na pátek zaútočila na Krymský most, kterým otřáslo několik explozí. Informovali o tom ruští a ukrajinští blogeři, podle nichž most s největší pravděpodobností zasáhli raketami i drony. Krym byl pod útokem několik hodin, Rusové na okupovaném poloostrově omezili vlakovou dopra",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "drony",
+      "vojsko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explozi",
+      "dron+zasahl",
+      "dron",
+      "armada"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukrajina udeřila na Krymský most - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nUkrajina udeřila na Krymský most\nVojtěch Bauer\n2:06\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 18. 12., 7:19\nUkrajinská armáda v noci na pátek zaútočila na Krymský most, kterým otřáslo několik explozí. Informovali o tom ruští a ukrajinští blogeři, podle nichž most s největší pravděpodobností zasáhli raketami i drony. Krym byl pod útokem několik hodin, Rusové na okupovaném poloostrově omezili vlakovou dopravu.\nFoto: Profimedia.cz\nKrymský most po listopadových útocích\nČlánek\nTelegramový kanál Krymský vítr uvedl, že k prvním explozím u Kerče došlo ve čtvrtek kolem 23:30 tamního času (21:30 SEČ). Jako první pravděpodobně útočily drony. Ruská protivzdušná obrana zasahovala nad Kerčským průlivem několik hodin. „Výbuchy nepřestávaly téměř tři hodiny,“ napsal kanál.\nReklama\nPodle něj kolem 03:10 byl most zasažen raketami, „pravděpodobně typu Neptun“. „Kolem 03:30 informovali sledující o zásahu mostu, byla vidět záře,“ uvedl dále Krymský vítr. Podle něj další exploze přišla asi v 03:38. „Pět nebo šest zásahů do oblouku železničního most. Oblouk zatím zůstává stát na svém místě,“…",
+      "stazeno": "2026-12-18T07:02:55.662Z",
       "stav": 200
     }
   },
@@ -10298,73 +10364,6 @@
     "vyrez": {
       "text": "Von der Leyen and Kos to visit Serbia in wake of devastating factory explosion | Euronews\nAdvertisement\nBy&nbsp Luca Bertuzzi\nPublished on\n15 December 2026 - 11:56 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nUrsula von der Leyen and Marta Kos will visit Serbia after Belgrade requested EU emergency assistance, marking their first trip to the country since the electoral defeat of Aleksandar Vučić’s party.\nEuropean Commission President Ursula von der Leyen and EU Enlargement Commissioner Marta Kos will travel to Serbia on Thursday to visit the site of an explosives factory blast that killed at least 14 people and injured more than 1,700.\nADVERTISEMENT\nADVERTISEMENT\nThe visit follows Belgrade’s request on Monday evening to activate the EU Civil Protection Mechanism (UCPM), which coordinates emergency responses across the bloc and 10 participating countries, including Serbia.\n“Member States can now mobilise experts and mobile labs to help protect public health. This is European solidarity in action. And solidarity also means being there in person,” von der Leyen wrote on X, announcing the visit.\nThe explosion tore through…",
       "stazeno": "2026-12-15T11:00:24.404Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-3df7b94b29a907ae",
-    "zachyceno": "2026-12-15T11:00:22.036Z",
-    "publikovano": "2026-12-15T10:55:24.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/seria-vybuchov-v-tovarni-na-vybusniny-v-srbskom-barici-ma-15-obet?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Séria výbuchov v továrni na výbušniny v srbskom Bariči má 15. obeť",
-    "titulekPuvodni": "Séria výbuchov v továrni na výbušniny v srbskom Bariči má 15. obeť",
-    "shrnuti": "Zranenia utrpelo takmer 1800 ľudí.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-15T11:00:24.428Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-f12c14e64247e280",
-    "zachyceno": "2026-12-15T11:00:23.440Z",
-    "publikovano": "2026-12-15T10:45:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4195388-russian-forces-strike-sumy-community-with-guided-aerial-bombs.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian forces strike Sumy community with guided aerial bombs",
-    "titulekPuvodni": "Russian forces strike Sumy community with guided aerial bombs",
-    "shrnuti": "Russian forces attacked the Velyka Chernechchyna starosta district of the Sumy urban territorial community with two guided aerial bombs on Monday morning. The attack damaged five private households and completely destroyed a residential house.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian forces strike Sumy community with guided aerial bombs\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 15 December 2026, 13:00\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nRussian forces attacked the Velyka Chernechchyna starosta district of the Sumy urban territorial community with two guided aerial bombs on Monday morning. The attack damaged five private households and completely destroyed a residential house.\nThis was reported by Serhii Kryvosheienko, Head of the Sumy City Military Administration, on Telegram , according to Ukrinform.\n\r\n\r\n\"The Velyka Chernechchyna starosta district was attacked by enemy aircraft this morning. As a result of two guided aerial bomb strikes, five private households were damaged. One of the…",
-      "stazeno": "2026-12-15T11:00:24.476Z",
       "stav": 200
     }
   }
