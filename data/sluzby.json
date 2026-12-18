@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-18T16:03:12.969Z",
+  "aktualizovano": "2026-12-18T20:33:07.556Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -12,11 +12,6 @@
           "aktualizovano": "2026-12-18T07:26:16.371Z"
         },
         {
-          "nazev": "Increased HTTP Response Times",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
-          "aktualizovano": "2026-12-18T02:33:55.964Z"
-        },
-        {
           "nazev": "Changes to Cloudflare Workers are not producing Event Subscription events",
           "odkaz": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
           "aktualizovano": "2026-11-11T05:05:06.331Z"
@@ -24,11 +19,11 @@
       ],
       "postizene": [
         "Cloudflare Sites and Services",
-        "CDN/Cache",
         "Albuquerque, United States - (ABQ)",
-        "Arica, Chile - (ARI)"
+        "Arica, Chile - (ARI)",
+        "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-18T16:03:12.969Z",
+      "zkontrolovano": "2026-12-18T20:33:07.556Z",
       "chyba": null
     },
     {
@@ -39,12 +34,7 @@
         {
           "nazev": "Service Degradation Affecting Zoom Simulive Webinar",
           "odkaz": "https://stspg.io/zbrxcnzrgn0k",
-          "aktualizovano": "2026-12-18T03:56:54.525-08:00"
-        },
-        {
-          "nazev": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
-          "odkaz": "https://stspg.io/4tpr1q19vhv8",
-          "aktualizovano": "2026-12-17T19:29:31.220-08:00"
+          "aktualizovano": "2026-12-18T12:31:19.315-08:00"
         }
       ],
       "postizene": [
@@ -53,7 +43,7 @@
         "Zoom Contact Center",
         "Zoom CX - APAC"
       ],
-      "zkontrolovano": "2026-12-18T16:03:12.969Z",
+      "zkontrolovano": "2026-12-18T20:33:07.556Z",
       "chyba": null
     },
     {
@@ -62,7 +52,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-18T16:03:12.969Z",
+      "zkontrolovano": "2026-12-18T20:33:07.556Z",
       "chyba": null
     }
   ]
