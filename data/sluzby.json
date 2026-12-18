@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-18T03:02:42.224Z",
+  "aktualizovano": "2026-12-18T03:32:56.055Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -28,7 +28,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-18T03:02:42.224Z",
+      "zkontrolovano": "2026-12-18T03:32:56.055Z",
       "chyba": null
     },
     {
@@ -37,23 +37,23 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
+          "nazev": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+          "odkaz": "https://stspg.io/4tpr1q19vhv8",
+          "aktualizovano": "2026-12-17T19:29:31.220-08:00"
+        },
+        {
           "nazev": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
           "odkaz": "https://stspg.io/vj2qm6rfhj96",
           "aktualizovano": "2026-12-17T18:39:59.880-08:00"
-        },
-        {
-          "nazev": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
-          "odkaz": "https://stspg.io/4tpr1q19vhv8",
-          "aktualizovano": "2026-12-17T16:09:36.694-08:00"
         }
       ],
       "postizene": [
         "Zoom Contact Center",
         "Zoom Phone",
         "Zoom Contact Center",
-        "Zoom Contact Center"
+        "Calling (Inbound/Outbound)"
       ],
-      "zkontrolovano": "2026-12-18T03:02:42.224Z",
+      "zkontrolovano": "2026-12-18T03:32:56.055Z",
       "chyba": null
     },
     {
@@ -62,7 +62,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-18T03:02:42.224Z",
+      "zkontrolovano": "2026-12-18T03:32:56.055Z",
       "chyba": null
     }
   ]
