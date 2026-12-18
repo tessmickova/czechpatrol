@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-18T02:32:57.255Z",
+  "aktualizovano": "2026-12-18T03:02:42.224Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -9,7 +9,7 @@
         {
           "nazev": "Increased HTTP Response Times",
           "odkaz": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
-          "aktualizovano": "2026-12-17T18:03:18.977Z"
+          "aktualizovano": "2026-12-18T02:33:55.964Z"
         },
         {
           "nazev": "Network Performance Issues in Asia Pacific",
@@ -28,7 +28,7 @@
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)"
       ],
-      "zkontrolovano": "2026-12-18T02:32:57.255Z",
+      "zkontrolovano": "2026-12-18T03:02:42.224Z",
       "chyba": null
     },
     {
@@ -39,7 +39,7 @@
         {
           "nazev": "Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina",
           "odkaz": "https://stspg.io/vj2qm6rfhj96",
-          "aktualizovano": "2026-12-17T17:38:23.247-08:00"
+          "aktualizovano": "2026-12-17T18:39:59.880-08:00"
         },
         {
           "nazev": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
@@ -53,7 +53,7 @@
         "Zoom Contact Center",
         "Zoom Contact Center"
       ],
-      "zkontrolovano": "2026-12-18T02:32:57.255Z",
+      "zkontrolovano": "2026-12-18T03:02:42.224Z",
       "chyba": null
     },
     {
@@ -62,7 +62,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-18T02:32:57.255Z",
+      "zkontrolovano": "2026-12-18T03:02:42.224Z",
       "chyba": null
     }
   ]
