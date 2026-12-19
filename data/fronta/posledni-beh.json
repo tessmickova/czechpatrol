@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-19T08:31:06.013Z",
+  "kdy": "2026-12-19T09:00:41.769Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -165,11 +165,10 @@
     },
     {
       "klic": "letiste-praha",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "celni-sprava",
@@ -204,7 +203,7 @@
       "ok": false,
       "stav": null,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
+      "chyba": "The operation was aborted due to timeout",
       "vysledek": "chyba"
     },
     {
