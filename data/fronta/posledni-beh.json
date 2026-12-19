@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-19T19:00:52.906Z",
+  "kdy": "2026-12-19T19:30:51.647Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -127,11 +127,10 @@
     },
     {
       "klic": "hzs",
-      "ok": false,
-      "stav": 502,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "HTTP 502",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "dopravni-info",
@@ -210,9 +209,9 @@
     {
       "klic": "bmi-de",
       "ok": false,
-      "stav": null,
+      "stav": 400,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
+      "chyba": "HTTP 400",
       "vysledek": "chyba"
     },
     {
