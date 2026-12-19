@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-19T09:30:43.418Z",
+  "kdy": "2026-12-19T10:00:46.971Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -112,10 +112,11 @@
     },
     {
       "klic": "ctu",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": 403,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "HTTP 403",
+      "vysledek": "chyba"
     },
     {
       "klic": "nukib",
