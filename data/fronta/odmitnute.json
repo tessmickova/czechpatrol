@@ -1,5 +1,39 @@
 [
   {
+    "id": "k-eba24fd667b9ff3f",
+    "zachyceno": "2026-12-19T02:02:55.801Z",
+    "publikovano": "2026-12-19T01:56:40.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/panorama/zwei-menschen-sterben-in-brandenburg-bei-ice-unfall-ld.10097295",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Zwei Personen sterben bei ICE-Unfall in Brandenburg",
+    "shrnuti": "Auf der Fahrt nach Potsdam erfasst ein ICE an einem Bahnübergang ein Auto. Beide Insassen des Wagens sterben, im Zug wird niemand verletzt, obwohl das Triebfahrzeug entgleist.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-889904f712dfb176",
+    "zachyceno": "2026-12-19T02:02:57.612Z",
+    "publikovano": "2026-12-19T01:22:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-economy/4196671-ukrzaliznytsias-2026-procurement-exceeds-uah-50-bln.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Ukrzaliznytsia's 2026 procurement exceeds UAH 50 bln",
+    "shrnuti": "Ukrzaliznytsia, Ukraine's state railway company, has spent more than UAH 50 billion on procurement since the start of 2026 and now works with more than 2,000 suppliers.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "infrastruktura"
+    ],
+    "posouzeni": null
+  },
+  {
     "id": "k-4f3d959e5cc86dd9",
     "zachyceno": "2026-12-19T01:33:02.786Z",
     "publikovano": "2026-12-19T01:18:58.000Z",
@@ -11,6 +45,22 @@
     },
     "titulek": "LIVE-TICKER - Die USA nach den Midterms: Trump möchte Kim Jong Un im neuen Jahr treffen +++ Trump feuert Uno-Vizebotschafterin",
     "shrnuti": "Die neuesten Meldungen aus der zweiten Amtszeit von Präsident Donald Trump.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d453f1556a6807ba",
+    "zachyceno": "2026-12-19T02:02:55.278Z",
+    "publikovano": "2026-12-19T01:17:07.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+    "shrnuti": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more o",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -238,6 +288,22 @@
     "titulek": "“CAR T e cibo, cosa mangiare durante le cure. Banane sì, fragole e sushi no. Ecco il motivo”",
     "shrnuti": "Parla il dottor Marco Becilli, che dal 2022 segue i trattamenti di immunoterapia cellulare avanzata all’ospedale Bambino Gesù",
     "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-96d8950f294e4c6f",
+    "zachyceno": "2026-12-19T02:02:56.872Z",
+    "publikovano": "2026-12-19T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/19/news/brunella_clerici_direttrice_coro_voci_bianche_scala-425808291/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Brunella Clerici: “Non esistono bambini stonati, insegno ai piccoli coristi ad ascoltarsi”",
+    "shrnuti": "Direttrice delle voci bianche della Scala, ha raccolto il testimone da Casoni. Domani i ragazzi saranno al concerto di Natale: “Qualunque cosa faranno da grandi, cantare l’Inno alla gioia su quel palco è qualcosa che si porteranno dietro per sempre”",
+    "duvod": "vylouceno-tematem",
     "kategorie": [],
     "posouzeni": null
   },
@@ -7742,6 +7808,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-eaf160eccfd66d33",
+    "zachyceno": "2026-12-19T02:02:55.333Z",
+    "publikovano": "2026-12-18T17:42:50.000Z",
+    "zdroj": {
+      "nazev": "Politico Europe",
+      "url": "https://www.politico.eu/article/eu-ai-risks-new-finance-watchdog-boss-warning/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "EU can’t be ‘kept in the dark’ about AI risks, new finance watchdog boss warns",
+    "shrnuti": "”To state that we are fully prepared would be an overstatement,” Carlo Comporti said.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-0cae2b5c5ad9f816",
     "zachyceno": "2026-12-18T20:33:00.038Z",
     "publikovano": "2026-12-18T17:42:48.000Z",
@@ -8045,88 +8127,6 @@
     },
     "titulek": "Le Penová zatiaľ nezvažuje, že by stiahla svoje dovolanie",
     "shrnuti": "Francúzsku političku uznal súd za vinnú zo sprenevery finančných prostriedkov europarlamentu.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0288a877b394468d",
-    "zachyceno": "2026-12-18T18:33:05.578Z",
-    "publikovano": "2026-12-18T17:31:00.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/polityka/art45659851-putina-martwi-dzietnosc-rosjanek-wzor-do-nasladowania-widzi-w-narodach-kaukazu",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Putina martwi dzietność Rosjanek. Wzór do naśladowania widzi w narodach Kaukazu",
-    "shrnuti": "Władimir Putin wezwał Rosjan do zaangażowania się w walkę z kryzysem demograficznym. Przekonywał, że przyszłość kraju zależy od dużych rodzin, a jedną z przyczyn niechęci młodych ludzi do posiadania dzieci są media społecznościowe. Jako wzór wskazał tradycje rodzinne narodów Kaukazu Północnego.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e8ac4505c5da1a65",
-    "zachyceno": "2026-12-18T17:33:18.502Z",
-    "publikovano": "2026-12-18T17:31:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/rakousko-vychodni-tyrolsko-cech-umrti-sjezd.A261218_181537_zahranicni_jhr#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ve Východním Tyrolsku zahynul Čech, upadl na sjezdovce",
-    "shrnuti": "V Rakousku zemřel po pádu na sjezdovce jedenasedmdesátiletý Čech. Neštěstí se stalo ve Východním Tyrolsku.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6659753935359b76",
-    "zachyceno": "2026-12-18T17:33:21.616Z",
-    "publikovano": "2026-12-18T17:30:48.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/actualitate/noua-misiune-de-salvare-in-marea-neagra-dupa-ce-o-nava-a-lansat-un-apel-mayday-4086977",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Nouă misiune de salvare în Marea Neagră, după ce o navă a lansat un apel Mayday",
-    "shrnuti": "Salvatorii români intervin din nou, vineri seară, în Marea Neagră, după ce nava GMA Sultan a lansat un apel de urgență Mayday. Este a doua misiune de salvare din aceeași zi, după ce un petrolier a fost lovit de o dronă în zona Sulina. Localnicii spun că în zonă s-au auzit din nou bubuituri puternice",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "drony"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e9e051b1ff0d182e",
-    "zachyceno": "2026-12-18T17:33:18.455Z",
-    "publikovano": "2026-12-18T17:30:41.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ct-a-cro-uz-nebudou-mit-vyjimku-na-odpocty-dph-snemovna-ji-neprodlouzila-323364",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "ČT a ČRo už nebudou mít výjimku na odpočty DPH, Sněmovna ji neprodloužila",
-    "shrnuti": "Výjimka pro ČT a ČRO týkající se nároku na odpočty DPH se do zákona dostala v roce 2017, ministryně financí Alena Schillerová nyní však uvedla, že výjimka je v rozporu se směrnicí EU o DPH. Sněmovna ji neprodloužila.",
-    "duvod": "vylouceno-tematem",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c9dd311618be5d0e",
-    "zachyceno": "2026-12-18T18:33:06.429Z",
-    "publikovano": "2026-12-18T17:30:00.000Z",
-    "zdroj": {
-      "nazev": "Le Monde (Francie)",
-      "url": "https://www.lemonde.fr/sport/live/2026/12/18/en-direct-france-norvege-suivez-la-demi-finale-du-championnat-d-europe-feminin-de-handball_6822873_3242.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "EN DIRECT, France-Norvège : suivez la demi-finale du championnat d’Europe féminin de handball",
-    "shrnuti": "Les Bleues affrontent la Norvège, vendredi en Pologne, pour une place en finale de l’Euro. En difficulté lors du tour principal, elles devront réaliser l’exploit face aux tenantes du titre.",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
