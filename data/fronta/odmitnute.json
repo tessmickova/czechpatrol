@@ -1,5 +1,53 @@
 [
   {
+    "id": "k-ae100d0d77f2c9b4",
+    "zachyceno": "2026-12-19T03:33:11.951Z",
+    "publikovano": "2026-12-19T02:57:30.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Au Pérou, une coulée de boue fait au moins 21 morts dans un village de montagne",
+    "shrnuti": "Une conduite d’eau alimentée par un ruisseau a cédé et a provoqué un glissement de terrain sur des habitations situées sur les pentes d’une montagne, dans l’est du pays.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-faf73d3411703796",
+    "zachyceno": "2026-12-19T03:33:09.635Z",
+    "publikovano": "2026-12-19T02:47:37.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117697/6413442",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-PDWIL: Verkehrsunfallflucht nach Zusammenstoß auf der L190",
+    "shrnuti": "Irmenach (ots) - Am Donnerstag, den 17.12.2026 gegen 17:20 Uhr, kam es in Irmenach im Bereich der L190 zu einem Verkehrsunfall mit anschließender Unfallflucht. Während eines Überholmanövers kam es zu einem Zusammenstoß zwischen zwei PKW. Nach ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-1e2c61347e5a6c70",
+    "zachyceno": "2026-12-19T03:33:09.637Z",
+    "publikovano": "2026-12-19T02:46:36.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/43558/6413441",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-OH: Verkehrsunfall durch Vorfahrtmissachtung in Künzell",
+    "shrnuti": "Fulda (ots) - Künzell. Am Donnerstagnachmittag (17.12.), gegen 16:38 Uhr, befuhr ein 32-jähriger Mann aus Eichenzell mit seinem PKW Audi in Künzell die Georg-Stieler-Str. und bog nach links in den Unterer Ortesweg ein. Dabei übersah er eine ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-40b5dc92249a9c9a",
     "zachyceno": "2026-12-19T03:02:58.226Z",
     "publikovano": "2026-12-19T02:34:00.000Z",
@@ -107,6 +155,22 @@
     },
     "titulek": "LPI-EF: Straßenbahn erfasst abbiegenden Pkw",
     "shrnuti": "Erfurt (ots) - Am Abend des 18.12.2026 ereignete sich gegen 21:20 Uhr ein Verkehrsunfall, welcher nur durch Glück keine schwerwiegenderen Folgen nach sich zog. Die 36-jährige Fahrzeugführerin eines Pkw Ford beabsichtigte verbotswidrig aus der ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-56eaca0a86e59cd8",
+    "zachyceno": "2026-12-19T03:33:10.924Z",
+    "publikovano": "2026-12-19T01:56:40.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/panorama/zwei-personen-sterben-bei-ice-unfall-in-brandenburg-ld.10097295",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Zwei Personen sterben bei ICE-Unfall in Brandenburg",
+    "shrnuti": "Auf der Fahrt nach Potsdam erfasst ein ICE an einem Bahnübergang ein Auto. Beide Insassen des Wagens sterben, im Zug wird niemand verletzt, obwohl das Triebfahrzeug entgleist.",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -239,6 +303,22 @@
     "kategorie": [
       "infrastruktura"
     ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-63d78a340606ee2c",
+    "zachyceno": "2026-12-19T03:33:10.925Z",
+    "publikovano": "2026-12-19T01:18:58.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/international/die-usa-nach-den-midterms-trump-droht-seoul-mit-truppenabzug-und-plant-treffen-mit-kim-jong-un-ld.10056111",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "LIVE-TICKER - Die USA nach den Midterms: Trump droht Seoul mit Truppenabzug und plant Treffen mit Kim Jong Un",
+    "shrnuti": "Die neuesten Meldungen aus der zweiten Amtszeit von Präsident Donald Trump.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
     "posouzeni": null
   },
   {
@@ -593,6 +673,54 @@
     },
     "titulek": "“CAR T e cibo, cosa mangiare durante le cure. Banane sì, fragole e sushi no. Ecco il motivo”",
     "shrnuti": "Parla il dottor Marco Becilli, che dal 2022 segue i trattamenti di immunoterapia cellulare avanzata all’ospedale Bambino Gesù",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-a5de3d8d367740b7",
+    "zachyceno": "2026-12-19T03:33:12.165Z",
+    "publikovano": "2026-12-19T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/esteri/2026/12/19/news/iran_assedio_economico_usa_crisi_farmaci_scuole_chiuse-425808776/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Niente farmaci e scuole chiuse, la popolazione in Iran stremata dall’assedio economico Usa",
+    "shrnuti": "Il segretario al Tesoro Bessent: “Un successo”. Il rial ha perso metà del suo valore. Danneggiate molte fabbriche di medicinali",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-dd9ed10a8ad7fcff",
+    "zachyceno": "2026-12-19T03:33:12.167Z",
+    "publikovano": "2026-12-19T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/esteri/2026/12/19/news/epstein_sconfitta_trump_battaglia_file_rischio_repubblicani_congresso-425808801/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Dopo la sconfitta su Epstein, Trump dà battaglia sui file ma rischia di essere travolto",
+    "shrnuti": "L’amministrazione farà ricorso per impedire la pubblicazione delle carte segrete. I repubblicani però potrebbero continuare a sfidarlo al Congresso anche su altri temi",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5b551bcb004431d8",
+    "zachyceno": "2026-12-19T03:33:12.168Z",
+    "publikovano": "2026-12-19T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/esteri/2026/12/19/news/michael_wolff_intervista_file_epstein_trump_altre_inchieste-425808666/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Wolff: “Quei file Epstein scottano ma ora Trump deve guardarsi soprattutto dalle altre inchieste”",
+    "shrnuti": "Parla il giornalista Usa ed ex confidente del finanziere pedofilo: “Possono emergere nuovi dettagli sgradevoli. Però attenzione: il presidente può anche usare il clamore per distogliere l’attenzione”",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -7994,136 +8122,6 @@
     },
     "titulek": "Valerii Zaluzhnyi, Ukraine’s former commander in chief, tenders his resignation as Ukraine’s ambassador to Britain, according to Ukrainska Pravda",
     "shrnuti": "Valerii Zaluzhnyi, Ukraine’s ambassador to the United Kingdom, has written a resignation letter, sources told Ukrainska Pravda.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-15b8911ef0d1cb34",
-    "zachyceno": "2026-12-18T19:32:41.579Z",
-    "publikovano": "2026-12-18T17:52:26.000Z",
-    "zdroj": {
-      "nazev": "Telex (Maďarsko)",
-      "url": "https://telex.hu/after/2026/12/18/dune-harmadik-resz-villeneuve-zendaya-pattinson-chalamet-kibeszelo",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Nehogy már egy véreskezű diktátor szimpatikus hős legyen",
-    "shrnuti": "Denis Villeneuve-nek lehet jobban menne egy Star Wars-film rendezése, ha ennyi karakterrel sem igazán tud mit kezdeni a Dűnében. A trilógia utolsó darabja tele van emlékezetes akciójelenettel, de mintha ezúttal a látvány mögött elveszett volna a tartalom.",
-    "duvod": "vylouceno-tematem",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-3e9d7462b68b4f6e",
-    "zachyceno": "2026-12-18T18:03:14.891Z",
-    "publikovano": "2026-12-18T17:51:44.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-    "shrnuti": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza from Egypt – where she",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-98397a910613a7b7",
-    "zachyceno": "2026-12-18T18:03:14.913Z",
-    "publikovano": "2026-12-18T17:50:48.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
-    "shrnuti": "Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender Sign up for the Breaking News US email Further to my last post, the House ethics committee said it had examined bank records that showed Cory Mills making a ",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-fd7730a6d2e78c0a",
-    "zachyceno": "2026-12-18T17:52:10.726Z",
-    "publikovano": "2026-12-18T17:50:00.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nemam-co-skryvat-rika-trump-po-prehlasovani-veta-ohledne-epsteinovych-spisu-323352",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "„Nemám co skrývat,“ říká Trump po přehlasování veta ohledně Epsteinových spisů",
-    "shrnuti": "Poté co Kongres přehlasoval prezidentovo veto týkající se zveřejnění dalších dokumentů spojených s Jeffreyem Epsteinem Trump uvedl, že nemá co skrývat a že chrání Ústavu Spojených států.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f1b45d1bad48f697",
-    "zachyceno": "2026-12-18T17:52:12.246Z",
-    "publikovano": "2026-12-18T17:50:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/kulttuuri/art-2000012470160.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Musiikki | HS välittää perjantaina Cantores Minores -kuoron perinteisen joulukonsertin",
-    "shrnuti": "Kello 20 alkavassa suorassa lähetyksessä Luukkaan evankeliumin katkelmia lukee laulujen väliin Helsingin pormestari.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b22ab45296144950",
-    "zachyceno": "2026-12-18T18:33:04.090Z",
-    "publikovano": "2026-12-18T17:49:48.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/108746/6413413",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-HRO: Polizei- und Rettungseinsatz im Schweriner Stadtzentrum",
-    "shrnuti": "Schwerin (ots) - Am heutigen Tag gegen 16:30 Uhr kam es am Schweriner Marienplatz zu einem größeren Polizei- und Rettungseinsatz in einem Einkaufszentrum auf Grund der Auslösung der dortigen Brandmeldeanlage. Das Einkaufzentrum wurde bis zur ...",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-eaa27d38922292e7",
-    "zachyceno": "2026-12-18T17:52:12.018Z",
-    "publikovano": "2026-12-18T17:49:43.000Z",
-    "zdroj": {
-      "nazev": "HVG (Maďarsko)",
-      "url": "https://hvg.hu/itthon/20261218_kdnp-onallo-indulas-alkotmanyozas-republikon-felmeres",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Republikon: A magyarok kétharmada szerint a KDNP önálló indulás esetén nem jutna be a parlamentbe",
-    "shrnuti": "Az intézet friss felméréséből az is kiderül, hogy még a fideszesek többsége is részt venne egy új alkotmányról szóló népszavazáson.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2144a70c5546c0a7",
-    "zachyceno": "2026-12-18T17:52:13.775Z",
-    "publikovano": "2026-12-18T17:49:17.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/alerta-de-securitate-in-germania-dupa-descoperirea-unui-pachet-cu-ciocolata-in-apropierea-locuintei-fostului-cancelar-angela-merkel.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Alertă de securitate în Germania, după descoperirea unui pachet cu ciocolată în apropierea locuinţei fostului cancelar Angela Merkel",
-    "shrnuti": "Un pachet suspect care conţinea ciocolată a declanşat joi seară o operaţiune a poliţiei în zona din apropierea locuinţei fostului cancelar german Angela Merkel, relatează agenţia dpa conform Agerpres. Pachetul a fost ridicat de poliţie din zona de securitate din jurul locuinţei Angelei Merkel, a dec",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
