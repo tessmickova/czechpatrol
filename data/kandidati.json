@@ -1507,6 +1507,77 @@
     }
   },
   {
+    "id": "k-8069ed988b85c196",
+    "zachyceno": "2026-12-19T05:32:43.122Z",
+    "publikovano": "2026-12-19T05:22:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/soudni-stopka-trumpovu-planu-usa-nesmi-pouzivat-guantanamo-pro-zadrzovani_2612190622_bod",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Soudní stopka Trumpovu plánu. USA nesmí používat Guantánamo pro zadržování migrantů",
+    "titulekPuvodni": "Soudní stopka Trumpovu plánu. USA nesmí používat Guantánamo pro zadržování migrantů",
+    "shrnuti": "Americké federální úřady nesmí používat vojenskou základnu v kubánském Guantánamu pro zadržování migrantů, které chtějí vyhostit. Podle agentur AFP a AP o tom rozhodl v pátek federální soud. Podle něj americké zákony totiž umožňují zřizování center pro vyhoštění migrantů jen na americkém území a v n",
+    "kodZeme": "US",
+    "zeme": "USA",
+    "kategorie": [
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vyhost"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-19T05:32:47.451Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-943e880f40345856",
+    "zachyceno": "2026-12-19T05:32:44.004Z",
+    "publikovano": "2026-12-19T05:00:28.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+    "titulekPuvodni": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+    "shrnuti": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging f",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "sabotaz",
+      "hybridni",
+      "nato",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotage",
+      "putin+polish+war",
+      "nato",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next | Russia | The Guardian\nSkip to main content Skip to navigation\nView image in fullscreen\nEurope-Russia relations are on a knife edge. Spy agencies disagree on what could happen next\nNato soldiers taking part in the Eagle Spearhead military drill in Cincu, Romania, on 9 December. Photograph: Andreea Câmpeanu/Reuters\nAs Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries\nF or the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict.\nIn September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030.\nThis came at the end of a year in which Russia’s sabotage operations in Europe intensified: a drone packed with explosives was…",
+      "stazeno": "2026-12-19T05:32:47.504Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-3050b3673b1c268c",
     "zachyceno": "2026-12-19T04:32:55.316Z",
     "publikovano": "2026-12-19T04:30:00.000Z",
@@ -1649,6 +1720,43 @@
       "stazeno": "2026-12-18T22:02:48.944Z",
       "stav": 403,
       "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-02a2ab619f75a3c4",
+    "zachyceno": "2026-12-19T05:32:47.281Z",
+    "publikovano": "2026-12-18T21:28:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068453/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Drones attack Ilsky oil refinery in Russia's Krasnodar Krai – videos",
+    "titulekPuvodni": "Drones attack Ilsky oil refinery in Russia's Krasnodar Krai – videos",
+    "shrnuti": "Explosions were reported in Krasnodar on the evening of 18 December, while Ukrainian monitoring Telegram channels posted footage of a fire they said was at the Ilsky oil refinery.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Drone attack targets Ilsky oil refinery in Russia's Krasnodar Krai | Ukrainska Pravda\nScreenshot\nTelegram channels reported a drone attack on the Ilsky oil refinery in Russia's Krasnodar Krai on the evening of 18 December.\nSources: Meduza , Exilenova + and Supernova+ Telegram channels\nDetails: Residents of Krasnodar heard explosions.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nExilenova+ and Supernova+ reported that the Ilsky oil refinery had been targeted in the attack.\nTelegram channels posted videos showing a fire which they claim is burning at the refinery.\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nRussia\nRussia-Ukraine war\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRussia\nEstonia completes defensive infrastructure project on its border with Russia\nRomania reports violation of airspace by two objects\nUkrainian troops destroy Arctic version of Tor surface-to-air missile system in Russia with drone – video\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
+      "stazeno": "2026-12-19T05:32:47.525Z",
+      "stav": 200
     }
   },
   {
@@ -10262,102 +10370,6 @@
       "stazeno": "2026-12-16T10:33:25.715Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-058822ad22c3f01c",
-    "zachyceno": "2026-12-16T10:33:23.617Z",
-    "publikovano": "2026-12-16T10:07:14.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/boomul-sonic-produs-de-doua-aeronave-f-16-s-a-transformat-pe-retelele-sociale-in-explozie-la-rafinaria-petrotel-isu-prahova-a-verificat-instalatiile-autoritatile-au-intarziat-cu-explicatiile-mult.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Boomul sonic produs de două aeronave F-16 s-a transformat pe rețelele sociale în explozie la Rafinăria Petrotel / ISU Prahova a verificat instalațiile / Autoritățile au întârziat cu explicațiile mult după declanșarea valului de fake news",
-    "titulekPuvodni": "Boomul sonic produs de două aeronave F-16 s-a transformat pe rețelele sociale în explozie la Rafinăria Petrotel / ISU Prahova a verificat instalațiile / Autoritățile au întârziat cu explicațiile mult după declanșarea valului de fake news",
-    "shrnuti": "Boomul sonic produs de două aeronave F-16 plecate pe urmele unui obiect zburător ce traversa România a stârnit panică în Prahova și Dâmbovița. Pe lângă postările de pe rețelele sociale care semnalau zgomotul puternic au apărut și primele relatări – a fost o explozie la rafinăria Petrotel de lângă Pl",
-    "kodZeme": "RO",
-    "zeme": "Rumunsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explozi"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Boomul sonic produs de două aeronave F-16 s-a transformat pe rețelele sociale în explozie la Rafinăria Petrotel / ISU Prahova a verificat instalațiile / Autoritățile au întârziat cu explicațiile mult după declanșarea valului de fake news\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Ochii pe rețele » Boomul sonic produs de două aeronave F-16 s-a transformat pe rețelele sociale în explozie la Rafinăria Petrotel / ISU Prahova a verificat instalațiile / Autoritățile au întârziat cu explicațiile mult după declanșarea valului de fake news\n\r\n\r\n\r\n\r\n\r\n\r\nSecțiune susținută de Fundația Konrad Adenauer\n\r\nBoomul sonic produs de două aeronave F-16 s-a transformat pe rețelele sociale în explozie la Rafinăria Petrotel / ISU Prahova a verificat instalațiile / Autoritățile au întârziat cu explicațiile mult după declanșarea valului de fake news\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n16 dec. 2026 \r\n\r\n\r\n\r\n\r\nTeodora Stroe &bull;\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nBoomul sonic produs de două aeronave F-16 plecate pe urmele unui obiect zburător ce traversa România…",
-      "stazeno": "2026-12-16T10:33:25.766Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-2ebd6a08dedbe037",
-    "zachyceno": "2026-12-16T10:33:21.967Z",
-    "publikovano": "2026-12-16T10:06:00.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/telewizja/art45632871-w-finale-indyjskich-milionerow-padlo-pytanie-o-polske-hubert-urbanski-zareagowal",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "W finale indyjskich „Milionerów” padło pytanie o Polskę. Hubert Urbański zareagował",
-    "titulekPuvodni": "W finale indyjskich „Milionerów” padło pytanie o Polskę. Hubert Urbański zareagował",
-    "shrnuti": "W indyjskiej wersji „Milionerów” po raz pierwszy padła główna wygrana, a ostatnie pytanie dotyczyło Polski. Zwycięzcą został 60-letni Dilip Kulkarni z Bombaju, który część nagrody planuje przeznaczyć na wsparcie edukacji młodzieży i pomoc rolnikom poszkodowanym w wyniku suszy.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Hubert Urbański ocenił pytanie o Polskę w indyjskich „Milionerach”. 60-latek zgarnął fortunę - rp.pl\n\r\nReklama\nWydarzenia\nKultura\nTelewizja\nW finale indyjskich „Milionerów” padło pytanie o Polskę. Hubert Urbański zareagował\nW indyjskiej wersji „Milionerów” po raz pierwszy padła główna wygrana, a ostatnie pytanie dotyczyło Polski. Zwycięzcą został 60-letni Dilip Kulkarni z Bombaju, który część nagrody planuje przeznaczyć na wsparcie edukacji młodzieży i pomoc rolnikom poszkodowanym w wyniku suszy.\nAktualizacja:\n16.12.2026 11:26\nPublikacja:\n16.12.2026 11:06\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nHubert Urbański prowadzi w Polsce teleturniej Milionerzy od pierwszego odcinka - na początku w TVN-ie, obecnie w Polsacie\nFoto: PAP\nReklama\nReklama\nReklama\nJoanna Kamińska\n60-latek\nwygrał 10 milionów rupii, czyli równowartość ok. 450 tys. zł.\nReklama\nReklama\nCzytaj więcej\nPrawo w Polsce\nRolnik o wyroku dla komornika, który zajął mu ciągnik: „Śmiech z wymiaru sprawiedliwości”\n- To jest żadna kara, to jest śmiech z wymiaru sprawiedliwości – w ten sposób sądowy wyrok ocenił Radosław Zaremba, któremu 12 lat temu asesor komo...\nPytanie o\nPolskę w indyjskiej wersji…",
-      "stazeno": "2026-12-16T10:33:26.943Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-677d21887da0cfa9",
-    "zachyceno": "2026-12-16T09:32:49.972Z",
-    "publikovano": "2026-12-16T09:18:56.000Z",
-    "zdroj": {
-      "nazev": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/16/worker-killed-in-ukrainian-rocket-attack-on-perm-region-a812537",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Worker Killed in Ukrainian Rocket Attack on Perm Region",
-    "titulekPuvodni": "Worker Killed in Ukrainian Rocket Attack on Perm Region",
-    "shrnuti": "Unverified reports claimed that a gunpowder plant in the capital city of Perm was targeted during the nighttime strike, which wounded seven others.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Worker Killed in Ukrainian Rocket Attack on Perm Region — The Moscow Times Skip to main content\nA fire purportedly burning at an industrial site in the Perm region following a Ukrainian attack on Dec. 16, 2026.\n@exilenova_plus / Telegram\nA worker at an industrial site in Russia’s Perm region was killed in a Ukrainian rocket attack, local officials said Wednesday,\nPerm region Governor Dmitry Makhonin said seven other people were wounded in the attack, which damaged an administrative building at the industrial site.\nMakhonin did not identify the facility by name or say where it was located.\nUnverified reports claimed that a gunpowder plant in the capital city Perm was targeted in the attack. The Moscow Times could not independently verify those reports.\nOfficials in several other regions confirmed multiple injuries amid overnight air attacks, though no deaths aside from the one in Perm were reported.\nRussia’s Defense Ministry said it intercepted 224 Ukrainian drones across Russia and annexed Crimea between Tuesday night and Wednesday morning.\nRead more Russia and Ukraine Begin Major Prisoner Exchange Meanwhile, in Ukraine, a Russian missile attack on Kyiv late Tuesday killed at…",
-      "stazeno": "2026-12-16T09:32:50.051Z",
-      "stav": 200
     }
   }
 ]
