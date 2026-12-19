@@ -1,5 +1,21 @@
 [
   {
+    "id": "k-40b5dc92249a9c9a",
+    "zachyceno": "2026-12-19T03:02:58.226Z",
+    "publikovano": "2026-12-19T02:34:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-society/4196683-exhibition-of-ukrainian-and-israeli-artists-opens-in-jerusalem-to-mark-35-years-of-diplomatic-relations.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Exhibition of Ukrainian and Israeli artists opens in Jerusalem to mark 35 years of diplomatic relations",
+    "shrnuti": "A joint art exhibition featuring Ukrainian and Israeli artists has opened at the Menachem Begin Heritage Center in Jerusalem to mark the 35th anniversary of the establishment of diplomatic relations between Ukraine and Israel.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-a29327501dcac46f",
     "zachyceno": "2026-12-19T02:33:25.929Z",
     "publikovano": "2026-12-19T02:31:46.000Z",
@@ -59,6 +75,38 @@
     },
     "titulek": "Klik 418: Ako by mohli vyzerať brzdy pre AI firmy",
     "shrnuti": "Komentovaný prehľad technologických správ.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f15819a812626e44",
+    "zachyceno": "2026-12-19T03:02:57.286Z",
+    "publikovano": "2026-12-19T02:06:46.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/economia/2026/12/19/news/manovra_meloni_salvini_dighe-425809273/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Manovra, nella notte il diktat di Meloni: “Chiudiamo”. E Salvini cede sulle dighe",
+    "shrnuti": "La premier impone al leader della Lega di ritirare tutte le modifiche all’emendamento sull’idroelettrico. Il dietrofront del Capitano per preservare il bottino della legge di bilancio",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f0e666b744ad6392",
+    "zachyceno": "2026-12-19T03:02:54.120Z",
+    "publikovano": "2026-12-19T02:05:53.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/126719/6413440",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "LPI-EF: Straßenbahn erfasst abbiegenden Pkw",
+    "shrnuti": "Erfurt (ots) - Am Abend des 18.12.2026 ereignete sich gegen 21:20 Uhr ein Verkehrsunfall, welcher nur durch Glück keine schwerwiegenderen Folgen nach sich zog. Die 36-jährige Fahrzeugführerin eines Pkw Ford beabsichtigte verbotswidrig aus der ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -8076,56 +8124,6 @@
     },
     "titulek": "Alertă de securitate în Germania, după descoperirea unui pachet cu ciocolată în apropierea locuinţei fostului cancelar Angela Merkel",
     "shrnuti": "Un pachet suspect care conţinea ciocolată a declanşat joi seară o operaţiune a poliţiei în zona din apropierea locuinţei fostului cancelar german Angela Merkel, relatează agenţia dpa conform Agerpres. Pachetul a fost ridicat de poliţie din zona de securitate din jurul locuinţei Angelei Merkel, a dec",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-52bb521086e90796",
-    "zachyceno": "2026-12-18T17:52:10.729Z",
-    "publikovano": "2026-12-18T17:48:53.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-hackeri-kteri-napadli-orlen-a-tauron-pozadovali-vykupne-pisi-polska-media-323366",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Hackeři, kteří napadli Orlen a Tauron, požadovali výkupné",
-    "shrnuti": "Polské společnosti Orlen a Tauron se stále vypořádávají s následky čtvrtečního útoku. Tauron varoval své zákazníky před možným únikem osobních údajů.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-007d31cd6c976d47",
-    "zachyceno": "2026-12-18T17:52:11.823Z",
-    "publikovano": "2026-12-18T17:48:48.000Z",
-    "zdroj": {
-      "nazev": "Denník N (Slovensko)",
-      "url": "https://dennikn.sk/5921279/newsfilter-ficova-vlada-by-mohla-hekerom-rovno-rozoslat-pozvanky/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Newsfilter: Ficova vláda by mohla hekerom rovno rozoslať pozvánky",
-    "shrnuti": "1. Kyberútok proti Orlenu si naša vláda nevšimla. 2. Obláčiky nad Machalom. 3. Po vojne je každý partizán.",
-    "duvod": "bez-mista",
-    "kategorie": [
-      "kyber"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-be5437dde193f1d7",
-    "zachyceno": "2026-12-18T17:52:10.689Z",
-    "publikovano": "2026-12-18T17:48:46.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-nikdy-horsi-vanoce-komentoval-premier-magyar-uvolneni-245-miliard-madarsku-40614351",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Nikdy horší Vánoce, komentoval premiér Magyar uvolnění 245 miliard Maďarsku",
-    "shrnuti": "Ve středu převede Evropská unie (EU) Maďarsku 10 miliard eur (245 miliard korun) z evropských fondů. Uvolnění zadržovaných financí z evropských fondů byl jedním z hlavních předvolebních slibů strany Tisza premiéra Pétera Magyara před letošními volbami.",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
