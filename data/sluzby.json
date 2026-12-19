@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-19T18:33:04.954Z",
+  "aktualizovano": "2026-12-19T23:03:10.364Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "Network Performance Issues in São Paulo, Brazil",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
+          "aktualizovano": "2026-12-19T21:21:01.361Z"
+        },
         {
           "nazev": "Incorrect geo location for some Cloudflare WARP users",
           "odkaz": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
@@ -23,7 +28,7 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-19T18:33:04.954Z",
+      "zkontrolovano": "2026-12-19T23:03:10.364Z",
       "chyba": null
     },
     {
@@ -32,7 +37,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-19T18:33:04.954Z",
+      "zkontrolovano": "2026-12-19T23:03:10.364Z",
       "chyba": null
     },
     {
@@ -41,7 +46,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-19T18:33:04.954Z",
+      "zkontrolovano": "2026-12-19T23:03:10.364Z",
       "chyba": null
     }
   ]
