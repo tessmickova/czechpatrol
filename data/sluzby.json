@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-18T20:33:07.556Z",
+  "aktualizovano": "2026-12-19T01:09:12.604Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -23,27 +23,16 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-18T20:33:07.556Z",
+      "zkontrolovano": "2026-12-19T01:09:12.604Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "omezeni",
-      "popis": "Partially Degraded Service",
-      "incidenty": [
-        {
-          "nazev": "Service Degradation Affecting Zoom Simulive Webinar",
-          "odkaz": "https://stspg.io/zbrxcnzrgn0k",
-          "aktualizovano": "2026-12-18T12:31:19.315-08:00"
-        }
-      ],
-      "postizene": [
-        "Zoom Contact Center",
-        "Zoom Phone",
-        "Zoom Contact Center",
-        "Zoom CX - APAC"
-      ],
-      "zkontrolovano": "2026-12-18T20:33:07.556Z",
+      "stav": "provoz",
+      "popis": "All Systems Operational",
+      "incidenty": [],
+      "postizene": [],
+      "zkontrolovano": "2026-12-19T01:09:12.604Z",
       "chyba": null
     },
     {
@@ -52,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-18T20:33:07.556Z",
+      "zkontrolovano": "2026-12-19T01:09:12.604Z",
       "chyba": null
     }
   ]
