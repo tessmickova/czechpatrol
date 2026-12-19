@@ -1,14 +1,14 @@
 {
-  "nacteno": "2026-12-19T08:00:48.972Z",
-  "odeslano": "2026-12-19T07:11:22.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261219071122.XOCZ50_OKPR_000444",
+  "nacteno": "2026-12-19T14:01:10.651Z",
+  "odeslano": "2026-12-19T10:03:12.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261219100312.XOCZ50_OKPR_000445",
   "vystrahy": [
     {
-      "id": "chmi:Silný vítr:2026-12-19T07:09:06.000Z:nezname",
+      "id": "chmi:Silný vítr:2026-12-19T10:01:39.000Z:nezname",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "nezname",
-        "popis": "Jihomoravský kraj (Veselí nad Moravou), Olomoucký kraj (Jeseník), Zlínský kraj (Bystřice pod Hostýnem, Luhačovice, Rožnov pod Radhoštěm, Uherský Brod, Valašské Klobouky, Valašské Meziříčí, Vizovice, Vsetín), Moravskoslezský kraj (Bruntál, Český Těšín, Frenštát pod Radhoštěm, Frýdek-Místek, Frýdlant nad Ostravicí, Jablunkov, Kopřivnice, Krnov, Nový Jičín, Opava, Třinec, Vítkov)"
+        "popis": "Jihomoravský kraj (Veselí nad Moravou), Zlínský kraj (Bystřice pod Hostýnem, Luhačovice, Rožnov pod Radhoštěm, Uherský Brod, Valašské Klobouky, Valašské Meziříčí, Vizovice, Vsetín), Moravskoslezský kraj (Český Těšín, Frenštát pod Radhoštěm, Kopřivnice, Nový Jičín, Opava, Vítkov)"
       },
       "titulek": "Silný vítr",
       "text": "Silný vítr z jižních směrů místy s nárazy 15 až 20 m/s (55 až 70 km/h), přechodně i kolem 20 m/s (70 km/h). \n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
@@ -16,8 +16,8 @@
       "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-19T07:11:22.000Z",
-      "platiOd": "2026-12-19T07:09:06.000Z",
+      "vydano": "2026-12-19T10:03:12.000Z",
+      "platiOd": "2026-12-19T10:01:39.000Z",
       "platiDo": "2026-12-20T23:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -27,23 +27,21 @@
       "detail": null
     },
     {
-      "id": "chmi:Kluzké povrchy:2026-12-19T07:09:06.000Z:Karlovarský",
+      "id": "chmi:Silný vítr:2026-12-19T10:01:39.000Z:nezname",
       "typ": "oficialni-pokyn",
       "uzemi": {
-        "druh": "kraje",
-        "kraje": [
-          "Karlovarský"
-        ]
+        "druh": "nezname",
+        "popis": "Olomoucký kraj (Jeseník), Moravskoslezský kraj (Bruntál, Frýdek-Místek, Frýdlant nad Ostravicí, Jablunkov, Krnov, Třinec)"
       },
-      "titulek": "Kluzké povrchy",
-      "text": "Kluzké komunikace v důsledku namrznutí. V důsledku slabých srážek může na komunikacích vznikat ledovka.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "titulek": "Silný vítr",
+      "text": "Silný vítr z jižních směrů místy s nárazy 15 až 20 m/s (55 až 70 km/h), přechodně i kolem 20 m/s (70 km/h). \n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
       "textJe": "zneni-vydavatele",
-      "pokyn": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
+      "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-19T07:11:22.000Z",
-      "platiOd": "2026-12-19T07:09:06.000Z",
-      "platiDo": "2026-12-19T10:00:00.000Z",
+      "vydano": "2026-12-19T10:03:12.000Z",
+      "platiOd": "2026-12-19T10:01:39.000Z",
+      "platiDo": "2026-12-20T09:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
@@ -52,21 +50,44 @@
       "detail": null
     },
     {
-      "id": "chmi:Kluzké povrchy:2026-12-19T07:09:06.000Z:nezname",
+      "id": "chmi:Velmi silný vítr:2026-12-20T09:00:00.000Z:nezname",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "nezname",
-        "popis": "Plzeňský kraj (Domažlice, Horšovský Týn, Stříbro, Tachov), Ústecký kraj (Chomutov, Kadaň, Podbořany)"
+        "popis": "Olomoucký kraj (Jeseník), Moravskoslezský kraj (Bruntál, Frýdek-Místek, Frýdlant nad Ostravicí, Jablunkov, Krnov, Třinec)"
       },
-      "titulek": "Kluzké povrchy",
-      "text": "Kluzké komunikace v důsledku namrznutí. V důsledku slabých srážek může na komunikacích vznikat ledovka.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "titulek": "Velmi silný vítr",
+      "text": "Velmi silný vítr z jižních směrů místy s nárazy 20 až 25 m/s (70 až 90 km/h).\n\nČetné komplikace zejména v energetice, lesním hospodářství a dopravě. Četná poškození stromů a lesních porostů, vyvracení stromů. Škody na energetické infrastruktuře, výpadky v dodávkách elektřiny. Možné škody na majetku a zejména starších budovách. Ztížená chůze, nebezpečí úrazů a ohrožení životů uvolněnými předměty, zlomenými větvemi nebo vyvracenými stromy. Komplikace v dopravě z důvodu silných poryvů větru a popadaných stromů, neprůjezdnost komunikací a železničních tratí, zvýšený výskyt uzavírek, výluk, zpoždění a rušení spojů. Částečné omezení zásobování a služeb.",
       "textJe": "zneni-vydavatele",
-      "pokyn": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
+      "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce apod. Omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství. Nezdržovat se a neparkovat zejména v okolí starších budov, v blízkosti větších stromů a vysokých stožárů. Nechodit do lesa a nepřibližovat se k spadlým drátům elektrického vedení. Být připraven na možné výpadky elektřiny. Na horách omezit vycházení a nevydávat se na túry, sledovat a dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-19T07:11:22.000Z",
-      "platiOd": "2026-12-19T07:09:06.000Z",
-      "platiDo": "2026-12-19T10:00:00.000Z",
+      "vydano": "2026-12-19T10:03:12.000Z",
+      "platiOd": "2026-12-20T09:00:00.000Z",
+      "platiDo": "2026-12-20T23:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null
+    },
+    {
+      "id": "chmi:Silný vítr:2026-12-20T09:00:00.000Z:nezname",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "nezname",
+        "popis": "Moravskoslezský kraj (Bílovec, Hlučín, Kravaře, Odry, Ostrava, Rýmařov)"
+      },
+      "titulek": "Silný vítr",
+      "text": "Silný vítr z jižních směrů místy s nárazy 15 až 20 m/s (55 až 70 km/h), přechodně i kolem 20 m/s (70 km/h). \n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
+      "vydavatel": "ČHMÚ, František Šopko",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-19T10:03:12.000Z",
+      "platiOd": "2026-12-20T09:00:00.000Z",
+      "platiDo": "2026-12-20T23:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
