@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-19T01:09:12.604Z",
+  "aktualizovano": "2026-12-19T08:03:00.571Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -23,16 +23,21 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-19T01:09:12.604Z",
+      "zkontrolovano": "2026-12-19T08:03:00.571Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
+      "stav": "omezeni",
+      "popis": "Service Under Maintenance",
       "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-19T01:09:12.604Z",
+      "postizene": [
+        "Zoom Meetings",
+        "Zoom Phone",
+        "Zoom Rooms",
+        "Zoom Contact Center"
+      ],
+      "zkontrolovano": "2026-12-19T08:03:00.571Z",
       "chyba": null
     },
     {
@@ -41,7 +46,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-19T01:09:12.604Z",
+      "zkontrolovano": "2026-12-19T08:03:00.571Z",
       "chyba": null
     }
   ]
