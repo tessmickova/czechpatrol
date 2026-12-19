@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-19T04:32:59.484Z",
+  "aktualizovano": "2026-12-19T05:02:47.251Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -23,25 +23,16 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-19T04:32:59.484Z",
+      "zkontrolovano": "2026-12-19T05:02:47.251Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "omezeni",
-      "popis": "Partially Degraded Service",
-      "incidenty": [
-        {
-          "nazev": "Service Degradation Affecting Zoom Contact Center Chat Messages",
-          "odkaz": "https://stspg.io/q1tnngyfdf50",
-          "aktualizovano": "2026-12-18T19:52:21.097-08:00"
-        }
-      ],
-      "postizene": [
-        "Zoom CX - Global",
-        "Chat (Inbound/Outbound)"
-      ],
-      "zkontrolovano": "2026-12-19T04:32:59.484Z",
+      "stav": "provoz",
+      "popis": "All Systems Operational",
+      "incidenty": [],
+      "postizene": [],
+      "zkontrolovano": "2026-12-19T05:02:47.251Z",
       "chyba": null
     },
     {
@@ -50,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-19T04:32:59.484Z",
+      "zkontrolovano": "2026-12-19T05:02:47.251Z",
       "chyba": null
     }
   ]
