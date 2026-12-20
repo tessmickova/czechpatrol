@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-20T20:00:52.376Z",
+  "kdy": "2026-12-20T20:30:43.469Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -164,11 +164,10 @@
     },
     {
       "klic": "letiste-praha",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "celni-sprava",
@@ -200,10 +199,11 @@
     },
     {
       "klic": "bundespolizei",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "bmi-de",
@@ -229,11 +229,10 @@
     },
     {
       "klic": "minv-sk",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "chmi-cap",
