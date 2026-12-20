@@ -1,5 +1,87 @@
 [
   {
+    "id": "k-a8b7c631dcca88ec",
+    "zachyceno": "2026-12-20T01:03:35.662Z",
+    "publikovano": "2026-12-20T00:59:39.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1704310.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "tagesschau in 100 Sekunden",
+    "shrnuti": "tagesschau in 100 Sekunden",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8666232a367b88b2",
+    "zachyceno": "2026-12-20T01:03:36.725Z",
+    "publikovano": "2026-12-20T00:49:01.000Z",
+    "zdroj": {
+      "nazev": "NOS Nieuws (Nizozemsko)",
+      "url": "https://nos.nl/l/2644720",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "'Man opgepakt in Marokko voor aansturen aanval Overasselt'",
+    "shrnuti": "In Marokko is een man aangehouden die volgens criminele bronnen een grote rol had bij het organiseren van de aanval in Overasselt, meldt Het Parool . Volgens de krant gaat het om de 34-jarige Said K. die naast Overasselt ook mogelijk betrokken was bij pogingen tot liquidatie in Haarlem en Amsterdam ",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8769e2a1d1c83cba",
+    "zachyceno": "2026-12-20T01:03:34.895Z",
+    "publikovano": "2026-12-20T00:35:00.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/internet-a-pc-ai-stovky-zaznamu-o-pacientovi-ceska-ai-v-nich-ma-lekarum-najit-dulezite-souvislosti-40613141",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Stovky záznamů o pacientovi. Česká AI v nich má lékařům najít důležité souvislosti",
+    "shrnuti": "Ambice usnadnit lékařům orientaci ve zdravotní historii pacienta a najít v ní důležité souvislosti i případná zdravotní rizika ošetřovaného má nový systém MediPilot, na jehož vývoji spolupracují vědci z Ostravské univerzity. Využívá umělou inteligenci, která v rychlosti hledání člověka výrazně předč",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-7982955d9ae659f5",
+    "zachyceno": "2026-12-20T01:03:35.468Z",
+    "publikovano": "2026-12-20T00:29:45.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+    "shrnuti": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian ",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "kyber"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-4b0c81d7db8f74b9",
+    "zachyceno": "2026-12-20T01:03:34.680Z",
+    "publikovano": "2026-12-20T00:24:47.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/115885/6413623",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "FW-W: Pkw auf der A1 in Vollbrand - Autobahn zeitweise gesperrt",
+    "shrnuti": "Wuppertal (ots) - Am Samstagabend gegen 21:45 Uhr geriet ein Pkw auf der Bundesautobahn A1 in Fahrtrichtung Dortmund in Brand. Der Fahrer konnte den PKW noch rechtzeitig auf dem Standstreifen abstellen und sich in Sicherheit bringen. Der Fahrer ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-08545b1219cb1ab3",
     "zachyceno": "2026-12-20T00:33:51.106Z",
     "publikovano": "2026-12-20T00:24:00.000Z",
@@ -13,6 +95,25 @@
     "shrnuti": "Suomen ulkoministeri Elina Valtonen on tuominnut Venäjän epäillyt iskut kauppa-aluksiin.",
     "duvod": "bez-skutku",
     "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-bc9003a67e619b5c",
+    "zachyceno": "2026-12-20T01:03:37.699Z",
+    "publikovano": "2026-12-20T00:20:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4197028-estonian-intelligence-sees-no-imminent-russian-threat-to-nato.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Estonian intelligence sees no imminent Russian threat to NATO",
+    "shrnuti": "Estonia’s military intelligence sees no signs that Russia is planning to attack NATO countries anytime soon.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "nato",
+      "rusko"
+    ],
     "posouzeni": null
   },
   {
@@ -8038,102 +8139,6 @@
     },
     "titulek": "Alert RCB odwołany. \"Brak zagrożenia\"",
     "shrnuti": "Rządowe Centrum Bezpieczeństwa odwołało alert wysłany do mieszkańców części województw lubelskiego i podkarpackiego. \"Zakończył się atak powietrzny na Ukrainę. Brak zagrożenia na terenie Polski\" - przekazano.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-28061a9730355fef",
-    "zachyceno": "2026-12-19T16:02:55.900Z",
-    "publikovano": "2026-12-19T15:47:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/maailma/art-2000012488633.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ymmärretty tappaja tuomiolla | Vakuutus­­pomon ampunut Luigi Mangione sai yli 35 vuotta vankeutta",
-    "shrnuti": "Rangaistus on kovempi kuin liittovaltion suositus. Henkirikoksen tunnustaneen Mangionen motiivi, ulkonäkö ja etuoikeutettu tausta ovat kiehtoneet kansaa.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-aed0022cb0555e5f",
-    "zachyceno": "2026-12-19T16:02:55.415Z",
-    "publikovano": "2026-12-19T15:46:00.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/husiovia-obvinili-saudsku-arabiu-z-utokov-na-jemen-pri-ktorych-zahynulo-sedem-ludi?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Húsíovia obvinili Saudskú Arábiu z útokov na Jemen, pri ktorých zahynulo sedem ľudí",
-    "shrnuti": "Povstalci tvrdia, že zasiahli tri elektrárne na juhu Saudskej Arábie.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-cb5e576feafae9b8",
-    "zachyceno": "2026-12-20T00:03:18.743Z",
-    "publikovano": "2026-12-19T15:45:36.000Z",
-    "zdroj": {
-      "nazev": "la Repubblica (Itálie)",
-      "url": "https://www.repubblica.it/sport/calcio/2026/12/19/news/rigori_al_posto_del_pareggio_romagnoli-425810427/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Il futuro sarà senza pareggi: meglio i rigori del premio di maggioranza",
-    "shrnuti": "La rubrica “È sempre domenica”",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-d0af328f9f8e6730",
-    "zachyceno": "2026-12-19T16:02:54.005Z",
-    "publikovano": "2026-12-19T15:45:00.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/kultura-hudba-sex-story-rokenrol-chuck-berry-byl-veznen-za-poruseni-zakona-o-obchodu-s-bilym-masem-tvrdil-pak-ze-se-to-nestalo-40614721",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "SEX, STORY, ROKENROL: Chuck Berry byl vězněn za porušení zákona o obchodu s bílým masem. Tvrdil pak, že se to nestalo",
-    "shrnuti": "Bylo to nejhorší vánoční období, jaké americký hudebník Chuck Berry zažil. Dne 23. prosince 1959 byl v St. Louis ve státě Missouri obžalován z toho, že z Texasu do Missouri přepravil čtrnáctiletou dívku údajně za „nemravnými účely“. Skončilo to vězením a přerušením slibně rozjeté kariéry. Po návratu",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-d3dade2e3411643e",
-    "zachyceno": "2026-12-19T16:02:55.902Z",
-    "publikovano": "2026-12-19T15:45:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/pelit/art-2000012488451.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Miniristikko | Tiellä taas, kohti oikeaa ratkaisua. Eiköhän lähdetä liikenteeseen!",
-    "shrnuti": "HS:n 5x5-miniristikko ilmestyy päivittäin vaihtuvalla aiheella. Kokeile saatko kaikki sanat omille paikoilleen.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-ce9cc35dd3b06213",
-    "zachyceno": "2026-12-19T23:32:44.715Z",
-    "publikovano": "2026-12-19T15:44:06.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-    "shrnuti": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role in 2024 after he wa",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
