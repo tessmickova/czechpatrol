@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-20T05:00:58.078Z",
+  "kdy": "2026-12-20T12:30:49.899Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -112,11 +112,10 @@
     },
     {
       "klic": "ctu",
-      "ok": false,
-      "stav": 403,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "HTTP 403",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "nukib",
@@ -165,11 +164,10 @@
     },
     {
       "klic": "letiste-praha",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "celni-sprava",
@@ -240,7 +238,7 @@
       "klic": "chmi-cap",
       "ok": true,
       "stav": 200,
-      "pocetPolozek": 4,
+      "pocetPolozek": 3,
       "vysledek": "ok"
     },
     {
