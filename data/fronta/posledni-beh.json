@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-19T23:30:47.514Z",
+  "kdy": "2026-12-20T00:00:56.937Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -199,10 +199,11 @@
     },
     {
       "klic": "bundespolizei",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "bmi-de",
@@ -257,5 +258,5 @@
       "vysledek": "chyba"
     }
   ],
-  "novychVeFronte": 0
+  "novychVeFronte": 3
 }
