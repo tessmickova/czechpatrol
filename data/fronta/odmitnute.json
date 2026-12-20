@@ -1,5 +1,37 @@
 [
   {
+    "id": "k-f94460118045dcaf",
+    "zachyceno": "2026-12-20T22:43:49.392Z",
+    "publikovano": "2026-12-20T22:37:45.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/tagesthemen/tt-13044.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "tagesthemen",
+    "shrnuti": "tagesthemen",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-a108a2782eae51c7",
+    "zachyceno": "2026-12-20T22:43:51.451Z",
+    "publikovano": "2026-12-20T22:31:12.000Z",
+    "zdroj": {
+      "nazev": "El Mundo (Španělsko)",
+      "url": "https://www.elmundo.es/espana/2026/12/20/6b28544e21efa08d6f8b4578.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "El PP afirma que el PSOE se marcha del Gobierno \"indultando delincuentes\"",
+    "shrnuti": "\"PSOE que se queda está tan corrompido como el PSOE que se va\", señalan desde Génova Leer",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-74dc4793eccfbd7c",
     "zachyceno": "2026-12-20T22:32:30.982Z",
     "publikovano": "2026-12-20T22:25:51.000Z",
@@ -7614,6 +7646,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-3dee0d5e18ac5050",
+    "zachyceno": "2026-12-20T22:43:50.293Z",
+    "publikovano": "2026-12-20T15:41:00.000Z",
+    "zdroj": {
+      "nazev": "Helsingin Sanomat (Finsko)",
+      "url": "https://www.hs.fi/urheilu/art-2000012492055.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Jääkiekko | Maalivahti Antti Niemi kuoli tapaturmaisesti",
+    "shrnuti": "Stanley Cupin voittaja on poissa. Antti Niemi oli kuollessaan 43-vuotias.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-cea226812af1cd5b",
     "zachyceno": "2026-12-20T16:03:52.431Z",
     "publikovano": "2026-12-20T15:39:15.000Z",
@@ -8047,56 +8095,6 @@
     },
     "titulek": "Prečo je toľko ľudí chorých? Nový variant covidu sa šíri rýchlejšie, pribúda aj prípadov chrípky",
     "shrnuti": "Vo svete sa šíri nový subvariant covidu pod názvom PJ.2.1. Patrí do rodiny omikron. Zmutoval však výraznejšie ako jeho predchodcovia a aj preto môže infikovať viac ľudí. V najväčšej Univerzitnej nemocnici v Bratislave už cítia, že počty infikovaných covidom rastú. Rastie aj celkový počet chorých, čo",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8e4b20ac8f359bee",
-    "zachyceno": "2026-12-20T15:32:57.771Z",
-    "publikovano": "2026-12-20T15:21:30.000Z",
-    "zdroj": {
-      "nazev": "ORF News (Rakousko)",
-      "url": "https://orf.at/stories/3450767/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Geschenke für Hund und Katz",
-    "shrnuti": "Geschenke unterm Weihnachtsbaum gibt es nicht nur für die Familie, Freunde und Freundinnen: Auch Haustiere werden zu den Feiertagen bedacht – das zeigen nicht nur Umfragen und Shoppingempfehlungslisten, sondern auch ein Blick in die Warenregale und Schaufenster. Und dafür greifen Tierbesitzer durcha",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-02f3d6f8eaf00c4c",
-    "zachyceno": "2026-12-20T15:32:58.180Z",
-    "publikovano": "2026-12-20T15:19:20.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/opinie-prawne/art45660351-jakub-sewerynik-coraz-blizej-swieta-te-grudniowe",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Jakub Sewerynik: Coraz bliżej święta. Te „grudniowe”",
-    "shrnuti": "W kolejnym roku utwierdzam się w przekonaniu, że niezależnie od tego, czy jesteśmy wierzący, czy niewierzący, w święta Narodzenia Pańskiego świętujemy miłość.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f09b1d866f37b203",
-    "zachyceno": "2026-12-20T16:03:51.069Z",
-    "publikovano": "2026-12-20T15:19:10.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/65855/6413867",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-SO: Öffentlichkeitsfahndung nach vermisster 32-jähriger Frau aus Warstein",
-    "shrnuti": "Warstein (ots) - Die Polizei sucht momentan nach der 32-jährigen Jennifer K. aus Warstein. Sie ist derzeit unbekannten Aufenthalts. Eine Eigengefährdung der Person kann aufgrund ihrer körperlichen Konstitution nicht ausgeschlossen werden. ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
