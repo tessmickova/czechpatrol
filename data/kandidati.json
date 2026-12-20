@@ -1654,6 +1654,44 @@
     }
   },
   {
+    "id": "k-e6501c592a3e705f",
+    "zachyceno": "2026-12-20T15:32:56.804Z",
+    "publikovano": "2026-12-20T14:51:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/cast-srbu-veri-ze-zprava-o-zapojeni-ruska-do-vybuchu-je-snahou-obe-zeme_2612201551_pik",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Část Srbů věří, že zpráva o zapojení Ruska do výbuchů je snahou obě země rozeštvat, míní balkanista",
+    "titulekPuvodni": "Část Srbů věří, že zpráva o zapojení Ruska do výbuchů je snahou obě země rozeštvat, míní balkanista",
+    "shrnuti": "Za explozemi v srbské továrně na výbušniny nedaleko Bělehradu stojí podle amerických zpravodajců Rusko. Napsal to americký deník The New York Times. Výbuchy si vyžádaly 16 životů a více než 1700 zraněných. Příčinu explozí v továrně Prva Iskra, která patřila k největším výrobcům trinitrotoluenu v Evr",
+    "kodZeme": "RS",
+    "zeme": "Srbsko",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch",
+      "exploze",
+      "explozi",
+      "explozemi",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-20T15:33:00.110Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-70b4d22f67c68ea5",
     "zachyceno": "2026-12-20T15:02:59.759Z",
     "publikovano": "2026-12-20T14:37:02.000Z",
@@ -10485,41 +10523,6 @@
     "vyrez": {
       "text": "Ursula von der Leyen, în vizită în Serbia pentru a arăta solidaritatea UE după deflagraţia de la fabrica de explozibili\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Articole » Ursula von der Leyen, în vizită în Serbia pentru a arăta solidaritatea UE după deflagraţia de la fabrica de explozibili\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nUrsula von der Leyen, în vizită în Serbia pentru a arăta solidaritatea UE după deflagraţia de la fabrica de explozibili\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n17 dec. 2026 \r\n\r\n\r\n\r\n\r\nRedacția &bull;\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nScreenshot\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nPreşedinta Comisiei Europene, Ursula von der Leyen, a sosit joi în Serbia pentru a arăta solidaritatea UE după deflagraţia produsă la sfârşitul săptămânii trecute la o fabrică de explozibili de lângă Belgrad, în care şi-au pierdut viaţa cel puţin 14 persoane, relatează Agerpres.\nÎn prima sa vizita de la înfrângerea naţionalistului Aleksandar Vucic în alegerile legislative din octombrie de către mişcarea studenţească, Von der Leyen urmează să se întâlnească cu preşedintele interimar Aleksandar…",
       "stazeno": "2026-12-17T17:33:02.519Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-508eb72e1e187c0f",
-    "zachyceno": "2026-12-17T17:32:58.020Z",
-    "publikovano": "2026-12-17T17:17:16.000Z",
-    "zdroj": {
-      "nazev": "Deník N",
-      "url": "https://denikn.cz/2293295/vyvoj-boju-1757-den-ukrajinske-zajatce-po-nejvetsi-vymene-ceka-doma-rodina-rusy-vyslechy-a-mozna-i-navrat-na-frontu/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Vývoj bojů (1757. den): Ukrajinské zajatce po největší výměně čeká doma rodina, Rusy výslechy a možná i návrat na frontu",
-    "titulekPuvodni": "Vývoj bojů (1757. den): Ukrajinské zajatce po největší výměně čeká doma rodina, Rusy výslechy a možná i návrat na frontu",
-    "shrnuti": "Před Vánoci došlo k největší výměně válečných zajatců od začátku velké války. Do vlasti se vrátilo přes tisíc Ukrajinců a Rusů. Ruské válečné zajatce však po návratu nečeká nic příjemného. Ukrajinci vyprávěli, jak je Rusové bili a bránili jim v kontaktu s rodinami. Střela Flamingo údajně urazila tém",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "dron+zasahl",
-      "dron",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Vývoj bojů (1757. den): Ukrajinské zajatce po největší výměně čeká doma rodina, Rusy výslechy a možná i návrat na frontu &mdash; Deník N\nVýměna 502 zajatců z ukrajinské i ruské strany. Foto: Volodymyr Zelenskyj, X\nVíce o poslechu Deníku N\nPřidat Deník N mezi oblíbené zdroje\nPřed Vánoci došlo k největší výměně válečných zajatců od začátku velké války. Do vlasti se vrátilo přes tisíc Ukrajinců a Rusů.\nRuské válečné zajatce však po návratu nečeká nic příjemného.\nUkrajinci vyprávěli, jak je Rusové bili a bránili jim v kontaktu s rodinami.\nStřela Flamingo údajně urazila téměř 2200 kilometrů a zasáhla továrnu v Permu.\nGraf dne: počet vypuštěných klasických dronů Geraň-2 výrazně klesl.\nMapa dne: projekt DeepState UA porovnal svou mapu s Gerasimovovou.\nVidea dne: litevský ministr byl u vjezdu do Záporoží; o videu ženy na zakouřeném balkoně po ruském útoku budeme mluvit, ale neukážeme ho; Ukrajinci mají vychytávku, díky níž vidí až za roh.\nInformace v textu jsou shrnutím událostí za středu 16. prosince. V tuto chvíli už situace na některých místech může být jiná.\nV úterý a ve středu došlo k největší výměně válečných zajatců od začátku plnoformátové invaze na Ukrajinu. Do vlasti se celkem…",
-      "stazeno": "2026-12-17T17:33:03.354Z",
       "stav": 200
     }
   }
