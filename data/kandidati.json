@@ -1585,20 +1585,85 @@
     }
   },
   {
-    "id": "k-437b212691a30aaf",
-    "zachyceno": "2026-11-30T08:03:28.256Z",
-    "publikovano": "2026-11-30T04:22:00.000Z",
+    "id": "k-c7a200eefe1c6549",
+    "zachyceno": "2026-12-21T05:32:39.574Z",
+    "publikovano": null,
     "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45561371-nocny-alarm-w-polsce-w-zamosciu-wyly-syreny",
+      "nazev": "RTL Today (Lucembursko)",
+      "url": "https://today.rtl.lu/news/luxembourg/which-luxembourg-municipalities-allow-fireworks-in-2026-247847461",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Nocny alarm w Polsce. W Zamościu wyły syreny",
-    "titulekPuvodni": "Nocny alarm w Polsce. W Zamościu wyły syreny",
-    "shrnuti": "W nocy do osób przebywających na terenie województwa lubelskiego wysłano alert RCB informujący o zagrożeniu atakiem z powietrza. Z późniejszego komunikatu Dowództwa Operacyjnego Rodzajów Sił Zbrojnych wynikało, że nie doszło do naruszenia przestrzeni powietrznej Polski.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "New Year's Eve Which Luxembourg municipalities allow fireworks in 2026?",
+    "titulekPuvodni": "New Year's Eve Which Luxembourg municipalities allow fireworks in 2026?",
+    "shrnuti": "",
+    "kodZeme": "LU",
+    "zeme": "Lucembursko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "fire+munic"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "New Year's Eve: Which Luxembourg municipalities allow fireworks in 2026? - RTL Today\nNew Year's Eve Which Luxembourg municipalities allow fireworks in 2026?\nRTL Lëtzebuerg\nadapted for RTL Today\nWith New Year's Eve approaching, RTL is asking Luxembourg's municipalities to clarify their fireworks rules for 2026, giving residents a guide to what is and is not permitted in their commune.\nPublished: 16.12.26 12:55\n© RTL Grafik\nSetting off fireworks is a popular New Year's Eve tradition,⁬ but regulations vary across Luxembourg's communes.﻿ As the holiday approaches,︃ RTL is tracking local policies to keep the public informed.‬\nIn recent years,⁬ a growing number of municipalities have banned fireworks and other pyrotechnics on account of safety,︂ environmental, and animal welfare concerns.‬\nTo provide a comprehensive guide,︈ RTL is asking all municipalities to clarify their regulations for the 2026 New Year's Eve celebrations.⁫ Authorities are invited to specify whether fireworks are entirely prohibited,︄ limited to specific timeframes and conditions,⁮ or permitted without limitation.⁤\nYou can find the complete list and map at the bottom of this article.\nEnforcement and penalties\nThe use…",
+      "stazeno": "2026-12-21T05:32:41.696Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-eb6138499e441a9c",
+    "zachyceno": "2026-12-21T05:32:40.064Z",
+    "publikovano": "2026-12-21T05:21:39.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/pocet-obeti-vybuchov-v-barici-sa-zrejme-zvysi-vlada-prizvala-medzinarodny-vysetrovaci-tim?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Počet obetí výbuchov v Bariči sa zrejme zvýši. Vláda prizvala medzinárodný vyšetrovací tím",
+    "titulekPuvodni": "Počet obetí výbuchov v Bariči sa zrejme zvýši. Vláda prizvala medzinárodný vyšetrovací tím",
+    "shrnuti": "Do Srbska pricestuje tím rýchlej reakcie agentúry EÚ pre justičnú spoluprácu Eurojust.",
+    "kodZeme": "RS",
+    "zeme": "Srbsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-21T05:32:41.914Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-3d12dd43162b6cd3",
+    "zachyceno": "2026-12-21T05:03:15.814Z",
+    "publikovano": "2026-12-21T05:00:22.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/imagini-cu-avioanele-f-16-ucrainene-avariate-in-lupta-reparate-in-belgia-romania-ar-urma-sa-isi-extinda-capacitatea-de-mentenanta-4088861",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Imagini cu avioanele F-16 ucrainene avariate în luptă, reparate în Belgia. România ar urma să își extindă capacitatea de mentenanță",
+    "titulekPuvodni": "Imagini cu avioanele F-16 ucrainene avariate în luptă, reparate în Belgia. România ar urma să își extindă capacitatea de mentenanță",
+    "shrnuti": "Fragmentele dronelor rusești doborâte de aviația ucraineană provoacă avarii semnificative motoarelor și fuselajelor avioanelor de luptă F-16. Televiziunile publice din Belgia și Țările de Jos au difuzat imagini din hangarele în care sunt reparate aeronavele ucrainene, dezvăluind amploarea problemelo",
+    "kodZeme": "BE",
+    "zeme": "Belgie",
     "kategorie": [
       "drony"
     ],
@@ -1606,18 +1671,214 @@
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "atakiem z powietrza",
-      "narusz+przestrzeni powietrzn"
+      "fragment+dron",
+      "dron",
+      "drone"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "narusz+przestrzeni powietrzn"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Alarm powietrzny w Polsce. Województwo lubelskie było zagrożone uderzeniem z powietrza - rp.pl\n\r\n⏎\nReklama\nWydarzenia\nŚwiat\nKonflikty zbrojne\nNocny alarm w Polsce. W Zamościu wyły syreny\nW nocy do osób przebywających na terenie województwa lubelskiego wysłano alert RCB informujący o zagrożeniu atakiem z powietrza. Z późniejszego komunikatu Dowództwa Operacyjnego Rodzajów Sił Zbrojnych wynikało, że nie doszło do naruszenia przestrzeni powietrznej Polski.\nAktualizacja:\n30.11.2026 06:43\nPublikacja:\n30.11.2026 05:22\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nFoto: Adobe Stock\nReklama\nReklama\nReklama\nArtur Bartkiewicz\n„UWAGA! UWAGA! UWAGA! Zagrożenie atakiem z powietrza. Znajdź bezpieczne miejsce. Stosuj się do poleceń służb. Oczekuj dalszych komunikatów” – alert o takiej treści trafił do odbiorców na terenie powiatów włodawskiego, łęczyńskiego, świdnickiego, chełmskiego, krasnostawskiego i Chełma. Nieco później taki sam alert otrzymali mieszkańcy powiatów hrubieszowskiego, zamojskiego, tomaszowskiego, biłgorajskiego i Zamościa.\nReklama\nReklama\nW Zamościu włączono syreny alarmowe.\nAlarm o zagrożeniu atakiem z powietrza odwołano w województwie lubelskim po ok.…",
-      "stazeno": "2026-11-30T08:03:29.892Z",
+      "text": "Imagini cu avioanele F-16 ucrainene avariate în luptă, reparate în Belgia. România ar urma să își extindă capacitatea de mentenanță | Digi24\nHOME\nȘtiri\nExterne\nImagini cu avioanele F-16 ucrainene avariate în luptă, reparate în Belgia. România ar urma să își extindă capacitatea de mentenanță\nVideo Imagini cu avioanele F-16 ucrainene avariate în luptă, reparate în Belgia. România ar urma să își extindă capacitatea de mentenanță\nData publicării: 21.12.2026 07:00\nFoto: captură video NOS Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nDin articol\nO problemă suplimentară: vechimea avioanelor F-16 România ar urma să își extindă capacitatea de reparare a avioanelor F-16 ucrainene\nFragmentele dronelor rusești doborâte de aviația ucraineană provoacă avarii semnificative motoarelor și fuselajelor avioanelor de luptă F-16. Televiziunile publice din Belgia și Țările de Jos au difuzat imagini din hangarele în care sunt reparate aeronavele ucrainene, dezvăluind amploarea problemelor tehnice cu care se confruntă acestea, relatează publicația militară Militarnyi.\nImaginile difuzate de televiziunile VRT și NOS prezintă aeronave parțial demontate, cu aripile…",
+      "stazeno": "2026-12-21T05:03:16.472Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-cd3a9f6707c7abb7",
+    "zachyceno": "2026-12-21T05:03:12.888Z",
+    "publikovano": "2026-12-21T04:59:00.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/audio-podcast-5-59-rusko-spotrebovava-kanonenfutr-jako-pred-sto-lety-rekrutuje-i-filipince-323290",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Rusko spotřebovává „kanónenfutr“ jako před sto lety. Rekrutuje i Filipínce",
+    "titulekPuvodni": "Rusko spotřebovává „kanónenfutr“ jako před sto lety. Rekrutuje i Filipínce",
+    "shrnuti": "Hlásili se prý na práci uklízečů, teď na ně ale v ruské armádě má čekat nasazení přímo do bojů proti Ukrajině. Případ skupinky Filipínců, kteří žádají svou vládu o pomoc, ale zapadá do širšího vzorce verbování Ruska v zahraničí.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "vojsko",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "armad+nasazen",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Rusko spotřebovává „kanónenfutr“ jako před sto lety. Rekrutuje i Filipínce - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nRusko spotřebovává „kanónenfutr“ jako před sto lety. Rekrutuje i Filipínce\nMartin Jonáš , Pavel Vondra\nvybrat autory ke sledování\neBook\nSdílet\nFoto: Profimedia.cz\nV ruské armádě přibývají rekruti z Filipín. Na snímku z prosincové tiskové konference ukazuje příbuzný fotku svého bratra.\n5:59\nČlánek\n„Prosím, pomozte nám vrátit se domů.“ Tak zněla výzva skupinky Filipínců, kteří se oblečeni v ruských uniformách nedávno obrátili ve videovzkazu na prezidenta své země. Tvrdí, že přestože náboráři slibovali práci uklízečů, teď jsou připravováni do boje. Filipínců se však do ruské armády dostává více, upozorňuje expert přímo z Filipín.\nCo v dnešní epizodě 5:59 také uslyšíte\nJakých metod a zranitelností využívá Rusko při snaze získávat na Filipínách muže do své armády válčící na Ukrajině.\nŽe podle filipínského analytika Joseho Antonia Custodia hrají roli i zásadní obraty v zahraniční politice jeho vlasti.\nJakými způsoby se úřady na Filipínách snaží verbování svých občanů předcházet a proč to ne vždy slaví úspěch.\nReklama\nRusko pro svou válku na Ukrajině, kterou…",
+      "stazeno": "2026-12-21T05:03:16.841Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-54954ca31ae83bec",
+    "zachyceno": "2026-12-21T04:33:21.526Z",
+    "publikovano": "2026-12-21T04:30:52.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
+    "titulekPuvodni": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
+    "shrnuti": "Attendu, lundi, auprès du contingent français de la Force intérimaire des Nations unies au Liban, qui prépare son retrait, le président de la République s’est beaucoup investi dans le pays. Mais depuis sa visite triomphale d’août 2020, deux jours après l’explosion du port de Beyrouth, le poids de la",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
+      "stazeno": "2026-12-21T04:33:22.424Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-b42ccdc939c10db9",
+    "zachyceno": "2026-12-21T04:33:20.248Z",
+    "publikovano": "2026-12-21T04:09:14.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/inland/roewekamp-explosionen-serbien-100.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+    "titulekPuvodni": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+    "shrnuti": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotage",
+      "explosion"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden | tagesschau.de\nHauptnavigation\nNebennavigation\nInhalt\nFußzeile\nVernetzung der Sicherheitsbehörden\nRöwekamp fordert gemeinsames Lagezentrum\nStand: 21.12.2026 • 05:09 Uhr\nUS-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.\nDer Vorsitzende des Verteidigungsausschusses im Bundestag, Thomas Röwekamp, fordert angesichts der Bedrohung durch Sabotageakte ein gemeinsames Lagezentrum aller deutschen Sicherheitsbehörden. Er verwies dabei auch auf die Explosion in einer Sprengstofffabrik in Serbien, hinter der US-Geheimdienste Medienberichten zufolge Russland vermuten. \"Der Vorfall bestärkt mich in der Überzeugung, dass wir uns gemeinsam mit unseren Partnern noch besser schützen und konsequent auf neue Formen der Bedrohung einstellen müssen\", sagte der CDU-Politiker dem Redaktionsnetzwerk Deutschland (RND).\nDas umfasse insbesondere auch zivile und industrielle Infrastruktur. \"Dafür brauchen wir dringend ein gemeinsames Lagezentrum aller…",
+      "stazeno": "2026-12-21T04:33:22.632Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-16befd1b35f025af",
+    "zachyceno": "2026-12-21T04:02:55.388Z",
+    "publikovano": "2026-12-21T04:00:00.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000355229/die-eu-ermittler-kommen-nach-den-explosionen-am-montag-nach-serbien?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Die EU-Ermittler kommen nach den Explosionen am Montag nach Serbien",
+    "titulekPuvodni": "Die EU-Ermittler kommen nach den Explosionen am Montag nach Serbien",
+    "shrnuti": "Die USA und Russland beschuldigen sich wechselseitig der Sabotage in der Sprengstofffabrik in Serbien. Indes könnte die Zahl der Todesopfer weiter steigen",
+    "kodZeme": "US",
+    "zeme": "USA",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotage",
+      "explosion"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Die EU-Ermittler kommen nach den Explosionen am Montag nach Serbien - Serbien - derStandard.at › International \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAufräumarbeiten am Ort der Katastrophe.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nDie Straße ins Dorf Barič bleibt nach der Explosion am 12. Dezember in der Sprengstofffabrik Prva Iskra – bei der 16 Menschen ums Leben kamen und mehr als 1700 verletzt wurden – als „rote Zone“ gesperrt. Es gibt weiterhin weder Strom noch Wasser. Die Anwohner sind teilweise zurückgekehrt und beginnen, ihre Häuser zu reparieren. Am Montag wird mit der Bewertung der Sachschäden begonnen. Tausend Kubikmeter Abfall wurden bereits abtransportiert.\n\r\n\r\n\r\n\r\nWillkommen bei DER STANDARD\n\r\n\r\nSie entscheiden darüber, wie Sie unsere Inhalte nutzen wollen. Ihr Gerät erlaubt uns derzeit leider nicht, die entsprechenden Optionen anzuzeigen. \r\n\r\nBitte deaktivieren Sie sämtliche Hard- und Software-Komponenten, die in der Lage sind Teile unserer Website zu blockieren. Z.B. Browser-AddOns wie Adblocker oder auch netzwerktechnische…",
+      "stazeno": "2026-12-21T04:02:57.471Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-b82ba1be437df188",
+    "zachyceno": "2026-12-21T02:33:00.041Z",
+    "publikovano": "2026-12-21T02:27:05.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+    "titulekPuvodni": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+    "shrnuti": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artillerie-Geschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
+    "kodZeme": null,
+    "zeme": null,
+    "kategorie": [
+      "sabotaz",
+      "nato"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion",
+      "nato"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus | tagesschau.de\nHauptnavigation\nNebennavigation\nInhalt\nFußzeile\nNach Explosionen in Serbien\nPolens TNT-Fabrik im Fokus\nStand: 21.12.2026 • 03:27 Uhr\nDie Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artillerie-Geschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt.\nVon Palina Milling , ARD Warschau\nDie Nitro-Chem-Fabrik liegt am Rand der polnischen Stadt Bydgoszcz, umgeben von Wald, Industrie- und Gewerbebauten. Der Chemieproduzent ist unerwartet in den Fokus der Medien geraten: Nach der Zerstörung der serbischen Fabrik durch Explosionen vor etwas mehr als einer Woche kam die Frage auf, wer sonst den TNT-Sprengstoff für Europas Waffenindustrie herstellt.\nEs stellte sich heraus: Die Nitro-Chem ist der einzige Hersteller, den die EU hat. Wie wird dieser wichtige Produktionsstandort eigentlich geschützt? Jacek Dobrzynski, Sprecher des polnischen Geheimdienstkoordinators, sagte, man behalte die Lage genau im Blick. \"Vor allem analysieren und antizipieren die Geheimdienste mögliche Gefahren sehr eingehend und gewissenhaft, um ihnen…",
+      "stazeno": "2026-12-21T02:33:02.882Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-6a0fff1f934006ab",
+    "zachyceno": "2026-12-21T02:33:01.680Z",
+    "publikovano": "2026-12-21T02:07:30.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+    "titulekPuvodni": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+    "shrnuti": "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention provisoire.",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberattaque",
+      "cyber"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
+      "stazeno": "2026-12-21T02:33:03.486Z",
       "stav": 200
     }
   },
@@ -1652,6 +1913,39 @@
     "vyrez": {
       "text": "Partisans destroy transformer supplying electricity to Russian airborne forces base in Novorossiysk\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nMonday, 21 December 2026, 01:02\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nAgents of the &ldquo;ATESH&rdquo; partisan movement carried out a sabotage operation in Novorossiysk, in the Krasnodar Krai of the Russian Federation, putting a distribution transformer out of action.\nAccording to Ukrinform, &ldquo;ATESH&rdquo; reported this on Telegram .\n\r\n\r\n<script async src=\"https://telegram.org/js/telegram-widget.js?24\" data-telegram-post=\"atesh_ua/12556\" data-width=\"100%\"></script>\n\r\n\r\n\r\n\r\n\r\n\r\n\"It was this node that ensured a stable power supply to the local network in an area where key…",
       "stazeno": "2026-12-20T23:02:40.530Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-c893187529f603ec",
+    "zachyceno": "2026-12-21T00:02:53.988Z",
+    "publikovano": "2026-12-20T20:53:13.000Z",
+    "zdroj": {
+      "nazev": "France 24 (anglicky)",
+      "url": "https://www.france24.com/en/investigation-reveals-french-students-sent-to-help-israeli-army",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Investigation reveals French students sent to help Israeli army",
+    "titulekPuvodni": "Investigation reveals French students sent to help Israeli army",
+    "shrnuti": "French media outlet Disclose has revealed that French schoolchildren have been helping the Israeli army as part of organised school trips. More than 150 pupils from private Jewish schools receiving French state funding have reportedly volunteered on Israeli military bases since the October 7 attacks",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "vojsko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "soldiers deployed",
+      "soldiers+deployed"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Investigation reveals French students sent to help Israeli army - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: Disclose reveals French students sent to help Israeli army © france24\n09:24\nVideo content\nVideo\nInvestigation reveals French students sent to help Israeli army\nIssued on: 20/12/2026 - 21:53 Modified: 20/12/2026 - 21:58\nShare\nFrench media outlet Disclose has revealed that French schoolchildren have been helping the Israeli army as part of organised school trips. More than 150 pupils from private Jewish schools receiving French state funding have reportedly volunteered on Israeli military bases since the October 7 attacks. Their tasks included repairing tanks and preparing supplies for soldiers deployed in Gaza. The trips took place during school time, with some of the supervising teachers paid by the French state. French Education Minister Édouard Geffray has ordered an administrative…",
+      "stazeno": "2026-12-21T00:02:56.867Z",
       "stav": 200
     }
   },
@@ -10209,315 +10503,6 @@
     "vyrez": {
       "text": "Drone explodes near Russia's Lipetsk-2 air base | Ukrainska Pravda\nPhoto: Astra\nAn explosion was recorded near the Lipetsk-2 air base in Russia's Lipetsk Oblast on 17 December.\nSource: Astra and Supernova+ Telegram channels\nDetails: The governor of Lipetsk Oblast issued a \"red alert\" level for a potential drone attack.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nEyewitnesses filmed the destruction of a drone.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nOSINT analysts from Astra established that the drone had exploded in the village of Kosyrivka, several kilometres south of the local Lipetsk-2 air base.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.\n\r\nSupport our work on Patreon \r\n\r\n\r\n\r\n\r\n\r\nYour support helps us keep reporting from Ukraine and making stories like this one accessible to readers around the world.\n\r\nBecome a Patreon supporter and help independent journalism reach beyond Ukraine.\n\r\nSupport our work on Patreon \r\n\r\n\r\n\r\n\r\n\r\nSince the first day of Russia's full-scale invasion, we've helped international…",
       "stazeno": "2026-12-18T06:32:44.269Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-9cc917b4c66200d5",
-    "zachyceno": "2026-12-17T21:32:48.647Z",
-    "publikovano": "2026-12-17T21:08:49.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/un-alt-incendiu-la-o-uzina-militara-din-serbia-la-krusik-se-depoziteaza-1-300-de-tone-de-explozivi-4085227",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Un alt incendiu la o uzină militară din Serbia. La Krusik se depozitează 1.300 de tone de explozivi",
-    "titulekPuvodni": "Un alt incendiu la o uzină militară din Serbia. La Krusik se depozitează 1.300 de tone de explozivi",
-    "shrnuti": "Încă un incendiu s-a produs în Serbia, într-o zonă expusă pericolului maxim. Astăzi a izbucnit un incendiu la o substație situată în apropierea uzinei de apărare Krušik, unde sunt depozitate aproximativ 1.300 de tone de explozivi, relatează ukrmedia.news.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explozi"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Un alt incendiu la o uzină militară din Serbia. La Krusik se depozitează 1.300 de tone de explozivi | Digi24\nHOME\nȘtiri\nExterne\nUn alt incendiu la o uzină militară din Serbia. La Krusik se depozitează 1.300 de tone de explozivi\nVideo Un alt incendiu la o uzină militară din Serbia. La Krusik se depozitează 1.300 de tone de explozivi\nData publicării: 17.12.2026 23:08\nUzina de armament Krusik. Foto: krusik.rs Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nDin articol\nDe ce incidentul a stârnit îngrijorare sporită\nÎncă un incendiu s-a produs în Serbia, într-o zonă expusă pericolului maxim.  Astăzi a izbucnit un incendiu la o substație situată în apropierea uzinei de apărare Krušik , unde sunt depozitate aproximativ 1.300 de tone de explozivi, relatează ukrmedia.news .\nIncendiul a izbucnit pe terenul întreprinderii de apărare Krušik din orașul sârb Valjevo, atrăgând o atenție sporită din cauza depozitării a aproximativ 1.300 de tone de explozivi în acel loc. Conform informațiilor preliminare, aprinderea a avut loc la o substație de transformare externă situată lângă intrarea în fabrică, lăsând o parte a orașului temporar fără energie electrică. Pentru a…",
-      "stazeno": "2026-12-17T21:32:52.408Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-3b7dd5a0c1403949",
-    "zachyceno": "2026-12-17T20:32:46.832Z",
-    "publikovano": "2026-12-17T20:26:23.000Z",
-    "zdroj": {
-      "nazev": "Denník N (Slovensko)",
-      "url": "https://dennikn.sk/5919168/rozsiahly-kyberutok-na-orlen-vyradil-aj-cerpacky-na-slovensku-v-polsku-sa-spekuluje-o-ruskej-stope/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rozsiahly kyberútok na Orlen vyradil aj čerpačky na Slovensku. V Poľsku sa špekuluje o ruskej stope",
-    "titulekPuvodni": "Rozsiahly kyberútok na Orlen vyradil aj čerpačky na Slovensku. V Poľsku sa špekuluje o ruskej stope",
-    "shrnuti": "Po kyberútoku Orlen zatvoril všetky pumpy na Slovensku a v Litve. V Česku obmedzil veľkoobchodný predaj palív. V Poľsku pozastavil obchodovanie s plynom na burze. Rafinéria v Płocku ďalej vyrába. Orlen hovorí o útoku „pravdepodobne z východu“. Úrady pôvodcu zatiaľ neurčili. Poľský koncern Orlen sa v",
-    "kodZeme": "SK",
-    "zeme": "Slovensko",
-    "kategorie": [
-      "kyber",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberutok",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-17T20:32:48.620Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-9a1166ceac2214fc",
-    "zachyceno": "2026-12-17T20:32:46.816Z",
-    "publikovano": "2026-12-17T20:20:39.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/rumunsko-od-neskoreho-novembra-zmarilo-viacero-ruskom-koordinovanych-sabotazi?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rumunsko od neskorého novembra zmarilo viacero Ruskom koordinovaných sabotáží",
-    "titulekPuvodni": "Rumunsko od neskorého novembra zmarilo viacero Ruskom koordinovaných sabotáží",
-    "shrnuti": "Krajina je terčom hybridnej vojny.",
-    "kodZeme": "RO",
-    "zeme": "Rumunsko",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotaz",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-17T20:32:48.829Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-8c96170a06b1e3a8",
-    "zachyceno": "2026-12-18T05:32:43.555Z",
-    "publikovano": "2026-12-17T20:16:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068280/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Church damaged and people injured in Russian attack on Dnipro – photos",
-    "titulekPuvodni": "Church damaged and people injured in Russian attack on Dnipro – photos",
-    "shrnuti": "A Russian drone strike on Dnipro on 17 December caused a fire in a car park and damaged a church, an office building and residential windows. Two people were taken to hospital.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Three injured and church damaged in Russian drone attack on Dnipro | Ukrainska Pravda\nA church. Photo: Dnipropetrovsk Oblast Military Administration\nRussian forces attacked Dnipro with drones on 17 December, injuring three people. A fire has broken out in a car park and a church has been damaged.\nSource: Oleksandr Hanzha , Head of Dnipropetrovsk Oblast Military Administration; Dnipro Mayor Borys Filatov\nQuote from Hanzha: \"Early reports indicate that one person has been injured in an attack on Dnipro.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nA car on fire\n\r\n\r\n\r\nPhoto: Dnipropetrovsk Oblast Military Administration\r\n\r\n\r\n\r\nCars are on fire in a car park. A church, an office building and windows in several buildings have been damaged.\"\n\r\n\r\n\r\nA fire\n\r\n\r\n\r\nPhoto: Dnipropetrovsk Oblast Military Administration\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.\n\r\nSupport our work on Patreon \r\n\r\n\r\n\r\n\r\n\r\nYour support helps us keep reporting from Ukraine and making stories like this one…",
-      "stazeno": "2026-12-18T05:32:44.339Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0dacf48d5564a3a7",
-    "zachyceno": "2026-12-17T20:32:46.862Z",
-    "publikovano": "2026-12-17T20:15:03.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-orlen-spolka-zalezna-zamyka-wszystkie-stacje-paliw-na-slowacji-st9394371",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Orlen zamyka stacje paliw na Słowacji. Poważne konsekwencje cyberataku",
-    "titulekPuvodni": "Orlen zamyka stacje paliw na Słowacji. Poważne konsekwencje cyberataku",
-    "shrnuti": "Słowacka spółka zależna polskiego koncernu Orlen zamknęła w czwartek wszystkie swoje stacje paliw w kraju - poinformowała w czwartek agencja TASR. Decyzja została podjęta po cyberataku na koncern i obowiązuje do odwołania.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "cyberatak",
-      "cyber"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Cyberatak na Orlen. Spółka zależna zamyka wszystkie stacje paliw na Słowacji | TVN24 Biznes\nBiznes\nSUBSKRYBUJ Przejdź do\nSzukaj\nZnaleziono 0 materiałów zawierających:\nRedakcja poleca:\nZobacz więcej wyników\nMoje konto\nOglądaj dalej\nObserwowane\nNewslettery\nPreferencje treści\nMoje zakupy i karty\nSklep\nZrealizuj voucher\nPomoc\nZgłoś problem\nEdytuj dane\nWyloguj się\nZaloguj się\nMenu\nZamknij\nOglądaj TVN24\nNajnowsze\nNotowania\nPieniądze\nNieruchomości\nRynki\nDla firm\nWięcej\nPrawo\nZe świata\nTech\nHandel\nMoto\nDla seniora\nTurystyka\nCzytaj\nSłuchaj\nOglądaj\nProblemy z płatnością kartą na stacjach paliw Orlen\nŹródło zdj. gł.: PAP/Marcin Obara\nPosłuchaj artykułu Czyta lektor AI\nWykup subskrypcję TVN24+, aby posłuchać artykułu. Masz subskrypcję? Zaloguj się.\nDowiedz się więcej\nUdostępnij Facebook Kopiuj link\nDodaj do preferowanych źródeł w Google Dodaj nas do listy preferowanych źródeł w Google, aby nasze materiały częściej pojawiały się w Twoich wynikach wyszukiwania.\nSłowacka spółka zależna polskiego koncernu Orlen zamknęła w czwartek wszystkie swoje stacje paliw w kraju - poinformowała w czwartek agencja TASR. Decyzja została podjęta po cyberataku na koncern i obowiązuje do odwołania.\n\"Intensywnie…",
-      "stazeno": "2026-12-17T20:32:48.890Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-6af578ed6f2f42ee",
-    "zachyceno": "2026-12-17T20:32:45.728Z",
-    "publikovano": "2026-12-17T20:15:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-svet/rumunsko-prekazilo-nekolik-pokusu-o-sabotaz-za-planovanymi-utoky-ma-stat-moskva_2612172115_bod",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rumunsko překazilo několik pokusů o sabotáž. Za plánovanými útoky má stát Moskva",
-    "titulekPuvodni": "Rumunsko překazilo několik pokusů o sabotáž. Za plánovanými útoky má stát Moskva",
-    "shrnuti": "Rumunské úřady překazily ruské pokusy o sabotáže několika vojenských objektů, oznámilo ve čtvrtek tamní ministerstvo obrany. Informovaly o tom agentura Reuters a ruskojazyčná verze stanice BBC. Mezi zamýšlenými terči byly například energetická infrastruktura nebo továrny na výrobu výbušnin.",
-    "kodZeme": "RO",
-    "zeme": "Rumunsko",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotaz",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-17T20:32:49.227Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-ba65663c4454d1a1",
-    "zachyceno": "2026-12-17T20:03:30.765Z",
-    "publikovano": "2026-12-17T19:54:34.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-evropska-unie-po-explozich-poskytne-srbsku-60-milionu-eur-323263",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Evropská unie po explozích poskytne Srbsku 60 milionů eur",
-    "titulekPuvodni": "Evropská unie po explozích poskytne Srbsku 60 milionů eur",
-    "shrnuti": "Srbsko dostane od Evropské unie po výbuchu v továrně na munici finanční podporu na vyčištění oblastí a opětovné vybudování infrastruktury.",
-    "kodZeme": "EU",
-    "zeme": "EU",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "explozi",
-      "explozich",
-      "vybuch+munic"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Evropská unie po explozích poskytne Srbsku 60 milionů eur - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nEvropská unie po explozích poskytne Srbsku 60 milionů eur\nČTK\n1:40\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Reuters\nVýbuchy ve městě Barič zabily 14 lidí a více než 1800 osob zranily.\n20:54\nSrbsko dostane od Evropské unie po výbuchu v továrně na munici finanční podporu na vyčištění oblastí a opětovné vybudování infrastruktury.\nČlánek\nEvropská unie poskytne Srbsku 60 milionů eur (téměř 1,5 miliardy korun) na odstranění následků po sobotních explozích v továrně na výbušniny, řekla podle agentury AFP při návštěvě zasažené země předsedkyně Evropské komise Ursula von der Leyenová. Výbuchy ve městě Barič zabily 14 lidí a více než 1800 osob zranily.\nReklama\nVon der Leyenová již dříve informovala, že Srbsko po tragédii aktivovalo unijní mechanismus civilní ochrany, který umožňuje státům Evropské unie a zapojeným zemím vzájemně si pomáhat při katastrofách a mimořádných událostech.\n„Uvolníme 60 milionů eur na vyčištění postižených oblastí, na opětovné vybudování poškozené infrastruktury a na podporu pracovníků, které tragédie zasáhla, a jejich rodin,“ uvedla…",
-      "stazeno": "2026-12-17T20:03:34.792Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-98172d24ff0d8e45",
-    "zachyceno": "2026-12-17T20:03:32.180Z",
-    "publikovano": "2026-12-17T19:49:56.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/unia-vycleni-pre-srbsko-285-milionov-eur-na-reformy-a-obnovu-po-vybuchu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Únia vyčlení pre Srbsko 285 miliónov eur na reformy a obnovu po výbuchu",
-    "titulekPuvodni": "Únia vyčlení pre Srbsko 285 miliónov eur na reformy a obnovu po výbuchu",
-    "shrnuti": "Výbuch nastal v továrni Prva Iskra.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-17T20:03:35.640Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-69770077f0818a9e",
-    "zachyceno": "2026-12-17T19:32:53.579Z",
-    "publikovano": "2026-12-17T19:30:34.000Z",
-    "zdroj": {
-      "nazev": "ČT24 — hlavní zprávy",
-      "url": "https://ct24.ceskatelevize.cz/clanek/svet/orlen-kvuli-kybernetickemu-utoku-uzavrel-cerpaci-stanice-na-slovensku-380577",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Orlen kvůli kybernetickému útoku uzavřel čerpací stanice na Slovensku",
-    "titulekPuvodni": "Orlen kvůli kybernetickému útoku uzavřel čerpací stanice na Slovensku",
-    "shrnuti": "Energetická skupina Orlen ve čtvrtek kvůli kybernetickému útoku uzavřela všechny své čerpací stanice na Slovensku. Opatření platí do odvolání. Mluvčí společnosti Klaudiu Hrdličkovou citovala slovenská média. Orlen o kybernetickém útoku informoval už dříve během dne, problémy hlásil také z Česka, Pol",
-    "kodZeme": "SK",
-    "zeme": "Slovensko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kybernetickem utok",
-      "kybernetickemu utok",
-      "kybernetick"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Orlen kvůli kybernetickému útoku uzavřel čerpací stanice na Slovensku — ČT24 — Česká televize\nŽivé vysílání\nTV program\nPočasí\nTeletext\nE-shop\nVše o ČT\nTV poplatky\nKontakty\nSpravovat účet\nOblíbené pořady\nRozkoukaná videa\nPřihlásit se do TV\nOdhlásit se\nDůležité\nKongres přehlasoval Trumpovo veto, resort musí zveřejnit další Epsteinovy spisy Zobrazit\nOrlen kvůli kybernetickému útoku uzavřel čerpací stanice na Slovensku\nČTK\n, ag\npřed 2 m minutami | Zdroj: ČTK\nIlustrační foto\nZdroj: ČT24\nEnergetická skupina Orlen ve čtvrtek kvůli kybernetickému útoku uzavřela všechny své čerpací stanice na Slovensku. Opatření platí do odvolání. Mluvčí společnosti Klaudiu Hrdličkovou citovala slovenská média. Orlen o kybernetickém útoku informoval už dříve během dne, problémy hlásil také z Česka, Polska nebo Litvy.\nPřipravujeme podrobnosti.\nŠtítky\nSvět\nEkonomika\nSlovensko\nČesko\nPolsko\nLitva\nOrlen\nKybernetický útok\nČerpací stanice\nEnergetika\nStanice\nOpatření\nSpolečnost\nKybernetické útoky\nVýběr redakce\nVýběr\nHlavní události\nVýběr redakce\nOrlen kvůli kybernetickému útoku uzavřel čerpací stanice na Slovensku\npřed 2 m minutami\nKongres přehlasoval Trumpovo veto, ministerstvo musí zveřejnit další Epsteinovy…",
-      "stazeno": "2026-12-17T19:32:56.995Z",
       "stav": 200
     }
   }
