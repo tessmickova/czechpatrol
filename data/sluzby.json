@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-21T14:33:11.717Z",
+  "aktualizovano": "2026-12-21T15:03:03.295Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -9,7 +9,7 @@
         {
           "nazev": "Increased HTTP Errors in Amsterdam",
           "odkaz": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
-          "aktualizovano": "2026-12-21T14:27:36.070Z"
+          "aktualizovano": "2026-12-21T14:43:32.942Z"
         },
         {
           "nazev": "Incorrect geo location for some Cloudflare WARP users",
@@ -28,26 +28,26 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-21T14:33:11.717Z",
+      "zkontrolovano": "2026-12-21T15:03:03.295Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "nezjisteno",
-      "popis": null,
+      "stav": "provoz",
+      "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-21T14:33:11.717Z",
-      "chyba": "The operation was aborted due to timeout"
+      "zkontrolovano": "2026-12-21T15:03:03.295Z",
+      "chyba": null
     },
     {
       "klic": "discord",
-      "stav": "nezjisteno",
-      "popis": null,
+      "stav": "provoz",
+      "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-21T14:33:11.717Z",
-      "chyba": "The operation was aborted due to timeout"
+      "zkontrolovano": "2026-12-21T15:03:03.295Z",
+      "chyba": null
     }
   ]
 }
