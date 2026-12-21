@@ -17179,7 +17179,7 @@
     ],
     "datumUdalosti": "2026-12-10T00:00:00Z",
     "datumZjisteni": "2026-12-10T00:00:00Z",
-    "aktualizovano": "2026-12-13T06:28:21.298Z",
+    "aktualizovano": "2026-12-21T21:56:07.656Z",
     "zavaznost": "O1",
     "jistota": "vysoka",
     "stav": "probiha",
@@ -17188,6 +17188,7 @@
     "druh": "pripad",
     "fakta": [
       "V sobotu 12. 12. ministr Metnar oznámil, že systémy evidence obyvatel, občanských a řidičských průkazů a pasů jsou plně obnoveny; Portál občana a eDoklady od soboty postupně zpřístupňuje DIA.",
+      "Vláda 21. 12. odvolala ředitele NÚKIB Lukáše Kintra a schválila nasazení vojáků na pomoc s kybernetickou obranou po útoku.",
       "Ve čtvrtek 10. 12. 2026 krátce před 18. hodinou ministerstvo vnitra oznámilo kybernetický útok a odpojilo své systémy. Nejdou weby ministerstva, policie a hasičů a podle DIA ani Portál občana, Portál veřejné správy a eDoklady.",
       "Úřady nevyřídí občanské průkazy, pasy, řidičské průkazy ani evidenci obyvatel; ministerstvo mluví o preventivní odstávce. Zasedá krizový štáb ministra vnitra, pomáhá NÚKIB.",
       "Policie a hasiči podle ministerstva pracují bez omezení a tísňové linky fungují normálně.",
@@ -17288,6 +17289,22 @@
         "publikovano": "2026-12-12T18:46:01Z",
         "primarni": false,
         "jazyk": "cs"
+      },
+      {
+        "nazev": "ČT24 — Vláda odvolala šéfa NÚKIBu Kintra, schválila pomoc vojáků po kyberútoku",
+        "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vlada-odvolala-sefa-nukibu-kintra-pisi-seznam-zpravy-380656",
+        "typ": "media",
+        "publikovano": "2026-12-21T13:04:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "iDNES.cz — Vláda odvolala šéfa NÚKIB Kintra",
+        "url": "https://www.idnes.cz/zpravy/domaci/kyberutok-ktery-ochromil-portal-obcana-pripravil-o-kreslo-sefa-nukib.A261221_142114_domaci_kop",
+        "typ": "media",
+        "publikovano": "2026-12-21T13:58:00Z",
+        "primarni": false,
+        "jazyk": "cs"
       }
     ],
     "souvisejici": [],
@@ -17301,6 +17318,11 @@
         "kdy": "2026-12-13T06:28:21.298Z",
         "text": "Systémy pro doklady a evidenci obyvatel obnoveny (ministr Metnar, 12. 12.); Portál občana, Portál veřejné správy a eDoklady se postupně zpřístupňují (DIA). Přehled Výpadky úřadů aktualizován.",
         "novySignal": true
+      },
+      {
+        "kdy": "2026-12-21T21:56:07.656Z",
+        "text": "Vláda 21. 12. odvolala ředitele NÚKIB a schválila pomoc vojáků po kyberútoku (ČT24, iDNES).",
+        "novySignal": false
       }
     ],
     "novy": true,
@@ -17506,5 +17528,446 @@
     "novy": true,
     "aiZpracovano": true,
     "lidskyOvereno": true
+  },
+  {
+    "vyznam": "",
+    "eskalacniSpousteče": [],
+    "deeskalacniSignaly": [],
+    "souvisejici": [],
+    "novy": true,
+    "aiZpracovano": true,
+    "lidskyOvereno": true,
+    "druh": "pripad",
+    "aktualizovano": "2026-12-21T21:56:07.656Z",
+    "historie": [
+      {
+        "kdy": "2026-12-21T21:56:07.656Z",
+        "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
+        "novySignal": true
+      }
+    ],
+    "id": "i-2026-12-12-srbsko-baric-vybuch-tovarny",
+    "slug": "srbsko-baric-vybuch-tovarny-prva-iskra-2026",
+    "titulek": "Srbsko: série explozí v továrně na výbušniny Prva Iskra v Bariči u Bělehradu zabila nejméně 16 lidí; americká rozvědka podle NYT předběžně viní ruskou GRU, Rusko to odmítá",
+    "kratkyTitulek": "Srbsko: výbuchy továrny na výbušniny u Bělehradu, 16 mrtvých; USA podezírají ruskou GRU",
+    "zeme": "Srbsko",
+    "kodZeme": "RS",
+    "kategorie": [
+      "sabotaz",
+      "hybridni"
+    ],
+    "datumUdalosti": "2026-12-12T00:00:00Z",
+    "datumZjisteni": "2026-12-12T00:00:00Z",
+    "zavaznost": "Y3",
+    "jistota": "stredni",
+    "stav": "probiha",
+    "atribuce": "nepotvrzena",
+    "puvodce": "rusko",
+    "fakta": [
+      "V továrně na výbušniny Prva Iskra v Bariči u Bělehradu došlo 12. 12. 2026 k sérii explozí; podle NZZ zemřelo nejméně 16 lidí a přes 1 700 bylo zraněno.",
+      "Podle The New York Times americká rozvědka předběžně usoudila, že za výbuchy stojí ruská vojenská rozvědka GRU. Rusko to odmítá a označuje za informační útok.",
+      "Evropská komise je zprávami o ruské účasti „hluboce znepokojena“, Srbsku poskytne 60 milionů eur; na vyšetřování se má podílet tým Eurojustu."
+    ],
+    "neznameho": [
+      "Příčinu výbuchů srbské úřady zatím úředně neurčily; vyšetřování pokračuje.",
+      "Americké hodnocení je předběžné a srbské úřady ho zatím nepotvrdily."
+    ],
+    "zdroje": [
+      {
+        "nazev": "NZZ — Explosion in Munitionsfabrik bei Belgrad: EU-Team unterstützt Ermittlungen",
+        "url": "https://www.nzz.ch/international/explosion-in-sprengstofffabrik-bei-belgrad-keine-neuen-offenen-flammen-auf-dem-gelaende-dreitaegige-staatstrauer-verhaengt-ld.1",
+        "typ": "media",
+        "publikovano": "2026-12-21T14:16:00Z",
+        "primarni": false,
+        "jazyk": "de"
+      },
+      {
+        "nazev": "G4Media — The New York Times: GRU v pozadí explozí v továrně v Srbsku",
+        "url": "https://www.g4media.ro/nyt-spionaj-militar-rus-sabotaj-explozii-fabrica-serbia-14-morti.html",
+        "typ": "media",
+        "publikovano": "2026-12-19T18:17:00Z",
+        "primarni": false,
+        "jazyk": "ro"
+      },
+      {
+        "nazev": "Kyiv Post — US Intelligence Blames Russian GRU for Deadly Blast at Serbian Explosives Plant",
+        "url": "https://www.kyivpost.com/post/93477",
+        "typ": "media",
+        "publikovano": "2026-12-20T00:00:00Z",
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "Meduza — Moscow calls U.S. intelligence claims of Russian involvement an ‘information attack’",
+        "url": "https://meduza.io/en/news/2026/12/21/moscow-calls-u-s-intelligence-claims-of-russian-involvement-in-serbian-explosives-plant-blasts-an-information-attack-on-rus",
+        "typ": "media",
+        "publikovano": "2026-12-21T16:58:00Z",
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "Politico Europe — EU says it’s perturbed by reports linking Russia to Serbian explosion",
+        "url": "https://www.politico.eu/article/eu-says-perturbed-by-reports-linking-russia-to-serbia-explosion/",
+        "typ": "media",
+        "publikovano": "2026-12-21T14:36:00Z",
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "Aktuality.sk — Podozrenie z ruskej sabotáže v Srbsku znepokojilo Brusel",
+        "url": "https://www.aktuality.sk/clanok/B6lkyKE/podozrenie-z-ruskej-sabotaze-v-srbsku-znepokojilo-brusel-eu-vysiela-do-krajiny-odbornikov/",
+        "typ": "media",
+        "publikovano": "2026-12-21T14:32:00Z",
+        "primarni": false,
+        "jazyk": "sk"
+      },
+      {
+        "nazev": "Český rozhlas — Vyšetřování srbského výbuchu bude dlouhé a komplexní (Eurojust)",
+        "url": "https://www.irozhlas.cz/zpravy-svet/vysetrovani-srbskeho-vybuchu-bude-dlouhe-a-komplexni-obavam-se-politickych-tlaku_2612212007_dns",
+        "typ": "media",
+        "publikovano": "2026-12-21T19:07:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      }
+    ]
+  },
+  {
+    "vyznam": "",
+    "eskalacniSpousteče": [],
+    "deeskalacniSignaly": [],
+    "souvisejici": [],
+    "novy": true,
+    "aiZpracovano": true,
+    "lidskyOvereno": true,
+    "druh": "pripad",
+    "aktualizovano": "2026-12-21T21:56:07.656Z",
+    "historie": [
+      {
+        "kdy": "2026-12-21T21:56:07.656Z",
+        "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
+        "novySignal": true
+      }
+    ],
+    "id": "i-2026-12-17-orlen-kyberutok",
+    "slug": "polsko-orlen-kyberutok-cerpaci-stanice-unipetrol-2026",
+    "titulek": "Polsko: kybernetický útok na energetickou skupinu Orlen; v Česku Orlen Unipetrol omezil velkoobchod s palivy, v Litvě a na Slovensku se zavíraly čerpací stanice",
+    "kratkyTitulek": "Kyberútok na Orlen: omezení v Česku, zavřené pumpy v Litvě a na Slovensku",
+    "zeme": "Polsko",
+    "kodZeme": "PL",
+    "kategorie": [
+      "kyber",
+      "infrastruktura",
+      "cr"
+    ],
+    "datumUdalosti": "2026-12-17T00:00:00Z",
+    "datumZjisteni": "2026-12-17T00:00:00Z",
+    "zavaznost": "Y2",
+    "jistota": "vysoka",
+    "stav": "probiha",
+    "atribuce": "neznama",
+    "puvodce": "neznamy",
+    "fakta": [
+      "Ve čtvrtek 17. 12. 2026 zasáhl kybernetický útok polskou energetickou skupinu Orlen; podle zpráv o vyjádření firmy útok zřejmě přišel z východu.",
+      "V Česku Orlen Unipetrol dočasně omezil velkoobchodní prodej a výdej paliv; rafinerie v Litvínově a Kralupech vyráběly dál a čerpací stanice měly paliva dost.",
+      "Orlen kvůli útoku zavíral čerpací stanice v Litvě a na Slovensku a postupně je znovu otevírá; na Slovensku bylo 20. 12. dál omezené placení palivovými kartami."
+    ],
+    "neznameho": [
+      "Kdo útok provedl, firma ani úřady zatím neuvedly."
+    ],
+    "zdroje": [
+      {
+        "nazev": "Novinky — Orlen Unipetrol čelí kyberútoku",
+        "url": "https://novinky.cz/clanek/ekonomika-orlen-unipetrol-celi-kyberutoku-40614457",
+        "typ": "media",
+        "publikovano": "2026-12-17T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "oEnergetice — Kybernetický útok zasáhl skupinu Orlen, problémy hlásil i český Unipetrol",
+        "url": "https://oenergetice.cz/zahranicni/kyberneticky-utok-zasahl-skupinu-orlen-problemy-hlasil-i-cesky-unipetrol",
+        "typ": "media",
+        "publikovano": "2026-12-17T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ČTK — České noviny (Orlen Unipetrol, kyberútok)",
+        "url": "https://www.ceskenoviny.cz/zpravy/2917114",
+        "typ": "wire",
+        "publikovano": "2026-12-17T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "EuroZprávy — ORLEN Unipetrol přiznal kyberútok, stopy vedou na východ",
+        "url": "https://eurozpravy.cz/domaci/orlen-unipetrol-priznal-kyberutok-v-polsku-ho-resi-vlada-stopy-vedou-na-vychod.ozim4ndj",
+        "typ": "media",
+        "publikovano": "2026-12-18T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Český rozhlas — Čerpací stanice Orlen jsou na Slovensku opět v provozu",
+        "url": "https://www.irozhlas.cz/zpravy-svet/cerpaci-stanice-orlen-jsou-na-slovensku-opet-v-provozu-placeni-palivovymi_2612200655_tez",
+        "typ": "media",
+        "publikovano": "2026-12-20T05:55:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Aktuality.sk — Kyberútok ochromil čerpacie stanice Orlen na Slovensku",
+        "url": "https://www.aktuality.sk/clanok/PznnFPk/kyberutok-ochromil-cerpacie-stanice-orlen-na-slovensku-firma-postupne-otvara-prvych-sest-prevadzok-pre-motoristov/",
+        "typ": "media",
+        "publikovano": "2026-12-20T18:53:00Z",
+        "primarni": false,
+        "jazyk": "sk"
+      },
+      {
+        "nazev": "TVN24 — Cyberatak na Orlen. Stacje na Litwie wznowiły działalność",
+        "url": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-orlen-stacje-na-litwie-wznowily-dzialalnosc-st9396415",
+        "typ": "media",
+        "publikovano": "2026-12-19T08:32:00Z",
+        "primarni": false,
+        "jazyk": "pl"
+      },
+      {
+        "nazev": "LRT — Seven of Orlen’s 30 petrol stations in Lithuania resume operations after cyberattack",
+        "url": "https://www.lrt.lt/en/news-in-english/19/3148104/seven-of-orlen-s-30-petrol-stations-in-lithuania-resume-operations-after-cyberattack",
+        "typ": "media",
+        "publikovano": "2026-12-21T11:32:00Z",
+        "primarni": false,
+        "jazyk": "en"
+      }
+    ]
+  },
+  {
+    "vyznam": "",
+    "eskalacniSpousteče": [],
+    "deeskalacniSignaly": [],
+    "souvisejici": [],
+    "novy": true,
+    "aiZpracovano": true,
+    "lidskyOvereno": true,
+    "druh": "pripad",
+    "aktualizovano": "2026-12-21T21:56:07.656Z",
+    "historie": [
+      {
+        "kdy": "2026-12-21T21:56:07.656Z",
+        "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
+        "novySignal": true
+      }
+    ],
+    "id": "i-2026-12-21-gdansk-zmareny-zhar-gru",
+    "slug": "polsko-gdansk-zmareny-zharsky-utok-gru-2026",
+    "titulek": "Polsko: kontrarozvědka zmařila žhářský útok na sklad pneumatik pro ukrajinskou armádu v Gdaňsku; čtyři zadržení podle vlády jednali na příkaz ruské GRU",
+    "kratkyTitulek": "Gdaňsk: zmařený žhářský útok na sklad, Polsko viní ruskou GRU",
+    "zeme": "Polsko",
+    "kodZeme": "PL",
+    "kategorie": [
+      "sabotaz",
+      "zpravodajske"
+    ],
+    "datumUdalosti": "2026-12-21T00:00:00Z",
+    "datumZjisteni": "2026-12-21T00:00:00Z",
+    "zavaznost": "Y1",
+    "jistota": "vysoka",
+    "stav": "obvineni",
+    "atribuce": "oficialni",
+    "puvodce": "rusko",
+    "fakta": [
+      "Polská kontrarozvědka ABW zmařila pokus o zapálení skladu v Gdaňsku s pneumatikami pro ukrajinskou armádu; 21. 12. 2026 to oznámil ministr Tomasz Siemoniak.",
+      "V listopadu zadržela čtyři polské občany, kteří podle ministra jednali na příkaz ruské vojenské rozvědky GRU; dva z nich se dříve podíleli na žhářském útoku v Lotyšsku."
+    ],
+    "neznameho": [
+      "Kdy přesně měl útok proběhnout a zda byli zapojeni další lidé, úřady neuvedly."
+    ],
+    "zdroje": [
+      {
+        "nazev": "Český rozhlas — Polská kontrarozvědka zmařila požár skladu v Gdaňsku",
+        "url": "https://www.irozhlas.cz/zpravy-svet/polska-kontrarozvedka-zmarila-pozar-skladu-v-gdansku-ministr-siemoniak-z-toho_2612211151_ntu",
+        "typ": "media",
+        "publikovano": "2026-12-21T10:51:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Seznam Zprávy — Polsko hlásí zmaření útoku na sklad v Gdaňsku, z něhož viní ruskou GRU",
+        "url": "https://www.seznamzpravy.cz/clanek/zahranicni-polsko-hlasi-zmareni-utoku-na-sklad-v-gdansku-z-nehoz-vini-ruskou-gru-323488",
+        "typ": "media",
+        "publikovano": "2026-12-21T10:30:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Novinky — Zmařený žhářský útok v Gdaňsku: Poláky naverbovala ruská vojenská rozvědka",
+        "url": "https://www.novinky.cz/clanek/zahranicni-evropa-zmareny-zharsky-utok-v-gdansku-polaky-naverbovala-ruska-vojenska-rozvedka-40614902",
+        "typ": "media",
+        "publikovano": "2026-12-21T10:07:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "iDNES.cz — Polsko zmařilo útok na sklad v Gdaňsku, viní z něj ruskou GRU",
+        "url": "https://www.idnes.cz/zpravy/zahranicni/polsko-zmarilo-utok-na-sklad-v-gdansku-vini-z-nej-ruskou-gru.A261221_110701_zahranicni_ijan",
+        "typ": "media",
+        "publikovano": "2026-12-21T10:17:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "The Moscow Times — Poland Foils Russian-Ordered Arson Plot in Gdansk",
+        "url": "https://www.themoscowtimes.com/2026/12/21/poland-foils-russian-ordered-arson-plot-in-gdansk-a812583",
+        "typ": "media",
+        "publikovano": "2026-12-21T10:53:00Z",
+        "primarni": false,
+        "jazyk": "en"
+      }
+    ]
+  },
+  {
+    "vyznam": "",
+    "eskalacniSpousteče": [],
+    "deeskalacniSignaly": [],
+    "souvisejici": [],
+    "novy": true,
+    "aiZpracovano": true,
+    "lidskyOvereno": true,
+    "druh": "pripad",
+    "aktualizovano": "2026-12-21T21:56:07.656Z",
+    "historie": [
+      {
+        "kdy": "2026-12-21T21:56:07.656Z",
+        "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
+        "novySignal": true
+      }
+    ],
+    "id": "i-2026-12-21-slovensko-planovany-utok-vybusnina",
+    "slug": "slovensko-odhaleny-planovany-utok-vybusne-zarizeni-2026",
+    "titulek": "Slovensko: policie odhalila plánovaný útok s výbušným zařízením na měkký cíl; obviněný z trestného činu souvisejícího s terorismem je ve vazbě",
+    "kratkyTitulek": "Slovensko: policie odhalila plánovaný útok s výbušninou, obviněný ve vazbě",
+    "zeme": "Slovensko",
+    "kodZeme": "SK",
+    "kategorie": [
+      "vysetrovani"
+    ],
+    "datumUdalosti": "2026-12-21T00:00:00Z",
+    "datumZjisteni": "2026-12-21T00:00:00Z",
+    "zavaznost": "G3",
+    "jistota": "vysoka",
+    "stav": "obvineni",
+    "atribuce": "neznama",
+    "puvodce": "neznamy",
+    "fakta": [
+      "Slovenská policie 21. 12. 2026 oznámila, že odhalila plánovaný útok s výbušným zařízením na měkký cíl; zadrženého obvinila z trestného činu souvisejícího s terorismem.",
+      "Soud obviněného poslal do vazby. Podrobnosti o plánovaném místě útoku policie nezveřejnila."
+    ],
+    "neznameho": [
+      "Motiv a konkrétní cíl útoku policie neuvedla."
+    ],
+    "zdroje": [
+      {
+        "nazev": "Seznam Zprávy — Slovenská policie oznámila, že odhalila plánovaný útok s výbušným zařízením",
+        "url": "https://www.seznamzpravy.cz/clanek/zahranicni-slovenska-policie-oznamila-ze-odhalila-planovany-utok-s-vybusnym-zarizenim-323513",
+        "typ": "media",
+        "publikovano": "2026-12-21T12:42:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "iDNES.cz — Slovenská policie odhalila plánovaný útok s výbušným zařízením, obviněný je ve vazbě",
+        "url": "https://www.idnes.cz/zpravy/zahranicni/slovenska-policie-odhalila-planovany-utok-obvineny-skoncil-ve-vazbe.A261221_130405_zahranicni_ijan",
+        "typ": "media",
+        "publikovano": "2026-12-21T12:26:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      }
+    ]
+  },
+  {
+    "vyznam": "",
+    "eskalacniSpousteče": [],
+    "deeskalacniSignaly": [],
+    "souvisejici": [],
+    "novy": true,
+    "aiZpracovano": true,
+    "lidskyOvereno": true,
+    "druh": "pripad",
+    "aktualizovano": "2026-12-21T21:56:07.656Z",
+    "historie": [
+      {
+        "kdy": "2026-12-21T21:56:07.656Z",
+        "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
+        "novySignal": true
+      }
+    ],
+    "id": "i-2026-12-18-rumunsko-drony-lode-f16",
+    "slug": "rumunsko-drony-obchodni-lode-f16-sestrelila-dron-2026",
+    "titulek": "Rumunsko: drony zasáhly tři obchodní lodě v rumunských vodách a jejich blízkosti, den nato rumunské F-16 sestřelily nad Černým mořem dron v rumunském vzdušném prostoru; prezident viní Rusko",
+    "kratkyTitulek": "Rumunsko: drony zasáhly tři lodě, F-16 sestřelily dron nad Černým mořem",
+    "zeme": "Rumunsko",
+    "kodZeme": "RO",
+    "kategorie": [
+      "drony",
+      "nato",
+      "hranice"
+    ],
+    "datumUdalosti": "2026-12-18T00:00:00Z",
+    "datumZjisteni": "2026-12-19T00:00:00Z",
+    "zavaznost": "Y3",
+    "jistota": "vysoka",
+    "stav": "neuvedeno",
+    "atribuce": "oficialni",
+    "puvodce": "rusko",
+    "fakta": [
+      "V pátek 18. 12. 2026 zasáhly drony tři obchodní lodě v rumunských vodách a v jejich blízkosti v Černém moři; rumunský prezident Nicușor Dan z útoků obvinil Rusko.",
+      "V sobotu 19. 12. rumunské stíhačky F-16 sestřelily nad Černým mořem dron, který vnikl do rumunského vzdušného prostoru; oznámilo to ministerstvo obrany.",
+      "Velvyslanec USA při NATO vyjádřil 21. 12. Rumunsku a spojencům podporu."
+    ],
+    "neznameho": [
+      "Jaké škody lodě utrpěly a odkud dron přiletěl, zdroje podrobně neuvádějí."
+    ],
+    "zdroje": [
+      {
+        "nazev": "iDNES.cz — Rumuni sestřelili nad Černým mořem dron, viní Rusy ze stupňování úderů",
+        "url": "https://www.idnes.cz/zpravy/zahranicni/rumuni-sestrelili-nad-cernym-morem-dron-vini-rusy-ze-stupnovani-uderu.A261219_154439_zahranicni_bro",
+        "typ": "media",
+        "publikovano": "2026-12-19T14:58:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Seznam Zprávy — Rumunská F-16 sestřelila nad Černým mořem dron",
+        "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rumunska-f-16-sestrelila-nad-cernym-morem-dron-323404",
+        "typ": "media",
+        "publikovano": "2026-12-19T15:37:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Euronews — Video shows Romanian F-16s shooting down drone over Black Sea",
+        "url": "https://www.euronews.com/video/2026/12/21/video-shows-romanian-f-16s-shooting-down-drone-over-black-sea",
+        "typ": "media",
+        "publikovano": "2026-12-21T14:26:00Z",
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "Ukrainska Pravda — Romanian pilots shoot down drone over Black Sea",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/19/8068526/",
+        "typ": "media",
+        "publikovano": "2026-12-19T15:03:00Z",
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "G4Media — Ambasadorul SUA la NATO, reacție după ce trei nave comerciale au fost lovite de drone",
+        "url": "https://www.g4media.ro/ambasadorul-sua-la-nato-reactie-dupa-ce-trei-nave-comerciale-au-fost-lovite-de-drone-in-largul-romaniei-si-un-avion-f-16-a-doborat-o-dron",
+        "typ": "media",
+        "publikovano": "2026-12-21T06:04:00Z",
+        "primarni": false,
+        "jazyk": "ro"
+      }
+    ]
   }
 ]
