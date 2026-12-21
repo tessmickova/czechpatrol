@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-21T13:32:48.064Z",
+  "aktualizovano": "2026-12-21T14:03:22.951Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -23,26 +23,26 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-21T13:32:48.064Z",
+      "zkontrolovano": "2026-12-21T14:03:22.951Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
+      "stav": "nezjisteno",
+      "popis": null,
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-21T13:32:48.064Z",
-      "chyba": null
+      "zkontrolovano": "2026-12-21T14:03:22.951Z",
+      "chyba": "The operation was aborted due to timeout"
     },
     {
       "klic": "discord",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
+      "stav": "nezjisteno",
+      "popis": null,
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-21T13:32:48.064Z",
-      "chyba": null
+      "zkontrolovano": "2026-12-21T14:03:22.951Z",
+      "chyba": "The operation was aborted due to timeout"
     }
   ]
 }
