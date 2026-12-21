@@ -1585,39 +1585,67 @@
     }
   },
   {
-    "id": "k-437b212691a30aaf",
-    "zachyceno": "2026-11-30T08:03:28.256Z",
-    "publikovano": "2026-11-30T04:22:00.000Z",
+    "id": "k-54954ca31ae83bec",
+    "zachyceno": "2026-12-21T04:33:21.526Z",
+    "publikovano": "2026-12-21T04:30:52.000Z",
     "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45561371-nocny-alarm-w-polsce-w-zamosciu-wyly-syreny",
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Nocny alarm w Polsce. W Zamościu wyły syreny",
-    "titulekPuvodni": "Nocny alarm w Polsce. W Zamościu wyły syreny",
-    "shrnuti": "W nocy do osób przebywających na terenie województwa lubelskiego wysłano alert RCB informujący o zagrożeniu atakiem z powietrza. Z późniejszego komunikatu Dowództwa Operacyjnego Rodzajów Sił Zbrojnych wynikało, że nie doszło do naruszenia przestrzeni powietrznej Polski.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
+    "titulekPuvodni": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
+    "shrnuti": "Attendu, lundi, auprès du contingent français de la Force intérimaire des Nations unies au Liban, qui prépare son retrait, le président de la République s’est beaucoup investi dans le pays. Mais depuis sa visite triomphale d’août 2020, deux jours après l’explosion du port de Beyrouth, le poids de la",
+    "kodZeme": "FR",
+    "zeme": "Francie",
     "kategorie": [
-      "drony"
+      "sabotaz"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "atakiem z powietrza",
-      "narusz+przestrzeni powietrzn"
+      "explosion"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "narusz+przestrzeni powietrzn"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Alarm powietrzny w Polsce. Województwo lubelskie było zagrożone uderzeniem z powietrza - rp.pl\n\r\n⏎\nReklama\nWydarzenia\nŚwiat\nKonflikty zbrojne\nNocny alarm w Polsce. W Zamościu wyły syreny\nW nocy do osób przebywających na terenie województwa lubelskiego wysłano alert RCB informujący o zagrożeniu atakiem z powietrza. Z późniejszego komunikatu Dowództwa Operacyjnego Rodzajów Sił Zbrojnych wynikało, że nie doszło do naruszenia przestrzeni powietrznej Polski.\nAktualizacja:\n30.11.2026 06:43\nPublikacja:\n30.11.2026 05:22\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nFoto: Adobe Stock\nReklama\nReklama\nReklama\nArtur Bartkiewicz\n„UWAGA! UWAGA! UWAGA! Zagrożenie atakiem z powietrza. Znajdź bezpieczne miejsce. Stosuj się do poleceń służb. Oczekuj dalszych komunikatów” – alert o takiej treści trafił do odbiorców na terenie powiatów włodawskiego, łęczyńskiego, świdnickiego, chełmskiego, krasnostawskiego i Chełma. Nieco później taki sam alert otrzymali mieszkańcy powiatów hrubieszowskiego, zamojskiego, tomaszowskiego, biłgorajskiego i Zamościa.\nReklama\nReklama\nW Zamościu włączono syreny alarmowe.\nAlarm o zagrożeniu atakiem z powietrza odwołano w województwie lubelskim po ok.…",
-      "stazeno": "2026-11-30T08:03:29.892Z",
+      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
+      "stazeno": "2026-12-21T04:33:22.424Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-b42ccdc939c10db9",
+    "zachyceno": "2026-12-21T04:33:20.248Z",
+    "publikovano": "2026-12-21T04:09:14.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/inland/roewekamp-explosionen-serbien-100.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+    "titulekPuvodni": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+    "shrnuti": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotage",
+      "explosion"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden | tagesschau.de\nHauptnavigation\nNebennavigation\nInhalt\nFußzeile\nVernetzung der Sicherheitsbehörden\nRöwekamp fordert gemeinsames Lagezentrum\nStand: 21.12.2026 • 05:09 Uhr\nUS-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.\nDer Vorsitzende des Verteidigungsausschusses im Bundestag, Thomas Röwekamp, fordert angesichts der Bedrohung durch Sabotageakte ein gemeinsames Lagezentrum aller deutschen Sicherheitsbehörden. Er verwies dabei auch auf die Explosion in einer Sprengstofffabrik in Serbien, hinter der US-Geheimdienste Medienberichten zufolge Russland vermuten. \"Der Vorfall bestärkt mich in der Überzeugung, dass wir uns gemeinsam mit unseren Partnern noch besser schützen und konsequent auf neue Formen der Bedrohung einstellen müssen\", sagte der CDU-Politiker dem Redaktionsnetzwerk Deutschland (RND).\nDas umfasse insbesondere auch zivile und industrielle Infrastruktur. \"Dafür brauchen wir dringend ein gemeinsames Lagezentrum aller…",
+      "stazeno": "2026-12-21T04:33:22.632Z",
       "stav": 200
     }
   },
@@ -10481,39 +10509,6 @@
     "vyrez": {
       "text": "Three injured and church damaged in Russian drone attack on Dnipro | Ukrainska Pravda\nA church. Photo: Dnipropetrovsk Oblast Military Administration\nRussian forces attacked Dnipro with drones on 17 December, injuring three people. A fire has broken out in a car park and a church has been damaged.\nSource: Oleksandr Hanzha , Head of Dnipropetrovsk Oblast Military Administration; Dnipro Mayor Borys Filatov\nQuote from Hanzha: \"Early reports indicate that one person has been injured in an attack on Dnipro.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nA car on fire\n\r\n\r\n\r\nPhoto: Dnipropetrovsk Oblast Military Administration\r\n\r\n\r\n\r\nCars are on fire in a car park. A church, an office building and windows in several buildings have been damaged.\"\n\r\n\r\n\r\nA fire\n\r\n\r\n\r\nPhoto: Dnipropetrovsk Oblast Military Administration\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.\n\r\nSupport our work on Patreon \r\n\r\n\r\n\r\n\r\n\r\nYour support helps us keep reporting from Ukraine and making stories like this one…",
       "stazeno": "2026-12-18T05:32:44.339Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0dacf48d5564a3a7",
-    "zachyceno": "2026-12-17T20:32:46.862Z",
-    "publikovano": "2026-12-17T20:15:03.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-orlen-spolka-zalezna-zamyka-wszystkie-stacje-paliw-na-slowacji-st9394371",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Orlen zamyka stacje paliw na Słowacji. Poważne konsekwencje cyberataku",
-    "titulekPuvodni": "Orlen zamyka stacje paliw na Słowacji. Poważne konsekwencje cyberataku",
-    "shrnuti": "Słowacka spółka zależna polskiego koncernu Orlen zamknęła w czwartek wszystkie swoje stacje paliw w kraju - poinformowała w czwartek agencja TASR. Decyzja została podjęta po cyberataku na koncern i obowiązuje do odwołania.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "cyberatak",
-      "cyber"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Cyberatak na Orlen. Spółka zależna zamyka wszystkie stacje paliw na Słowacji | TVN24 Biznes\nBiznes\nSUBSKRYBUJ Przejdź do\nSzukaj\nZnaleziono 0 materiałów zawierających:\nRedakcja poleca:\nZobacz więcej wyników\nMoje konto\nOglądaj dalej\nObserwowane\nNewslettery\nPreferencje treści\nMoje zakupy i karty\nSklep\nZrealizuj voucher\nPomoc\nZgłoś problem\nEdytuj dane\nWyloguj się\nZaloguj się\nMenu\nZamknij\nOglądaj TVN24\nNajnowsze\nNotowania\nPieniądze\nNieruchomości\nRynki\nDla firm\nWięcej\nPrawo\nZe świata\nTech\nHandel\nMoto\nDla seniora\nTurystyka\nCzytaj\nSłuchaj\nOglądaj\nProblemy z płatnością kartą na stacjach paliw Orlen\nŹródło zdj. gł.: PAP/Marcin Obara\nPosłuchaj artykułu Czyta lektor AI\nWykup subskrypcję TVN24+, aby posłuchać artykułu. Masz subskrypcję? Zaloguj się.\nDowiedz się więcej\nUdostępnij Facebook Kopiuj link\nDodaj do preferowanych źródeł w Google Dodaj nas do listy preferowanych źródeł w Google, aby nasze materiały częściej pojawiały się w Twoich wynikach wyszukiwania.\nSłowacka spółka zależna polskiego koncernu Orlen zamknęła w czwartek wszystkie swoje stacje paliw w kraju - poinformowała w czwartek agencja TASR. Decyzja została podjęta po cyberataku na koncern i obowiązuje do odwołania.\n\"Intensywnie…",
-      "stazeno": "2026-12-17T20:32:48.890Z",
       "stav": 200
     }
   }
