@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-21T03:01:16.865Z",
+  "kdy": "2026-12-21T03:30:45.706Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -165,11 +165,10 @@
     },
     {
       "klic": "letiste-praha",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "celni-sprava",
@@ -201,10 +200,11 @@
     },
     {
       "klic": "bundespolizei",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "bmi-de",
