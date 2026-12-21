@@ -1583,45 +1583,39 @@
     }
   },
   {
-    "id": "k-0d5489d1afa47c47",
-    "zachyceno": "2026-12-01T06:03:42.014Z",
-    "publikovano": "2026-11-30T21:10:00.000Z",
+    "id": "k-565d6c4f95a607fa",
+    "zachyceno": "2026-12-21T21:33:24.046Z",
+    "publikovano": "2026-12-21T21:28:00.000Z",
     "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065422/",
-      "typ": "media",
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4197676-russian-drone-attack-on-zhmerynka-kills-teenager-and-injures-18-people.html",
+      "typ": "wire",
       "primarni": false
     },
-    "titulek": "Estonia closes land border with Russia",
-    "titulekPuvodni": "Estonia closes land border with Russia",
-    "shrnuti": "Estonia has closed its land border crossings with Russia in response to Moscow's escalating campaign of sabotage, espionage and covert operations.",
-    "kodZeme": "EE",
-    "zeme": "Estonsko",
+    "titulek": "Russian drone attack on Zhmerynka kills teenager and injures 18 people",
+    "titulekPuvodni": "Russian drone attack on Zhmerynka kills teenager and injures 18 people",
+    "shrnuti": "In Zhmerynka, in the Vinnytsia region, the number of people injured in the attack by Russian drones on 21 December has risen to 18, three of whom are children; a 16-year-old boy was killed.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
     "kategorie": [
-      "sabotaz",
-      "hranice",
-      "zpravodajske",
+      "hybridni",
+      "drony",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "sabotage",
-      "border+closed",
-      "espionage",
-      "border",
+      "attack on",
+      "dron",
+      "drone",
       "russia"
     ],
-    "naliehave": {
-      "druh": "hranice-nato",
-      "stupen": 2,
-      "proc": "operation+border"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Estonia shuts all land border checkpoints with Russia for at least six months | Ukrainska Pravda\nPhoto: ERR\nAll land border checkpoints between Estonia and Russia have ceased operations on 30 November. They are initially expected to remain closed for six months, although Tallinn has made their reopening conditional on the security situation.\nSource: European Pravda\nDetails: After Russian military intelligence organised an attempted act of sabotage at the Estonian defence company Threod Systems, Estonia decided to close all land border checkpoints with Russia from 1 December for at least six months.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nUntil now, Estonia's land border checkpoints with Russia had been operating reduced hours, mostly from 07:00 to 19:00 local time. Overnight traffic through the main border crossings had been suspended. This means that the checkpoints closed on the evening of 30 November and will not reopen on Tuesday 1 December.\nFrom 1 December, the Narva border crossing and the Koidula, Luhamaa and Saatse checkpoints on the Estonian-Russian border will remain closed for six months. However, teams will remain on duty at the checkpoints as the risk of illegal border crossings…",
-      "stazeno": "2026-12-01T06:03:42.166Z",
+      "text": "Russian drone attack on Zhmerynka kills teenager and injures 18 people\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nMonday, 21 December 2026, 23:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nIn Zhmerynka, in the Vinnytsia region, the number of people injured in the attack by Russian drones on 21 December has risen to 18, three of whom are children; a 16-year-old boy was killed.\nAccording to Ukrinform, the State Emergency Service of Ukraine reported this on Facebook .\n\r\n\r\n\r\n\r\n\r\n\r\nRussian drones attacked the centre of Zhmerynka. Three locations sustained significant damage. Civilian infrastructure, residential buildings and cars were damaged.\n\r\n\r\n\r\n\r\n\r\n\r\nAt one of the locations, the fire engulfed three private houses.\n\r\n\r\n\r\n\r\n\r\n\r\nRescue…",
+      "stazeno": "2026-12-21T21:33:24.218Z",
       "stav": 200
     }
   },
