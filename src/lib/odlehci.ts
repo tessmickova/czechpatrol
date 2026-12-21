@@ -25,6 +25,15 @@ export function odlehciProUvod<T extends Incident>(i: T, ted = Date.now()): T {
   const z = odlehci(i);
   const posledni = Math.max(Date.parse(i.datumZjisteni ?? i.datumUdalosti) || 0, Date.parse(i.aktualizovano ?? "") || 0);
   const stary = ted - posledni > PUL_ROKU;
+  /*
+    Živé záznamy (posledních 14 dní) nesou všechna fakta a názvy všech zdrojů
+    (21. 12. 2026): podle nich úvod pozná, které nové zprávy k záznamu patří —
+    i anglické („US Intelligence Blames Russian GRU…“ u výbuchu v Srbsku).
+    Je jich pár, na velikosti stránky to nepozná.
+  */
+  if (ted - posledni <= 14 * 86_400_000) {
+    return { ...z, fakta: i.fakta, zdroje: i.zdroje.map((s) => ({ nazev: s.nazev, url: s.url, typ: s.typ, primarni: s.primarni }) as T["zdroje"][number]) };
+  }
   return {
     ...z,
     fakta: stary ? [] : z.fakta,

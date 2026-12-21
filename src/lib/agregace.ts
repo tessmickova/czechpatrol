@@ -158,7 +158,8 @@ export function podlePuvodce(vse: Zaznam[]) {
 export function podleZemi(vse: Zaznam[]) {
   const mapa = new Map<string, { kodZeme: string; zeme: string; zaznamy: Zaznam[] }>();
   for (const i of vse) {
-    const z = mapa.get(i.kodZeme) ?? { kodZeme: i.kodZeme, zeme: i.kodZeme === "CZ" ? "Česko" : i.zeme, zaznamy: [] };
+    /* Název země bez upřesnění místa v závorce: „Rusko (Kaliningradská oblast)“ je v součtu za zemi jen „Rusko“ (21. 12. 2026). */
+    const z = mapa.get(i.kodZeme) ?? { kodZeme: i.kodZeme, zeme: i.kodZeme === "CZ" ? "Česko" : i.zeme.replace(/\s*\(.*\)\s*$/, ""), zaznamy: [] };
     z.zaznamy.push(i);
     mapa.set(i.kodZeme, z);
   }
