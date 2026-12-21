@@ -1,16 +1,11 @@
 {
-  "aktualizovano": "2026-12-21T18:03:14.220Z",
+  "aktualizovano": "2026-12-21T18:33:03.365Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
-        {
-          "nazev": "Increased HTTP Errors in Amsterdam",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
-          "aktualizovano": "2026-12-21T14:43:32.942Z"
-        },
         {
           "nazev": "Incorrect geo location for some Cloudflare WARP users",
           "odkaz": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
@@ -28,7 +23,7 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-21T18:03:14.220Z",
+      "zkontrolovano": "2026-12-21T18:33:03.365Z",
       "chyba": null
     },
     {
@@ -37,7 +32,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-21T18:03:14.220Z",
+      "zkontrolovano": "2026-12-21T18:33:03.365Z",
       "chyba": null
     },
     {
@@ -46,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-21T18:03:14.220Z",
+      "zkontrolovano": "2026-12-21T18:33:03.365Z",
       "chyba": null
     }
   ]
