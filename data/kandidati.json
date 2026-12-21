@@ -1585,6 +1585,39 @@
     }
   },
   {
+    "id": "k-9d85a6efb36d12d4",
+    "zachyceno": "2026-12-21T08:42:25.730Z",
+    "publikovano": "2026-12-21T08:35:37.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/21/eurojust-team-to-assist-serbia-with-probe-into-munitions-plant-blast-that-killed-16",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Eurojust team to assist Serbia with probe into munitions plant blast that killed 16",
+    "titulekPuvodni": "Eurojust team to assist Serbia with probe into munitions plant blast that killed 16",
+    "shrnuti": "The explosion at the Prva Iskra factory in Barič, southwest of the capital Belgrade, happened shortly after 3 am on 12 December and injured more than 1,700 people and prompted the evacuation of thousands of residents.",
+    "kodZeme": "RS",
+    "zeme": "Srbsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion",
+      "explosion+munitions"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Eurojust team to assist Serbia with probe into munitions plant blast that killed 16 | Euronews\nAdvertisement\nBy&nbsp Gavin Blackburn\nPublished on\n21 December 2026 - 9:35 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nThe explosion at the Prva Iskra factory in Barič, southwest of the capital Belgrade, happened shortly after 3 am on 12 December and injured more than 1,700 people and prompted the evacuation of thousands of residents.\nA team of experts and prosecutors from the European Union agency Eurojust will arrive in Serbia on Monday to assist in the investigation into explosions at a munitions plant earlier this month that killed 16 people.\nADVERTISEMENT\nADVERTISEMENT\nSerbian authorities will be responsible for the main probe with the team from Eurojust , the EU agency for criminal justice cooperation, comparing data on suspected sabotage attacks across Europe.\nThe explosion at the Prva Iskra factory in Barič, southwest of the capital Belgrade, happened shortly after 3 am on 12 December and injured more than 1,700 people and prompted the evacuation of thousands of residents.\nAccording to authorities, the factory…",
+      "stazeno": "2026-12-21T08:42:28.433Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-d4a9de87422584b1",
     "zachyceno": "2026-12-21T08:33:14.359Z",
     "publikovano": "2026-12-21T08:26:16.000Z",
@@ -10483,40 +10516,6 @@
       "stazeno": "2026-12-18T07:02:55.633Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-7bd7fad8b0a4434f",
-    "zachyceno": "2026-12-18T07:33:00.183Z",
-    "publikovano": "2026-12-18T06:42:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/18/8068305/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian forces drop aerial bomb on central Sloviansk in morning attack, injuring 77-year-old woman – photo",
-    "titulekPuvodni": "Russian forces drop aerial bomb on central Sloviansk in morning attack, injuring 77-year-old woman – photo",
-    "shrnuti": "Russian forces dropped a FAB-250 aerial bomb on central Sloviansk on 18 December, injuring a 77-year-old woman. Attacks the previous day killed one man and injured four people.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian airstrike damages nine-storey residential building in Sloviansk, injuring elderly woman | Ukrainska Pravda\nThe damage caused by Russia. Photo: Vadym Liakh\nRussian forces have dropped an aerial bomb on central Sloviansk in Donetsk Oblast on the morning of 18 December, injuring a 77-year-old woman and damaging a nine-storey residential building.\nSource: Vadym Liakh, Head of Sloviansk City Military Administration, on Telegram\nQuote: \"The enemy carried out an airstrike on the central part of the city using a FAB-250 aerial bomb at around 06:00. A nine-storey residential building has been damaged.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nA 77-year-old woman has been injured.\"\n\r\n\r\n\r\nThe damage caused by Russia\n\r\n\r\n\r\nPhoto: Vadym Liakh\r\n\r\n\r\n\r\nDetails: Liakh also said that Russian attacks on 17 December had killed a 37-year-old man and injured four other people. Three of those injured were hospitalised.\nRussian forces attacked Sloviansk and the settlements of Sukhanivka and Bylbasivka using FAB-250 aerial bombs and FPV drones.\nThey destroyed a building at an educational institution and damaged houses, a business and cars.\nSloviansk\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSloviansk\nRussians kill…",
-      "stazeno": "2026-12-18T07:33:02.099Z",
-      "stav": 200
     }
   }
 ]
