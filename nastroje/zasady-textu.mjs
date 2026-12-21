@@ -106,6 +106,8 @@ const NAZOR = [
   "pozdě?", "optimální", "není připraven", "nejsou připraven", "nepřipraven", "něco jiného", "tvrdí opak",
   "kritizuje", "kritizoval", "kritizovala", "kritika", "obviňuje", "očerň", "odstoupení", "rezignaci", "demisi", "nedůvěr", "hádk", "spor o", "přestřelk", "vysmál", "posmív",
   "nesabotuje", "sabotuje přípravu", "spory mezi", "spor mezi", "nést odpovědnost", "nechce nést",
+  // názorové rubriky (21. 12. 2026: „Pointa N: Je mimo mísu Babiš, nebo odvolaný šéf kyberúřadu?“)
+  "pointa n", "komentář:", "glosa:", "názor:", "sloupek:",
   /*
     Stranická politika. Sněmovna, poslanci ani volby tu nejsou: „Poslanci
     schválili vojenské mise“ je rozhodnutí a „Rusko ovlivňovalo volby

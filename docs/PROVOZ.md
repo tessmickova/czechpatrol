@@ -593,6 +593,42 @@ pokud je k události něco zásadního pro bezpečnost, může to být zvlášť
   položka historie nese `novySignal: true` (zásadní změna); ostatní
   doplnění přijdou souhrnně v přehledu dne.
 
+### Důležitost události (doplněno 21. 12. 2026)
+
+Provozovatelka: „Důležité zprávy zapadly, protože je přehlušily méně
+důležité, byť byly k tématu nebo měly klíčové slovo. To neurčuje, zda je
+zpráva relevantní.“ Do té doby o pořadí ve Signálech rozhodovalo datum
+a o přijetí téma titulku.
+
+`src/lib/dulezitost.ts` hodnotí UDÁLOST (hlavní zprávu, navazující zprávy
+a zveřejněný záznam dohromady) podle otázek člověka v Česku:
+
+1. **Co se stalo** — z titulků: oběti, sestřelený dron / narušený vzdušný
+   prostor, útok na stát či kritickou infrastrukturu (v témže titulku
+   kyber-slovo, cíl a zásah — „Kyberútoky budou přibývat, varuje úřad“ není
+   útok na úřad), zmařená sabotáž a zatčení, výbuch, zranění, evakuace,
+   výpadek služeb, úřední varování, připsání útoku státu. Nehoda bez známek
+   útoku (kotel, havárie) a slovo v uvozovkách („koalici vybuchlo“) se
+   nepočítají plně; rozbor, pomoc, reportáž bez následku jdou dolů.
+2. **Jak blízko** — Česko 30, soused 20, východní křídlo NATO 15, Evropa 10.
+3. **Dopad na Česko** — česká firma, služba, lidé u události jinde (+15).
+4. **Kolik redakcí a úřad** — nezávislé redakce včetně zdrojů záznamu.
+5. **Čerstvost** — podle poslední zprávy; naléhavost ze síta přidá, ale
+   patro „naléhavé“ řídí její lhůta.
+
+Úrovně: klíčové (≥ 70), důležité (≥ 40), běžné. Pořadí ve Signálech
+a v boxech: naléhavé → klíčové → důležité → běžné, v patře nejnovější.
+Naléhavé a klíčové jsou vidět vždy. Důležitá událost se do Signálů
+dostane i bez české zprávy (rumunské drony, polské zatčení). Rozbalení
+řádku říká „Proč nahoře“ slovy. Pod událostí jde zásadní vývoj (oběti,
+kdo za tím je, zatčení, obnova, úřední rozhodnutí — ne popření a reakce)
+první a čerstvý do 24 h má „nově“.
+
+Záznamy živé posledních 14 dní nesou na úvod všechna fakta a názvy zdrojů
+(`odlehciProUvod`) — podle titulků zdrojů se k českému záznamu připojí
+i anglická zpráva. Každá kalibrace má test v `testy/dulezitost.test.ts`
+ze skutečných titulků.
+
 ### Typy útoků a rady občanům (doplněno 3. 11. 2026)
 
 Stránka `/typy-utoku/` řadí typy útoků podle naší evidence (doložené

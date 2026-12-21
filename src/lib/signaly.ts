@@ -1,4 +1,5 @@
 import { jeJenProjev } from "../../nastroje/zasady-textu.mjs";
+import { nasledkyTitulku } from "./dulezitost";
 import { jeCesky } from "./jazyk";
 
 /*
@@ -159,6 +160,8 @@ export const pocetZdroju = (polozky: readonly { zdroj: ZdrojSignalu }[]): number
 */
 
 export interface ZaznamProPripojeni {
+  /* Názvy zdrojů nesou titulky článků, často v cizím jazyce — podle nich se připojí i anglická zpráva k českému záznamu (21. 12. 2026). */
+  zdroje?: { nazev: string }[];
   id: string;
   slug: string;
   titulek: string;
@@ -220,23 +223,44 @@ const DRUHOVA_SLOVA = new Set([
   // obecná anglická slova zpráv o úderech („building“, „facility“ u dvou různých měst)
   "build", "resid", "facil", "indus", "regio", "overn", "photo", "video",
 ]);
+/*
+  Hlavy států a vlád nejsou předmětem události, jen ji komentují („Putin“,
+  „Zelenskyj“ padnou u desítek různých věcí) — jako jméno, které zprávu
+  připojí, se nepočítají (21. 12. 2026).
+*/
+const JMENA_POLITIKU = new Set(["putin", "zelen", "trump", "babis", "fiala", "pavel", "orban", "tusk", "merz", "macro", "stoltenb", "rutte", "lukas", "peskov", "lavro", "medve", "nawro", "sikor", "metna", "kalla", "leyen"]);
 /* Jména zemí nejsou „jménem“ události: „Rusko“ v titulku o Japonsku ho k Kaliningradu nepřipojí. */
 const JMENA_ZEMI = new Set([
   "rusko", "ruska", "ruske", "rusky", "ruske", "russi", "ukraj", "polsk", "nemec", "nemci", "germa", "franc", "brita", "britsk", "ameri", "spoje",
   "cinsk", "china", "japon", "izrae", "turec", "litva", "litev", "lotys", "eston", "finsk", "slove", "madar", "rakou", "rumun", "molda", "belor",
-  "russe", "dutch", "nizoz", "austr", "zelan", "ukrai", "polan", "polis", "serbi", "europ",
+  "russe", "dutch", "nizoz", "austr", "zelan", "ukrai", "polan", "polis", "serbi", "europ", "rusie", "rusia", "rusii",
 ]);
 const kmenZeme = (zeme: string | null | undefined) => {
   const n = String(zeme ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   return /^[a-z]{5,}$/.test(n) ? n.slice(0, 5) : null;
 };
+/*
+  Anglické titulky píšou Každé Slovo Velkým („Poland Foils Russian-Ordered
+  Arson Plot in Gdansk“) — tam velké písmeno jméno neznamená. Takový titulek
+  se pro jména nepoužije (21. 12. 2026: anglické zprávy o Gdaňsku pojistka
+  „cizí jméno“ odmítla připojit k záznamu a stály na čtyřech řádcích).
+*/
+export function jeVelkymiSlovy(titulek: string): boolean {
+  const slova = titulek.split(/\s+/).filter((w) => /^\p{L}{3,}/u.test(w));
+  return slova.length >= 4 && slova.filter((w) => /^\p{Lu}/u.test(w)).length / slova.length >= 0.6;
+}
 /* Kmeny slov s velkým písmenem uprostřed věty — jména míst, lidí a věcí („Kaliningradské“, „Metnar“, „Vaňkovka“). */
 const kmenyJmen = (text: string) => new Set(
   [...text.matchAll(/(?<![.!?:„"]\s)(?<=\s)(\p{Lu}[\p{L}]{4,})/gu)].map((m) => bezDiakritiky(m[1]).slice(0, 5)),
 );
+/* Jiné tvary jmen zemí, hlavně anglické („Serbia“ u Srbska): „EU sends experts to Serbia“ jinak Srbsko nezmiňovalo. */
+const DALSI_KMENY_ZEMI: Record<string, string[]> = {
+  Srbsko: ["serbi", "belgr", "beleh"], Moldavsko: ["moldo", "chisi"], Litva: ["lithu", "litev", "litvy", "litve", "vilni"], Lotyšsko: ["latvi", "lotys", "rigy", "riga"],
+  Estonsko: ["eston"], Finsko: ["finla", "finsk"], Maďarsko: ["hunga", "madar"], Rumunsko: ["rumun", "bucur"], Slovensko: ["slova", "slove"],
+};
 const zminujeZemi = (titulky: string, zeme: string | null | undefined) => {
-  const k = kmenZeme(zeme);
-  return k ? new RegExp(`(^|[^a-z])${k}[a-z]*`).test(titulky) : false;
+  const kmeny = [kmenZeme(zeme), ...(DALSI_KMENY_ZEMI[String(zeme ?? "").replace(/\s*\(.*$/, "")] ?? [])].filter(Boolean);
+  return kmeny.some((k) => new RegExp(`(^|[^a-z])${k}[a-z]*`).test(titulky));
 };
 const bezDiakritiky = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
@@ -264,17 +288,20 @@ export function seskupUdalosti<K extends ProUdalost, Z extends ZaznamProPripojen
   const kmenySkupiny = new Map(skupiny.map((g) => [g, vecna(kmenyTitulku(textSkupiny(g)) as Set<string>)]));
   /* Jména: jen ta, která nejsou ve většině titulků („Rusko“, „Putin“ by spojily všechno). Titulky se spojí tečkou, ať první slovo dalšího nevypadá jako jméno. */
   const mezJmen = Math.max(8, Math.floor(vse.length * 0.08));
-  const jmena = (text: string) => new Set([...kmenyJmen(text)].filter((x) => (df.get(x) ?? 0) <= mezJmen && !OBECNE_KMENY.has(x) && !JMENA_ZEMI.has(x)));
-  const jmenaSkupiny = new Map(skupiny.map((g) => [g, jmena(g.polozky.map((p) => p.titulek).join(". "))]));
+  const jmena = (text: string) => new Set([...kmenyJmen(text)].filter((x) => (df.get(x) ?? 0) <= mezJmen && !OBECNE_KMENY.has(x) && !JMENA_ZEMI.has(x) && !JMENA_POLITIKU.has(x)));
+  const jmenaSkupiny = new Map(skupiny.map((g) => [g, jmena(g.polozky.map((p) => p.titulek).filter((t) => !jeVelkymiSlovy(t)).join(". "))]));
   const katSkupiny = (g: SkupinaSignalu<K>) => [...new Set(g.polozky.flatMap((p) => p.kategorie ?? []))];
   const casSkupiny = (g: SkupinaSignalu<K>) => casZpravy(g.polozky[0]);
   const jeNaliehava = (g: SkupinaSignalu<K>) => g.polozky.some((p) => p.naliehave);
   const spolecne = (a: Set<string>, b: Set<string>) => { let n = 0; for (const x of a) if (b.has(x)) n += 1; return n; };
 
   /* 1. k záznamu: stejná země, a k tomu jméno a další slovo, nebo slovo a týž skutek */
-  const textZaznamu = (z: Z) => `${z.titulek}. ${z.kratkyTitulek ?? ""}. ${z.fakta.join(" ")}`;
+  /* Slovník záznamu: titulek, fakta a titulky článků, ze kterých je zapsaný (za pomlčkou v názvu zdroje). */
+  const textZaznamu = (z: Z) => `${z.titulek}. ${z.kratkyTitulek ?? ""}. ${z.fakta.join(" ")} ${(z.zdroje ?? []).map((s) => s.nazev.split(" — ").slice(1).join(" — ") || "").filter(Boolean).join(". ")}`;
   const slovnikZaznamu = new Map(zaznamy.map((z) => [z, vecna(kmenyTitulku(textZaznamu(z)) as Set<string>)]));
   const vsechnaSlovaZaznamu = new Map(zaznamy.map((z) => [z, kmenyTitulku(textZaznamu(z)) as Set<string>]));
+  const jmenaZaznamu = new Map(zaznamy.map((z) => [z, jmena(`${z.titulek}. ${z.kratkyTitulek ?? ""}. ${z.fakta.join(" ")}`)]));
+  const nasledkyZaznamu = new Map(zaznamy.map((z) => [z, new Set(nasledkyTitulku(`${z.titulek}. ${z.kratkyTitulek ?? ""}`))]));
   const kZaznamu = (g: SkupinaSignalu<K>): Z | null => {
     if (jeNaliehava(g)) return null;
     const t = casSkupiny(g);
@@ -297,7 +324,33 @@ export function seskupUdalosti<K extends ProUdalost, Z extends ZaznamProPripojen
         (tři věcná slova), jinak zůstane samostatně.
       */
       const ciziJmeno = [...jmenaSkupiny.get(g)!].some((x) => !vsechnaSlovaZaznamu.get(z)!.has(x));
-      const ok = stejnaZeme && (ciziJmeno ? n >= 3 : n >= 2 || (n >= 1 && shodaKategorii(katSkupiny(g), z.kategorie)));
+      /*
+        Malá země (Srbsko, Rumunsko…) má za pár dní jednu velkou věc: u ní stačí
+        jedno věcné slovo nebo týž skutek. U denně omílaných zemí dvě slova,
+        nebo jedno a týž skutek.
+      */
+      const mala = !CASTE_ZEME.has(z.kodZeme);
+      const kat = shodaKategorii(katSkupiny(g), z.kategorie);
+      /* U malé země i týž následek („explozia“ v rumunském titulku u výbuchu v Srbsku). */
+      const nasledek = mala && nasledkyTitulku(textSkupiny(g)).some((x) => nasledkyZaznamu.get(z)!.has(x));
+      /*
+        Jiná země, ale tentýž předmět: jméno ze záznamu (firma, místo — ne
+        hlava státu) a k tomu další věcné slovo nebo týž skutek. „Kyberútok
+        ochromil čerpacie stanice Orlen na Slovensku“ patří k útoku na polský
+        Orlen.
+      */
+      const spolecnaJmena = spolecne(jmenaSkupiny.get(g)!, jmenaZaznamu.get(z)!);
+      const pres = !stejnaZeme && spolecnaJmena >= 1 && (n >= 2 || kat);
+      /*
+        Cizí jméno vadí, jen když zpráva se záznamem nesdílí žádné jiné
+        („450 inženýrů prohlédne domy v Bariči“ jmenuje i ministra, ale Barič
+        je v záznamu). U malé země ho přebije týž skutek a týž následek
+        („Ukrajina nabízí Srbsku pomoc po explozích, říká Sybiha“).
+      */
+      const cizi = ciziJmeno && spolecnaJmena === 0;
+      const ok = pres || (stejnaZeme && (mala
+        ? (n >= 1 || kat || nasledek) && (!cizi || (kat && nasledek) || n >= 2)
+        : cizi ? n >= 3 : n >= 2 || (n >= 1 && kat)));
       if (ok && (!nej || n > nej.n)) nej = { z, n };
     }
     return nej?.z ?? null;
