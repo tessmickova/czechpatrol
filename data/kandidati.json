@@ -1622,6 +1622,73 @@
     }
   },
   {
+    "id": "k-b82ba1be437df188",
+    "zachyceno": "2026-12-21T02:33:00.041Z",
+    "publikovano": "2026-12-21T02:27:05.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+    "titulekPuvodni": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+    "shrnuti": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artillerie-Geschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
+    "kodZeme": null,
+    "zeme": null,
+    "kategorie": [
+      "sabotaz",
+      "nato"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion",
+      "nato"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus | tagesschau.de\nHauptnavigation\nNebennavigation\nInhalt\nFußzeile\nNach Explosionen in Serbien\nPolens TNT-Fabrik im Fokus\nStand: 21.12.2026 • 03:27 Uhr\nDie Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artillerie-Geschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt.\nVon Palina Milling , ARD Warschau\nDie Nitro-Chem-Fabrik liegt am Rand der polnischen Stadt Bydgoszcz, umgeben von Wald, Industrie- und Gewerbebauten. Der Chemieproduzent ist unerwartet in den Fokus der Medien geraten: Nach der Zerstörung der serbischen Fabrik durch Explosionen vor etwas mehr als einer Woche kam die Frage auf, wer sonst den TNT-Sprengstoff für Europas Waffenindustrie herstellt.\nEs stellte sich heraus: Die Nitro-Chem ist der einzige Hersteller, den die EU hat. Wie wird dieser wichtige Produktionsstandort eigentlich geschützt? Jacek Dobrzynski, Sprecher des polnischen Geheimdienstkoordinators, sagte, man behalte die Lage genau im Blick. \"Vor allem analysieren und antizipieren die Geheimdienste mögliche Gefahren sehr eingehend und gewissenhaft, um ihnen…",
+      "stazeno": "2026-12-21T02:33:02.882Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-6a0fff1f934006ab",
+    "zachyceno": "2026-12-21T02:33:01.680Z",
+    "publikovano": "2026-12-21T02:07:30.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+    "titulekPuvodni": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
+    "shrnuti": "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention provisoire.",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberattaque",
+      "cyber"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
+      "stazeno": "2026-12-21T02:33:03.486Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-9d1eca8ac741f042",
     "zachyceno": "2026-12-20T23:02:40.302Z",
     "publikovano": "2026-12-20T22:23:00.000Z",
@@ -10448,74 +10515,6 @@
     "vyrez": {
       "text": "",
       "stazeno": "2026-12-17T20:32:49.227Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-ba65663c4454d1a1",
-    "zachyceno": "2026-12-17T20:03:30.765Z",
-    "publikovano": "2026-12-17T19:54:34.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-evropska-unie-po-explozich-poskytne-srbsku-60-milionu-eur-323263",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Evropská unie po explozích poskytne Srbsku 60 milionů eur",
-    "titulekPuvodni": "Evropská unie po explozích poskytne Srbsku 60 milionů eur",
-    "shrnuti": "Srbsko dostane od Evropské unie po výbuchu v továrně na munici finanční podporu na vyčištění oblastí a opětovné vybudování infrastruktury.",
-    "kodZeme": "EU",
-    "zeme": "EU",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "explozi",
-      "explozich",
-      "vybuch+munic"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Evropská unie po explozích poskytne Srbsku 60 milionů eur - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nEvropská unie po explozích poskytne Srbsku 60 milionů eur\nČTK\n1:40\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Reuters\nVýbuchy ve městě Barič zabily 14 lidí a více než 1800 osob zranily.\n20:54\nSrbsko dostane od Evropské unie po výbuchu v továrně na munici finanční podporu na vyčištění oblastí a opětovné vybudování infrastruktury.\nČlánek\nEvropská unie poskytne Srbsku 60 milionů eur (téměř 1,5 miliardy korun) na odstranění následků po sobotních explozích v továrně na výbušniny, řekla podle agentury AFP při návštěvě zasažené země předsedkyně Evropské komise Ursula von der Leyenová. Výbuchy ve městě Barič zabily 14 lidí a více než 1800 osob zranily.\nReklama\nVon der Leyenová již dříve informovala, že Srbsko po tragédii aktivovalo unijní mechanismus civilní ochrany, který umožňuje státům Evropské unie a zapojeným zemím vzájemně si pomáhat při katastrofách a mimořádných událostech.\n„Uvolníme 60 milionů eur na vyčištění postižených oblastí, na opětovné vybudování poškozené infrastruktury a na podporu pracovníků, které tragédie zasáhla, a jejich rodin,“ uvedla…",
-      "stazeno": "2026-12-17T20:03:34.792Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-98172d24ff0d8e45",
-    "zachyceno": "2026-12-17T20:03:32.180Z",
-    "publikovano": "2026-12-17T19:49:56.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/unia-vycleni-pre-srbsko-285-milionov-eur-na-reformy-a-obnovu-po-vybuchu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Únia vyčlení pre Srbsko 285 miliónov eur na reformy a obnovu po výbuchu",
-    "titulekPuvodni": "Únia vyčlení pre Srbsko 285 miliónov eur na reformy a obnovu po výbuchu",
-    "shrnuti": "Výbuch nastal v továrni Prva Iskra.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-17T20:03:35.640Z",
       "stav": 403,
       "chyba": "HTTP 403"
     }
