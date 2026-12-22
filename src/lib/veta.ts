@@ -55,7 +55,7 @@ export function hlavniVeta(
   const bezOmezeni = doloženýZápor
     ? "Pro běžný život v Česku dnes neplatí žádné mimořádné omezení."
     : kontrolaProbehla
-      ? "V kontrolovaných zdrojích žádné celostátní omezení. Místní situace se může lišit."
+      ? "V kontrolovaných zdrojích nejsou žádná celostátní omezení. Místní situace se může lišit."
       : "Úřední stav Česka se dnes nepodařilo zkontrolovat.";
 
   const cesko = plati.length

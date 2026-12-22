@@ -19,6 +19,8 @@ export type Hrozba = "elektrina" | "voda" | "teplo" | "komunikace" | "informace"
 export interface PolozkaSeznamu {
   klic: string;
   nazev: string;
+  /** Táž položka v první osobě („Mám…“, „Vím…“) pro kartu AI radí (22. 12. 2026, copywriter). */
+  ja?: string;
   mnozstvi?: string;
   popis: string;
   hrozby: Hrozba[];

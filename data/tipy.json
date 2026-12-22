@@ -1,15 +1,15 @@
 [
   {
     "klic": "letecky-poplach-rodina-2026-11",
-    "nadpis": "Letecký poplach: jak ochránit rodinu — ověřená pravidla",
-    "text": "Polsko 23. 11. večer varovalo část Lublinského vojvodství před útokem ze vzduchu, v Česku se nic neděje. Pravidla níže jsou z instrukce polského ministerstva vnitra a hasičů (2026) a z doporučení českých úřadů. Platí pro letecký poplach kdekoli.",
+    "nadpis": "Letecký poplach: jak ochránit rodinu",
+    "text": "Polsko 23. 11. večer varovalo část Lublinského vojvodství před útokem ze vzduchu, v Česku se nic neděje. Pravidla níže vycházejí z instrukcí polského ministerstva vnitra a hasičů (2026) a z doporučení českých úřadů. Platí pro letecký poplach kdekoli.",
     "body": [
-      "Předem vybrat doma místo: uprostřed budovy, bez oken, aspoň dvě pevné zdi mezi vámi a venkem — chodba, předsíň, šatna, koupelna.",
-      "Sklep jen nepoškozený, bez plynu a s víc než jedním východem. Ne místnost s okny ani s plynovým kotlem.",
-      "Při poplachu hned pryč od oken a zůstat uvnitř. Do veřejného úkrytu jen tehdy, když je cesta bezpečná a je na ni čas.",
-      "Do úkrytu rádio na baterie, nabitý telefon, vodu a léky; řídit se pokyny úřadů.",
-      "Trosek dronu nebo rakety se nedotýkat a nepřibližovat se k nim; volat 112 nebo 158.",
-      "V Česku varují sirény (kolísavý tón 140 s = Všeobecná výstraha) a zprávy na mobil."
+      "Předem doma vyberte místnost uprostřed budovy, bez oken, aby vás od venku dělily alespoň dvě pevné zdi — chodba, předsíň, šatna, koupelna.",
+      "Sklep zvolte jen nepoškozený, bez plynu a s víc než jedním východem. Nevybírejte místnost s okny ani s plynovým kotlem.",
+      "Při poplachu ihned odstupte od oken a zůstaňte uvnitř. Do veřejného úkrytu běžte jen tehdy, když je cesta bezpečná a je na ni čas.",
+      "Do úkrytu si s sebou vezměte rádio na baterie, nabitý telefon, vodu a léky. Dále se řiďte pokyny úřadů.",
+      "Nikdy se nedotýkejte trosek dronu nebo rakety ani se k nim nepřibližujte. Místo toho volejte 112 nebo 158.",
+      "V Česku vás při poplachu varují sirény (kolísavý tón 140 s = Všeobecná výstraha) a zprávy na mobil."
     ],
     "kdy": "2026-11-24",
     "zdroje": [
@@ -44,18 +44,26 @@
   },
   {
     "klic": "emp-elektronika-2026-11",
-    "nadpis": "Jaderný výbuch ve vesmíru: co by doma přestalo fungovat a jak chránit elektroniku",
-    "text": "Navazuje na zprávy o ruské jaderné družici (23. 11.). Nejjistěji by vypadly služby z družic na nízké dráze. Jestli by puls zasáhl i elektroniku v Evropě, záleží na výšce výbuchu, a tu nikdo nezná. Ochrana podle americké agentury pro kritickou infrastrukturu CISA:",
+    "nadpis": "Jaderná zbraň na oběžné dráze: co by po jejím výbuchu přestalo fungovat a jak se připravit",
+    "text": "Podle WDR, NDR a SZ z 23. 11. 2026 považují západní tajné služby za možné, že Rusko ještě v roce 2026 vynese do vesmíru družici s jadernou hlavicí; Kreml to odmítá. Výbuch by vyřadil hlavně družice na nízké oběžné dráze (satelitní internet, snímky Země), škody by přibývaly týdny až měsíce. Rozsah závisí na výšce výbuchu. Na co se připravit podle americké agentury CISA:",
     "body": [
-      "Vypadne: satelitní internet (Starlink), satelitní spojení, snímky Země; předpověď počasí bude méně přesná.",
-      "Spíš vydrží: navigace GPS a satelitní televize — jejich družice obíhají mnohem výš.",
-      "Kdyby puls zasáhl Evropu: nejvíc ohrožená je elektrická síť a přístroje na dlouhých kabelech — zásuvka, anténa, telefonní a datová linka.",
-      "Telefon a rádio na baterie bez kabelu spíš vydrží, ale bez sítě nezavoláte. Zapnutý nebo nabíjený přístroj je zranitelnější.",
-      "Záloha: náhradní rádio, starý telefon a powerbanku zabalit do alobalu nebo dát do uzavřené kovové krabice.",
-      "Při varování vypnout a odpojit od zásuvky, antény a sítě, co nepotřebujete. Pomůže i přepěťová ochrana aspoň proti blesku."
+      "Vypadne satelitní internet (Starlink) a satelitní spojení. Nebudou se pořizovat snímky Země, a předpověď počasí tak bude méně přesná.",
+      "Družice GPS a satelitní televize obíhají mnohem výš a spíš vydrží. Přesto mějte v autě papírovou mapu a ve firmě sepsáno, co stojí na družicích.",
+      "Kdyby puls zasáhl Evropu, nejvíc ohrožená by byla elektrická síť a přístroje na dlouhých kabelech, tedy zásuvka, anténa, telefonní a datová linka.",
+      "Telefon a rádio na baterie bez kabelu spíš vydrží, ale bez sítě si nezavoláte. Zapnutý nebo nabíjený přístroj je zranitelnější.",
+      "Připravte si zálohu: náhradní rádio, starý telefon a powerbanku zabalte do alobalu nebo dejte do uzavřené kovové krabice.",
+      "Při varování vypněte a odpojte od zásuvek, antén a sítě všechna zařízení, která nepotřebujete. Pomoct může i přepěťová ochrana, aspoň proti blesku."
     ],
     "kdy": "2026-11-24",
     "zdroje": [
+      {
+        "nazev": "Český rozhlas — Rusko plánuje vynést do vesmíru družici s jadernou zbraní, píšou německá média",
+        "url": "https://www.irozhlas.cz/veda-technologie/vesmir/rusko-planuje-vynest-do-vesmiru-druzici-s-jadernou-zbrani-pisi-nemecka-media_2611231343_vdv",
+        "typ": "media",
+        "publikovano": "2026-11-23T12:43:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
       {
         "nazev": "CISA — EMP Protection and Resilience Guidelines (2019)",
         "url": "https://www.cisa.gov/sites/default/files/publications/19_0307_CISA_EMP-Protection-Resilience-Guidelines.pdf",
@@ -87,35 +95,6 @@
     ],
     "odkaz": "/vesmir/#elektronika",
     "odeslat": "2026-11-24T06:30:00Z"
-  },
-  {
-    "klic": "druzice-jaderna-zbran-2026-11",
-    "nadpis": "Zprávy o ruské jaderné zbrani na oběžné dráze: co by vypadlo a jak se připravit",
-    "text": "Podle WDR, NDR a SZ (23. 11.) považují západní tajné služby za možné, že Rusko ještě letos vynese do vesmíru družici s jadernou hlavicí; Kreml to odmítá. Výbuch by vyřadil hlavně družice na nízké dráze (satelitní internet, snímky Země, část meteorologie), škody by přibývaly týdny až měsíce. Doma: rádio na baterie, mapa v autě. Ve firmě: sepsat, co stojí na družicích a GPS.",
-    "kdy": "2026-11-23",
-    "zdroje": [
-      {
-        "nazev": "Český rozhlas — Rusko plánuje vynést do vesmíru družici s jadernou zbraní, píšou německá média",
-        "url": "https://www.irozhlas.cz/veda-technologie/vesmir/rusko-planuje-vynest-do-vesmiru-druzici-s-jadernou-zbrani-pisi-nemecka-media_2611231343_vdv",
-        "typ": "media",
-        "publikovano": "2026-11-23T12:43:00Z",
-        "primarni": false,
-        "jazyk": "cs"
-      },
-      {
-        "nazev": "RAND — dopady jaderného výbuchu ve velké výšce na civilní družice (2025)",
-        "url": "https://www.rand.org/pubs/research_reports/RRA3028-3.html",
-        "typ": "analysis",
-        "publikovano": null,
-        "primarni": false,
-        "jazyk": "en"
-      }
-    ],
-    "platiDo": "2027-01-31",
-    "hrozby": [
-      "satelity"
-    ],
-    "odkaz": "/vesmir/"
   },
   {
     "klic": "czujni-aplikace-2026-11",

@@ -1137,3 +1137,24 @@ které úřad nabízí, nebo krizovým kontaktem — služba občanům“.
   `skoncila` — box zmizí, stránka napíše, že o výpadku nevíme.
 - Weby měst a Munipolis jsou z prostředí, kde se web staví, nedostupné
   (síťová pravidla); úřady se zatím dohledávají přes vyhledávač a zprávy.
+
+## Štítek „doloženo“ a úvod po úpravách copywritera (doplněno 22. 12. 2026)
+
+**„Doloženo“ nikdy z jednoho média.** Štítek *Doloženo* u řádku na úvodu
+smí mít jen ověřený záznam (ne „neověřeno úředně“), který má úřední
+(primární) zdroj, nebo o něm píšou aspoň **dvě nezávislé redakce**. Redakce
+se počítá podle domény (zpravy.aktualne.cz a aktualne.cz jsou jedna).
+Záznam z jedné redakce je na úvodu „jen média“. Pravidlo je v
+`src/lib/doklad.ts` (`jeDolozeno`), testy v `testy/doklad.test.ts`.
+Odlehčené záznamy na úvodu nesou místo odkazu „#doména“, aby šlo redakce
+spočítat i u starších záznamů.
+
+**Rozvržení úvodu:** nahoře jen hlavička; pod ní značka, nadpis a jedna věta
+s ⓘ (bez tečky a bez „čteno 15:01“), vpravo tlačítka Odběr zpráv a Podpořit
+provoz a stav sběru. Pod úvodem Souhrn situace, Internet v Česku a (když
+probíhají) Výpadky úřadů; pod nimi tři sloupce zpráv — Signály z médií,
+Incidenty na hranicích, Mezinárodní vody. Pak Úřední stav v Česku, řada
+Co naladit / Tipy k přípravě / AI radí, partneři, zásahy složek a změny.
+Tečky mají jen boxy Souhrn situace a Internet v Česku. Věta „Nezávislý AI
+projekt, ne úřední zdroj. V nouzi volejte 112.“ je v patičce na každé
+stránce. Tlačítka obchodů s aplikacemi se přidají, až aplikace bude.

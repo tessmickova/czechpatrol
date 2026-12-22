@@ -8,7 +8,7 @@ import type { SouhrnInternetu } from "@/lib/kyber-souhrn";
 import { SCENARE_KRIZE, scenareTed } from "@/lib/scenare-krize";
 import { Ikona } from "./ikony";
 import { HlavickaWidgetu } from "./widgety";
-import { Vlajka } from "./zeme";
+import { sklon, Vlajka } from "./zeme";
 
 /*
   Co naladit a co dělat v krizi (5. 11. 2026, provozovatelka).
@@ -58,7 +58,7 @@ export function Scenare({ radky = [] }: { radky?: readonly RadekInternetu[] }) {
   const scenare = scenareTed(radky);
   return (
     <div>
-      <div className="stitek mb-1.5 text-tlum2">Scénáře — předem a když nastane</div>
+      <div className="stitek mb-1.5 text-tlum2">Scénáře — co udělat předem a co, když to nastane</div>
       <ul className="divide-y divide-linka/60 rounded-[14px] border border-linka/60">
         {scenare.map((x) => (
           <li key={x.klic}>
@@ -69,10 +69,11 @@ export function Scenare({ radky = [] }: { radky?: readonly RadekInternetu[] }) {
                   {x.ted.length ? (
                     <span className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-mikro leading-snug text-tlum">
                       <span className="text-tlum2">z médií za 72 h:</span>
+                      {/* Řádek, který jen opakuje název scénáře („Podvodné zprávy“), nese místo slov počet (22. 12. 2026, copywriter). */}
                       {x.ted.map((r) => (
                         <span key={`${r.kodZeme}|${r.co}`} className="inline-flex items-center gap-1">
-                          {r.kodZeme ? <Vlajka kod={r.kodZeme} /> : <span aria-hidden className="text-tlum2">·</span>}
-                          <span>{r.co}{r.pocet > 1 ? ` ×${r.pocet}` : ""}</span>
+                          {r.kodZeme && r.kodZeme !== "EU" ? <Vlajka kod={r.kodZeme} /> : <span aria-hidden className="text-tlum2">·</span>}
+                          <span>{r.co.toLowerCase() === x.nazev.toLowerCase() ? `${r.pocet} ${sklon(r.pocet, "zpráva", "zprávy", "zpráv")}` : `${r.co}${r.pocet > 1 ? ` ×${r.pocet}` : ""}`}</span>
                         </span>
                       ))}
                     </span>
@@ -83,9 +84,9 @@ export function Scenare({ radky = [] }: { radky?: readonly RadekInternetu[] }) {
                 <Ikona nazev="dolu" velikost={12} tah={2} trida="mt-1 shrink-0 text-tlum2 transition-transform group-open:rotate-180" />
               </summary>
               <div className="px-3 pb-3 text-male leading-snug">
-                <span className="stitek block text-tlum2">Předem</span>
+                <span className="stitek block text-tlum2">Co udělat předem</span>
                 {x.predem.map((p) => <span key={p} className="mt-0.5 block text-tlum">· {p}</span>)}
-                <span className="stitek mt-2 block text-tlum2">Když nastane</span>
+                <span className="stitek mt-2 block text-tlum2">Když to nastane</span>
                 {x.kdyzNastane.map((p) => <span key={p} className="mt-0.5 block text-tlum">· {p}</span>)}
                 <span className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-drobne text-tlum2">
                   {x.odkazy.map((o) => o.url.startsWith("/")
@@ -141,9 +142,14 @@ export function CoNaladit({ kraj, onVyber, radky }: { kraj: string | null; onVyb
           </div>
         ))}
       </dl>
+      {/*
+        Bez „(staženo 5. 11. 2026)“ v textu odkazu (22. 12. 2026, copywriter);
+        datum stažení kmitočtů zůstává v popisku odkazu a v datech.
+        ASA se vysvětluje u DAB+ výš, odkaz říká, kam vede.
+      */}
       <p className="flex flex-wrap gap-x-3 gap-y-1 text-drobne text-tlum2">
-        <a href={d.kmitocty?.zdroj.url ?? d.zdroj.url} target="_blank" rel={VEN} className="odkaz">{d.kmitocty ? `${d.kmitocty.zdroj.nazev} (staženo ${d.kmitocty.stazeno.split("-").reverse().map(Number).join(". ")}) ↗` : `${d.zdroj.nazev} ↗`}</a>
-        <a href={d.krizoveVysilani.zdroj.url} target="_blank" rel={VEN} className="odkaz">Varovný systém ASA ↗</a>
+        <a href={d.kmitocty?.zdroj.url ?? d.zdroj.url} target="_blank" rel={VEN} className="odkaz" title={d.kmitocty ? `Kmitočty staženy ${d.kmitocty.stazeno.split("-").reverse().map(Number).join(". ")}` : undefined}>{d.kmitocty ? d.kmitocty.zdroj.nazev : d.zdroj.nazev} ↗</a>
+        <a href={d.krizoveVysilani.zdroj.url} target="_blank" rel={VEN} className="odkaz">Varování v rádiu DAB+ (ASA) ↗</a>
       </p>
       <Scenare radky={radky} />
     </div>

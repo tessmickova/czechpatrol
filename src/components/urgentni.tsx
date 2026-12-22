@@ -101,7 +101,7 @@ export function stavNalehavosti(kandidati: Kandidat[], zkontrolovano: string | n
     čte média a titulní stránky úřadů, ne výstražné systémy. Teď to říká
     jen to, co je pravda — náš sběr nic nezachytil — a barvu nemá.
   */
-  return { ton: "klid", text: "Náš sběr nezachytil platnou naléhavou zprávu", dodatek: "Týká se zpráv, které sběr zachytil. Úřední výstrahy a stav zdrojů jsou v Rychlém přehledu.", polozky: [], skupiny: [] };
+  return { ton: "klid", text: "Náš sběr nezachytil platnou naléhavou zprávu", dodatek: "Týká se jen zpráv, které náš sběr zachytil v médiích a na webech úřadů. Úřední výstrahy vysílají sirény, Český rozhlas a Česká televize.", polozky: [], skupiny: [] };
 }
 
 /** Naléhavé zachycené zprávy, jejichž lhůta běží, nejnovější první. Nejvýš pět. */

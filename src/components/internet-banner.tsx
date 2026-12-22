@@ -31,13 +31,15 @@ export function InternetBox({ data }: { data?: SouhrnInternetu }) {
   const stav = data?.cerstve ? data.stav : null;
   const radky = data?.radky ?? [];
   const posledni = data?.posledni ?? [];
-  const slovo = stav === "utok" ? "Probíhá vlna útoků" : stav === "pozor" ? "Zvýšená pozornost" : stav === "klid" ? "V Česku bez hlášených útoků" : "Bez údaje";
+  /* „Bez hlášených útoků“ bez „v Česku“ — to už říká nadpis (22. 12. 2026, copywriter). */
+  const slovo = stav === "utok" ? "Probíhá vlna útoků" : stav === "pozor" ? "Zvýšená pozornost" : stav === "klid" ? "Bez hlášených útoků" : "Bez údaje";
   const tecka = stav === "utok" ? "bg-akcent" : stav === "pozor" ? "bg-jantar" : stav === "klid" ? "bg-klid" : "bg-tlum2";
   return (
     <Napoveda cele plna vpravo popis={<span className="block">
-      <span className="block text-inkoust">{stav ? VETA_STAVU[stav] : "Zprávy o internetu v Česku se v posledním dni nepodařilo přečíst."}</span>
+      {/* Nápověda: jedna věta o stavu, zprávy a tři kroky (22. 12. 2026, copywriter). */}
+      <span className="mb-1.5 block text-inkoust">{stav ? VETA_STAVU[stav] : "Zprávy o internetu v Česku se v posledním dni nepodařilo přečíst."}</span>
       {posledni.length > 0 && (
-        <span className="mt-1.5 block space-y-1">
+        <span className="block space-y-1">
           {posledni.map((z) => (
             <span key={z.id} className="block">
               <a href={z.odkaz} target="_blank" rel="nofollow noopener noreferrer" className="font-semibold text-inkoust underline decoration-linka underline-offset-4 hover:decoration-akcent">{z.titulek}</a>
@@ -63,7 +65,8 @@ export function InternetBox({ data }: { data?: SouhrnInternetu }) {
           <span className="mt-1 block space-y-0.5 text-mikro leading-snug text-tlum">
             {radky.map((r) => (
               <span key={`${r.kodZeme}|${r.co}`} className="flex items-start gap-1.5">
-                <span className="w-[16px] shrink-0 text-center leading-none">{r.kodZeme ? <Vlajka kod={r.kodZeme} /> : <span aria-hidden className="text-tlum2">·</span>}</span>
+                {/* Vlajka EU pryč (22. 12. 2026, copywriter: „zbytečná a velmi ruší“) — celoevropské řádky mají tečku. */}
+                <span className="w-[16px] shrink-0 text-center leading-none">{r.kodZeme && r.kodZeme !== "EU" ? <Vlajka kod={r.kodZeme} /> : <span aria-hidden className="text-tlum2">·</span>}</span>
                 <span className="min-w-0">{r.co}{r.pocet > 1 ? ` ×${r.pocet}` : ""}</span>
               </span>
             ))}

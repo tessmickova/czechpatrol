@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import type { StavObcanu } from "@/lib/data";
 import { NAZVY_HROZEB, type PripravitTed as DataPripravy } from "@/lib/priprava";
@@ -8,7 +9,7 @@ import { PASMA, UROVNE } from "@/lib/skala";
 import type { CelkovyStav, Kandidat, Uroven } from "@/lib/typy";
 import { casPraha, datumPraha } from "@/lib/cas";
 import { useT } from "@/lib/i18n";
-import { BUY_ME_A_COFFEE_URL, HEROHERO_URL, KANALY, SPUSTENO } from "@/config/web";
+import { BUY_ME_A_COFFEE_URL, HEROHERO_URL, SPUSTENO } from "@/config/web";
 import { Ikona } from "./ikony";
 import { ObloukovyMerak } from "./mericky";
 import { Cara, poDnech, Sloupky } from "./mikrograf";
@@ -51,48 +52,44 @@ function Maly({ nadpis, obdobi, uroven, slovo, neutralni, popis, dodatek, navic,
   );
 }
 
-export function SidebarUvodu({ stav, cr, crHistoricky, crPocet, crKampane = [], internet, obcane, pulz, priprava, casy, casyCz, kandidati, zkontrolovano, ted, tipy }: {
-  stav: CelkovyStav; cr: Uroven | null; crHistoricky: Uroven | null; crPocet: { pripadu: number; kampani: number };
-  /** Operace proti občanům v Česku za 90 dní — do nápovědy u Česka: téma a zasažená média (ostražitost, ne další box). */
-  crKampane?: { slug: string; nazev: string; probiha: boolean; odhaleno: string; media: string[] }[];
+/*
+  Tlačítka úvodu (22. 12. 2026, copywriter): jedna řada, jeden vzhled.
+  „Upozornění v Telegramu“ je pryč — Telegram je první volba na stránce
+  Odběr zpráv. Tlačítka obchodů s aplikacemi tu nejsou, dokud aplikace
+  neexistuje (nic se neukazuje jako funkční, když to nefunguje).
+*/
+export function TlacitkaUvodu({ trida = "" }: { trida?: string }) {
+  const podpora = BUY_ME_A_COFFEE_URL || HEROHERO_URL;
+  return (
+    <div className={`flex flex-wrap items-center gap-2 ${trida}`}>
+      <Tlacitko kam="/odber/" varianta="obrys" velikost="m" ikona="zvonek">Odběr zpráv</Tlacitko>
+      {BUY_ME_A_COFFEE_URL && <Tlacitko kam={BUY_ME_A_COFFEE_URL} nove varianta="obrys" velikost="m" ikona="kava">Buy me a coffee</Tlacitko>}
+      {HEROHERO_URL && <Tlacitko kam={HEROHERO_URL} nove varianta="obrys" velikost="m" ikona="srdce">Herohero</Tlacitko>}
+      {!podpora && <Tlacitko kam="/podporit/" varianta="obrys" velikost="m" ikona="kava">Podpořit provoz</Tlacitko>}
+    </div>
+  );
+}
+
+/*
+  Souhrn situace, Internet v Česku a (když probíhají) Výpadky úřadů v jedné
+  řadě hned pod úvodem (22. 12. 2026, copywriter: „aby to byly první věci,
+  co člověk vidí“). Oba hlavní boxy mají tečku stejně: zelená v klidu,
+  červená, když se něco děje — jinde v úvodu tečky nejsou.
+*/
+export function SouhrnRada({ internet, pulz, kandidati, zkontrolovano, ted, uzky = false }: {
   /** Box Internet v Česku: co se děje a kde, za 72 h (server). */
   internet?: SouhrnInternetu;
-  obcane: StavObcanu;
-  pulz?: Pulz; priprava?: DataPripravy; casy: string[]; casyCz: string[]; kandidati: Kandidat[]; zkontrolovano: string | null; ted: number; /** Box Tipy k přípravě — stojí před „AI radí“ (24. 9. 2026). */ tipy?: React.ReactNode;
+  pulz?: Pulz; kandidati: Kandidat[]; zkontrolovano: string | null; ted: number;
+  /** V úzkém postranním sloupci: dva boxy vedle sebe, výpadky pod nimi. */
+  uzky?: boolean;
 }) {
   const vypadek = aktivniVypadek();
   /* Naléhavé zprávy chytá sběr, tak se čerstvost měří jeho posledním průchodem, ne ručním ověřením. */
   const kontrola = pulz?.kdy ?? zkontrolovano;
   const nal = stavNalehavosti(kandidati, kontrola, ted);
-  const t = useT();
-  const d = stav.uroven ? UROVNE[stav.uroven] : null;
-  const pasmo = stav.uroven ? PASMA[UROVNE[stav.uroven].pasmo] : null;
-  const d90 = poDnech(casy, 90, ted);
-  const d14 = d90.slice(-14);
-  const soucet = (n: number) => d90.slice(-n).reduce((a, b) => a + b, 0);
-  const cz90 = poDnech(casyCz, 90, ted);
-  const crPopis = cr
-    ? [crPocet.pripadu ? `${crPocet.pripadu} ${sklon(crPocet.pripadu, "případ", "případy", "případů")}` : null, crPocet.kampani ? `${crPocet.kampani} ${sklon(crPocet.kampani, "operace proti občanům", "operace proti občanům", "operací proti občanům")}` : null].filter(Boolean).join(" a ")
-    : "ani jeden případ za 90 dní";
-  const podpora = BUY_ME_A_COFFEE_URL || HEROHERO_URL;
-
+  const teckaSouhrnu = nal.ton === "deje" ? "bg-akcent" : nal.ton === "stary" ? "bg-tlum2" : "bg-klid";
   return (
-    <aside aria-label="Stav a příprava" className="space-y-4">
-      {/* Podpora a odběr — první, bez rámečku, zarovnané s kartami pod tím (24. 9. 2026). */}
-      <div className="flex flex-wrap items-center gap-2 px-1">
-        {/* Rovnou do Telegramu (26. 9. 2026): mezikrok přes /odber/ opouštělo 72 % lidí. Kanál bez adresy → stránka Odběr. */}
-        <Tlacitko kam={KANALY.telegram || "/odber/"} nove={Boolean(KANALY.telegram)} varianta="obrys" velikost="s" ikona="zvonek" trida="!border-akcent">{KANALY.telegram ? "Upozornění v Telegramu" : "Upozornění"}</Tlacitko>
-        {BUY_ME_A_COFFEE_URL && <Tlacitko kam={BUY_ME_A_COFFEE_URL} nove varianta="obrys" velikost="s" ikona="kava">Buy me a coffee</Tlacitko>}
-        {HEROHERO_URL && <Tlacitko kam={HEROHERO_URL} nove varianta="obrys" velikost="s" ikona="srdce">Herohero</Tlacitko>}
-        {!podpora && <Tlacitko kam="/podporit/" varianta="obrys" velikost="s" ikona="kava">Podpořit provoz</Tlacitko>}
-      </div>
-
-      {/*
-        Souhrn situace a Internet v Česku vedle sebe (24. 9. 2026, od 4. 11. 2026 místo „Právě ověřujeme“). 26. 9.: stejná
-        stavba i výška — nadpis nahoře na jedné lince, text pod ním na nejvýš tři
-        řádky; tón nese rámeček, ne různé rozložení.
-      */}
-      <div className="grid grid-cols-2 gap-3">
+    <div className={`grid grid-cols-2 gap-3 ${!uzky && vypadek ? "lg:grid-cols-3" : ""}`}>
         <Napoveda cele plna popis={<span className="block">
           {nal.polozky.length ? (
             /* Každá naléhavá zpráva zvlášť, s proklikem do fronty a na zdroj. Je to pořadí ve frontě, ne tvrzení. */
@@ -114,21 +111,31 @@ export function SidebarUvodu({ stav, cr, crHistoricky, crPocet, crKampane = [], 
             */
             <Link href={`/udalosti/?tab=cekajici#${nal.polozky[0].id}`} role="status" aria-label="Souhrn situace" className="flex h-full min-h-[118px] w-full flex-col rounded-[22px] border border-linka bg-plocha2/40 px-3.5 py-3 text-left transition-colors hover:border-akcent/60">
               <span className="flex min-h-[34px] items-center gap-2"><IkonaKruh ikona="info" velikost="s" /><span className="nadpis-boxu leading-tight">Souhrn situace</span></span>
-              <span className="mt-2 flex items-start gap-2 text-male font-bold leading-snug text-inkoust"><span aria-hidden className="mt-[7px] h-[6px] w-[6px] shrink-0 rounded-full bg-akcent" />{nal.text}</span>
-              {/* Druh, kolikrát, a z kolika redakcí: „posílení hranice NATO (4 zdroje)“ říká víc než čtyři stejné řádky. */}
-              <span className="mt-1 block text-mikro leading-snug text-tlum">{nal.skupiny.map((g) => `${g.pocet > 1 ? `${g.pocet}× ` : ""}${g.druh}${g.zdroju > 1 ? ` (${g.zdroju} ${sklon(g.zdroju, "zdroj", "zdroje", "zdrojů")})` : ""}`).join(" · ")}</span>
+              <span className="mt-2 flex items-start gap-2 text-male font-bold leading-snug text-inkoust"><span aria-hidden className={`mt-[7px] h-[6px] w-[6px] shrink-0 rounded-full ${teckaSouhrnu}`} />{nal.text}</span>
+              {/*
+                Druhy pod sebou, každý na vlastním řádku (22. 12. 2026, copywriter:
+                „jsou to dvě zprávy nebo jedna?“). Dřív stály v jednom řádku za
+                tečkami a nedalo se poznat, kde jedna končí a druhá začíná.
+              */}
+              <span className="mt-1 block space-y-0.5 text-mikro leading-snug text-tlum">
+                {nal.skupiny.slice(0, 3).map((g) => (
+                  <span key={g.druh} className="flex items-start gap-1.5">
+                    <span aria-hidden className="w-[16px] shrink-0 text-center text-tlum2">·</span>
+                    <span className="min-w-0">{g.druh}{g.pocet > 1 ? ` ×${g.pocet}` : ""}{g.zdroju > 1 ? <span className="text-tlum2"> ({g.zdroju} {sklon(g.zdroju, "zdroj", "zdroje", "zdrojů")})</span> : null}</span>
+                  </span>
+                ))}
+              </span>
               <span className="mt-auto pt-2 text-mikro text-tlum2">otevřít frontu →</span>
             </Link>
           ) : (
             <span role="status" aria-label="Souhrn situace" className={`flex h-full min-h-[118px] w-full flex-col rounded-[22px] border px-3.5 py-3 text-left ${nal.ton === "deje" ? "border-akcent/70 bg-akcent/[0.05]" : "border-linka bg-plocha2/40"}`}>
               <span className="flex min-h-[34px] items-center gap-2"><IkonaKruh ikona="info" velikost="s" /><span className="nadpis-boxu leading-tight">Souhrn situace</span></span>
-              <span className="mt-2 line-clamp-3 text-male font-bold leading-snug text-inkoust">{nal.text}</span>
+              <span className="mt-2 flex items-start gap-2 text-male font-bold leading-snug text-inkoust"><span aria-hidden className={`mt-[7px] h-[6px] w-[6px] shrink-0 rounded-full ${teckaSouhrnu}`} /><span className="line-clamp-5">{nal.text}</span></span>
             </span>
           )}
         </Napoveda>
         {/* Internet v Česku místo „Právě ověřujeme“ (4. 11. 2026, provozovatelka: Souhrn situace stačí). */}
         <InternetBox data={internet} />
-      </div>
 
       {/*
         Výpadky úřadů (11. 12. 2026, provozovatelka: služba občanům). Jen když
@@ -136,8 +143,8 @@ export function SidebarUvodu({ stav, cr, crHistoricky, crPocet, crKampane = [], 
         na přehled podle krajů. Jantarově — je to praktická informace, ne poplach.
       */}
       {vypadek && (
-        <Link href="/vypadky-uradu/" className="group block rounded-[22px] border border-jantar/50 bg-jantar/[0.06] px-4 py-3 transition-colors hover:border-jantar">
-          <span className="flex items-center gap-2">
+        <Link href="/vypadky-uradu/" className={`group block rounded-[22px] border border-jantar/50 bg-jantar/[0.06] px-4 py-3 transition-colors hover:border-jantar ${uzky ? "col-span-2" : "col-span-2 lg:col-span-1"}`}>
+          <span className="flex min-h-[34px] items-center gap-2">
             <span aria-hidden className="h-[7px] w-[7px] shrink-0 rounded-full bg-jantar" />
             <span className="nadpis-boxu leading-tight">Výpadky úřadů</span>
           </span>
@@ -148,9 +155,33 @@ export function SidebarUvodu({ stav, cr, crHistoricky, crPocet, crKampane = [], 
           <span className="mt-1.5 block text-mikro font-semibold text-tlum group-hover:text-inkoust">přehled podle krajů →</span>
         </Link>
       )}
+    </div>
+  );
+}
 
-      {/* Situace teď — zatím skrytá (SPUSTENO.situaceTed, 19. 11. 2026). */}
-      {SPUSTENO.situaceTed && (
+/*
+  Situace teď — zatím skrytá (SPUSTENO.situaceTed, 19. 11. 2026). Až se
+  vrátí, stojí v úvodu vpravo vedle nadpisu (22. 12. 2026, copywriter:
+  „to je to, co lidi chtějí vidět jako první“).
+*/
+export function SituaceTed({ stav, cr, crHistoricky, crPocet, crKampane = [], obcane, casy, casyCz, ted }: {
+  stav: CelkovyStav; cr: Uroven | null; crHistoricky: Uroven | null; crPocet: { pripadu: number; kampani: number };
+  /** Operace proti občanům v Česku za 90 dní — do nápovědy u Česka: téma a zasažená média (ostražitost, ne další box). */
+  crKampane?: { slug: string; nazev: string; probiha: boolean; odhaleno: string; media: string[] }[];
+  obcane: StavObcanu; casy: string[]; casyCz: string[]; ted: number;
+}) {
+  const t = useT();
+  const d = stav.uroven ? UROVNE[stav.uroven] : null;
+  const pasmo = stav.uroven ? PASMA[UROVNE[stav.uroven].pasmo] : null;
+  const d90 = poDnech(casy, 90, ted);
+  const d14 = d90.slice(-14);
+  const soucet = (n: number) => d90.slice(-n).reduce((a, b) => a + b, 0);
+  const cz90 = poDnech(casyCz, 90, ted);
+  const crPopis = cr
+    ? [crPocet.pripadu ? `${crPocet.pripadu} ${sklon(crPocet.pripadu, "případ", "případy", "případů")}` : null, crPocet.kampani ? `${crPocet.kampani} ${sklon(crPocet.kampani, "operace proti občanům", "operace proti občanům", "operací proti občanům")}` : null].filter(Boolean).join(" a ")
+    : "ani jeden případ za 90 dní";
+  return (
+    <>
       <section className="overflow-hidden rounded-[22px] bg-plocha">
         <HlavickaWidgetu ikona="radar" nazev="Situace teď" meta={<span className="cislice">{soucet(14)} {sklon(soucet(14), "případ", "případy", "případů")} za 14 dní</span>} />
         <div className="p-3">
@@ -163,8 +194,9 @@ export function SidebarUvodu({ stav, cr, crHistoricky, crPocet, crKampane = [], 
             <Napoveda popis={<span className="block">
               {stav.uroven ? <VykladUrovne uroven={stav.uroven} /> : <span className="block">{stav.shrnuti || t("Hodnocení zatím nebylo stanoveno.")}</span>}
               <span className="mt-2.5 block border-t border-linka/60 pt-2 text-tlum">
-                <span className="stitek block text-tlum2">Podle čeho</span>
-                <span className="mt-1 block">Ověřené případy za 14 dní a jejich střední závažnost; mimo Česko o stupeň níž. Neověřené zprávy a zachycené signály nevstupují. Mimořádný signál redakce nejvýš o stupeň výš na 14 dní, vždy s důvodem. Méně než dva případy: nestanoveno.</span>
+                {/* Srozumitelněji (22. 12. 2026, copywriter: „Podle čeho co?“). */}
+                <span className="stitek block text-tlum2">Jak se úroveň počítá</span>
+                <span className="mt-1 block">Z ověřených bezpečnostních incidentů v Evropě za posledních 14 dní a z jejich střední závažnosti; incidenty mimo Česko se počítají o stupeň níž. Neověřené zprávy z médií se do vyhodnocení nezapočítávají — nikdo je zatím nepotvrdil. Při mimořádné události může redakce úroveň zvýšit nejvýš o stupeň na 14 dní, vždy s uvedeným důvodem. Pokud jsou za 14 dní méně než dva ověřené incidenty, ukazatel je „Nestanoveno“.</span>
                 <Link href="/metodika/#situace-ted" className="mt-1.5 inline-flex items-center gap-1 font-semibold text-inkoust hover:text-akcent">Celá metodika <Ikona nazev="nahoru" velikost={11} tah={2} trida="rotate-90" /></Link>
               </span>
             </span>}>
@@ -215,15 +247,29 @@ export function SidebarUvodu({ stav, cr, crHistoricky, crPocet, crKampane = [], 
           <p className="mt-2 px-1 text-mikro text-tlum2 max-lg:hidden">Případy a operace proti občanům v Evropě. <Link href="/metodika/#situace-ted" className="odkaz">Jak se hodnotí</Link>.</p>
         </div>
       </section>
-      )}
+    </>
+  );
+}
 
-      {/* Pizza index (kuriozita) z úvodu pryč 2. 11. 2026: na úvod patří jen to, co se dotýká bezpečí. */}
-
-
-      {/* Tipy jen na počítači: na mobilu je to další box navíc. */}
+/*
+  Pomocníci úvodu (22. 12. 2026, copywriter): Co naladit, Tipy k přípravě
+  a AI radí jako jedna řada pod zprávami — dřív stály v úzkém sloupci vedle
+  nich a první pohled přeplňovaly.
+*/
+export function PomocniciUvodu({ internet, priprava, tipy, sloupec = false }: {
+  internet?: SouhrnInternetu; priprava?: DataPripravy;
+  /** Box Tipy k přípravě. */
+  tipy?: React.ReactNode;
+  /** Pod sebou (postranní sloupec ostatních stránek), ne jako řada. */
+  sloupec?: boolean;
+}) {
+  const [otevrenoRiziko, setOtevrenoRiziko] = useState(false);
+  return (
+    <div className={`grid items-start gap-4 ${sloupec ? "" : "lg:grid-cols-3"}`}>
       {/* Co naladit a co dělat (5. 11. 2026, provozovatelka): hlavní vysílání podle kraje a scénáře, i na telefonu. */}
       <CoNaladitBox internet={internet} />
 
+      {/* Tipy jen na počítači: na mobilu je to další box navíc. */}
       {tipy && <div className="max-lg:hidden">{tipy}</div>}
 
       {/* Připravenost */}
@@ -231,32 +277,60 @@ export function SidebarUvodu({ stav, cr, crHistoricky, crPocet, crKampane = [], 
         <HlavickaWidgetu ikona="stit" nazev="AI radí dle aktuální situace" />
         {priprava && priprava.polozky.length > 0 && (
           <ol>
-            {priprava.polozky.map((p, i) => (
-              <li key={p.klic}>
-                <Link href={`/odolnost/?seznam=${p.seznam}&zvyrazni=${p.klic}`} className="group flex items-start gap-3 px-4 py-2.5 hover:bg-plocha2">
-                  <span className="cislice mt-[1px] text-velke font-bold leading-none text-tlum">{i + 1}</span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block text-male font-bold leading-snug text-inkoust">{p.nazev}</span>
-                    <span className="block text-mikro text-tlum2">{NAZVY_HROZEB[p.hrozba]}{p.hrozba === priprava.noveRiziko?.hrozba && " · nové riziko"}</span>
-                  </span>
-                  <Ikona nazev="nahoru" velikost={12} tah={2} trida="mt-1 shrink-0 rotate-90 text-tlum2 group-hover:text-akcent" />
-                </Link>
-              </li>
-            ))}
+            {priprava.polozky.map((p, i) => {
+              const nove = p.hrozba === priprava.noveRiziko?.hrozba;
+              return (
+                <li key={p.klic}>
+                  <Link href={`/odolnost/?seznam=${p.seznam}&zvyrazni=${p.klic}`} className="group flex items-start gap-3 px-4 py-2.5 hover:bg-plocha2">
+                    <span className="cislice mt-[1px] text-velke font-bold leading-none text-tlum">{i + 1}</span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block text-male font-bold leading-snug text-inkoust">{p.ja ?? p.nazev}</span>
+                      {/* Proč právě teď: hrozba, na kterou krok odpovídá (22. 12. 2026, copywriter: podnadpis nesedí k nadpisu). */}
+                      <span className="block text-mikro text-tlum2">když hrozí: {NAZVY_HROZEB[p.hrozba]}{nove && " · nové riziko"}</span>
+                    </span>
+                    <Ikona nazev="nahoru" velikost={12} tah={2} trida="mt-1 shrink-0 rotate-90 text-tlum2 group-hover:text-akcent" />
+                  </Link>
+                  {/* Odkaz na nové riziko až v rozbalení třetího bodu, ne jako řádek pod seznamem (22. 12. 2026, copywriter). */}
+                  {nove && priprava.noveRiziko?.odkaz && (
+                    <div className="px-4 pb-2 pl-[52px]">
+                      <button type="button" aria-expanded={otevrenoRiziko} onClick={() => setOtevrenoRiziko(!otevrenoRiziko)} className="inline-flex items-center gap-1 text-mikro font-semibold text-tlum hover:text-inkoust">
+                        co je nové riziko <Ikona nazev="dolu" velikost={11} tah={2} trida={`transition-transform ${otevrenoRiziko ? "rotate-180" : ""}`} />
+                      </button>
+                      {otevrenoRiziko && <p className="mt-1 text-mikro leading-snug text-tlum2"><Link href={priprava.noveRiziko.odkaz} className="odkaz">{priprava.noveRiziko.nadpis}</Link></p>}
+                    </div>
+                  )}
+                </li>
+              );
+            })}
           </ol>
         )}
-        {/* Nové riziko z platného tipu (23. 11. 2026): odkaz na téma s podrobnostmi. */}
-        {priprava?.noveRiziko?.odkaz && (
-          <p className="px-4 pt-1 text-mikro leading-snug text-tlum2">
-            Nové riziko: <Link href={priprava.noveRiziko.odkaz} className="odkaz">{priprava.noveRiziko.nadpis}</Link>
-          </p>
-        )}
+        {/* Obě tlačítka stejně, obrysem (22. 12. 2026, copywriter: červené tlačítko působilo agresivně). */}
         <div className="flex flex-wrap gap-2 px-4 pb-4 pt-2">
-          <Tlacitko kam="/pripravenost/" varianta="plny" velikost="s" ikona="stit">Projít průvodce</Tlacitko>
-          <Tlacitko kam="/odolnost/" varianta="obrys" velikost="s" ikona="terc" trida="!border-akcent">Kalkulačka odolnosti</Tlacitko>
+          <Tlacitko kam="/pripravenost/" varianta="obrys" velikost="s" ikona="stit">Projít průvodce</Tlacitko>
+          <Tlacitko kam="/odolnost/" varianta="obrys" velikost="s" ikona="terc">Kalkulačka odolnosti</Tlacitko>
         </div>
       </section>
+    </div>
+  );
+}
 
+/*
+  Postranní sloupec ostatních stránek (Manipulace, Země, Připravenost…):
+  totéž co úvod, jen pod sebou — tlačítka, souhrny, pomocníci.
+*/
+export function SidebarUvodu({ stav, cr, crHistoricky, crPocet, crKampane = [], internet, obcane, pulz, priprava, casy, casyCz, kandidati, zkontrolovano, ted, tipy }: {
+  stav: CelkovyStav; cr: Uroven | null; crHistoricky: Uroven | null; crPocet: { pripadu: number; kampani: number };
+  crKampane?: { slug: string; nazev: string; probiha: boolean; odhaleno: string; media: string[] }[];
+  internet?: SouhrnInternetu;
+  obcane: StavObcanu;
+  pulz?: Pulz; priprava?: DataPripravy; casy: string[]; casyCz: string[]; kandidati: Kandidat[]; zkontrolovano: string | null; ted: number; tipy?: React.ReactNode;
+}) {
+  return (
+    <aside aria-label="Stav a příprava" className="space-y-4">
+      <TlacitkaUvodu trida="px-1" />
+      <SouhrnRada internet={internet} pulz={pulz} kandidati={kandidati} zkontrolovano={zkontrolovano} ted={ted} uzky />
+      {SPUSTENO.situaceTed && <SituaceTed stav={stav} cr={cr} crHistoricky={crHistoricky} crPocet={crPocet} crKampane={crKampane} obcane={obcane} casy={casy} casyCz={casyCz} ted={ted} />}
+      <PomocniciUvodu internet={internet} priprava={priprava} tipy={tipy} sloupec />
     </aside>
   );
 }

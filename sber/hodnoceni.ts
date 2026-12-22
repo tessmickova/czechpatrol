@@ -141,7 +141,7 @@ export function spocitejStav(incidenty: Incident[], ted = Date.now(), posledniSb
   const zeme = new Set(vOkne.map((i) => i.zeme));
   const shrnuti = vOkne.length
     ? `Spočteno z ověřených případů za posledních 14 dní (${pripadu(vOkne.length)}) v ${zeme.size} ${zeme.size === 1 ? "zemi" : "zemích"}. Úroveň je jejich střední závažnost z pohledu Česka, jediná událost ji nezvedne. Je to měření, ne předpověď.`
-    : "Za posledních 14 dní nejsou aspoň dva ověřené případy, úroveň se proto nestanovuje. Neznamená to klid ani ohrožení. Je to měření, ne předpověď.";
+    : "Za posledních 14 dní nejsou alespoň dva ověřené bezpečnostní incidenty v Evropě, úroveň se proto nestanovuje. Neznamená to klid ani ohrožení. Jedná se o měření, ne předpověď.";
 
   return {
     aktualizovano: new Date(ted).toISOString(),
