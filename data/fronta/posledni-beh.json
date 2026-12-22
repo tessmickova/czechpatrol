@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-22T08:00:47.425Z",
+  "kdy": "2026-12-22T08:31:17.660Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -91,9 +91,9 @@
     {
       "klic": "sshr",
       "ok": false,
-      "stav": 403,
+      "stav": null,
       "pocetPolozek": 0,
-      "chyba": "HTTP 403",
+      "chyba": "fetch failed",
       "vysledek": "chyba"
     },
     {
