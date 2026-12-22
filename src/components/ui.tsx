@@ -85,7 +85,7 @@ const VELIKOSTI: Record<Velikost, string> = {
 };
 
 export function Tlacitko({
-  kam, onKlik, varianta = "obrys", velikost = "m", ikona, ikonaVpravo, naTmavem = false, trida = "", nove = false, children,
+  kam, onKlik, varianta = "obrys", velikost = "m", ikona, ikonaVpravo, naTmavem = false, trida = "", nove = false, mereni, children,
 }: {
   /** Vnitřní odkaz, vnější adresa, kotva — nebo nic a pak je to tlačítko. */
   kam?: string;
@@ -99,6 +99,8 @@ export function Tlacitko({
   trida?: string;
   /** Otevřít v novém okně (vnější adresa). */
   nove?: boolean;
+  /** Stálý název pro měření kliknutí (data-mereni, docs/MERENI.md). */
+  mereni?: string;
   children: ReactNode;
 }) {
   const tridy = `inline-flex items-center justify-center rounded-full font-bold transition-colors ${
@@ -111,11 +113,11 @@ export function Tlacitko({
       {ikonaVpravo && <Ikona nazev={ikonaVpravo} velikost={velikost === "s" ? 12 : 14} tah={2} trida="shrink-0" />}
     </>
   );
-  if (!kam) return <button type="button" onClick={onKlik} className={tridy}>{obsah}</button>;
+  if (!kam) return <button type="button" onClick={onKlik} className={tridy} data-mereni={mereni}>{obsah}</button>;
   if (nove || kam.startsWith("http") || kam.endsWith(".xml")) {
-    return <a href={kam} target={nove ? "_blank" : undefined} rel={nove ? "nofollow noopener noreferrer" : undefined} className={tridy}>{obsah}</a>;
+    return <a href={kam} target={nove ? "_blank" : undefined} rel={nove ? "nofollow noopener noreferrer" : undefined} className={tridy} data-mereni={mereni}>{obsah}</a>;
   }
-  return <Link href={kam} onClick={onKlik} className={tridy}>{obsah}</Link>;
+  return <Link href={kam} onClick={onKlik} className={tridy} data-mereni={mereni}>{obsah}</Link>;
 }
 
 /* ---------------- odznaky ---------------- */

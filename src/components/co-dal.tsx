@@ -37,12 +37,29 @@ export function CoDal({ bez, trida = "" }: { bez?: string; trida?: string }) {
           return (
             <li key={k.klic}>
               {k.ven
-                ? <a href={k.kam} target="_blank" rel="nofollow noopener noreferrer" className={trida}>{obsah}</a>
-                : <Link href={k.kam} className={trida}>{obsah}</Link>}
+                ? <a href={k.kam} target="_blank" rel="nofollow noopener noreferrer" className={trida} data-mereni={`Co dál: ${k.nadpis}`}>{obsah}</a>
+                : <Link href={k.kam} className={trida} data-mereni={`Co dál: ${k.nadpis}`}>{obsah}</Link>}
             </li>
           );
         })}
       </ul>
     </section>
+  );
+}
+
+/*
+  Odběr hned pod hlavičkou dlouhých stránek (22. 12. 2026, měření
+  25. 9.–22. 12.): z Událostí a Analýz se lidé nejčastěji vraceli na Přehled
+  a „Co dál“ na konci dlouhého seznamu skoro nikdo nevidí. Jeden řádek, ne
+  banner: kdo nechce web hlídat, ví hned, že nemusí.
+*/
+export function OdberRadek({ kde, trida = "" }: { kde: string; trida?: string }) {
+  if (!KANALY.telegram) return null;
+  return (
+    <p className={`flex flex-wrap items-center gap-x-2 gap-y-1 text-male text-tlum ${trida}`}>
+      <Ikona nazev="zvonek" velikost={14} tah={2} trida="shrink-0 text-tlum2" />
+      <span>Nechcete to hlídat? Nové ověřené události posíláme na Telegram.</span>
+      <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni={`Odběr: Telegram (${kde})`} className="font-semibold text-inkoust underline decoration-linka underline-offset-4 hover:decoration-akcent">Odebírat ↗</a>
+    </p>
   );
 }

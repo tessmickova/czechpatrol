@@ -14,6 +14,17 @@ export const WEB = {
 } as const;
 
 /**
+ * Ověření webu ve vyhledávačích (22. 12. 2026): kód z Google Search Console
+ * (metoda „Značka HTML“, jen hodnota content) a ze Seznam Webmaster. Nejsou
+ * tajné — stojí veřejně v hlavičce stránky. Prázdné = značka se nevloží.
+ * Kódy vydá vyhledávač po přihlášení provozovatelky; nevymýšlet.
+ */
+export const OVERENI_VYHLEDAVACU = {
+  google: "",
+  seznam: "",
+} as const;
+
+/**
  * Podpora projektu. Dokud je prázdné, tlačítko se nikde nezobrazí.
  */
 export const BUY_ME_A_COFFEE_URL = "";

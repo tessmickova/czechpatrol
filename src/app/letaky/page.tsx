@@ -6,7 +6,8 @@ import { TiskTlacitko } from "@/components/tisk-tlacitko";
 import { PRIRUCKY } from "@/lib/letaky";
 
 export const metadata: Metadata = {
-  title: "Letáky: co dělat",
+  /* Titulek jako odpověď na otázku, kterou lidé hledají (22. 12. 2026, z vyhledávačů přišla za tři měsíce 3 zobrazení). */
+  title: "Sirény a všeobecná výstraha: co dělat — letáky k tisku",
   description: "Tóny sirén, co dělat při všeobecné výstraze a při nálezu munice nebo trosek dronu — podle HZS ČR a Policie ČR. K tisku i stažení, s oficiálními příručkami.",
 };
 

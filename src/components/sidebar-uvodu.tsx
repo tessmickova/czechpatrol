@@ -9,7 +9,7 @@ import { PASMA, UROVNE } from "@/lib/skala";
 import type { CelkovyStav, Kandidat, Uroven } from "@/lib/typy";
 import { casPraha, datumPraha } from "@/lib/cas";
 import { useT } from "@/lib/i18n";
-import { BUY_ME_A_COFFEE_URL, HEROHERO_URL, SPUSTENO } from "@/config/web";
+import { BUY_ME_A_COFFEE_URL, HEROHERO_URL, KANALY, SPUSTENO } from "@/config/web";
 import { Ikona } from "./ikony";
 import { ObloukovyMerak } from "./mericky";
 import { Cara, poDnech, Sloupky } from "./mikrograf";
@@ -54,18 +54,28 @@ function Maly({ nadpis, obdobi, uroven, slovo, neutralni, popis, dodatek, navic,
 
 /*
   Tlačítka úvodu (22. 12. 2026, copywriter): jedna řada, jeden vzhled.
-  „Upozornění v Telegramu“ je pryč — Telegram je první volba na stránce
-  Odběr zpráv. Tlačítka obchodů s aplikacemi tu nejsou, dokud aplikace
-  neexistuje (nic se neukazuje jako funkční, když to nefunguje).
+  Tlačítka obchodů s aplikacemi tu nejsou, dokud aplikace neexistuje
+  (nic se neukazuje jako funkční, když to nefunguje).
+
+  Odběr vede rovnou do Telegramu (22. 12. 2026, měření 25. 9.–22. 12.):
+  „Upozornění v Telegramu“ mělo 37 kliknutí, „Odběr zpráv“ přes /odber/
+  jedno a stránku Odběr za tři měsíce otevřelo osm lidí. Jiné způsoby
+  odběru jsou malým odkazem pod tlačítky. Bez adresy kanálu vede
+  tlačítko na /odber/.
 */
 export function TlacitkaUvodu({ trida = "" }: { trida?: string }) {
   const podpora = BUY_ME_A_COFFEE_URL || HEROHERO_URL;
   return (
-    <div className={`flex flex-wrap items-center gap-2 ${trida}`}>
-      <Tlacitko kam="/odber/" varianta="obrys" velikost="m" ikona="zvonek">Odběr zpráv</Tlacitko>
-      {BUY_ME_A_COFFEE_URL && <Tlacitko kam={BUY_ME_A_COFFEE_URL} nove varianta="obrys" velikost="m" ikona="kava">Buy me a coffee</Tlacitko>}
-      {HEROHERO_URL && <Tlacitko kam={HEROHERO_URL} nove varianta="obrys" velikost="m" ikona="srdce">Herohero</Tlacitko>}
-      {!podpora && <Tlacitko kam="/podporit/" varianta="obrys" velikost="m" ikona="kava">Podpořit provoz</Tlacitko>}
+    <div className={`flex flex-col gap-1.5 ${trida.includes("lg:justify-end") ? "lg:items-end" : ""}`}>
+      <div className={`flex flex-wrap items-center gap-2 ${trida}`}>
+        {KANALY.telegram
+          ? <Tlacitko kam={KANALY.telegram} nove varianta="obrys" velikost="m" ikona="zvonek" mereni="Odběr: Telegram (úvod)">Odebírat na Telegramu</Tlacitko>
+          : <Tlacitko kam="/odber/" varianta="obrys" velikost="m" ikona="zvonek" mereni="Odběr: stránka (úvod)">Odběr zpráv</Tlacitko>}
+        {BUY_ME_A_COFFEE_URL && <Tlacitko kam={BUY_ME_A_COFFEE_URL} nove varianta="obrys" velikost="m" ikona="kava" mereni="Podpora: coffee">Buy me a coffee</Tlacitko>}
+        {HEROHERO_URL && <Tlacitko kam={HEROHERO_URL} nove varianta="obrys" velikost="m" ikona="srdce" mereni="Podpora: herohero">Herohero</Tlacitko>}
+        {!podpora && <Tlacitko kam="/podporit/" varianta="obrys" velikost="m" ikona="kava" mereni="Podpora: stránka (úvod)">Podpořit provoz</Tlacitko>}
+      </div>
+      {KANALY.telegram && <Link href="/odber/" data-mereni="Odběr: jiné způsoby (úvod)" className="px-1 text-mikro text-tlum2 underline decoration-linka underline-offset-4 hover:text-inkoust">jiné způsoby odběru</Link>}
     </div>
   );
 }
@@ -109,7 +119,7 @@ export function SouhrnRada({ internet, pulz, kandidati, zkontrolovano, ted, uzky
               rámeček ani titulky — ty jsou v nápovědě a ve frontě. Je to
               pořadí k ověření, ne tvrzení, a tak to má i vypadat.
             */
-            <Link href={`/udalosti/?tab=cekajici#${nal.polozky[0].id}`} role="status" aria-label="Souhrn situace" className="flex h-full min-h-[118px] w-full flex-col rounded-[22px] border border-linka bg-plocha2/40 px-3.5 py-3 text-left transition-colors hover:border-akcent/60">
+            <Link href={`/udalosti/?tab=cekajici#${nal.polozky[0].id}`} role="status" aria-label="Souhrn situace" data-mereni="Souhrn situace" className="flex h-full min-h-[118px] w-full flex-col rounded-[22px] border border-linka bg-plocha2/40 px-3.5 py-3 text-left transition-colors hover:border-akcent/60">
               <span className="flex min-h-[34px] items-center gap-2"><IkonaKruh ikona="info" velikost="s" /><span className="nadpis-boxu leading-tight">Souhrn situace</span></span>
               <span className="mt-2 flex items-start gap-2 text-male font-bold leading-snug text-inkoust"><span aria-hidden className={`mt-[7px] h-[6px] w-[6px] shrink-0 rounded-full ${teckaSouhrnu}`} />{nal.text}</span>
               {/*
@@ -128,7 +138,7 @@ export function SouhrnRada({ internet, pulz, kandidati, zkontrolovano, ted, uzky
               <span className="mt-auto pt-2 text-mikro text-tlum2">otevřít frontu →</span>
             </Link>
           ) : (
-            <span role="status" aria-label="Souhrn situace" className={`flex h-full min-h-[118px] w-full flex-col rounded-[22px] border px-3.5 py-3 text-left ${nal.ton === "deje" ? "border-akcent/70 bg-akcent/[0.05]" : "border-linka bg-plocha2/40"}`}>
+            <span role="status" aria-label="Souhrn situace" data-mereni="Souhrn situace" className={`flex h-full min-h-[118px] w-full flex-col rounded-[22px] border px-3.5 py-3 text-left ${nal.ton === "deje" ? "border-akcent/70 bg-akcent/[0.05]" : "border-linka bg-plocha2/40"}`}>
               <span className="flex min-h-[34px] items-center gap-2"><IkonaKruh ikona="info" velikost="s" /><span className="nadpis-boxu leading-tight">Souhrn situace</span></span>
               <span className="mt-2 flex items-start gap-2 text-male font-bold leading-snug text-inkoust"><span aria-hidden className={`mt-[7px] h-[6px] w-[6px] shrink-0 rounded-full ${teckaSouhrnu}`} /><span className="line-clamp-5">{nal.text}</span></span>
             </span>
@@ -143,7 +153,7 @@ export function SouhrnRada({ internet, pulz, kandidati, zkontrolovano, ted, uzky
         na přehled podle krajů. Jantarově — je to praktická informace, ne poplach.
       */}
       {vypadek && (
-        <Link href="/vypadky-uradu/" className={`group block rounded-[22px] border border-jantar/50 bg-jantar/[0.06] px-4 py-3 transition-colors hover:border-jantar ${uzky ? "col-span-2" : "col-span-2 lg:col-span-1"}`}>
+        <Link href="/vypadky-uradu/" data-mereni="Výpadky úřadů (úvod)" className={`group block rounded-[22px] border border-jantar/50 bg-jantar/[0.06] px-4 py-3 transition-colors hover:border-jantar ${uzky ? "col-span-2" : "col-span-2 lg:col-span-1"}`}>
           <span className="flex min-h-[34px] items-center gap-2">
             <span aria-hidden className="h-[7px] w-[7px] shrink-0 rounded-full bg-jantar" />
             <span className="nadpis-boxu leading-tight">Výpadky úřadů</span>
@@ -281,7 +291,7 @@ export function PomocniciUvodu({ internet, priprava, tipy, sloupec = false }: {
               const nove = p.hrozba === priprava.noveRiziko?.hrozba;
               return (
                 <li key={p.klic}>
-                  <Link href={`/odolnost/?seznam=${p.seznam}&zvyrazni=${p.klic}`} className="group flex items-start gap-3 px-4 py-2.5 hover:bg-plocha2">
+                  <Link href={`/odolnost/?seznam=${p.seznam}&zvyrazni=${p.klic}`} data-mereni={`AI radí: ${i + 1}. bod`} className="group flex items-start gap-3 px-4 py-2.5 hover:bg-plocha2">
                     <span className="cislice mt-[1px] text-velke font-bold leading-none text-tlum">{i + 1}</span>
                     <span className="min-w-0 flex-1">
                       <span className="block text-male font-bold leading-snug text-inkoust">{p.ja ?? p.nazev}</span>
@@ -293,7 +303,7 @@ export function PomocniciUvodu({ internet, priprava, tipy, sloupec = false }: {
                   {/* Odkaz na nové riziko až v rozbalení třetího bodu, ne jako řádek pod seznamem (22. 12. 2026, copywriter). */}
                   {nove && priprava.noveRiziko?.odkaz && (
                     <div className="px-4 pb-2 pl-[52px]">
-                      <button type="button" aria-expanded={otevrenoRiziko} onClick={() => setOtevrenoRiziko(!otevrenoRiziko)} className="inline-flex items-center gap-1 text-mikro font-semibold text-tlum hover:text-inkoust">
+                      <button type="button" data-mereni="AI radí: co je nové riziko" aria-expanded={otevrenoRiziko} onClick={() => setOtevrenoRiziko(!otevrenoRiziko)} className="inline-flex items-center gap-1 text-mikro font-semibold text-tlum hover:text-inkoust">
                         co je nové riziko <Ikona nazev="dolu" velikost={11} tah={2} trida={`transition-transform ${otevrenoRiziko ? "rotate-180" : ""}`} />
                       </button>
                       {otevrenoRiziko && <p className="mt-1 text-mikro leading-snug text-tlum2"><Link href={priprava.noveRiziko.odkaz} className="odkaz">{priprava.noveRiziko.nadpis}</Link></p>}
@@ -306,8 +316,8 @@ export function PomocniciUvodu({ internet, priprava, tipy, sloupec = false }: {
         )}
         {/* Obě tlačítka stejně, obrysem (22. 12. 2026, copywriter: červené tlačítko působilo agresivně). */}
         <div className="flex flex-wrap gap-2 px-4 pb-4 pt-2">
-          <Tlacitko kam="/pripravenost/" varianta="obrys" velikost="s" ikona="stit">Projít průvodce</Tlacitko>
-          <Tlacitko kam="/odolnost/" varianta="obrys" velikost="s" ikona="terc">Kalkulačka odolnosti</Tlacitko>
+          <Tlacitko kam="/pripravenost/" varianta="obrys" velikost="s" ikona="stit" mereni="AI radí: průvodce">Projít průvodce</Tlacitko>
+          <Tlacitko kam="/odolnost/" varianta="obrys" velikost="s" ikona="terc" mereni="AI radí: kalkulačka">Kalkulačka odolnosti</Tlacitko>
         </div>
       </section>
     </div>

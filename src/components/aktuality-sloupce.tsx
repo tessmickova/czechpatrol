@@ -113,7 +113,11 @@ const VNORENYCH = 3;
 
 interface ZdrojRadku { klic: string; nazev: string; url: string; kdy: string | null; titulek: string | null; odchylka?: OdchylkaKandidata | null; prelozeno?: boolean }
 
-const KROK = 8;
+/*
+  Dvanáct řádků napoprvé (22. 12. 2026, měření 25. 9.–22. 12.): „zobrazit
+  dalších 8“ bylo s 65 kliknutími třetí nejčastější akce na úvodu.
+*/
+const KROK = 12;
 
 const bezZeme = (titulek: string, zeme: string | null) => {
   if (!zeme) return titulek;
@@ -278,7 +282,7 @@ function PolozkaRadku({ r, ted, otevreno, prepni, slovo = "naléhavé", trida = 
   );
 }
 
-function Sloupec({ nadpis, ikona, ton, radky, prazdne, paticka, ted, napoveda, trida = "" }: { nadpis: string; ikona: "fajfka" | "otaznik"; ton: "klid" | "pozor"; radky: Radek[]; prazdne: string; paticka?: React.ReactNode; ted: number; napoveda?: React.ReactNode; trida?: string }) {
+function Sloupec({ nadpis, ikona, ton, radky, prazdne, paticka, ted, napoveda, podtitul, trida = "" }: { nadpis: string; ikona: "fajfka" | "otaznik"; ton: "klid" | "pozor"; radky: Radek[]; prazdne: string; paticka?: React.ReactNode; ted: number; napoveda?: React.ReactNode; /** Krátká věta pod nadpisem — co musí čtenář vědět, i když ⓘ nerozklikne. */ podtitul?: string; trida?: string }) {
   const [limit, setLimit] = useState(KROK);
   const [otevreny, setOtevreny] = useState<string | null>(null);
   /* Naléhavé a klíčové jsou vidět vždy, i když jich je víc než osm (21. 12. 2026). */
@@ -289,6 +293,7 @@ function Sloupec({ nadpis, ikona, ton, radky, prazdne, paticka, ted, napoveda, t
         <span className="flex items-center gap-2"><IkonaKruh ikona={ikona} ton={ton} velikost="s" /><h3 className="nadpis-boxu">{nadpis}</h3>{napoveda && <Otaznik popis={<span className="block">{napoveda}</span>} />}</span>
         <span className="cislice text-mikro text-tlum2">{radky.length}</span>
       </div>
+      {podtitul && <p className="mb-1 text-mikro leading-snug text-tlum">{podtitul}</p>}
       {radky.some((r) => r.cizojazycne && !r.prelozeno) && <PoznamkaPrekladu trida="mb-1" />}
       {videt.length ? (
         /* Osm řádků i na telefonu (4. 11. 2026, provozovatelka); dřív se na mobilu schovávalo od šestého. */
@@ -300,7 +305,7 @@ function Sloupec({ nadpis, ikona, ton, radky, prazdne, paticka, ted, napoveda, t
       )}
       <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
         {radky.length > limit ? (
-          <button type="button" onClick={() => setLimit((l) => l + KROK)} className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-linka px-3.5 text-drobne font-semibold text-inkoust hover:border-akcent">
+          <button type="button" data-mereni="Signály: zobrazit další" onClick={() => setLimit((l) => l + KROK)} className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-linka px-3.5 text-drobne font-semibold text-inkoust hover:border-akcent">
             zobrazit dalších {Math.min(KROK, radky.length - limit)} <Ikona nazev="dolu" velikost={11} tah={2} />
           </button>
         ) : <span />}
@@ -588,7 +593,9 @@ export function AktualitySloupce({ zaznamy, nepotvrzene = [], kandidati = [], te
       <div className="grid items-start gap-6 md:grid-cols-2 lg:grid-cols-3">
         <Sloupec trida={`rounded-[22px] bg-plocha px-4 pb-3 pt-3 ${poradiNaMobilu.signaly}`} ted={ted} nadpis="Signály z médií" ikona="otaznik" ton="pozor" radky={neoverene} prazdne="Právě žádný nový signál."
           napoveda="Tyto zprávy nejsou ověřené a do statistik ani hodnocení se nezapočítávají."
-          paticka={dalsich > 0 ? <Link href="/udalosti/?tab=cekajici" className="text-drobne text-tlum2 hover:text-tlum">+ {dalsich} dalších ve frontě →</Link> : <span className="text-drobne text-tlum2">Do počtů ani hodnocení nevstupují.</span>} />
+          /* Viditelně, ne jen v ⓘ (22. 12. 2026, měření: ⓘ rozklikne za tři měsíce 14 lidí). */
+          podtitul="Neověřené zprávy z médií — do statistik se nezapočítávají."
+          paticka={<Link href="/udalosti/?tab=cekajici" data-mereni="Signály: všechny zprávy" className="inline-flex min-h-[36px] items-center text-drobne font-semibold text-tlum hover:text-inkoust">všechny zprávy{dalsich > 0 ? ` (+${dalsich})` : ""} →</Link>} />
         <TemaBox id="box-hranice" nadpis={<><span className="lg:max-xl:hidden">Incidenty na hranicích</span><span className="hidden lg:max-xl:inline">Na hranicích</span></>} ikona="hranice" radky={hranice} ted={ted} zalozky maxMobil={6} maxPocitac={8} oriznout={false} trida={poradiNaMobilu.hranice}
           napoveda={<>
             Zde jsou uvedeny zprávy z hranice NATO s ostatními státy (např. Ruskem a Běloruskem). Jedná se o záznamy za posledních {OKNO_TEMAT_DNI} dní.

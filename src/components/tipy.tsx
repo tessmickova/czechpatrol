@@ -85,7 +85,7 @@ export function TipyBox({ ted = Date.now() }: { ted?: number }) {
           {t.map((x) => (
             <li key={x.klic} className="border-t border-linka/60 first:border-t-0">
               <details className="group">
-                <summary className="flex cursor-pointer list-none items-start gap-3 px-4 py-2.5 hover:bg-plocha2">
+                <summary data-mereni={`Tip: ${x.nadpis.slice(0, 60)}`} className="flex cursor-pointer list-none items-start gap-3 px-4 py-2.5 hover:bg-plocha2">
                   <span className="min-w-0 flex-1">
                     <span className="block text-male font-bold leading-snug text-inkoust">{x.nadpis}</span>
                     <span className="cislice mt-0.5 block text-mikro text-tlum2">{datumPraha(x.kdy)}</span>

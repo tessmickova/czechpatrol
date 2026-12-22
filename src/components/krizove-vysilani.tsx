@@ -63,7 +63,7 @@ export function Scenare({ radky = [] }: { radky?: readonly RadekInternetu[] }) {
         {scenare.map((x) => (
           <li key={x.klic}>
             <details className="group">
-              <summary className="flex cursor-pointer list-none items-start gap-2 px-3 py-2 hover:bg-plocha2">
+              <summary data-mereni={`Scénář: ${x.nazev}`} className="flex cursor-pointer list-none items-start gap-2 px-3 py-2 hover:bg-plocha2">
                 <span className="min-w-0 flex-1">
                   <span className="block text-male font-semibold leading-snug text-inkoust">{x.nazev}</span>
                   {x.ted.length ? (
@@ -168,7 +168,7 @@ export function CoNaladitBox({ internet }: { /** Souhrn boxu Internet v Česku �
       : `${vybrany.nazev}: DAB+ a ČT24, kmitočet FM doplníme`;
   return (
     <details className="group overflow-hidden rounded-[22px] bg-plocha">
-      <summary className="cursor-pointer list-none">
+      <summary className="cursor-pointer list-none" data-mereni="Co naladit: rozbalit">
         <HlavickaWidgetu ikona="komunikace" nazev="Co naladit a co dělat" ton="klid" meta={<Ikona nazev="dolu" velikost={13} tah={2} trida="text-tlum2 transition-transform group-open:rotate-180" />} />
         <span className="-mt-1 block px-4 pb-3 text-male font-semibold leading-snug text-inkoust">{souhrn} <span className="font-normal text-tlum2">· {SCENARE_KRIZE.length} scénářů</span></span>
       </summary>

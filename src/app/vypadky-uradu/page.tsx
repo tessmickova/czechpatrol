@@ -8,7 +8,8 @@ import { datumCasPraha } from "@/lib/cas";
 import { aktivniVypadek, pocetKraju, podleKraju } from "@/lib/vypadky-uradu";
 
 export const metadata: Metadata = {
-  title: "Výpadky úřadů",
+  /* Titulek jako odpověď na otázku, kterou lidé hledají (22. 12. 2026, z vyhledávačů přišla za tři měsíce 3 zobrazení). */
+  title: "Výpadky úřadů: co teď nejde a kam se obrátit",
   description: "Co teď na úřadech nejde: celostátní výpadky, kraje s počty úřadů, které je ohlásily, a u každého úřadu co nejde a kam se obrátit.",
 };
 

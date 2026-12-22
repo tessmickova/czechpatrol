@@ -13,6 +13,20 @@ po dnech. Do Not Track a Global Privacy Control = neposílá se nic.
 | `src/components/navstevnost-klient.tsx` | přehled: po dnech, stránky s prokliky, nejklikanější prvky, původ, zařízení, teplotní mapa přes rám stránky |
 | `src/app/soukromi/page.tsx` | popis pro čtenáře |
 
+Od 22. 12. 2026 se počítá i každý přechod uvnitř webu (dřív jen plné
+načtení — druhá stránka návštěvy chyběla a kliknutí na ní se připsala té
+první; čísla před tímto datem proto podhodnocují podstránky a nadhodnocují
+odchody). Ke každému zobrazení jde „kliknutí“ `měření:hloubka 1|2|3+`
+(kolikátá stránka od otevření, jen v paměti stránky) a jednou za zobrazení
+`měření:dojezd 25|50|75|100 %`. Jsou bez souřadnic, do teplotní mapy
+nevstupují; správa je ukazuje zvlášť a odchod po první stránce počítá jako
+1 − (hloubka 2 ÷ hloubka 1). Neměří se automatické prohlížeče
+(`navigator.webdriver`), prohlížeč, který otevřel správu, a kdo si otevřel
+`?bezmereni=1` (zrušení `?bezmereni=0`).
+
+Pozor při čtení původu: „web“ znamená stránku tohoto webu **i** cizí web
+(odkaz z článku). Vnitřní pohyb po webu přesně ukazuje až hloubka návštěvy.
+
 Prvek se jmenuje podle `data-mereni`, jinak podle textu odkazu nebo tlačítka.
 Chcete-li tlačítko sledovat pod stálým názvem, dejte mu `data-mereni="…"`.
 Teplotní mapa je přibližná: svisle se měří výška celé stránky, ta se mění

@@ -26,6 +26,7 @@ import type { KonfiguraceCerstvosti } from "@/lib/prehled/model";
 import type { SnimekPrehledu } from "@/lib/prehled/typy";
 import { SPUSTENO, UVOD_V2 } from "@/config/web";
 import Link from "next/link";
+import { useState } from "react";
 import { pripady, type Zaznam } from "@/lib/agregace";
 import { cerstvost, datumCasPraha, datumPraha } from "@/lib/cas";
 import type { StavObcanu } from "@/lib/data";
@@ -449,6 +450,8 @@ export function Dashboard({
   uspechy?: Uspech[];
 }) {
   const t = useT();
+  /* Úřední stav na mobilu jako jeden řádek s rozbalením (22. 12. 2026, viz níž). */
+  const [stavMobil, setStavMobil] = useState(false);
   const platiCr = pravni.filter((p) => p.plati === true);
   const neovereneCr = pravni.filter((p) => p.plati === null).length;
   const naruseno = provozPolozky.filter((p) => p.stav === "narusen");
@@ -680,7 +683,36 @@ export function Dashboard({
       <div className="nalet mt-12 sm:mt-16">
         <NadpisSekce stitek={t("Co právě platí")} ikona="vaha" nadpis={t("Úřední stav v Česku")} />
       </div>
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-x-16">
+      {/*
+        Mobil (22. 12. 2026, měření 25. 9.–22. 12.): úvod měl na telefonu
+        11 obrazovek a spodní polovina dostávala 6 % kliknutí. Úřední stav je
+        na mobilu jeden řádek s rozbalením; když něco platí nebo je narušené,
+        je rozbalený sám.
+      */}
+      {(() => {
+        /* Sám se rozbalí, jen když něco platí nebo je narušené — ne kvůli pohybu cen nebo prověřování. */
+        const zvlastniTon = vsechnyDlazdice.some((d) => d.ton === "plati");
+        const veta = platiCr.length
+          ? `Platí: ${platiCr.map((p) => (KRATCE_PRAVNI[p.klic] ?? p.nazev).toLowerCase()).join(", ")}`
+          : naruseno.length
+            ? `Narušeno: ${naruseno.map((p) => p.nazev.toLowerCase()).join(", ")}`
+            : sledujeme.length
+              ? `Prověřujeme: ${sledujeme.map((p) => p.nazev.toLowerCase()).join(", ")}`
+              : "V kontrolovaných zdrojích nic neplatí";
+        return (
+          <button type="button" aria-expanded={stavMobil || zvlastniTon} aria-controls="opatreni" onClick={() => setStavMobil(!stavMobil)} data-mereni="Úřední stav: rozbalit (mobil)"
+            className={`mb-4 flex min-h-[56px] w-full items-center gap-3 rounded-[22px] px-4 py-3 text-left lg:hidden ${zvlastniTon ? "border border-akcent/60 bg-akcent/[0.05]" : "bg-plocha"}`}>
+            <span aria-hidden className={`h-[8px] w-[8px] shrink-0 rounded-full ${platiCr.length || naruseno.length ? "bg-akcent" : sledujeme.length ? "bg-pozor" : "bg-klid"}`} />
+            <span className="min-w-0 flex-1">
+              <span className="block text-male font-bold leading-snug text-inkoust">{veta}</span>
+              <span className="block text-mikro text-tlum2">{vsechnyDlazdice.length} sledovaných položek · právní stav, NATO, běžný život</span>
+            </span>
+            <span className="shrink-0 text-mikro font-semibold text-tlum">{stavMobil || zvlastniTon ? "sbalit" : "rozbalit"}</span>
+            <Ikona nazev="dolu" velikost={12} tah={2} trida={`shrink-0 text-tlum2 transition-transform ${stavMobil || zvlastniTon ? "rotate-180" : ""}`} />
+          </button>
+        );
+      })()}
+      <div className={`grid gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-x-16 ${stavMobil || vsechnyDlazdice.some((d) => d.ton === "plati") ? "" : "max-lg:hidden"}`}>
         <div className="min-w-0">
         <section aria-label={t("Oficiální stavy")} id="opatreni" className="scroll-mt-[84px] overflow-hidden rounded-[22px] bg-plocha">
           {skupinyDlazdic.map((sk, i) => {
@@ -744,7 +776,7 @@ export function Dashboard({
             </ul>
           </section>
           <section className="overflow-hidden rounded-[22px] bg-plocha max-lg:hidden">
-            <HlavickaWidgetu ikona="komunikace" nazev="Výpadky provozovatelů" meta={<span>{(() => { const n = sluzby.stavy.filter((x) => x.stav === "vypadek" || x.stav === "omezeni").length; return n ? `${n} hlášení` : "bez hlášení"; })()}</span>} napoveda={<span className="block">Stavové stránky provozovatelů čtené naživo. Signál, ne úřední stav.</span>} />
+            <HlavickaWidgetu ikona="komunikace" nazev="Výpadky provozovatelů" meta={<span>{(() => { const n = sluzby.stavy.filter((x) => x.stav === "vypadek" || x.stav === "omezeni").length; return n ? `${n} hlášení` : "bez hlášení"; })()}</span>} podtitul="Ze stavových stránek firem — signál, ne úřední stav." napoveda={<span className="block">Stavové stránky provozovatelů čtené naživo. Signál, ne úřední stav.</span>} />
             <StavSluzeb stavy={sluzby.stavy} kdy={sluzby.kdy} vnoreny />
           </section>
           {paliva.length > 0 && (
@@ -766,15 +798,42 @@ export function Dashboard({
       {/* Partneři až pod aktualitami, stavem a pomocníky — to podstatné je vždy nad nimi (26. 9. 2026). */}
       <div className="mt-10"><PartnerskyProstor umisteni="uvod" ted={tedMs} obal={false} /></div>
 
+      {/*
+        Mobil: místo zásahů, změn, manipulací a „Zapojit se“ jen rozcestník
+        (22. 12. 2026, měření: spodní polovina úvodu 6 % kliknutí). Na počítači
+        zůstává všechno, jak bylo.
+      */}
+      <nav aria-label="Další na webu" className="mt-10 lg:hidden">
+        <div className="stitek mb-2 px-1 text-tlum2">Další na webu</div>
+        <ul className="divide-y divide-linka/60 overflow-hidden rounded-[22px] bg-plocha">
+          {[
+            { kam: "/manipulace/", nazev: t("Manipulace a útoky na občany"), popis: `${kampane.length} rozborů` },
+            { kam: "/udalosti/", nazev: "Všechny události a zásahy složek", popis: "doložené záznamy, fronta k ověření" },
+            { kam: "/vyvoj/", nazev: "Co se změnilo", popis: "úroveň, ceny paliv, opatření" },
+            { kam: "/zapojit-se/", nazev: "Zapojit se a nahlásit událost", popis: "chybí tu něco? napište nám" },
+          ].map((o) => (
+            <li key={o.kam}>
+              <Link href={o.kam} data-mereni={`Rozcestník: ${o.nazev}`} className="flex min-h-[56px] items-center gap-3 px-4 py-2.5 hover:bg-plocha2">
+                <span className="min-w-0 flex-1">
+                  <span className="block text-male font-semibold leading-snug text-inkoust">{o.nazev}</span>
+                  <span className="block text-mikro text-tlum2">{o.popis}</span>
+                </span>
+                <Ikona nazev="nahoru" velikost={12} tah={2} trida="shrink-0 rotate-90 text-tlum2" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
       {/* Zásahy složek a „Co se změnilo“ jako nízký posuvný log (26. 9. 2026). */}
-      <div className="mt-10 grid gap-6 lg:grid-cols-2 lg:gap-x-16">
+      <div className="mt-10 grid gap-6 max-lg:hidden lg:grid-cols-2 lg:gap-x-16">
         <div className="min-w-0"><UspechySlozek uspechy={uspechy} /></div>
         <div className="min-w-0"><CoSeZmenilo zaznamy={vse} snimky={snimky} ted={tedMs} osa log /></div>
       </div>
 
-      {/* Manipulace: karusel jako dřív. */}
+      {/* Manipulace: karusel jako dřív (jen počítač, na mobilu rozcestník výš). */}
       {kampane.length > 0 && (
-        <div className="nalet mt-16 sm:mt-24">
+        <div className="nalet mt-16 max-lg:hidden sm:mt-24">
           <NadpisSekce
             stitek="Manipulace"
             ikona="bublina"
@@ -789,8 +848,8 @@ export function Dashboard({
         </div>
       )}
 
-      {/* Zapojit se: tři dlaždice, hlášení, dvě otázky k hodnocení. */}
-      <div className="nalet mt-16 sm:mt-24">
+      {/* Zapojit se: tři dlaždice, hlášení, dvě otázky k hodnocení (jen počítač, na mobilu rozcestník výš). */}
+      <div className="nalet mt-16 max-lg:hidden sm:mt-24">
         <NadpisSekce stitek="Zapojit se" ikona="zvonek" nadpis={t("Jak se to dozvíte, aniž byste sem chodili")} />
         <TriTemata />
         <div className="mt-6"><Nahlaseni /></div>

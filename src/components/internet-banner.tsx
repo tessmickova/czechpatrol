@@ -53,7 +53,7 @@ export function InternetBox({ data }: { data?: SouhrnInternetu }) {
       </span>
       <span className="mt-1.5 block text-tlum2">Automaticky ze zpráv · neověřeno</span>
     </span>}>
-      <span role="status" aria-label="Internet v Česku" className="flex h-full min-h-[118px] w-full flex-col rounded-[22px] border border-linka bg-plocha2/40 px-3.5 py-3 text-left">
+      <span role="status" aria-label="Internet v Česku" data-mereni="Internet v Česku (box)" className="flex h-full min-h-[118px] w-full flex-col rounded-[22px] border border-linka bg-plocha2/40 px-3.5 py-3 text-left">
         <span className="flex min-h-[34px] items-center gap-2"><IkonaKruh ikona="zamek" velikost="s" /><span className="nadpis-boxu leading-tight">Internet v Česku</span></span>
         <span className="mt-2 flex items-start gap-2 text-male font-bold leading-snug text-inkoust"><span aria-hidden className={`mt-[7px] h-[6px] w-[6px] shrink-0 rounded-full ${tecka}`} />{slovo}</span>
         {/*

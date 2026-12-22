@@ -9,7 +9,8 @@ import Link from "next/link";
 import { Ikona } from "@/components/ikony";
 
 export const metadata: Metadata = {
-  title: "Jsem připraven/a?",
+  /* Titulek jako odpověď na otázku, kterou lidé hledají (22. 12. 2026, z vyhledávačů přišla za tři měsíce 3 zobrazení). */
+  title: "Jak se připravit na krizi: varování na mobil, sirény, krizové vysílání",
   description: "Průvodce oficiálními nástroji pro krizi: Záchranka, tísňové linky, varování na mobil, výstrahy ČHMÚ, DROZD, sirény, krizové vysílání, kanál obce. Co si nastavit dřív, než se něco stane.",
 };
 

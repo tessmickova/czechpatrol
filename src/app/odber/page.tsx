@@ -4,8 +4,9 @@ import { CoDal } from "@/components/co-dal";
 import { OdberPanel } from "@/components/odber";
 
 export const metadata: Metadata = {
-  title: "Odběr",
-  description: "Jak si nechat posílat upozornění na změny bezpečnostní situace — RSS a další kanály.",
+  /* Titulek jako odpověď na otázku, kterou lidé hledají (22. 12. 2026, z vyhledávačů přišla za tři měsíce 3 zobrazení). */
+  title: "Odběr upozornění: Telegram a RSS",
+  description: "Jak si nechat posílat upozornění na změny bezpečnostní situace v Česku — kanál na Telegramu, RSS a další cesty.",
 };
 
 export default function Odber() {

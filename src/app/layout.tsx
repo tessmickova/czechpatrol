@@ -14,7 +14,7 @@ import { PruhVystrahy } from "@/components/vystraha";
 import { Znacka } from "@/components/znacka";
 import { SKRIPT_POHYBU } from "@/components/pohyb";
 import { SKRIPT_SOUHLASU } from "@/lib/souhlas-skript";
-import { WEB } from "@/config/web";
+import { OVERENI_VYHLEDAVACU, WEB } from "@/config/web";
 import "./globals.css";
 
 /*
@@ -61,6 +61,10 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", title: WEB.nazev, description: WEB.popis },
   robots: { index: true, follow: true },
+  /* Ověření v Google Search Console a Seznam Webmaster — jen když je kód vyplněný (src/config/web.ts). */
+  ...(OVERENI_VYHLEDAVACU.google || OVERENI_VYHLEDAVACU.seznam
+    ? { verification: { ...(OVERENI_VYHLEDAVACU.google ? { google: OVERENI_VYHLEDAVACU.google } : {}), ...(OVERENI_VYHLEDAVACU.seznam ? { other: { "seznam-wmt": OVERENI_VYHLEDAVACU.seznam } } : {}) } }
+    : {}),
 };
 
 export const viewport: Viewport = {
