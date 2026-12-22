@@ -38,9 +38,10 @@ Control = odmítnuto. Ve správě a náhledu se nespouští.
 Workflow `.github/workflows/mereni-souhrn.yml` (ručně, `workflow_dispatch`)
 přečte z D1 jen součty — zobrazení, kliknutí na prvky, původ, zařízení
 a svislé rozložení teplotní mapy — a výsledek **zašifruje** veřejným klíčem
-zadaným při spuštění. Repozitář je veřejný, tak se nic nevypisuje do logu;
-artefakt „mereni-sifrovane“ (klíč AES zašifrovaný RSA-OAEP + archiv
-AES-256-CBC) se smaže po dni. Rozšifrování:
+zadaným při spuštění. Repozitář je veřejný, tak do logu jde jen šifrový
+text v base64 mezi značkami `---KLIC-…---` (klíč AES zašifrovaný RSA-OAEP)
+a `---DATA-…---` (archiv AES-256-CBC). Čitelně se vypíše jen počet řádků.
+Rozšifrování (po `base64 -d` obou bloků):
 
     openssl pkeyutl -decrypt -inkey soukromy.pem -pkeyopt rsa_padding_mode:oaep -in klic.enc -out klic.bin
     openssl enc -d -aes-256-cbc -pbkdf2 -in souhrn.tgz.enc -out souhrn.tgz -pass file:klic.bin

@@ -3,10 +3,10 @@ name: Měření — šifrovaný souhrn
 # Souhrn vlastního měření (docs/MERENI.md) pro rozbor klikatelnosti a odchodů.
 # Jen ČTE součty z D1 (žádná IP, žádný identifikátor — tabulky je nemají).
 #
-# Repozitář je veřejný, a tak i logy a artefakty Actions: výsledek se proto
-# nikdy nevypisuje. Zašifruje se veřejným klíčem, který zadá ten, kdo běh
-# spouští (vstup „klic“, PEM v base64); rozšifrovat ho může jen držitel
-# soukromého klíče. Artefakt se po dni smaže.
+# Repozitář je veřejný, a tak i logy Actions: výsledek se proto nikdy
+# nevypisuje čitelně. Zašifruje se veřejným klíčem, který zadá ten, kdo běh
+# spouští (vstup „klic“, PEM v base64), a do logu jde jen šifrový text
+# v base64 mezi značkami; rozšifrovat ho může jen držitel soukromého klíče.
 
 on:
   workflow_dispatch:
@@ -76,12 +76,8 @@ jobs:
           openssl rand -out klic.bin 32
           openssl enc -aes-256-cbc -pbkdf2 -salt -in souhrn.tgz -out souhrn.tgz.enc -pass file:klic.bin
           openssl pkeyutl -encrypt -pubin -inkey verejny.pem -pkeyopt rsa_padding_mode:oaep -in klic.bin -out klic.enc
-          mkdir -p ../vystup && mv souhrn.tgz.enc klic.enc ../vystup/
-          rm -rf ven souhrn.tgz klic.bin d1.json
+          echo "Řádků v souborech: $(for f in ven/*.json; do printf '%s=%s ' "$(basename "$f" .json)" "$(node -e 'const d=JSON.parse(require("fs").readFileSync(process.argv[1]));console.log((d[0]?.results||[]).length)' "$f")"; done)"
+          echo "---KLIC-ZACATEK---"; base64 klic.enc; echo "---KLIC-KONEC---"
+          echo "---DATA-ZACATEK---"; base64 souhrn.tgz.enc; echo "---DATA-KONEC---"
+          rm -rf ven souhrn.tgz souhrn.tgz.enc klic.bin klic.enc d1.json
           echo "Hotovo: šifrovaný souhrn za $DNI dní (od $OD)."
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: mereni-sifrovane
-          path: vystup/
-          retention-days: 1
