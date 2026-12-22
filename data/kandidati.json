@@ -1502,6 +1502,75 @@
     }
   },
   {
+    "id": "k-bb4fc87fda58184d",
+    "zachyceno": "2026-12-22T09:32:48.426Z",
+    "publikovano": "2026-12-22T09:16:00.000Z",
+    "zdroj": {
+      "nazev": "Denník N (Slovensko)",
+      "url": "https://dennikn.sk/6459289/okamzite-odidte-odkazuju-lotysi-ruskym-novinarom/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Okamžite odíďte, odkazujú Lotyši ruským novinárom",
+    "titulekPuvodni": "Okamžite odíďte, odkazujú Lotyši ruským novinárom",
+    "shrnuti": "Lotyšsko zrušilo povolenia na pobyt najmenej šiestim ruským novinárom v exile a od začiatku roka 2026 ďalším pracovníkom médií nevydáva humanitárne víza ani takéto povolenia. Podľa Media Hub Riga hrozí vyhostenie ďalším 60 ľuďom.",
+    "kodZeme": "LV",
+    "zeme": "Lotyšsko",
+    "kategorie": [
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vyhost",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-22T09:32:50.819Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-f4422241a4f3603c",
+    "zachyceno": "2026-12-22T09:32:50.692Z",
+    "publikovano": "2026-12-22T09:04:28.000Z",
+    "zdroj": {
+      "nazev": "Meduza (anglicky)",
+      "url": "https://meduza.io/en/news/2026/12/22/european-defense-companies-step-up-security-amid-threats-from-russia",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "European defense companies step up security amid threats from Russia",
+    "titulekPuvodni": "European defense companies step up security amid threats from Russia",
+    "shrnuti": "European defense companies that supply equipment to Ukraine are tightening security after local intelligence services warned of a growing threat of sabotage from Russia, Reuters reported, citing interviews with representatives from more than 20 companies in nine countries.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotage",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "European defense companies step up security amid threats from Russia — Meduza\nSkip to main content\nEuropean defense companies step up security amid threats from Russia\nDecember 22, 2026, 9:04 am\nSource: Reuters\nEuropean defense companies that supply equipment to Ukraine are tightening security after local intelligence services warned of a growing threat of sabotage from Russia, Reuters reported, citing interviews with representatives from more than 20 companies in nine countries.\nStefan Thumann, head of the German defense startup Donaustahl, which supplies strike drones to Ukraine, has spent the past year in hiding over an alleged Russian plot to assassinate him. Security guards accompany him around the clock, he moves frequently from place to place, and he rarely sees his family.\nAt another German company, employees have been advised to vary their driving routes and parking spots and to avoid wearing work clothes in public. The company is even considering replacing the name on employees’ uniforms with a less conspicuous logo.\nExecutives have been advised not to draw attention to themselves on social media and to use burner phones while traveling.\nAnother European company said…",
+      "stazeno": "2026-12-22T09:32:51.069Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-691032b79f6ea89f",
     "zachyceno": "2026-12-22T09:03:08.186Z",
     "publikovano": "2026-12-22T08:27:00.000Z",
@@ -10475,77 +10544,6 @@
     "vyrez": {
       "text": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"? | tagesschau.de\nHauptnavigation\nNebennavigation\nInhalt\nFußzeile\nExklusiv\nSabotage-Urteile\nReichen die Gesetze gegen \"Wegwerfagenten\"?\nStand: 18.12.2026 • 14:08 Uhr\nDeutschland will sich für die Abwehr im hybriden Krieg besser aufstellen. Nach dem Militär werden nun die Nachrichtendienste gestärkt. Doch es gibt Stimmen, die noch an anderer Stelle Nachholbedarf sehen: bei der Justiz.\nVon Manuel Bewarder, WDR/NDR, und Florian Flade, WDR\nAngesichts zunehmender Verdachtsfälle mit sogenannten Wegwerfagenten in Deutschland gibt es Warnungen vor möglichen Gesetzeslücken. Nach Informationen von WDR und NDR werden deshalb Rufe nach Nachbesserungen laut.\nAus Justizkreisen heißt es, dass das derzeitige Strafrecht schlecht auf die Aktivitäten von \"Wegwerfagenten\" vorbereitet sei. Bei Sabotage gebe es zum Beispiel hohe Hürden für den Nachweis, dass ein Angeklagter wissentlich für eine ausländische Macht aktiv wurde. Zudem würden Festnahmen bei Sabotage-Verdachtsfällen aus Vorsicht oft weit im Voraus vorgenommen. Immer wieder sei dann aber schwierig nachzuweisen, inwiefern die Beteiligten von konkreten Anschlagsplänen wussten.\nUrteile…",
       "stazeno": "2026-12-21T22:02:50.242Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-bb6b40e54cf56669",
-    "zachyceno": "2026-12-21T22:02:44.007Z",
-    "publikovano": "2026-12-18T09:41:29.000Z",
-    "zdroj": {
-      "nazev": "Notes from Poland",
-      "url": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
-    "titulekPuvodni": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
-    "shrnuti": "Orlen believes Russian hackers are behind the incident.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "kyber",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "cyberattack",
-      "cyber",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Polish state energy firms Orlen and Tauron hit by cyberattacks | Notes From Poland\n\r\n\r\nPolish state energy firms Orlen and Tauron hit by cyberattacks\nDec 18, 2026 | Defence , Energy & Climate\nKeep our news free from paywalls by making a donation to support our work!\nNotes from Poland is run by a small editorial team and is published by an independent, non-profit foundation that is funded through donations from our readers. We cannot do what we do without your support.\nPolish state energy giant Orlen suffered a major cyberattack on Thursday, causing disruption at many of its petrol stations. The firm says that Russian hackers are most likely responsible for the incident. Another state energy firm, Tauron, was also hit with a cyberattack on the same day.\nOrlen, which is the largest company in Poland by revenue and one of the largest in Europe , confirmed on Thursday afternoon that it had been hit by a “serious cyberattack”.\nThe firm told the Polish Press Agency (PAP) that “it is likely an attack from the east” – a reference to Russia. Energy minister Miłosz Motyka subsequently confirmed in an interview with Polsat News that Orlen believes “attribution of these attacks…most likely…",
-      "stazeno": "2026-12-21T22:02:51.680Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-d605a70bc105050f",
-    "zachyceno": "2026-12-21T22:02:46.663Z",
-    "publikovano": "2026-12-17T13:31:10.000Z",
-    "zdroj": {
-      "nazev": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/17/kremlin-accuses-europe-of-long-time-hybrid-war-against-russia-a812555",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Kremlin Accuses Europe of Long-Time ‘Hybrid War’ Against Russia",
-    "titulekPuvodni": "Kremlin Accuses Europe of Long-Time ‘Hybrid War’ Against Russia",
-    "shrnuti": "Kremlin spokesman Dmitry Peskov told reporters that Russia was aware of the reports and that the country was “resisting this war.”",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kreml+europ+war",
-      "russia",
-      "kreml",
-      "kremlin"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Kremlin Accuses Europe of Long-Time ‘Hybrid War’ Against Russia — The Moscow Times Skip to main content\nA view of the Moscow Kremlin.\nKirill Zykov / Moskva News Agency\nRussia on Thursday accused European countries of waging a “hybrid war” against Moscow “for a long time” after media reports of cyber sabotage efforts by northern European intelligence agencies allegedly targeting Russian infrastructure.\nThe Telegraph reported on Wednesday that “a group of Northern European states had formed a cyber warfare unit to carry out attacks against Russia.”\n“The clandestine alliance was established to disrupt Moscow's war machine in support of Ukraine,” the paper said.\nAsked about the reports, Kremlin spokesman Dmitry Peskov told reporters, including AFP: “We are aware of it, and we are resisting this war.”\n“This hybrid war against our country has been going on for a long time,” Peskov said.\nAfter the Kremlin ordered its troops into Ukraine in 2022, tensions have mounted between Russia and Kyiv's European allies — who frequently accuse Moscow of orchestrating cyberattacks and sabotage attempts on their territory.\nBritain on Monday said Russia had been behind an unprecedented cyberattack on…",
-      "stazeno": "2026-12-21T22:02:51.910Z",
       "stav": 200
     }
   }
