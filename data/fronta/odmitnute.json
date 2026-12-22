@@ -1,5 +1,39 @@
 [
   {
+    "id": "k-9de0e8dbae5284ae",
+    "zachyceno": "2026-12-22T03:03:28.361Z",
+    "publikovano": "2026-12-22T03:00:00.000Z",
+    "zdroj": {
+      "nazev": "Politico Europe",
+      "url": "https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "My not-so-fun, not entirely practical guide for surviving wartime Ukraine",
+    "shrnuti": "Power cuts, missile alerts and 14 flights of stairs: Welcome to my daily routine.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-7e4de24b60e1d78f",
+    "zachyceno": "2026-12-22T03:03:29.354Z",
+    "publikovano": "2026-12-22T02:46:16.000Z",
+    "zdroj": {
+      "nazev": "NOS Nieuws (Nizozemsko)",
+      "url": "https://nos.nl/l/2644956",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Vier doden bij droneaanval op auto in Irak, Iran raakt luchtbasis in Koeweit",
+    "shrnuti": "Bij een droneaanval op een auto in het zuiden van Irak zijn vier mensen om het leven gekomen. Dat bevestigt de Iraakse premier Ali al-Zaidi. Hij spreekt van een \"grove schending van het internationaal recht\". Een Amerikaanse functionaris heeft aan een journalist van de nieuwssite Axios bevestigd dat",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "drony"
+    ],
+    "posouzeni": null
+  },
+  {
     "id": "k-2a472c5e067ee549",
     "zachyceno": "2026-12-22T02:32:50.287Z",
     "publikovano": "2026-12-22T02:30:00.000Z",
@@ -333,6 +367,22 @@
     },
     "titulek": "La crisis de la vivienda desmarca a España de Europa: es la principal preocupación del 55% de los españoles y triplica la media comunitaria",
     "shrnuti": "Mientras en el conjunto del continente la principal inquietud sigue siendo la cesta de la compra (40%), en España el encarecimiento del techo se consolida como la mayor urgencia social Leer",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5e9b14170405b93f",
+    "zachyceno": "2026-12-22T03:03:29.691Z",
+    "publikovano": "2026-12-22T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://bologna.repubblica.it/cronaca/2026/12/22/news/natalita_prima_legge_emilia_romagna_de_pascale_ostetriche_domicilio_consultori-425816749/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Natalità, il piano dell’Emilia: ostetriche a domicilio, consultori e tariffe basse",
+    "shrnuti": "La giunta di Michele de Pascale porta al voto la prima legge di sostegno alla genitorialità d’Italia e potrebbe farlo in maniera bipartisan: 38 milioni in tre anni",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -8062,54 +8112,6 @@
     "kategorie": [
       "rusko"
     ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-38d2378001176b3b",
-    "zachyceno": "2026-12-21T18:03:13.024Z",
-    "publikovano": "2026-12-21T17:34:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-polytics/4197622-biden-halted-ukraines-2022-counteroffensive-in-kherson-region-sikorski-claims.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Biden halted Ukraine’s 2022 counteroffensive in Kherson region, Sikorski claims",
-    "shrnuti": "Ukraine’s 2022 counteroffensive on the right bank of the Dnipro River near Kherson was halted after the White House under President Joe Biden appealed to Kyiv to stop it, Polish Foreign Minister Radosław Sikorski has said.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7e1b8a13ca878ec3",
-    "zachyceno": "2026-12-21T18:03:12.118Z",
-    "publikovano": "2026-12-21T17:33:56.000Z",
-    "zdroj": {
-      "nazev": "NRK (Norsko)",
-      "url": "https://www.nrk.no/artikkel/kilder-til-nrk-frykter-mehl-vil-ga-tapt-for-sp-om-hun-ikke-blir-leder-1536680",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Kilder til NRK: Frykter Mehl vil gå tapt for Sp om hun ikke blir leder",
-    "shrnuti": "Sp-kilder frykter Emilie Enger Mehl kan komme til å forlate politikken dersom hun ikke blir partileder. Den eneste reelle utfordreren er Bjørn Arild Gram, får NRK opplyst.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-9a10a2d81887cc8a",
-    "zachyceno": "2026-12-21T18:03:12.681Z",
-    "publikovano": "2026-12-21T17:33:46.000Z",
-    "zdroj": {
-      "nazev": "El Mundo (Španělsko)",
-      "url": "https://www.elmundo.es/economia/2026/12/21/6b29615de9cf4aba3f8b459a.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "La Diputación de Badajoz se suma a la DGT y sufre un ciberataque que deja sin ordenadores ni teléfonos a los trabajadores durante toda la jornada laboral",
-    "shrnuti": "Podría haber afectado a otros ayuntamientos de pequeñas poblaciones que dependen del organismo pacense Leer",
-    "duvod": "bez-skutku",
-    "kategorie": [],
     "posouzeni": null
   }
 ]
