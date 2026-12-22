@@ -138,7 +138,9 @@ export function vztahKLokalite(u: Uzemi, l: Lokalita): VztahKLokalite {
   if (u.druh === "kraje") return u.kraje.includes(l.kraj) ? "v-uzemi" : "mimo";
   // Část území (okres, obec): v kraji čtenáře je, ale jestli i u něj, nevíme.
   if (!u.kraje.length) return "nelze-urcit";
-  return u.kraje.includes(l.kraj) ? "nelze-urcit" : "mimo";
+  if (!u.kraje.includes(l.kraj)) return "mimo";
+  // Když vydavatel v kraji jmenuje konkrétní místa, čtenář se v nich najde sám.
+  return u.mista?.some((m) => m.kraj === l.kraj && m.mista.length > 0) ? "cast-kraje" : "nelze-urcit";
 }
 
 /* ---------- 5. celek ---------- */
@@ -176,14 +178,17 @@ export function sestavPrehled(s: SnimekPrehledu, lokalita: Lokalita, k: Konfigur
     .sort((a, b) => poradiInformace(a) - poradiInformace(b) || (b.vydano ?? "").localeCompare(a.vydano ?? ""));
   const mimoOblast = oficialniVse.filter((i) => i.vztah === "mimo" && AKTIVNI.includes(i.stav)).length;
 
-  const platne = oficialni.filter((i) => AKTIVNI.includes(i.stav));
+  /* Předběžné varování není výstraha: do hlavní věty o platných výstrahách nevstupuje. */
+  const platne = oficialni.filter((i) => AKTIVNI.includes(i.stav) && !i.predbezne);
   const vUzemi = platne.filter((i) => i.vztah === "v-uzemi");
+  const castKraje = platne.filter((i) => i.vztah === "cast-kraje");
   const nejasne = platne.filter((i) => i.vztah === "nelze-urcit");
+  const predbezne = oficialni.filter((i) => i.predbezne && AKTIVNI.includes(i.stav) && i.vztah !== "nelze-urcit");
 
   const p: T.ParametryHlavniho = {
     lokalita, ted, posledniKontrola: kontrola,
     problemove: problemove.map((z) => ({ nazev: z.nazev, posledniUspech: z.posledniUspech })),
-    vystrahy: vUzemi.length ? vUzemi : nejasne,
+    vystrahy: vUzemi.length ? vUzemi : castKraje.length ? castKraje : nejasne.length ? nejasne : predbezne,
   };
 
   let druh: DruhHlavniho;
@@ -191,10 +196,16 @@ export function sestavPrehled(s: SnimekPrehledu, lokalita: Lokalita, k: Konfigur
   if (vUzemi.length) {
     druh = nelzeOverovat ? "posledni-znama" : "vystraha";
     text = nelzeOverovat ? T.textPosledniZnama(p) : T.textVystraha(p);
+  } else if (castKraje.length) {
+    druh = nelzeOverovat ? "posledni-znama" : "vystraha-cast";
+    text = nelzeOverovat ? T.textPosledniZnama(p) : T.textVystrahaCast(p);
   } else if (nejasne.length) {
     druh = "vystraha-nejasna";
     text = T.textVystrahaNejasna(p);
     if (nelzeOverovat) text = { ...text, veta: `${text.veta} Novější změnu teď neověříme — kontrola zdrojů se naposledy podařila ${kontrola ? kdyKratce(kontrola, ted) : "nikdy"}.` };
+  } else if (predbezne.length && !nelzeOverovat) {
+    druh = "predbezne";
+    text = T.textPredbezne(p);
   } else {
     druh = sd === "aktualni" ? "bez-vystrahy" : sd;
     text = {
@@ -203,10 +214,10 @@ export function sestavPrehled(s: SnimekPrehledu, lokalita: Lokalita, k: Konfigur
       "vypadek-zasadniho": T.textVypadekZasadniho,
       "nelze-potvrdit": T.textNelzePotvrdit,
       "vypadek-vseho": T.textVypadekVseho,
-    }[druh as Exclude<DruhHlavniho, "vystraha" | "posledni-znama" | "vystraha-nejasna">](p);
+    }[druh as Exclude<DruhHlavniho, "vystraha" | "vystraha-cast" | "posledni-znama" | "vystraha-nejasna" | "predbezne">](p);
   }
 
-  const ton = druh === "vystraha" || druh === "posledni-znama" ? "vystraha" : druh === "bez-vystrahy" ? "neutralni" : "pozor";
+  const ton = druh === "vystraha" || druh === "vystraha-cast" || druh === "posledni-znama" ? "vystraha" : druh === "bez-vystrahy" ? "neutralni" : "pozor";
 
   const udalosti = vyhodnocene
     .filter((i) => i.typ === "potvrzena-udalost" && i.vztah !== "mimo")
@@ -234,10 +245,12 @@ export function sestavPrehled(s: SnimekPrehledu, lokalita: Lokalita, k: Konfigur
   };
 }
 
-/** Pokyn před výstrahou před opatřením; aktivní před skončenými. */
+/** Aktivní před skončenými, ve zvolené oblasti před nejistými, pak vyšší stupeň nebezpečí, nakonec pokyn před výstrahou. */
 function poradiInformace(i: VyhodnocenaInformace): number {
   const typ = { "oficialni-pokyn": 0, "oficialni-vystraha": 1, "oficialni-opatreni": 2, "potvrzena-udalost": 3, analyza: 4 }[i.typ];
-  return (AKTIVNI.includes(i.stav) ? 0 : 10) + (i.vztah === "v-uzemi" ? 0 : 5) + typ;
+  const vztah = { "v-uzemi": 0, "cast-kraje": 20, "nelze-urcit": 40, mimo: 60 }[i.vztah];
+  const stupen = i.stupen ? { extremni: 0, vysoky: 5, nizky: 10 }[i.stupen] : 12;
+  return (AKTIVNI.includes(i.stav) ? 0 : 200) + (i.predbezne ? 100 : 0) + vztah + stupen + typ / 10;
 }
 
 /**

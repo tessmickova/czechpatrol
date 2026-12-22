@@ -32,6 +32,20 @@ export function oblastProKoho(l: Lokalita): string {
   return `${l.kraj} kraj`;
 }
 
+/** Oblast ve 2. pádě: „část Zlínského kraje“, „část kraje Vysočina“. */
+export function oblastCeho(l: Lokalita): string {
+  if (l.druh === "nenastaveno" || l.druh === "cr") return "ČR";
+  if (l.kraj === "Hlavní město Praha") return "hlavního města Prahy";
+  if (l.kraj === "Vysočina") return "kraje Vysočina";
+  return `${l.kraj.replace(/ý$/, "ého")} kraje`;
+}
+
+/** Místa, která vydavatel ve zvoleném kraji jmenuje; bez kraje nebo výčtu nic. */
+export function mistaVKraji(i: Pick<VyhodnocenaInformace, "uzemi">, l: Lokalita): string[] {
+  if (i.uzemi.druh !== "cast" || l.druh !== "kraj") return [];
+  return i.uzemi.mista?.find((m) => m.kraj === l.kraj)?.mista ?? [];
+}
+
 /** Oblast v 1. pádě pro štítek. */
 export function oblastNazev(l: Lokalita): string {
   if (l.druh === "nenastaveno") return "Oblast nezvolena";
@@ -132,6 +146,25 @@ export function textVystraha(p: ParametryHlavniho) {
       ? `Platí oficiální výstraha pro ${oblastProKoho(p.lokalita)}: ${v.titulek}`
       : `Pro ${oblastProKoho(p.lokalita)} platí ${p.vystrahy.length} oficiální výstrahy. Nejnovější: ${v.titulek}`,
     veta: `Vydal: ${v.vydavatel ?? "vydavatel neuveden"}. ${textPlatnosti(v, p.ted)}. Území: ${textUzemi(v)}. Řiďte se zněním u vydavatele.`,
+  };
+}
+
+/** Výstraha jmenuje jen část zvoleného kraje: řekne se která, jestli tam čtenář je, pozná sám. */
+export function textVystrahaCast(p: ParametryHlavniho) {
+  const v = p.vystrahy[0];
+  const mista = mistaVKraji(v, p.lokalita);
+  return {
+    nadpis: `Platí oficiální výstraha pro část ${oblastCeho(p.lokalita)}: ${v.titulek}`,
+    veta: `Vydal: ${v.vydavatel ?? "vydavatel neuveden"}. ${textPlatnosti(v, p.ted)}. Místa podle vydavatele: ${vycet(mista)}. Řiďte se zněním u vydavatele.`,
+  };
+}
+
+/** „Výhled jevů“: ČHMÚ sám píše, že jde o předběžné varování. Výstrahou se nenazývá. */
+export function textPredbezne(p: ParametryHlavniho) {
+  const v = p.vystrahy[0];
+  return {
+    nadpis: `Pro ${oblastProKoho(p.lokalita)} vydal ČHMÚ předběžné varování, výstraha zatím neplatí.`,
+    veta: `${textPlatnosti(v, p.ted)}. Vydal: ${v.vydavatel ?? "vydavatel neuveden"}. Podrobnosti jsou ve znění vydavatele.`,
   };
 }
 

@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { stahni } from "./nacti";
 import { KRAJE } from "../src/lib/prehled/typy";
-import type { InformaceVstup, Uzemi, VysledekPokusu } from "../src/lib/prehled/typy";
+import type { InformaceVstup, StupenNebezpeci, Uzemi, VysledekPokusu } from "../src/lib/prehled/typy";
 
 /*
   Výstrahy ČHMÚ ve formátu CAP 1.2 — první strukturovaný zdroj oficiálních
@@ -69,6 +69,57 @@ function oblasti(info: string): Oblast[] {
   });
 }
 
+/** Kraj z popisu oblasti a místa, která u něj ČHMÚ jmenuje v závorce. */
+export interface CastOblasti { kraj: string | null; mista: string[]; popis: string }
+
+/**
+ * Rozebere popis oblasti, který jmenuje víc krajů najednou:
+ * „Jihomoravský kraj (Veselí nad Moravou), Zlínský kraj (Rožnov pod
+ * Radhoštěm, Vsetín)“ → dva kraje, ke každému jeho místa.
+ *
+ * 20.–21. 12. 2026 takhle přišly výstrahy před velmi silným větrem
+ * a povodňová bdělost. Čtečka znala jen popis s jedním krajem, takže jim
+ * zapsala „neznámé území“ — a člověku v Plzni by přehled řekl, že se ho
+ * výstraha možná týká, ačkoli ČHMÚ jeho kraj vůbec nejmenuje. Bere se jen
+ * to, co je v popisu doslova; neznámý název zůstane nepřiřazený.
+ */
+export function rozeberOblast(areaDesc: string): CastOblasti[] {
+  const casti: string[] = [];
+  let hloubka = 0, zacatek = 0;
+  for (let i = 0; i < areaDesc.length; i++) {
+    const z = areaDesc[i];
+    if (z === "(") hloubka++;
+    else if (z === ")") hloubka = Math.max(0, hloubka - 1);
+    else if (z === "," && hloubka === 0) { casti.push(areaDesc.slice(zacatek, i)); zacatek = i + 1; }
+  }
+  casti.push(areaDesc.slice(zacatek));
+  return casti.map((c) => c.replace(/\s+/g, " ").trim()).filter(Boolean).map((popis) => {
+    const m = popis.match(/^([^(]+)\(([^()]*)\)$/);
+    return {
+      kraj: krajZNazvu(m ? m[1] : popis),
+      mista: m ? m[2].split(",").map((x) => x.trim()).filter(Boolean) : [],
+      popis,
+    };
+  });
+}
+
+/**
+ * Stupeň nebezpečí z parametru `awareness_level` („3; orange; Severe“).
+ * Barvy pojmenovává sám ČHMÚ: nízký – žlutý, vysoký – oranžový, extrémní –
+ * červený. Bez parametru se stupeň neuvádí — z ničeho jiného se neodhaduje.
+ */
+export function stupenZCap(info: string): StupenNebezpeci | null {
+  const p = bloky(info, "parameter").find((x) => tag(x, "valueName") === "awareness_level");
+  const h = p ? tag(p, "value").toLowerCase() : "";
+  if (/red|červen/.test(h)) return "extremni";
+  if (/orange|oranž/.test(h)) return "vysoky";
+  if (/yellow|žlut/.test(h)) return "nizky";
+  return null;
+}
+
+/** „Výhled jevů“ je předběžné varování, ne výstraha — ČHMÚ to v textu sám píše. */
+export const jePredbezne = (udalost: string) => /^\s*výhled/iu.test(udalost);
+
 /**
  * Blok, který výstrahou NENÍ: „Žádná výstraha …“, „Žádný výhled
  * nebezpečných jevů“ a podobné. Slouží jen k tomu, aby soubor pokryl celé
@@ -119,12 +170,28 @@ export function ctiCapChmi(xml: string): { ok: true; odeslano: string | null; id
     const obl = vsechnyOblasti[i];
     const cele: string[] = [];
     const casti: Oblast[] = [];
+    const jmenovane: CastOblasti[] = [];
     const nezname: string[] = [];
+    // Celý kraj jen tehdy, když výstraha jmenuje všechny jeho ORP ze souboru.
+    const jeCely = (kraj: string, orp: string[]) => {
+      const vse = orpKraje.get(kraj);
+      return Boolean(vse?.size && orp.length && [...vse].every((c) => orp.includes(c)));
+    };
     for (const o of obl) {
-      if (!o.kraj) { nezname.push(o.popis); continue; }
-      const vse = orpKraje.get(o.kraj);
-      // Celý kraj jen tehdy, když výstraha jmenuje všechny jeho ORP ze souboru.
-      if (vse && o.orp.length && [...vse].every((c) => o.orp.includes(c))) cele.push(o.kraj);
+      if (!o.kraj) {
+        // Popis s víc kraji (nebo s výčtem míst v závorce) se rozebere; co se nepozná, zůstane neznámé.
+        for (const c of rozeberOblast(o.popis)) {
+          if (!c.kraj) nezname.push(c.popis);
+          else if (!c.mista.length && jeCely(c.kraj, o.orp)) cele.push(c.kraj);
+          else {
+            const uz = jmenovane.find((x) => x.kraj === c.kraj);
+            if (uz) { uz.mista.push(...c.mista); uz.popis = `${uz.popis}, ${c.popis}`; }
+            else jmenovane.push({ ...c, mista: [...c.mista] });
+          }
+        }
+        continue;
+      }
+      if (jeCely(o.kraj, o.orp)) cele.push(o.kraj);
       else casti.push(o);
     }
     const zaklad = {
@@ -143,11 +210,27 @@ export function ctiCapChmi(xml: string): { ok: true; odeslano: string | null; id
       jistota: tag(info, "certainty") || null,
       puvod: "ČHMÚ, výstražná služba (CAP)",
       detail: null,
+      stupen: stupenZCap(info),
+      ...(jePredbezne(udalost) ? { predbezne: true } : {}),
     };
     const typ = zaklad.pokyn ? "oficialni-pokyn" : "oficialni-vystraha";
-    const klic = `chmi:${udalost}:${zaklad.platiOd ?? ""}`;
-    const pridej = (uzemi: Uzemi, pripona: string) => vystrahy.push({ id: `${klic}:${pripona}`, typ, uzemi, ...zaklad });
+    const klic = `chmi:${udalost}:${zaklad.platiOd ?? ""}:${zaklad.platiDo ?? ""}`;
+    /*
+      Id musí být jedinečné: 19. 12. 2026 přišly dvě výstrahy „Silný vítr“ se
+      stejným začátkem a různým koncem a měly stejné id.
+    */
+    const pridej = (uzemi: Uzemi, pripona: string) => {
+      const zakladId = `${klic}:${pripona}`;
+      let id = zakladId;
+      for (let n = 2; vystrahy.some((x) => x.id === id); n++) id = `${zakladId}#${n}`;
+      vystrahy.push({ id, typ, uzemi, ...zaklad });
+    };
     if (cele.length) pridej({ druh: "kraje", kraje: cele }, cele.join(","));
+    if (jmenovane.length) {
+      const kraje = jmenovane.map((c) => c.kraj!);
+      const mista = jmenovane.filter((c) => c.mista.length).map((c) => ({ kraj: c.kraj!, mista: c.mista }));
+      pridej({ druh: "cast", popis: jmenovane.map((c) => c.popis).join(", "), kraje, ...(mista.length ? { mista } : {}) }, `cast:${kraje.join(",")}`);
+    }
     for (const c of casti) pridej({ druh: "cast", popis: `část kraje: ${c.popis} (${c.orp.length} z ${orpKraje.get(c.kraj!)?.size ?? "?"} obcí s rozšířenou působností)`, kraje: [c.kraj!] }, `cast:${c.kraj}`);
     if (nezname.length) pridej({ druh: "nezname", popis: nezname.join(", ") }, "nezname");
   });
