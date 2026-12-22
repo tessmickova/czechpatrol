@@ -32,3 +32,19 @@ Control = odmítnuto. Ve správě a náhledu se nespouští.
   EU `https://eu.i.posthog.com`). Průvodce `npx @posthog/wizard` se nepoužil:
   je interaktivní a vyžaduje přihlášení do účtu PostHog.
 - Zásady soukromí (`/soukromi/#analytika`) obojí popisují; revize 25. 9. 2026.
+
+## Šifrovaný souhrn pro rozbor (od 22. 12. 2026)
+
+Workflow `.github/workflows/mereni-souhrn.yml` (ručně, `workflow_dispatch`)
+přečte z D1 jen součty — zobrazení, kliknutí na prvky, původ, zařízení
+a svislé rozložení teplotní mapy — a výsledek **zašifruje** veřejným klíčem
+zadaným při spuštění. Repozitář je veřejný, tak se nic nevypisuje do logu;
+artefakt „mereni-sifrovane“ (klíč AES zašifrovaný RSA-OAEP + archiv
+AES-256-CBC) se smaže po dni. Rozšifrování:
+
+    openssl pkeyutl -decrypt -inkey soukromy.pem -pkeyopt rsa_padding_mode:oaep -in klic.enc -out klic.bin
+    openssl enc -d -aes-256-cbc -pbkdf2 -in souhrn.tgz.enc -out souhrn.tgz -pass file:klic.bin
+
+Omezení: měření ukládá jen denní součty bez návštěv, takže míru odchodu nejde
+spočítat přesně. Odhaduje se z poměru vstupů (původ mimo web) a zobrazení
+a z toho, kam až na stránce sahají pohyb a kliknutí.
