@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-22T23:00:49.649Z",
+  "kdy": "2026-12-22T23:30:53.869Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -18,10 +18,11 @@
     },
     {
       "klic": "psp",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": 408,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "HTTP 408",
+      "vysledek": "chyba"
     },
     {
       "klic": "senat",
@@ -202,7 +203,7 @@
       "ok": false,
       "stav": null,
       "pocetPolozek": 0,
-      "chyba": "The operation was aborted due to timeout",
+      "chyba": "fetch failed",
       "vysledek": "chyba"
     },
     {
