@@ -984,6 +984,11 @@
       "kdy": "2026-12-21T18:30:28.155Z",
       "zaznamu": 0,
       "neodeslan": "nic nového"
+    },
+    "2026-12-22-rano": {
+      "kdy": "2026-12-22T06:30:28.157Z",
+      "zaznamu": 6,
+      "messageId": 88
     }
   },
   "navrhy": {
@@ -1721,9 +1726,10 @@
     },
     "i-2026-12-10-kyberutok-ministerstvo-vnitra": {
       "kdy": "2026-12-13T06:40:13.060Z",
-      "historie": 2,
+      "historie": 3,
       "cesta": "hned",
-      "messageId": 86
+      "messageId": 86,
+      "prehled": "2026-12-22-rano"
     },
     "i-2026-12-11-brno-vankovka-evakuace-vyhruzka": {
       "cesta": "prehled",
@@ -1736,6 +1742,36 @@
       "historie": 1,
       "cesta": "hned",
       "messageId": 85
+    },
+    "i-2026-12-12-srbsko-baric-vybuch-tovarny": {
+      "cesta": "prehled",
+      "kdy": "2026-12-22T06:30:28.157Z",
+      "historie": 1,
+      "prehled": "2026-12-22-rano"
+    },
+    "i-2026-12-17-orlen-kyberutok": {
+      "cesta": "prehled",
+      "kdy": "2026-12-22T06:30:28.157Z",
+      "historie": 1,
+      "prehled": "2026-12-22-rano"
+    },
+    "i-2026-12-18-rumunsko-drony-lode-f16": {
+      "cesta": "prehled",
+      "kdy": "2026-12-22T06:30:28.157Z",
+      "historie": 1,
+      "prehled": "2026-12-22-rano"
+    },
+    "i-2026-12-21-gdansk-zmareny-zhar-gru": {
+      "cesta": "prehled",
+      "kdy": "2026-12-22T06:30:28.157Z",
+      "historie": 1,
+      "prehled": "2026-12-22-rano"
+    },
+    "i-2026-12-21-slovensko-planovany-utok-vybusnina": {
+      "cesta": "prehled",
+      "kdy": "2026-12-22T06:30:28.157Z",
+      "historie": 1,
+      "prehled": "2026-12-22-rano"
     }
   },
   "snimky": {
