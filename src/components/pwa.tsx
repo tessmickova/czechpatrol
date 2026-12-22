@@ -7,9 +7,60 @@ import { Ikona } from "./ikony";
  * Registrace service workeru. Jen na https a jen v ostrém provozu —
  * v náhledu a při vývoji by mezipaměť jen mátla.
  */
+/*
+  Nová verze bez lišty, kde to jde (22. 12. 2026, měření 25. 9.–22. 12.:
+  85 kliknutí na „Obnovit“). Web se znovu sestaví po každém sběru, který
+  něco změní, takže lišta vyskakovala pořád a zakrývala spodek obrazovky.
+  Teď se nová verze načte potichu:
+  - při příštím odkazu na jinou stránku webu (plné načtení místo přechodu),
+  - po návratu do záložky, která byla aspoň 10 minut na pozadí, pokud na
+    stránce není rozepsaný formulář.
+  Lišta se ukáže, jen když je stránka otevřená déle než 30 minut — pak už
+  čtenář může mít před sebou zastaralé zprávy a má to vědět.
+*/
+const LISTA_PO_MS = 30 * 60_000;
+const NAVRAT_PO_MS = 10 * 60_000;
+
+/** Je na stránce rozepsaný text? Pak se nic samo neobnovuje. */
+function rozepsano(): boolean {
+  return [...document.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("textarea, input:not([type]), input[type=text], input[type=email], input[type=search], input[type=tel], input[type=url]")].some((e) => e.value.trim() !== "");
+}
+
 export function RegistraceSW() {
   const [novaVerze, setNovaVerze] = useState(false);
   const [offline, setOffline] = useState(false);
+  const [ukazatListu, setUkazatListu] = useState(false);
+
+  useEffect(() => {
+    if (!novaVerze) return;
+    const nacteno = performance.timeOrigin;
+    /* Odkaz na jinou stránku webu: místo přechodu v prohlížeči plné načtení, a s ním nová verze. */
+    const naKlik = (e: MouseEvent) => {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const a = (e.target as Element | null)?.closest?.("a[href]") as HTMLAnchorElement | null;
+      if (!a || a.target === "_blank" || a.hasAttribute("download")) return;
+      const url = new URL(a.href, location.href);
+      if (url.origin !== location.origin || url.pathname.startsWith("/sprava")) return;
+      if (url.pathname === location.pathname && url.search === location.search) return;
+      e.preventDefault();
+      location.assign(url.href);
+    };
+    let skryto = document.visibilityState === "hidden" ? Date.now() : 0;
+    const naViditelnost = () => {
+      if (document.visibilityState === "hidden") { skryto = Date.now(); return; }
+      if (skryto && Date.now() - skryto >= NAVRAT_PO_MS && !rozepsano()) location.reload();
+      skryto = 0;
+    };
+    document.addEventListener("click", naKlik, true);
+    document.addEventListener("visibilitychange", naViditelnost);
+    const zbyva = Math.max(0, nacteno + LISTA_PO_MS - Date.now());
+    const casovac = window.setTimeout(() => setUkazatListu(true), zbyva);
+    return () => {
+      document.removeEventListener("click", naKlik, true);
+      document.removeEventListener("visibilitychange", naViditelnost);
+      window.clearTimeout(casovac);
+    };
+  }, [novaVerze]);
 
   useEffect(() => {
     const zmenaSite = () => setOffline(!navigator.onLine);
@@ -42,8 +93,9 @@ export function RegistraceSW() {
     if (!("serviceWorker" in navigator)) return;
     if (location.protocol !== "https:") return;
     if (document.documentElement.dataset.nahled === "1") return;
-    // Nová verze se aktivuje sama; stránka o tom dostane zprávu a nabídne
-    // obnovení. Obsah se nepřepíná pod rukama — čtenář rozhodne, kdy.
+    // Nová verze se aktivuje sama; stránka o tom dostane zprávu. Obsah se
+    // nepřepíná pod rukama: načte se při příštím odkazu nebo po návratu
+    // do záložky, lišta až po půl hodině (viz nahoře).
     const prijemZpravy = (e: MessageEvent) => { if (e.data?.typ === "nova-verze") setNovaVerze(true); };
     navigator.serviceWorker.addEventListener("message", prijemZpravy);
     let mameSW = Boolean(navigator.serviceWorker.controller);
@@ -66,7 +118,7 @@ export function RegistraceSW() {
     return () => navigator.serviceWorker.removeEventListener("message", prijemZpravy);
   }, []);
 
-  if (!novaVerze && !offline) return null;
+  if (!(novaVerze && ukazatListu) && !offline) return null;
   return (
     <div className="fixed inset-x-0 bottom-[calc(60px+env(safe-area-inset-bottom))] z-[70] px-3 md:bottom-4">
       <div role="status" className="mx-auto flex max-w-[560px] flex-wrap items-center justify-between gap-3 rounded-[18px] border border-linka bg-plocha2 px-4 py-3 text-zaklad text-inkoust shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
@@ -74,8 +126,8 @@ export function RegistraceSW() {
           <span className="flex items-center gap-2"><Ikona nazev="vystraha" velikost={15} tah={2} trida="text-stari-text" /> Bez připojení. Zobrazený stav je poslední načtený, ne aktuální.</span>
         ) : (
           <>
-            <span className="flex items-center gap-2"><Ikona nazev="info" velikost={15} tah={2} trida="text-akcent" /> Je k dispozici nová verze webu.</span>
-            <button type="button" onClick={() => location.reload()} className="min-h-[36px] rounded-[12px] border border-akcent/60 bg-akcent/15 px-3 text-male font-bold text-akcent-svetla hover:bg-akcent/25">Obnovit</button>
+            <span className="flex items-center gap-2"><Ikona nazev="info" velikost={15} tah={2} trida="text-akcent" /> Od otevření stránky přibyly změny.</span>
+            <button type="button" data-mereni="Nová verze: obnovit" onClick={() => location.reload()} className="min-h-[36px] rounded-[12px] border border-akcent/60 bg-akcent/15 px-3 text-male font-bold text-akcent-svetla hover:bg-akcent/25">Obnovit</button>
           </>
         )}
       </div>

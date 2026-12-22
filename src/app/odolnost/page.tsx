@@ -6,7 +6,8 @@ import { CoDal } from "@/components/co-dal";
 import { SPUSTENO } from "@/config/web";
 
 export const metadata: Metadata = {
-  title: "Odolnost domácnosti",
+  /* Titulek jako odpověď na otázku, kterou lidé hledají (22. 12. 2026, z vyhledávačů přišla za tři měsíce 3 zobrazení). */
+  title: "Kalkulačka odolnosti: jak dlouho vydržíte bez proudu, vody a obchodů",
   description: "Za pět minut zjistíte, jak je vaše domácnost připravená: souhrn, bezpečnostní nálezy a rady zdarma. Profil zůstává ve vašem zařízení.",
 };
 

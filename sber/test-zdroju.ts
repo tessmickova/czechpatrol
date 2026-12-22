@@ -126,7 +126,13 @@ async function zkusVystrahyChmi() {
       const pocet = (re: RegExp) => (telo.match(re) ?? []).length;
       const geokody = [...new Set([...telo.matchAll(/<valueName>([^<]+)<\/valueName>/g)].map((m) => m[1]))].slice(0, 8);
       console.log(`${String(stav).padEnd(5)}${String(telo.length).padStart(8)} B  alert:${pocet(/<alert\b/g)} info:${pocet(/<info>/g)} area:${pocet(/<area>/g)} geokódy:[${geokody.join(", ")}]  ${url}`);
-      if (stav < 400 && /<alert\b/.test(telo)) console.log(telo.slice(0, 2500).replace(/\s+/g, " "));
+      if (stav < 400 && /<alert\b/.test(telo)) {
+        console.log(telo.slice(0, 2500).replace(/\s+/g, " "));
+        /* Jak ČHMÚ zapisuje stupeň a jevy: podle toho čte stupenZCap() v sber/vystrahy-chmi.ts (22. 12. 2026). */
+        const stupne = [...new Set([...telo.matchAll(/<valueName>awareness_level<\/valueName>\s*<value>([^<]*)<\/value>/g)].map((m) => m[1].trim()))];
+        const jevy = [...new Set([...telo.matchAll(/<event>([^<]*)<\/event>/g)].map((m) => m[1].trim()))];
+        console.log(`stupně: [${stupne.join(" | ") || "v souboru nejsou"}]  jevy: [${jevy.join(" | ")}]`);
+      }
     } catch (e) {
       console.log(`CHYBA ${url}: ${e instanceof Error ? e.message : e}`);
     }

@@ -484,6 +484,18 @@ v patičce. Popisky pod grafy vysvětlují značku na obrazovce (co znamená
 
 Piš jako copywriter: nadpis, jedna věta, konec. Ne odstavce.
 
+**Úvod je přehled pro každého v Česku (22. 12. 2026, `docs/DASHBOARD.md`).**
+Než přidáš nebo změníš box, přečti si tam části 1, 3 a 4. V kostce:
+
+- box odpovídá na jednu otázku člověka; odpověď je nad podrobnostmi,
+- skládá se z `src/components/box.tsx`, uvnitř řádky s linkou, ne karty v kartě,
+- nadpis je běžná věta barvou textu, ne verzálky; klid je obyčejný text,
+  tečku má jen to, co vyžaduje pozornost,
+- prázdno a výpadek jsou dva různé stavy a web je nikdy neplete,
+- tentýž údaj není na stránce dvakrát s jiným výsledkem; počítají se
+  události, ne články,
+- událost, která se dotkla základní služby v Česku, dostane pole `sluzby`.
+
 ## Pravidlo č. 9 — účty vědí co nejméně a role dává jen člověk
 
 Účet nemá jméno, e-mail ani telefon a nikdy je mít nebude. Každý nový údaj

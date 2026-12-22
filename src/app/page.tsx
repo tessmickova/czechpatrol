@@ -1,64 +1,43 @@
-import { Dashboard } from "@/components/dashboard";
+import { Uvod } from "@/components/uvod/uvod";
+import { incidenty, kampane, kandidatiTemat, kandidatiUvodu, nepotvrzeneZaznamy } from "@/lib/data";
 import { souhrnInternetu } from "@/lib/kyber-souhrn";
-import { archiv, celkovyStav, oficialniNastroje, hybridniTlak, incidenty, kampane, kandidatiTemat, kandidatiUvodu, nato, nazvyZemi, nepotvrzene, nepotvrzeneZaznamy, posledniKontrola, posledniOvereni, pravniStav, provoz, tlakCr, tydny, overovaneAktivni, overovaneUzavrene, urovenObcanu, watchlist } from "@/lib/data";
-import { pripravitTed } from "@/lib/priprava-ted";
 import { odlehciProUvod } from "@/lib/odlehci";
-import { pulz } from "@/lib/pulz";
+import { pripravitTed } from "@/lib/priprava-ted";
 import { souhrnSituace } from "@/lib/souhrn-situace";
-import { KONFIGURACE_CERSTVOSTI, snimekPrehledu } from "@/lib/prehled/data";
-import { RYCHLY_PREHLED } from "@/config/web";
-import { vyberUspechy } from "@/lib/uspechy";
-import type { Incident } from "@/lib/typy";
+import { vstupyPrehledu } from "@/lib/uvod/data-uvodu";
 
-import { hlavniVeta } from "@/lib/veta";
+/*
+  Úvod = přehled pro každého v Česku (docs/DASHBOARD.md). Tady se jen
+  připraví vstupy z dat; co z nich plyne, počítá až prohlížeč se skutečným
+  časem (src/components/uvod/uvod.tsx).
+*/
+const DEN = 86_400_000;
+/** Starší záznamy úvod neukazuje; jsou na stránce Události. */
+const OKNO_ZAZNAMU = 60 * DEN;
+/** Rozbor manipulace se na úvodu hlásí půl roku od odhalení, pak je z něj archiv. */
+const OKNO_MANIPULACE = 183 * DEN;
 
-/**
- * Úvodní strana = dashboard. Vše na jedné obrazovce, bez odstavců:
- * stavy jako dlaždice, události jako řádky, čísla jako čísla.
- * Text a vysvětlení jsou v nápovědách a na podstránkách.
- */
 export default function Prehled() {
   /*
-    Jeden a týž čas pro pruh i pro dashboard. Klientské komponenty ho
-    dostanou ze serveru, aby se první vykreslení shodlo s HTML; teprve
-    po připojení si vezmou skutečný čas prohlížeče (viz useZiveHodiny).
+    Jeden čas pro celou stránku. Klientská část ho dostane ze serveru, aby se
+    první vykreslení shodlo s HTML; po připojení si vezme čas prohlížeče.
   */
   const ted = Date.now();
+  const posledni = (i: { aktualizovano?: string; datumZjisteni?: string; datumUdalosti: string }) => Math.max(Date.parse(i.aktualizovano ?? "") || 0, Date.parse(i.datumZjisteni ?? i.datumUdalosti) || 0);
+  const manipulace = kampane()
+    .filter((k) => ted - Date.parse(k.odhaleno) <= OKNO_MANIPULACE && k.kodyZemi.includes("CZ"))
+    .sort((a, b) => b.odhaleno.localeCompare(a.odhaleno))[0];
   return (
-    <>
-      <Dashboard
-        ted={ted}
-        stav={celkovyStav()}
-        pravni={pravniStav().polozky}
-        natoPolozky={nato().polozky}
-        provozPolozky={provoz().polozky}
-        overeno={posledniOvereni()}
-        vse={incidenty().map((i) => odlehciProUvod(i, ted))}
-        neprosle={nepotvrzene()}
-        priprava={pripravitTed()}
-        pulz={pulz()}
-        souhrn={souhrnSituace(ted)}
-        uspechy={vyberUspechy(incidenty(), ted)}
-        prehled={RYCHLY_PREHLED ? { snimek: snimekPrehledu(new Date(ted).toISOString()), konfigurace: KONFIGURACE_CERSTVOSTI } : undefined}
-        kandidati={kandidatiUvodu()}
-        kandidatiTemat={kandidatiTemat()}
-        nepotvrzene={nepotvrzeneZaznamy()}
-        tydny={tydny()}
-        watchlist={watchlist()}
-        crHistoricky={tlakCr().celkem}
-        snimky={archiv().snimky}
-        nastroje={oficialniNastroje()}
-        hybridni={hybridniTlak().celkem}
-        tlakEvropa={hybridniTlak()}
-        tlakCesko={tlakCr()}
-        obcane={urovenObcanu()}
-        veta={hlavniVeta(pravniStav().polozky, provoz().polozky, celkovyStav().uroven)}
-        kampane={kampane()}
-        nazvyZemi={nazvyZemi()}
-        overovaneAktivni={overovaneAktivni()}
-        internet={souhrnInternetu()}
-        overovaneUzavrene={overovaneUzavrene()}
-      />
-    </>
+    <Uvod
+      prehled={vstupyPrehledu(ted)}
+      zaznamy={incidenty().filter((i) => ted - posledni(i) <= OKNO_ZAZNAMU).map((i) => odlehciProUvod(i, ted))}
+      nepotvrzene={nepotvrzeneZaznamy().filter((i) => ted - posledni(i) <= OKNO_ZAZNAMU)}
+      kandidati={kandidatiUvodu()}
+      temata={kandidatiTemat()}
+      internet={souhrnInternetu(ted)}
+      priprava={pripravitTed(ted)}
+      souhrn={souhrnSituace(ted)}
+      manipulace={manipulace ? { nazev: manipulace.nazev, slug: manipulace.slug, odhaleno: manipulace.odhaleno } : null}
+    />
   );
 }

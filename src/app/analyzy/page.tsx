@@ -6,12 +6,13 @@ import { CislaKdeKdo, TypyUdalosti } from "@/components/cisla-kde-kdo";
 import { hybridniTlak, incidenty, kampane, tydny } from "@/lib/data";
 import { sklon } from "@/components/zeme";
 import { radkyTabulkyZemi } from "@/components/tabulka-zemi-data";
-import { CoDal } from "@/components/co-dal";
+import { CoDal, OdberRadek } from "@/components/co-dal";
 import { proPocty } from "@/lib/odlehci";
 import { prehledTypu } from "@/components/typy-utoku-prehled";
 
 export const metadata: Metadata = {
-  title: "Analýzy",
+  /* Titulek jako odpověď na otázku, kterou lidé hledají (22. 12. 2026, z vyhledávačů přišla za tři měsíce 3 zobrazení). */
+  title: "Analýzy: jak se bezpečnostní situace v Evropě vyvíjí",
   description: "Rozbory nad daty: jak se situace vyvíjela v čase, kdo čeho chce dosáhnout a jaké manipulační kampaně jsme rozebrali.",
 };
 
@@ -80,6 +81,7 @@ export default function Analyzy() {
         nadpis="Co z toho plyne"
         uvod="Přehled říká, co se stalo. Tady je, jak se to vyvíjí: v čase, podle aktérů a podle kampaní. Naše hodnocení je vždy označené jako hodnocení."
       />
+      <OdberRadek kde="Analýzy" trida="mt-5" />
 
       {/*
         Nejdřív data, pak rozcestník. Typy událostí a čísla „kolik, kde,

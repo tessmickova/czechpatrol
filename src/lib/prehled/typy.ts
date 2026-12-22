@@ -79,12 +79,20 @@ export type StavInformace = "platna" | "nadchazejici" | "ukoncena" | "odvolana" 
 export type Uzemi =
   | { druh: "cr" }
   | { druh: "kraje"; kraje: string[] }
-  /** Část území (okres, obec, úsek). `kraje` = ve kterých krajích leží, jsou-li známé. */
-  | { druh: "cast"; popis: string; kraje: string[] }
+  /**
+   * Část území (okres, obec, úsek). `kraje` = ve kterých krajích leží, jsou-li známé.
+   * `mista` = která místa vydavatel v kraji výslovně jmenuje (u ČHMÚ obce s rozšířenou
+   * působností). Jen doslovný výčet z originálu; když tam není, pole chybí.
+   */
+  | { druh: "cast"; popis: string; kraje: string[]; mista?: { kraj: string; mista: string[] }[] }
   | { druh: "zahranici"; zeme: string }
   | { druh: "nezname"; popis?: string };
 
-export type VztahKLokalite = "v-uzemi" | "mimo" | "nelze-urcit";
+/**
+ * „cast-kraje“ (22. 12. 2026): vydavatel jmenuje konkrétní místa ve zvoleném
+ * kraji. Jestli mezi ně patří i čtenář, pozná z výčtu sám — web to netvrdí.
+ */
+export type VztahKLokalite = "v-uzemi" | "cast-kraje" | "mimo" | "nelze-urcit";
 
 export interface InformaceVstup {
   id: string;
@@ -110,7 +118,16 @@ export interface InformaceVstup {
   puvod: string | null;
   /** Odkaz na podrobnosti na webu. */
   detail: string | null;
+  /**
+   * Stupeň nebezpečí podle vydavatele (ČHMÚ: nízký – žlutý, vysoký – oranžový,
+   * extrémní – červený). Bere se jen z parametru v originále; jinak chybí.
+   */
+  stupen?: StupenNebezpeci | null;
+  /** Předběžné varování (ČHMÚ „Výhled jevů“): ještě ne výstraha, a web ho tak nesmí nazvat. */
+  predbezne?: boolean;
 }
+
+export type StupenNebezpeci = "nizky" | "vysoky" | "extremni";
 
 /* ---------- snímek (build → /prehled.json → prohlížeč) ---------- */
 
@@ -132,8 +149,10 @@ export type StavDat = "aktualni" | "zpozdeni" | "vypadek-zasadniho" | "nelze-pot
 
 export type DruhHlavniho =
   | "vystraha"
+  | "vystraha-cast"
   | "posledni-znama"
   | "vystraha-nejasna"
+  | "predbezne"
   | "bez-vystrahy"
   | "zpozdeni"
   | "vypadek-zasadniho"

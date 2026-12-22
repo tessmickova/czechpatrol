@@ -117,12 +117,14 @@ export async function souhrn(env: Env, url: URL, ucet: Prihlaseny): Promise<Resp
   const dni = Math.min(90, Math.max(1, Number(url.searchParams.get("dni") ?? 30) || 30));
   const od = new Date(Date.now() - (dni - 1) * 86_400_000).toISOString().slice(0, 10);
   const cesta = ocistiCestu(url.searchParams.get("cesta") ?? "/") ?? "/";
-  const [poDnech, stranky, prvky, odkud, zarizeni, teploKlik, teploPohyb] = await Promise.all([
+  const [poDnech, stranky, prvky, metriky, odkud, zarizeni, teploKlik, teploPohyb] = await Promise.all([
     env.DB.prepare("SELECT den, SUM(pocet) AS n FROM mereni_denni WHERE druh = 'zobrazeni' AND den >= ? GROUP BY den ORDER BY den").bind(od).all<{ den: string; n: number }>(),
     env.DB.prepare(`SELECT z.cesta, SUM(z.pocet) AS zobrazeni,
-        (SELECT COALESCE(SUM(k.pocet), 0) FROM mereni_denni k WHERE k.druh = 'klik' AND k.cesta = z.cesta AND k.den >= ?) AS kliku
+        (SELECT COALESCE(SUM(k.pocet), 0) FROM mereni_denni k WHERE k.druh = 'klik' AND k.cesta = z.cesta AND k.den >= ? AND k.klic NOT LIKE 'měření:%') AS kliku
       FROM mereni_denni z WHERE z.druh = 'zobrazeni' AND z.den >= ? GROUP BY z.cesta ORDER BY zobrazeni DESC LIMIT 60`).bind(od, od).all<{ cesta: string; zobrazeni: number; kliku: number }>(),
-    env.DB.prepare("SELECT cesta, klic AS prvek, SUM(pocet) AS n FROM mereni_denni WHERE druh = 'klik' AND den >= ? GROUP BY cesta, klic ORDER BY n DESC LIMIT 80").bind(od).all<{ cesta: string; prvek: string; n: number }>(),
+    /* Kliknutí a zvlášť metriky „měření:…“ (hloubka návštěvy, dojezd — src/components/mereni.tsx, 22. 12. 2026). */
+    env.DB.prepare("SELECT cesta, klic AS prvek, SUM(pocet) AS n FROM mereni_denni WHERE druh = 'klik' AND den >= ? AND klic NOT LIKE 'měření:%' GROUP BY cesta, klic ORDER BY n DESC LIMIT 80").bind(od).all<{ cesta: string; prvek: string; n: number }>(),
+    env.DB.prepare("SELECT cesta, klic AS prvek, SUM(pocet) AS n FROM mereni_denni WHERE druh = 'klik' AND den >= ? AND klic LIKE 'měření:%' GROUP BY cesta, klic ORDER BY n DESC LIMIT 200").bind(od).all<{ cesta: string; prvek: string; n: number }>(),
     env.DB.prepare("SELECT klic AS odkud, SUM(pocet) AS n FROM mereni_denni WHERE druh = 'odkud' AND den >= ? GROUP BY klic ORDER BY n DESC").bind(od).all<{ odkud: string; n: number }>(),
     env.DB.prepare("SELECT klic AS zarizeni, SUM(pocet) AS n FROM mereni_denni WHERE druh = 'zarizeni' AND den >= ? GROUP BY klic ORDER BY n DESC").bind(od).all<{ zarizeni: string; n: number }>(),
     env.DB.prepare("SELECT zarizeni, bx, by, SUM(pocet) AS n FROM mereni_teplo WHERE druh = 'klik' AND cesta = ? AND den >= ? GROUP BY zarizeni, bx, by").bind(cesta, od).all<{ zarizeni: string; bx: number; by: number; n: number }>(),
@@ -133,6 +135,7 @@ export async function souhrn(env: Env, url: URL, ucet: Prihlaseny): Promise<Resp
     poDnech: poDnech.results ?? [],
     stranky: stranky.results ?? [],
     prvky: prvky.results ?? [],
+    metriky: metriky.results ?? [],
     odkud: odkud.results ?? [],
     zarizeni: zarizeni.results ?? [],
     teplo: { cesta, klik: teploKlik.results ?? [], pohyb: teploPohyb.results ?? [] },

@@ -6,7 +6,7 @@ import souhrnData from "../../data/souhrn-situace.json";
   Větu píše ověřovatel Patrol (nastroje/souhrn-situace.mjs říká, co smí),
   sběr ji přebírá. Tady se jen čte a rozhoduje, jestli je ještě čerstvá —
   stará věta by tvrdila něco o dnešku z předvčerejška. Bez čerstvé věty
-  bere úvod větu z úředního stavu (lib/veta.ts).
+  panel Dnes v Česku větu prostě nemá.
 */
 export const PLATNOST_HODIN = 30;
 

@@ -143,6 +143,12 @@ export interface Incident {
   praktickyDopad?: PraktickyDopad | null;
   /** U událostí mimo ČR. Viz DopadNaCr. */
   dopadNaCr?: DopadNaCr | null;
+  /**
+   * Kterých základních služeb v Česku se událost týká (src/lib/uvod/sluzby-uvodu.ts).
+   * Vyplňuje člověk, jen když to stojí ve faktech záznamu — řádek služby na úvodu
+   * pak na událost odkáže. Z textu se nehádá.
+   */
+  sluzby?: ("elektrina" | "plyn" | "palivo" | "banky" | "komunikace" | "doprava" | "skoly" | "urady")[];
   /** Nový od poslední aktualizace webu. */
   novy: boolean;
   /** Do kterého týdne se počítá. Jedna událost = jeden signál. */

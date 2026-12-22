@@ -24,13 +24,13 @@ export function otevriPanel() {
 */
 
 export const HLAVNI_STRANKY: { href: string; label: string; ikona: NazevIkony; popis: string }[] = [
-  { href: "/", label: "Přehled", ikona: "radar", popis: "stavy, opatření, poslední události" },
-  { href: "/udalosti/", label: "Události", ikona: "osa", popis: "všechny záznamy se zdroji a filtry" },
-  { href: "/manipulace/", label: "Manipulace", ikona: "bublina", popis: "operace cílené na občany a co je u nich doložené" },
-  { href: "/zeme/", label: "Země", ikona: "vlajka", popis: "přehled a počty pro každou sledovanou zemi" },
-  { href: "/analyzy/", label: "Analýzy", ikona: "graf", popis: "vývoj v čase, cíle aktérů, metodika" },
-  { href: "/pripravenost/", label: "Jsem připraven/a?", ikona: "fajfka", popis: "oficiální nástroje a co si nastavit předem" },
-  { href: "/letaky/", label: "Letáky: co dělat", ikona: "sirena", popis: "tóny sirén, výstraha, nález trosek — k tisku" },
+  { href: "/", label: "Přehled", ikona: "radar", popis: "výstrahy, co platí, co funguje a co se stalo" },
+  { href: "/udalosti/", label: "Události", ikona: "osa", popis: "všechno, co se stalo, se zdroji a filtry" },
+  { href: "/pripravenost/", label: "Připravenost", ikona: "stit", popis: "průvodce pro domácnost krok za krokem" },
+  { href: "/letaky/", label: "Letáky: co dělat", ikona: "sirena", popis: "tóny sirén, výstraha, nález trosek, k vytištění" },
+  { href: "/manipulace/", label: "Manipulace", ikona: "bublina", popis: "podvržené zprávy a weby a jak je poznat" },
+  { href: "/zeme/", label: "Země", ikona: "globus", popis: "přehled pro každou sledovanou zemi" },
+  { href: "/analyzy/", label: "Analýzy", ikona: "graf", popis: "vývoj v čase a jak situaci hodnotíme" },
   { href: "/zkusenosti/", label: "Zkušenosti z Ukrajiny", ikona: "kniha", popis: "co ve válce přestalo fungovat a jak si lidé poradili" },
 ];
 

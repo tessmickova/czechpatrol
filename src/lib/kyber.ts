@@ -140,7 +140,12 @@ export const NADPIS_STAVU: Record<StavKyber, string> = {
 export const VETA_STAVU: Record<StavKyber, string> = {
   klid: "Úřady ani média teď nehlásí útoky na české weby ani vlnu podvodů.",
   pozor: "Objevují se zprávy o podvodech nebo útocích na weby. Buďte opatrnější u zpráv, které spěchají.",
-  utok: "Některé weby úřadů a firem se teď mohou načítat pomalu nebo vůbec. Vaše peníze ani data tím ohrožené nejsou — weby jsou jen přetížené. Podvodníci ale zmatku rádi využívají.",
+  /*
+    Do 22. 12. 2026 tu stálo „Vaše peníze ani data tím ohrožené nejsou — weby jsou
+    jen přetížené“. Stav „utok“ ale nastane i u skutečného průniku (vnitro, banka),
+    a tam by to bylo uklidňování bez podkladu.
+  */
+  utok: "Některé weby úřadů a firem se teď mohou načítat pomalu nebo vůbec. Řiďte se tím, co oznámí jejich provozovatel, a buďte opatrnější u zpráv, které spěchají.",
 };
 
 export const CO_TO_JE: Record<DruhKyber, { slovo: string; vysvetleni: string }> = {

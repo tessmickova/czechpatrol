@@ -8,7 +8,8 @@ import { Ikona } from "@/components/ikony";
 import { zkusenosti } from "@/lib/zkusenosti";
 
 export const metadata: Metadata = {
-  title: "Zkušenosti z Ukrajiny",
+  /* Titulek jako odpověď na otázku, kterou lidé hledají (22. 12. 2026, z vyhledávačů přišla za tři měsíce 3 zobrazení). */
+  title: "Zkušenosti z Ukrajiny: co ve válce přestalo fungovat a jak si lidé poradili",
   description: "Skutečné útržky z války na Ukrajině: výpadky proudu, voda, peníze, poplachy, odchod z domova. Co se stalo, co následovalo a jak si lidé poradili. Se zdroji.",
 };
 

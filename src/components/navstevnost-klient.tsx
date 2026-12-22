@@ -18,6 +18,8 @@ interface Souhrn {
   poDnech: { den: string; n: number }[];
   stranky: { cesta: string; zobrazeni: number; kliku: number }[];
   prvky: { cesta: string; prvek: string; n: number }[];
+  /** Hloubka návštěvy a dojezd (API od 22. 12. 2026; starší API je posílá mezi prvky). */
+  metriky?: { cesta: string; prvek: string; n: number }[];
   odkud: { odkud: string; n: number }[];
   zarizeni: { zarizeni: string; n: number }[];
   teplo: { cesta: string; klik: Bunka[]; pohyb: Bunka[] };
@@ -106,8 +108,22 @@ export function NavstevnostKlient() {
         </section>
         <section className="overflow-hidden rounded-[22px] bg-plocha">
           <HlavickaWidgetu ikona="terc" nazev="Nejklikanější prvky" />
-          <Pruhy popisek="Prvky" radky={data.prvky.map((p) => ({ nazev: `${p.prvek} · ${p.cesta}`, n: p.n }))} />
+          {/* „měření:…“ nejsou kliknutí, ale hloubka návštěvy a dojezd stránky (src/components/mereni.tsx, 22. 12. 2026). */}
+          <Pruhy popisek="Prvky" radky={data.prvky.filter((p) => !p.prvek.startsWith("měření:")).map((p) => ({ nazev: `${p.prvek} · ${p.cesta}`, n: p.n }))} />
         </section>
+        {(() => {
+          const metriky = data.metriky ?? data.prvky.filter((p) => p.prvek.startsWith("měření:"));
+          if (!metriky.length) return null;
+          const soucet = (vzor: string) => metriky.filter((p) => p.prvek === `měření:${vzor}`).reduce((a, p) => a + p.n, 0);
+          const prvni = soucet("hloubka 1"), druha = soucet("hloubka 2");
+          return (
+            <section className="overflow-hidden rounded-[22px] bg-plocha">
+              <HlavickaWidgetu ikona="dokument" nazev="Hloubka návštěvy a dojezd" napoveda={<span className="block">Hloubka: kolikátá stránka od otevření webu (počítá se jen v paměti stránky). Odchod po první stránce = 1 − (2. stránky ÷ 1. stránky). Dojezd: jak daleko lidé stránku dorolovali, po čtvrtinách.</span>} />
+              <p className="px-4 pb-1 text-male text-inkoust">{prvni ? `Po první stránce odešlo ${Math.round(100 * (1 - druha / prvni))} % návštěv (${prvni} návštěv, ${druha} pokračovalo).` : "Zatím bez dat."}</p>
+              <Pruhy popisek="Metriky" radky={metriky.map((p) => ({ nazev: `${p.prvek.slice(7)} · ${p.cesta}`, n: p.n }))} />
+            </section>
+          );
+        })()}
         <section className="overflow-hidden rounded-[22px] bg-plocha">
           <HlavickaWidgetu ikona="globus" nazev="Odkud lidé přišli" />
           <Pruhy popisek="Původ" radky={data.odkud.map((o) => ({ nazev: NAZVY_ODKUD[o.odkud] ?? o.odkud, n: o.n }))} />

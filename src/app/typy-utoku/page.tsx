@@ -6,7 +6,8 @@ import { prehledTypu, TypyUtokuPrehled } from "@/components/typy-utoku-prehled";
 import { sklon } from "@/components/zeme";
 
 export const metadata: Metadata = {
-  title: "Typy útoků a co s nimi",
+  /* Titulek jako odpověď na otázku, kterou lidé hledají (22. 12. 2026, z vyhledávačů přišla za tři měsíce 3 zobrazení). */
+  title: "Drony, sabotáže, kyberútoky: co dělat jako občan",
   description: "Nejčastější typy útoků v Evropě podle naší evidence: drony, sabotáže, útoky na infrastrukturu, kyberútoky, podvody. U každého, jak se připravit předem a co dělat jako občan.",
 };
 

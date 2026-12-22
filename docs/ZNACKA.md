@@ -72,9 +72,9 @@ metoda manipulace ji nedostanou; ty mají tečku.
 
 ## Písmo
 
-Archivo nese nadpisy, tlačítka i běžný text. IBM Plex Mono nese popisky, čísla,
-časy a navigaci. Obě stahuje `next/font` při sestavení a servírují se z naší
-domény, takže návštěvník nechodí na server třetí strany.
+Archivo nese nadpisy, tlačítka i běžný text. IBM Plex Mono nese štítek značky,
+hlavní navigaci a čísla v grafech a tabulkách. Obě jdou z balíčků `@fontsource`
+a servírují se z naší domény, takže návštěvník nechodí na server třetí strany.
 
 ## Nadpisy a prostor
 
@@ -86,11 +86,18 @@ a používané přes komponenty v `src/components/nadpisy.tsx`:
 | `.titul-strany` | clamp 36–62 px | jeden nadpis nahoře na stránce (`HlavickaStranky`) |
 | `.titul-sekce` | clamp 27–42 px | nadpis sekce (`NadpisSekce`) |
 | `.titul-mensi` | clamp 20–26 px | blok uvnitř sekce (`NadpisBloku`) |
+| `.nadpis-boxu` | 20 px, tučně, barvou textu | nadpis boxu (`Box`, `HlavickaWidgetu`) |
+| `.odpoved` | 17 px | první věta boxu, která odpovídá na jeho otázku |
 | `.uvodni-veta` | clamp 17–20 px | vodicí věta pod nadpisem, barva textu, ne šedá |
-| `.stitek-znacky` | 11,5 px mono | štítek nad nadpisem, **v barvě značky** |
+| `.stitek-znacky` | 12,5 px mono | štítek nad nadpisem **stránky**, v barvě značky |
 
-Nad každým nadpisem stojí značka a štítek v červené. Značka se tím opakuje
-po celém webu, ne jen v hlavičce, a stránka se pozná i podle výřezu.
+Nad nadpisem stránky stojí značka a štítek v červené; stránka se tak pozná
+i podle výřezu. **Nadpisy boxů červené ani verzálkami nejsou** (od 22. 12. 2026).
+Od 24. 9. do té doby měly stejný formát jako štítek značky a na jedné obrazovce
+jich křičelo sedmnáct stejně, nejmenším písmem na stránce. Značku u boxu nese
+ikona v červeném kroužku.
+
+Jak se staví box, je v `docs/DASHBOARD.md`, část 3.
 
 Prostor: sekce od sebe dělí 56–80 px a vlasová linka, uvnitř sekce je mezi
 nadpisem a obsahem 32–40 px. Mřížky mají mezery 10–16 px místo dřívějších 6.

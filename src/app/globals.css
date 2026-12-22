@@ -219,27 +219,34 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+/*
+  Nadpis boxu (22. 12. 2026, docs/DASHBOARD.md): běžná věta barvou textu.
+  Od 24. 9. to byly červené verzálky v mono, 12,5 px — nejmenší písmo na
+  stránce neslo nejdůležitější informaci, o čem box je, a sedmnáct červených
+  štítků na jedné obrazovce křičelo stejně. Značku teď nese ikona v kroužku.
+*/
+.nadpis-boxu {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--color-inkoust);
+  text-wrap: balance;
+}
+/* Odpověď boxu: první věta, kterou má člověk přečíst. */
+.odpoved {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--color-inkoust);
+  text-wrap: pretty;
+}
 /* Popisky, kódy sekcí. Mono s prostrkáním, jediná kapitálková věc na webu. */
 /*
   Štítek sekce. Neproporcionální písmo velkými písmeny se čte pomaleji, proto
   je tu jen na krátká návěští — nikdy ne na větu. Váha 600 místo 500: ve
   světlém režimu bylo prostrkané mono při 500 příliš slabé.
 */
-/*
-  Nadpis karty, boxu nebo kategorie (24. 9. 2026, podle zadání): stejný
-  formát jako štítek „Bezpečnostní přehled“ nad hlavním nadpisem — mono,
-  verzálky, barva akcentu, vedle ikona v kroužku. Jeden formát pro
-  všechny h3 napříč webem.
-*/
-.nadpis-boxu {
-  font-family: var(--font-mono);
-  font-size: 12.5px;
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--color-akcent);
-}
 .stitek {
   font-family: var(--font-mono);
   font-size: 12.5px;
@@ -315,6 +322,11 @@ p, li, dd, dt, summary {
   max-width: 62ch;
 }
 .bez-stropu, .bez-stropu p, .bez-stropu li, .bez-stropu dd, .bez-stropu dt { max-width: none; }
+/*
+  Řádky boxu jdou přes celou šířku (22. 12. 2026). Strop 62 znaků je pro
+  odstavce; u řádku ořezal i rozbalovací tlačítko a šipka končila uprostřed boxu.
+*/
+.radky > li, .radky > li > details > summary { max-width: none; }
 /* Štítek nad nadpisem nese barvu značky — je to část identity, ne popisek. */
 .stitek-znacky {
   font-family: var(--font-mono);

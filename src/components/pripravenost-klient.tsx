@@ -9,6 +9,7 @@ import { datumPraha } from "@/lib/cas";
 import { BEZ_SIGNALU, LEKARNICKA, ODBERY, NAZVY_KATEGORII, PORADI_KATEGORII, UDALOSTI, ZMINKY, nactiOdpovedi, nastrojeDoPruvodce, skorePripravenosti, souhrnOtazek, ulozOdpovedi, vetaKeSkore, type Odpoved, type Odpovedi, type OtazkaDotazniku } from "@/lib/pripravenost";
 import type { OficialniNastroj } from "@/lib/typy";
 import { Ikona } from "./ikony";
+import { DORUCOVANI, KANALY } from "@/config/web";
 import { Sdeleni, Tlacitko } from "./ui";
 import { Napoveda, Otaznik } from "./zaklad";
 import type { OfflineMapa } from "@/config/odkazy-ven";
@@ -365,7 +366,16 @@ export function PripravenostKlient({ nastroje }: { nastroje: OficialniNastroj[] 
               <span className="mt-1.5 block max-w-[56ch] text-zaklad text-tlum">Řekne vám, jak dlouho vydržíte bez proudu a obchodů — s vodou, jídlem i podle bílkovin, tuků a sacharidů — a co doplnit nejdřív.</span>
               <span className="mt-4 inline-flex min-h-[48px] items-center gap-2 rounded-full bg-akcent px-6 text-zaklad font-semibold text-papir group-hover:bg-akcent-svetla">Spustit kalkulačku <Ikona nazev="nahoru" velikost={13} tah={2} trida="rotate-90" /></span>
             </a>
-            <div className="mt-3"><Tlacitko kam="/" varianta="obrys" velikost="m">Zpět na přehled</Tlacitko></div>
+            {/*
+              Návrat (22. 12. 2026, měření 25. 9.–22. 12.): průvodce je nejprokli­kávanější
+              část webu, ale lidé se po něm nevracejí. Kdo ho dokončil, dostane
+              nabídku upozornění — vrátit se na web má, až se něco změní.
+            */}
+            <div className="mt-3 flex flex-wrap gap-2">
+              {KANALY.telegram && <Tlacitko kam={KANALY.telegram} nove varianta="obrys" velikost="m" ikona="zvonek" mereni="Odběr: Telegram (výsledek průvodce)">Odebírat na Telegramu</Tlacitko>}
+              <Tlacitko kam="/" varianta="obrys" velikost="m" mereni="Průvodce: zpět na přehled">Zpět na přehled</Tlacitko>
+            </div>
+            {KANALY.telegram && <p className="mt-1.5 px-1 text-mikro text-tlum2">Kanál na Telegramu: {DORUCOVANI.telegram.kadence}. <a href="/odber/" className="underline decoration-linka underline-offset-4 hover:text-inkoust">Jiné způsoby odběru</a></p>}
           </div>
         )}
       </section>

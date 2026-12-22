@@ -6,8 +6,8 @@ import ostreTipy from "../../data/tipy.json";
 /*
   Lehká data pro klientské komponenty (26. 9. 2026).
 
-  Výstrahu a tipy čtou komponenty, které běží v prohlížeči (urgentni.tsx,
-  dashboard.tsx). Dokud je braly z data.ts, přibalil se k nim celý datový
+  Výstrahu a tipy čtou komponenty, které běží v prohlížeči (vystraha.tsx,
+  uvod/priprava.tsx). Dokud je braly z data.ts, přibalil se k nim celý datový
   modul — 155 záznamů, archiv, kampaně — a telefon stahoval 437 kB skriptu
   na každé stránce (LCP 2,8 s, INP 300 ms). Sem patří jen malé soubory.
   Test testy/vykon.test.ts hlídá, aby klientská komponenta data.ts

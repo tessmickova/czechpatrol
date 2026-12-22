@@ -70,7 +70,12 @@ const NASLEDKY: { duvod: string; vaha: number; vzor: RegExp }[] = [
     úřad“ (21. 12. 2026) má kyber i úřad, ale nic nezasáhlo.
   */
   { duvod: "útok na stát nebo kritickou infrastrukturu", vaha: 30, vzor: /^(?=.*(kyber|cyber|hacker|hackersk|ransomware|ddos))(?=.*(ministerst|vnitr|urad|statn|nemocnic|energet|rafiner|elektr|plyn|letist|zeleznic|bank|vodarn|portal|infrastruk|pump|cerpac|posta|polici|hasic|orlen|ministry|government|refiner|grid|airport|railway|hospital|nuclear|jadern|postal|police))(?=.*(utok na|utoku na|utokem na|napadl|zasahl|zasah|ochromil|ochromen|vyradil|odpojil|odstavil|vypadek|nefunguj|omezil|celi|uniku|unikl|breach|\bhit\b|\bhits\b|struck|disrupt|outage|shut|zastavil|attack on|cyberatak na|cyberattaque contre|forced to suspend))/m },
-  { duvod: "zmařená sabotáž nebo zatčení", vaha: 30, vzor: /((sabot|zhar|arson|spion|espion|teror|terror|vybusn|explosive|gru\b|fsb\b).{0,100}(zadrz|zatk|zatcen|obvin|zmaril|zmaren|odhalil|detain|arrest|charged|foil|thwart)|(zadrz|zatk|zatcen|obvin|zmaril|zmaren|odhalil|detain|arrest|charged|foil|thwart).{0,100}(sabot|zhar|arson|spion|espion|teror|terror|vybusn|explosive|gru\b|fsb\b))/ },
+  /*
+    „Příprava útoku“ patří sem (22. 12. 2026): totéž zadržení v Německu bylo
+    anglicky („planning arson attack“) důležité a česky („podezřelou z přípravy
+    útoku na zbrojní firmu“) běžné, takže česká verze na úvodu zapadla.
+  */
+  { duvod: "zmařená sabotáž nebo zatčení", vaha: 30, vzor: /((sabot|zhar|arson|spion|espion|teror|terror|vybusn|explosive|gru\b|fsb\b|(priprav|planovan|chystan)[a-z]{0,6} ([a-z]+ )?utok|(planning|plotting) .{0,20}attack).{0,100}(zadrz|zatk|zatcen|obvin|zmaril|zmaren|odhalil|detain|arrest|charged|foil|thwart)|(zadrz|zatk|zatcen|obvin|zmaril|zmaren|odhalil|detain|arrest|charged|foil|thwart).{0,100}(sabot|zhar|arson|spion|espion|teror|terror|vybusn|explosive|gru\b|fsb\b|(priprav|planovan|chystan)[a-z]{0,6} ([a-z]+ )?utok|(planning|plotting) .{0,20}attack))/ },
   { duvod: "výpadek služeb", vaha: 20, vzor: /(vypadek|vypadky|nefunguj|odstavil|odstaven|odpojil|ochromil|ochromen|outage|shut down|shuts down|zavrel|uzavrel|nenatankuj|nevyridi)/ },
   { duvod: "úřední varování nebo opatření", vaha: 20, vzor: /(\brcb\b|ro-alert|poplach|varovani obyvatel|vyhlasil|mimoradn.{0,10}stav|stav nouze|uzavreni hranic|alert dla|zagrozenie atakiem)/ },
   { duvod: "připsání útoku státu", vaha: 20, vzor: /((stoji|stal|stala|stalo|stali|byl|bylo) za .{0,40}(rus|gru|fsb|kreml|cin)|(rusk|ruska|rusko|gru|fsb|kreml).{0,40}(stoji za|za utokem|za vybuch|viní|vini|obvin)|blames? (russia|moscow|the gru)|behind the (blast|attack|explosion)|attribut)/ },

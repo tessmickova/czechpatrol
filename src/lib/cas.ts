@@ -153,3 +153,26 @@ export function predKolika(iso: string, ted = Date.now()): string {
   if (h < 48) return `před ${h} h`;
   return `před ${Math.round(h / 24)} dny`;
 }
+
+/*
+  Den slovy pro hlavičku úvodu: „úterý 22. prosince 2026“. Den v týdnu
+  a datum patří k přehledu dne; formátovač vzniká jednou, viz výš.
+*/
+let formatDne: Intl.DateTimeFormat | null = null;
+export function denSlovy(ted: number): string {
+  return (formatDne ??= new Intl.DateTimeFormat("cs-CZ", { timeZone: ZONA, weekday: "long", day: "numeric", month: "long", year: "numeric" })).format(new Date(ted));
+}
+
+/**
+ * Konec platnosti: „dnes 21:00“, „23. 12. 10:00“ — a půlnoc jako konec dne.
+ *
+ * ČHMÚ končí výstrahy často o půlnoci. „Platí do 21. 12. 0:00“ si člověk
+ * přečte jako celý 21. prosinec, i když výstraha skončí s dvacátým.
+ */
+export function konecPlatnosti(iso: string, ted = Date.now()): string {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return "neznámo kdy";
+  const c = casti(d);
+  if (c.h !== 0 || c.mi !== 0) return kdyKratce(iso, ted);
+  return kdyKratce(new Date(d.getTime() - 60_000).toISOString(), ted).replace(/23:59$/, "24:00");
+}

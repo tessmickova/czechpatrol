@@ -134,6 +134,13 @@ const KOMENTATOR_ROZBOR = /(expert|expertka|experti|expertky|analytik|analytičk
 /* Co se stalo nebo jak to je teď — tyhle výroky jsou zpráva, ne názor. */
 const STAV = ["obnoven", "zprovozn", "funguj", "nefunguj", "nesouvis", "souvisí", "zasáhl", "zadržel", "zadržen", "evakuov", "uzavřel", "uzavřen", "vyhlásil", "nařídil", "zemřel", "zraněn", "mrtv", "hoří", "explod", "vybuchl", "sestřel", "narušil"];
 
+/*
+  Výpověď o sobě („Negativní zpětnou vazbu mi osobně nikdo nedal, říká odvolaný
+  šéf NÚKIB“, 22. 12. 2026): kdo mluví v první osobě o své roli, nepřináší nic,
+  co se stalo. Svědectví z místa („slyšeli jsme výbuch, říká obyvatel“) projde.
+*/
+const O_SOBE = /(^|[^\p{L}])(mi|mě|mně|jsem|můj|moje|mého)(?=[^\p{L}]).*,\s*(říká|řekl|řekla|tvrdí|uvedl|uvedla|prohlásil|prohlásila|míní)(?=[^\p{L}])/u;
+
 /** Titulek je politický názor, spor, hodnocení nebo komentář — ne to, co se stalo. */
 export function jePolitickyNazor(titulek) {
   const t = normal(titulek);
@@ -142,6 +149,7 @@ export function jePolitickyNazor(titulek) {
   const m = t.match(NAZOR_VZOR);
   if (m && (!CELA_SLOVA.has(m[2]) || new RegExp(`(^|[^\\p{L}])${m[2]}([^\\p{L}]|$)`, "u").test(t))) return true;
   if (KOMENTAR_EXPERTA.test(t)) return true;
+  if (O_SOBE.test(t) && !STAV.some((x) => t.includes(x))) return true;
   if (KOMENTATOR.test(t) && !STAV.some((s) => t.includes(s))) return true;
   /* „Experti rozebírají útok na vnitro“: komentátor, který rozebírá, je komentář, i když titulek jinde zmíní stav („obnovením služeb“). */
   if (KOMENTATOR_ROZBOR.test(t)) return true;
