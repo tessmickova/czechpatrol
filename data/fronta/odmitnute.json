@@ -1,5 +1,71 @@
 [
   {
+    "id": "k-7e54d0d48fcbdd5d",
+    "zachyceno": "2026-12-22T01:32:47.168Z",
+    "publikovano": "2026-12-22T01:22:36.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+    "shrnuti": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e6ea804f418f4396",
+    "zachyceno": "2026-12-22T01:32:48.681Z",
+    "publikovano": "2026-12-22T01:21:52.000Z",
+    "zdroj": {
+      "nazev": "NOS Nieuws (Nizozemsko)",
+      "url": "https://nos.nl/l/2644955",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Amerikaanse 'momfluencer' die haar kinderen mishandelde, komt voorlopig niet vrij",
+    "shrnuti": "Ruby Franke, een Amerikaanse 'momfluencer' die bekend was van haar YouTube-video's over het opvoeden van kinderen, blijft nog zeker tot 2032 in de gevangenis vastzitten. In 2024 kreeg ze een gevangenisstraf van vier tot 30 jaar opgelegd wegens kindermishandeling. De reclassering van de staat Utah he",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-35048da4db177d74",
+    "zachyceno": "2026-12-22T01:32:47.598Z",
+    "publikovano": "2026-12-22T01:16:14.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/international/iran-krieg-hochhaus-im-zentrum-riads-nach-huthi-angriff-beschaedigt-usa-verhaengen-neue-sanktionen-gegen-iran-ld.10021246",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "LIVE-TICKER - Iran-Krieg: Iran meldet erneut Angriff auf US-Militärbasis in Kuwait",
+    "shrnuti": "Angriffe, Gegenangriffe und internationale Reaktionen: Der Krieg in Iran verändert die Lage im Nahen Osten. Die neuesten Entwicklungen im Ticker.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-b67608eea33d07ce",
+    "zachyceno": "2026-12-22T01:32:48.834Z",
+    "publikovano": "2026-12-22T01:00:16.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
+    "shrnuti": "Les autorités ont annoncé avoir retrouvé, lundi, les deux derniers corps des personnes portées disparues, un homme de 28 ans et un adolescent de 15 ans. Elles attribuent la catastrophe à de fortes pluies.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-7c59075e236cd362",
     "zachyceno": "2026-12-22T01:02:41.688Z",
     "publikovano": "2026-12-22T00:54:56.000Z",
@@ -11,6 +77,22 @@
     },
     "titulek": "tagesschau in 100 Sekunden",
     "shrnuti": "tagesschau in 100 Sekunden",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-62bb8fbaf0bc35f4",
+    "zachyceno": "2026-12-22T01:32:45.901Z",
+    "publikovano": "2026-12-22T00:49:49.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/108746/6414789",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-HRO: Verkehrsunfall auf dem Obotritenring in Schwerin",
+    "shrnuti": "Schwerin (ots) - Am 21.12.2026 ereignete sich gegen 18:10 Uhr auf dem Schweriner Obotritenring ein Verkehrsunfall. Ein Nissan Micra befuhr den Obotritenring, als diesem aus der Jean - Sibelius - Straße kommend ein Opel Zafira die Vorfahrt nahm. In ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -8028,86 +8110,6 @@
     "kategorie": [
       "cr"
     ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-78c5c6e578c43ac5",
-    "zachyceno": "2026-12-21T17:33:06.027Z",
-    "publikovano": "2026-12-21T17:26:51.000Z",
-    "zdroj": {
-      "nazev": "ANSA (Itálie, anglicky)",
-      "url": "https://www.ansa.it/english/news/business/2026/12/21/antitrust-probing-google-and-microsoft-on-digital-service-subscriptions_96b27bf8-0474-48c6-9956-354bf14143df.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Antitrust probing Google and Microsoft on digital service subscriptions",
-    "shrnuti": "(ANSA) - ROME, 21 DIC - Italy's Antitrust Authority said Monday it has launched an investigation into Google Ireland Ltd. concerning potential unfair commercial practices related to subscription plans for artificial intelligence services, including Gemini. The proceedings focus on the information pr",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6f03a86f4f7bfb4e",
-    "zachyceno": "2026-12-21T17:33:06.024Z",
-    "publikovano": "2026-12-21T17:26:50.000Z",
-    "zdroj": {
-      "nazev": "ANSA (Itálie, anglicky)",
-      "url": "https://www.ansa.it/english/news/2026/12/21/antitrust-probing-google-and-microsoft-on-digital-service-subscriptions_dc2c7bfc-827f-4b6b-945d-2cfc6139f65c.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Antitrust probing Google and Microsoft on digital service subscriptions",
-    "shrnuti": "(ANSA) - ROME, 21 DIC - Italy's Antitrust Authority said Monday it has launched an investigation into Google Ireland Ltd. concerning potential unfair commercial practices related to subscription plans for artificial intelligence services, including Gemini. The proceedings focus on the information pr",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-3f05cea04431125d",
-    "zachyceno": "2026-12-21T17:33:04.747Z",
-    "publikovano": "2026-12-21T17:26:25.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/index/c/odborova-organizacia-ig-metall-otvorila-cestu-strajkom-vo-volkswagene?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Odborová organizácia IG Metall otvorila cestu štrajkom vo Volkswagene",
-    "shrnuti": "Automobilka má problémy s vysokými nákladmi.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6e631ee56c98a4b9",
-    "zachyceno": "2026-12-21T18:03:11.169Z",
-    "publikovano": "2026-12-21T17:26:02.000Z",
-    "zdroj": {
-      "nazev": "Tagesschau (Německo)",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Kosten für Pflegeheime deutlich gestiegen",
-    "shrnuti": "Etwa 800.000 Menschen in Deutschland leben in Pflegeheimen. Nur einen Teil der Kosten für ihre Versorgung übernimmt die Pflegeversicherung, den Rest zahlen sie selbst. Dieser Eigenanteil ist zuletzt deutlich gestiegen.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1ef34acb1b3607ed",
-    "zachyceno": "2026-12-21T17:33:06.550Z",
-    "publikovano": "2026-12-21T17:25:59.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/mapamond/echivalentul-britanic-al-cazului-pelicot-philip-young-a-fost-condamnat-la-cel-putin-24-de-ani-de-inchisoare-tragedia-sotiei-victima-4090165",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Echivalentul britanic al cazului Pelicot: Philip Young a fost condamnat la cel puțin 24 de ani de închisoare. Tragedia soției-victimă",
-    "shrnuti": "Un bărbat britanic care şi-a drogat în repetate rânduri fosta soţie şi a promovat-o online pentru relaţii sexuale cu străini, într-un caz ce aminteşte de Gisele Pelicot din Franţa, a fost condamnat luni la cel puţin 24 de ani de închisoare, după ce victima a declarat în faţa instanţei că acest compo",
-    "duvod": "bez-skutku",
-    "kategorie": [],
     "posouzeni": null
   }
 ]
