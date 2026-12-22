@@ -1390,6 +1390,43 @@
     }
   },
   {
+    "id": "k-3eec89f2d7a932be",
+    "zachyceno": "2026-12-22T22:32:41.109Z",
+    "publikovano": "2026-12-22T22:07:36.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/vybuchy-v-srbskej-tovarni-zrejme-sposobili-drony-na-prikaz-ruska-pise-the-new-york-times?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Výbuchy v srbskej továrni zrejme spôsobili drony na príkaz Ruska, píše The New York Times",
+    "titulekPuvodni": "Výbuchy v srbskej továrni zrejme spôsobili drony na príkaz Ruska, píše The New York Times",
+    "shrnuti": "Americkí a spojeneckí spravodajskí predstavitelia sa domnievajú, že za útokom stála ruská vojenská rozviedka.",
+    "kodZeme": "RS",
+    "zeme": "Srbsko",
+    "kategorie": [
+      "sabotaz",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch",
+      "dron",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-22T22:32:43.612Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-2b46f0aa582532db",
     "zachyceno": "2026-12-22T22:02:45.999Z",
     "publikovano": null,
@@ -1598,6 +1635,39 @@
     "vyrez": {
       "text": "Bratislava dočasne vypne mestské weby, chráni sa pred kyberútokmi počas Vianoc | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n6 °C -\nBratislava\nutorok 22. 12.\n22. 12.\nAdela\nSprávy dnes 22. Dec 2026 o 21:12\n1 min. čítania\nPridať do Google\nBratislava dočasne vypne mestské weby, chráni sa pred kyberútokmi počas Vianoc\n1 fotka v galérii\nBratislavský hrad Zdroj: TASR\nTASR\nAktuality.sk\nUložiť článok\nBratislava cez Vianoce obmedzí mestské weby a online služby. Reaguje tak na rastúce kybernetické útoky a varovania bezpečnostných autorít.\nMesto Bratislava počas vianočných sviatkov dočasne obmedzí alebo vypne webové stránky a služby, ktoré prevádzkuje. Magistrát tak reaguje na kybernetické útoky na weby rôznych inštitúcií po celom svete.\n„K uvedenému kroku pristupujeme na základe odporúčania Národného bezpečnostného úradu, ale rovnako aj Európskej jednotky pre kybernetickú bezpečnosť (CERT-EU), ktorí upozorňujú na rastúce kybernetické hrozby vrátane automatizovaných útokov s využitím umelej inteligencie,“ spresnila bratislavská samospráva na sociálnej sieti.\nKybernetická bezpečnosť prioritou\nZámerom podľa mesta je minimalizovať potenciálne riziká, znížiť počet…",
       "stazeno": "2026-12-22T20:33:01.190Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-f0c5c235cdd691e0",
+    "zachyceno": "2026-12-22T22:32:42.331Z",
+    "publikovano": "2026-12-22T19:39:22.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
+    "titulekPuvodni": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
+    "shrnuti": "La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi 22 décembre, avoir subi une intrusion. Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données ».",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberattaque",
+      "cyber"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
+      "stazeno": "2026-12-22T22:32:43.642Z",
       "stav": 200
     }
   },
@@ -10438,75 +10508,6 @@
     "vyrez": {
       "text": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports - France 24\nSkip to main content\nAdvertising\nUS suspects Russia was behind deadly Serbia factory explosion, NYT reports\nUS intelligence suspects Russian military spies were behind the December 12 explosion at the Prva Iskra plant near Belgrade, which left at least 16 people dead and over 1,800 injured, the The New York Times reported on Saturday. Serbia, a traditional Moscow ally, has yet to say what caused the disaster and is seeking foreign help with its probe.\nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search results.\nIssued on: 20/12/2026 - 06:19 Modified: 20/12/2026 - 07:05\n3 min Reading time\nShare\nBy:\nFRANCE 24\nThe deadly blast at the Prva Iskra factory in Serbia devastated the small town of Baric. © Lazar Novakovic, AFP\nUS intelligence believes Russia 's military spy agency was responsible for a deadly blast at an explosives factory in Serbia , the New York Times reported on Saturday as Belgrade sought international help for an investigation.\nThe December 12 blast at the Prva Iskra factory devastated the small town of Baric, some 30 kilometres southwest of…",
       "stazeno": "2026-12-20T06:32:48.810Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-86f76df8473b0dc2",
-    "zachyceno": "2026-12-20T05:32:33.334Z",
-    "publikovano": "2026-12-20T05:00:23.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/ue/de-ce-se-teme-cu-adevarat-vladimir-putin-operatiunea-transcrierea-a-kremlinului-arata-pe-cine-vede-rusia-ca-fiind-marele-sau-inamic-4087095",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "De ce se teme cu adevărat Vladimir Putin? Operațiunea „Transcrierea” a Kremlinului arată pe cine vede Rusia ca fiind marele său inamic",
-    "titulekPuvodni": "De ce se teme cu adevărat Vladimir Putin? Operațiunea „Transcrierea” a Kremlinului arată pe cine vede Rusia ca fiind marele său inamic",
-    "shrnuti": "Deși propaganda rusă încearcă să dea vina pe Europa pentru prelungirea războiului din Ucraina, președintele rus Vladimir Putin este singurul interesat să blocheze eforturile de încheiere a conflictului. Cu cât administrația Trump devine mai prietenoasă cu Rusia, cu atât mai mult pare că Europa a dev",
-    "kodZeme": "US",
-    "zeme": "USA",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "putin+europ+conflict",
-      "kreml",
-      "kremlin"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "De ce se teme cu adevărat Vladimir Putin? Operațiunea „Transcrierea” a Kremlinului arată pe cine vede Rusia ca fiind marele său inamic | Digi24\nHOME\nȘtiri\nExterne\nEuropa\nDe ce se teme cu adevărat Vladimir Putin? Operațiunea „Transcrierea” a Kremlinului arată pe cine vede Rusia ca fiind marele său inamic\nDe ce se teme cu adevărat Vladimir Putin? Operațiunea „Transcrierea” a Kremlinului arată pe cine vede Rusia ca fiind marele său inamic\nData publicării: 20.12.2026 07:00\nRecenta operațiune de război informațional a Kremlinului arată exact de ce se teme mai mult Putin: rachete cu rază lungă de acțiune produse în Europa, armate europene puternice și o Ucraină înarmată și finanțată suficient de bine pentru a putea lupta ani de zile de acum înainte. Foto: Profimedia Images Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nDin articol\nPutin simte că nu mai are niciun as în mânecă în disputa cu Europa Moscova a rămas cu impresia că Europa este un actor tranzacțional pe plan internațional și nu unul bazat pe valori „Rușii văd Europa drept principalul lor inamic, în acest moment” Banii, sancțiunile și armele livrate Ucrainei sunt avantajele pe care Europa le…",
-      "stazeno": "2026-12-20T05:32:34.000Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-de2782139e7129fe",
-    "zachyceno": "2026-12-20T07:02:47.384Z",
-    "publikovano": "2026-12-20T02:35:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068556/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "One killed and eight injured in Russian attack on Dniprovskyi district of Zaporizhzhia",
-    "titulekPuvodni": "One killed and eight injured in Russian attack on Dniprovskyi district of Zaporizhzhia",
-    "shrnuti": "Russian forces have killed one person and injured eight others in an attack on Zaporizhzhia’s Dniprovskyi district.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian attack on Zaporizhzhia kills one and injures eight in Dniprovskyi district | Ukrainska Pravda\nA strike site. Photo: Zaporizhzhia Oblast Military Administration\nThe number of people injured in a Russian attack on Zaporizhzhia's Dniprovskyi district on the evening of 19 December has risen to eight. One person has also been killed.\nSource: Mykhailo Semikin , acting Head of Zaporizhzhia Oblast Military Administration\nQuote: \"The number of people injured in enemy strikes on Zaporizhzhia's Dniprovskyi district has risen to eight.\"\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nDetails: Those injured were six women and two men. One person was also reported killed in the attack.\nBackground:\nInitial reports said four people had been injured in the Russian attack on the Dniprovskyi district on the evening of 19 December. One of them was in a serious condition.\nEarlier, Russian forces struck an apartment building in the city's Voznesenskyi district, killing two people and injuring 17 others.\nYour support on Patreon helps us keep the news free and accessible.\nZaporizhzhia\nattack\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nZaporizhzhia\nRussia attacks Zaporizhzhia again: apartment building catches fire, houses…",
-      "stazeno": "2026-12-20T07:02:48.788Z",
       "stav": 200
     }
   }
