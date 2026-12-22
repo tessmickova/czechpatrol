@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { naliehaveVOkne } from "../src/components/urgentni";
+import { naliehaveVOkne } from "../src/lib/naliehave";
 import type { Kandidat } from "../src/lib/typy";
 
 /*

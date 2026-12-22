@@ -234,23 +234,6 @@ export const UCTY_ZAPNUTE = API_URL !== "";
   - izs:      zprávy partnerů IZS — žádný partner zatím není,
   - zebricek: srovnání s ostatními — připravenost není soutěž.
 */
-/**
- * Úvod v2 (24. 9. 2026): pulz hlídky, deska stavu, karusel aktualit.
- * false = původní úvod (tři budíky vlevo, sloupec aktualit vpravo).
- * Návrat je jen tenhle přepínač; staré komponenty zůstávají v kódu.
- */
-export const UVOD_V2 = true;
-
-/**
- * Rychlý přehled na úvodu (docs/RYCHLY-PREHLED.md).
- *
- * Vypnuto 26. 9. 2026 na pokyn provozovatelky: blok není dodělaný.
- * Vypnuté je jen zobrazení — sběr dál zapisuje stav zdrojů a výstrahy
- * ČHMÚ a /prehled.json se dál generuje, takže po zapnutí má přehled
- * historii. Zapnutí je jen tenhle přepínač.
- */
-export const RYCHLY_PREHLED = false;
-
 export const SPUSTENO = {
   premium: false,
   komunita: false,
@@ -258,9 +241,10 @@ export const SPUSTENO = {
   zebricek: false,
   /*
     Box „Situace teď“ (oblouk, Evropa · dnes, Česko · 90 dní, Běžný život)
-    v postranním panelu úvodu a dalších stránek. Zatím skrytý (19. 11. 2026,
-    provozovatelka): při málo ověřených případech ukazoval jen „Nestanoveno“
-    a nuly. Výpočet i metodika zůstávají; vrátí se přepnutím na true.
+    (src/components/situace-ted.tsx). Skrytý od 19. 11. 2026 (provozovatelka):
+    při málo ověřených případech ukazoval jen „Nestanoveno“ a nuly. Výpočet
+    i metodika zůstávají. Od 22. 12. 2026 na úvodu není místo, kam by se
+    vrátil sám — nejdřív se rozhodne kam (docs/DASHBOARD.md, část 10).
   */
   situaceTed: false,
 } as const;

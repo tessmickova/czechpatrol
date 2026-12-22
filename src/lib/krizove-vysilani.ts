@@ -30,21 +30,3 @@ export const krajVysilani = (klic: string | null): KrajVysilani | null => KRIZOV
 
 /** Kmitočet česky: 94,6 MHz. */
 export const mhz = (n: number) => `${n.toFixed(1).replace(".", ",")} MHz`;
-
-const KLIC_ULOZISTE = "czechpatrol.kraj";
-
-/** Vybraný kraj z prohlížeče; bez úložiště (soukromé okno) prostě nic. */
-export function nactiKraj(): string | null {
-  try {
-    const k = localStorage.getItem(KLIC_ULOZISTE);
-    return k && KRIZOVE_VYSILANI.kraje.some((x) => x.klic === k) ? k : null;
-  } catch {
-    return null;
-  }
-}
-
-export function ulozKraj(klic: string | null): void {
-  try {
-    if (klic) localStorage.setItem(KLIC_ULOZISTE, klic); else localStorage.removeItem(KLIC_ULOZISTE);
-  } catch { /* soukromé okno nebo zakázané úložiště: výběr platí jen do obnovení stránky */ }
-}

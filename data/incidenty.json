@@ -17327,7 +17327,10 @@
     ],
     "novy": true,
     "aiZpracovano": true,
-    "lidskyOvereno": true
+    "lidskyOvereno": true,
+    "sluzby": [
+      "urady"
+    ]
   },
   {
     "id": "i-2026-12-11-brno-vankovka-evakuace-vyhruzka",
@@ -17739,6 +17742,9 @@
         "primarni": false,
         "jazyk": "en"
       }
+    ],
+    "sluzby": [
+      "palivo"
     ]
   },
   {

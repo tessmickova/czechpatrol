@@ -372,7 +372,7 @@ export function PripravenostKlient({ nastroje }: { nastroje: OficialniNastroj[] 
               nabídku upozornění — vrátit se na web má, až se něco změní.
             */}
             <div className="mt-3 flex flex-wrap gap-2">
-              {KANALY.telegram && <Tlacitko kam={KANALY.telegram} nove varianta="obrys" velikost="m" ikona="zvonek" mereni="Odběr: Telegram (výsledek průvodce)">Upozorníme vás, když se něco změní</Tlacitko>}
+              {KANALY.telegram && <Tlacitko kam={KANALY.telegram} nove varianta="obrys" velikost="m" ikona="zvonek" mereni="Odběr: Telegram (výsledek průvodce)">Odebírat na Telegramu</Tlacitko>}
               <Tlacitko kam="/" varianta="obrys" velikost="m" mereni="Průvodce: zpět na přehled">Zpět na přehled</Tlacitko>
             </div>
             {KANALY.telegram && <p className="mt-1.5 px-1 text-mikro text-tlum2">Kanál na Telegramu: {DORUCOVANI.telegram.kadence}. <a href="/odber/" className="underline decoration-linka underline-offset-4 hover:text-inkoust">Jiné způsoby odběru</a></p>}

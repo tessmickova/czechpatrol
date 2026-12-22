@@ -10,9 +10,11 @@ import { useT } from "@/lib/i18n";
 import { useUcet } from "@/lib/ucet";
 
 /*
-  Pět cílů. Vývoj, Aktéři, Manipulace a Země stojí pod jedním rozcestníkem
-  Analýzy — jsou to odpovědi na tutéž otázku „co z toho plyne“ a
-  v liště by se rozpadly do nesrozumitelného výčtu.
+  Pořadí podle toho, proč lidé přicházejí (22. 12. 2026, docs/DASHBOARD.md,
+  část 7): zjistit, co se děje, připravit se, nenechat se napálit — a teprve
+  pak země, analýzy a zkušenosti pro ty, kdo chtějí víc. Připravenost stála
+  šestá, i když na ni z úvodu vedlo po Událostech nejvíc klepnutí (měření
+  25. 9. – 22. 12. 2026: Události 64, Připravenost 29, Analýzy 19).
 
   Můj přehled v liště není: je to funkce po přihlášení a bydlí
   v postranním menu vedle nastavení upozornění.
@@ -20,10 +22,10 @@ import { useUcet } from "@/lib/ucet";
 export const HLAVNI = [
   { href: "/", label: "Přehled" },
   { href: "/udalosti/", label: "Události" },
+  { href: "/pripravenost/", label: "Připravenost" },
   { href: "/manipulace/", label: "Manipulace" },
   { href: "/zeme/", label: "Země" },
   { href: "/analyzy/", label: "Analýzy" },
-  { href: "/pripravenost/", label: "Připravenost" },
   { href: "/zkusenosti/", label: "Zkušenosti" },
 ];
 

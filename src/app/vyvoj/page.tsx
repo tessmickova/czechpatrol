@@ -2,12 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { HlavickaStranky, NadpisSekce } from "@/components/nadpisy";
 import { Otaznik } from "@/components/zaklad";
+import { CoSeZmenilo } from "@/components/co-se-zmenilo";
 import { GrafMesicuPripadu } from "@/components/graf-mesicu-pripadu";
 import { GrafTrendu, TabulkaTydnu } from "@/components/trend";
 import { sklon, Vlajka } from "@/components/zeme";
 import { pocty, podlePuvodce, podleZemi, pripadyPoMesicich, vyber } from "@/lib/agregace";
 import { datumPraha } from "@/lib/cas";
 import { lidskaZmena } from "@/lib/archiv-text";
+import { odlehci } from "@/lib/odlehci";
 import { archiv, incidenty, mesice, tydny } from "@/lib/data";
 import { UROVNE } from "@/lib/skala";
 import type { Uroven } from "@/lib/typy";
@@ -50,6 +52,9 @@ export default function Vyvoj() {
         nadpis="Jak se situace mění v čase"
         uvod={<>Dvě různé věci zvlášť: <b className="font-semibold text-akcent">kolik</b> případů jsme zjistili a <b className="font-semibold text-akcent">jak závažná</b> je situace. Víc záznamů neznamená horší situaci — často jen lepší sledování.</>}
       />
+
+      {/* Co se změnilo za poslední týdny (z úvodu přesunuto 22. 12. 2026): ceny paliv, opatření, úřední stav. */}
+      <div className="mt-12 sm:mt-16"><CoSeZmenilo zaznamy={vse.map(odlehci)} snimky={archiv().snimky} ted={Date.now()} osa log /></div>
 
       <section aria-labelledby="objem" className="nalet mt-16 border-t border-linka pt-12 sm:mt-24 sm:pt-16">
         <NadpisSekce

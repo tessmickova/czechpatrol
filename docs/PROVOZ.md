@@ -649,7 +649,9 @@ objekt v JSON s `kategorie` nebo `druhyKyber`, nic dalšího se neprogramuje.
 
 ### Situace teď: podle čeho se tachometr počítá (doplněno 4. 11. 2026)
 
-Tři ukazatele na úvodu, každý z jiného zdroje (podrobně `/metodika/#situace-ted`):
+> Ukazatel je od 19. 11. 2026 skrytý (`SPUSTENO.situaceTed`), výpočet běží dál.
+
+Tři ukazatele, každý z jiného zdroje (podrobně `/metodika/#situace-ted`):
 
 - **Evropa · dnes** (`sber/hodnoceni.ts spocitejStav`): zveřejněné případy
   a aktualizace, lidsky ověřené nebo automaticky doložené (dva zdroje, jeden
@@ -658,7 +660,7 @@ Tři ukazatele na úvodu, každý z jiného zdroje (podrobně `/metodika/#situac
   „Nestanoveno“** (od 4. 11. 2026; dřív výchozí „Nízká“, která při
   zastaveném ověřování vypadala jako klid). Trend se nepočítá, když sběr
   den neběžel nebo ověřování stojí přes 48 h.
-- **Česko · 90 dní** (`dashboard.tsx`, `sidebar-webu.tsx`): nejvyšší
+- **Česko · 90 dní** (`src/components/situace-ted.tsx`): nejvyšší
   závažnost ověřených případů v Česku a operací proti občanům
   (`data/kampane.json`, kodyZemi CZ) za 90 dní. V nápovědě je téma operace
   a zasažená média — ostražitost, ne další box.
@@ -671,6 +673,10 @@ a prohlášení, projevy bez skutku, údery uvnitř Ukrajiny a Ruska bez
 následku pro sledované země, sociální sítě, historické záznamy.
 
 ### Postranní panel: Souhrn situace a Internet v Česku (doplněno 4. 11. 2026)
+
+> **Nahrazeno 22. 12. 2026.** Oba boxy zrušil panel Dnes v Česku a box Podvody
+> a falešné zprávy (`docs/DASHBOARD.md`, část 10). Počty článků se už neukazují:
+> „útok na banky ×4“ byly čtyři zprávy o jednom útoku. Níž je historie.
 
 Box „Právě ověřujeme“ je z panelu pryč (provozovatelka: Souhrn situace
 stačí). Na jeho místě je **Internet v Česku** (`InternetBox`
@@ -706,6 +712,9 @@ schval <id>`). Válečně relevantní návrh ze dvou redakcí zveřejní sběr s
 jako „neověřeno úředně“ (`npm run spravce zverejni`, běží v `sber.yml`).
 
 ### Sloupce na úvodu a kolik redakcí zpráva potřebuje (doplněno 4. 11. 2026)
+
+> Od 22. 12. 2026 je místo sloupců jeden box Co se stalo s přepínačem. Pravidla
+> o útoku, redakcích a naléhavosti platí beze změny (`src/lib/uvod/radky.ts`).
 
 - Oba sloupce (Doloženo zdroji, Signály z médií) ukazují **osm řádků** i na
   telefonu; dřív se na mobilu schovávalo od šestého.
@@ -1128,8 +1137,8 @@ které úřad nabízí, nebo krizovým kontaktem — služba občanům“.
   úřadů, které výpadek ohlásily, a seznam úřadů (co nejde, kontakt, odkaz na
   oznámení). Seznam úřadů není úplný a stránka to říká: celostátní výpadek
   platí všude.
-- **Box na úvodu** (pod Souhrnem situace a Internetem) jen když výpadek
-  probíhá; jantarový, ne červený.
+- **Na úvodu** je výpadek řádkem „Úřady a státní portály“ v boxu Co funguje,
+  jen když probíhá: co je omezené a k jakému dni to víme.
 - **Data `data/vypadky-uradu.json` plní člověk.** Úřad jen s odkazem na
   vlastní oznámení (`uredni: true`) nebo na zprávu, která ho jmenuje.
   Kontrola dat hlídá zdroje a kraje a varuje, když probíhající výpadek není
@@ -1149,7 +1158,8 @@ Záznam z jedné redakce je na úvodu „jen média“. Pravidlo je v
 Odlehčené záznamy na úvodu nesou místo odkazu „#doména“, aby šlo redakce
 spočítat i u starších záznamů.
 
-**Rozvržení úvodu:** nahoře jen hlavička; pod ní značka, nadpis a jedna věta
+**Rozvržení úvodu** (téhož dne odpoledne nahradila stavba z `docs/DASHBOARD.md`;
+tady je pro historii dopolední podoba): nahoře jen hlavička; pod ní značka, nadpis a jedna věta
 s ⓘ (bez tečky a bez „čteno 15:01“), vpravo tlačítka Odběr zpráv a Podpořit
 provoz a stav sběru. Pod úvodem Souhrn situace, Internet v Česku a (když
 probíhají) Výpadky úřadů; pod nimi tři sloupce zpráv — Signály z médií,

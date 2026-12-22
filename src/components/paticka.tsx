@@ -37,7 +37,7 @@ export function Paticka() {
     // nad sebou. Dřív měla vlastní 1200 px a byla o 16 px zasunutá.
     <footer className="neni-tisk pb-6">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6">
-      <div className="noc rounded-[28px] px-6 py-10 sm:px-8">
+      <div className="noc rounded-[28px] px-6 py-8 sm:px-8 sm:py-10">
         {/*
           Na každé stránce (3. 10. 2026): co znamená kolísavý tón sirény.
           Jedna věta, kterou má znát každý — a odkaz na letáky a kvíz.
@@ -72,8 +72,9 @@ export function Paticka() {
               )}
             </p>
           </div>
-          {SLOUPCE.map((s) => (
-            <nav key={t(s.nadpis)} aria-label={t(s.nadpis)}>
+          {SLOUPCE.map((s, i) => (
+            /* Telefon: dlouhý Obsah vlevo, dva krátké sloupce vpravo pod sebou — o 200 px kratší patička. */
+            <nav key={t(s.nadpis)} aria-label={t(s.nadpis)} className={i === 0 ? "max-md:row-span-2" : ""}>
               <div className="stitek-tmavy mb-3 text-noc-tlum/70">{t(s.nadpis)}</div>
               <ul className="text-zaklad">
                 {s.odkazy.map(([href, label]) => (

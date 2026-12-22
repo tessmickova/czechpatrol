@@ -27,6 +27,11 @@ nevstupují; správa je ukazuje zvlášť a odchod po první stránce počítá 
 Pozor při čtení původu: „web“ znamená stránku tohoto webu **i** cizí web
 (odkaz z článku). Vnitřní pohyb po webu přesně ukazuje až hloubka návštěvy.
 
+Úvod má od 22. 12. 2026 novou stavbu, a tím i nové názvy prvků. Začínají
+názvem boxu: `Dnes:`, `Kraj:`, `Výstraha:`, `Události:`, `Úřední:`, `Služba:`,
+`Tíseň:`, `Podvody:`, `Příprava:`, `Kam dál:`; postranní sloupec `Sloupec:`.
+Čísla před tímto dnem se s nimi po prvcích srovnávat nedají, jen po celém boxu.
+
 Prvek se jmenuje podle `data-mereni`, jinak podle textu odkazu nebo tlačítka.
 Chcete-li tlačítko sledovat pod stálým názvem, dejte mu `data-mereni="…"`.
 Teplotní mapa je přibližná: svisle se měří výška celé stránky, ta se mění

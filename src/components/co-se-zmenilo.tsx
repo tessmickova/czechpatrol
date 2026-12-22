@@ -255,7 +255,7 @@ export function CoSeZmenilo({ zaznamy, snimky, ted, vnoreny = false, osa = false
       )}
 
       {radky.length > 0 ? (
-        <div className={log ? "max-h-[232px] overflow-y-auto overscroll-contain" : ""}>
+        <div className={log ? "max-h-[420px] overflow-y-auto overscroll-contain" : ""}>
         {/* Posouvá se obal, ne seznam — jinak by posuvník ořízl tečky časové osy vlevo. */}
         <ol className={osa ? "relative ml-[22px] mr-3 my-3 border-l border-linka2" : ""}>
           {radky.map((r) => (
@@ -289,10 +289,6 @@ export function CoSeZmenilo({ zaznamy, snimky, ted, vnoreny = false, osa = false
 
       <PanelNahledu nahled={nahled} kde={kde} />
 
-      {/* Kdy se stavy kontrolovaly, říká puntík u nadpisu; patička nese jen cestu dál. */}
-      <div className="mt-auto flex items-center justify-end px-4 py-2">
-        <Tlacitko kam="/vyvoj/" varianta="tichy" velikost="s" ikonaVpravo="nahoru" trida="[&>svg:last-child]:rotate-90">celý vývoj</Tlacitko>
-      </div>
     </section>
   );
 }

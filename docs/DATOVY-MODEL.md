@@ -26,6 +26,16 @@ Jediný zdroj pravdy jsou soubory v `data/`. Web je statický export; každá zm
 
 Chybí-li `druh`, platí: má původce → případ, jinak reakce (zpětná kompatibilita; nové záznamy mají `druh` vždy).
 
+### Které služby v Česku se událost dotkla (`sluzby`)
+
+Nepovinné pole záznamu, například `"sluzby": ["palivo"]`. Povolené hodnoty:
+`elektrina`, `plyn`, `palivo`, `banky`, `komunikace`, `doprava`, `skoly`, `urady`.
+Řádek té služby v boxu Co funguje pak na událost odkáže, čtrnáct dní od poslední
+změny záznamu.
+
+Vyplňuje ho člověk při zveřejnění a jen tehdy, když dopad v Česku stojí ve `fakta`.
+Z textu se nehádá: „palivo“ je i v titulku o Slovensku. Hlídá `testy/uvod.test.ts`.
+
 ### Kampaň není událost, ale je to incident
 
 Kampaň (`Kampan`) se vede mimo `incidenty.json`, protože nemá jedno místo ani
