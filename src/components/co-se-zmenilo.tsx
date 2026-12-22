@@ -270,7 +270,7 @@ export function CoSeZmenilo({ zaznamy, snimky, ted, vnoreny = false, osa = false
                   <span className="w-[18px] shrink-0 leading-[20px]" title={r.zeme ?? undefined} aria-label={r.zeme ?? undefined}>
                     {r.kodZeme ? <Vlajka kod={r.kodZeme} /> : null}
                   </span>
-                  <span className="cislice w-[80px] shrink-0 whitespace-nowrap pt-[3px] text-mikro text-tlum2">{datumPraha(r.kdy)}</span>
+                  <span className="cislice w-[96px] shrink-0 whitespace-nowrap pt-[3px] text-mikro text-tlum2">{datumPraha(r.kdy)}</span>
                   <span className="line-clamp-2 text-male leading-[20px] text-inkoust">
                     <span className="stitek mr-1.5 text-tlum2">{SLOVO[r.druh]}</span>
                     {r.text}

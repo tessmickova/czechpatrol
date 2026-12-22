@@ -6,7 +6,7 @@
     "url": "https://www.rozhlas.cz/"
   },
   "krizoveVysilani": {
-    "text": "Při mimořádné události přerušují Český rozhlas a Česká televize program a vysílají pokyny úřadů pro zasažené území. Rozhlas funguje i bez internetu a bez mobilní sítě — v autě nebo na baterie.",
+    "text": "V případě mimořádné události přerušuje Český rozhlas i Česká televize svůj program a vysílá úřední pokyny pro zasažené území. Rozhlas funguje i bez internetu či mobilní sítě.",
     "zdroj": {
       "nazev": "Český rozhlas — testy varovného systému ASA pro DAB+",
       "url": "https://digital.rozhlas.cz/v-cesku-probehnou-10-zari-historicky-prvni-testy-varovneho-systemu-asa-pro-dab-9642115"
@@ -16,7 +16,7 @@
     {
       "cesta": "DAB+",
       "co": "ČRo Radiožurnál",
-      "jak": "V digitálním rádiu se stanice vyhledává podle názvu, kmitočet se neladí. Přijímač s funkcí ASA se při varování zapne a přepne sám."
+      "jak": "V digitálním rádiu se stanice vyhledává podle názvu, kmitočet se neladí. Přijímač s funkcí ASA (automatické varování v DAB+) se při varování sám zapne a přepne na hlášení."
     },
     {
       "cesta": "Televize",

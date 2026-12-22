@@ -9,9 +9,7 @@ import { Mereni } from "@/components/mereni";
 import { SouhlasAnalytika } from "@/components/souhlas-analytika";
 import { Paticka } from "@/components/paticka";
 import { PartnerskyProstor } from "@/components/partnersky-prostor";
-import { PruhPuvodu, UkazkaPruh } from "@/components/pruhy";
-import { PulzKratky } from "@/components/pulz-kratky";
-import { pulz } from "@/lib/pulz";
+import { UkazkaPruh } from "@/components/pruhy";
 import { PruhVystrahy } from "@/components/vystraha";
 import { Znacka } from "@/components/znacka";
 import { SKRIPT_POHYBU } from "@/components/pohyb";
@@ -104,8 +102,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Přeskočit na obsah
         </a>
-        {/* Lišta původu je první věc na stránce, nad menu: kdo to píše a kdy naposled kontroloval. */}
-        <PruhPuvodu vpravo={<PulzKratky pulz={pulz()} ted={Date.now()} />} />
+        {/*
+          Lišta „Nezávislý AI projekt, ne úřední zdroj. V nouzi volejte 112.“
+          nad menu je pryč (22. 12. 2026, copywriter: „nahoře mít jen
+          hlavičku“). Věta je v patičce na každé stránce, i na mobilu; stav
+          sběru („Hlídka běží“) ukazuje box Souhrn situace na úvodu.
+        */}
         <Navigace />
         {/*
           Výstraha stojí nad obsahem, hned pod menu. Když platí, je to

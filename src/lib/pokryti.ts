@@ -63,7 +63,8 @@ const VETA_POKRYTI: Record<Pokryti, string> = {
     Delší vysvětlení, proč sledované zdroje nejsou úplný seznam, je na stránce
     Zdroje — u každého z dvaceti stavů by to byl odstavec, který nikdo nečte.
   */
-  orientacni: "V kontrolovaných zdrojích jsme vyhlášení nenašli. Není to úplný seznam.",
+  /* „Není to úplný seznam“ pryč (22. 12. 2026, copywriter): plyne už ze slov „v kontrolovaných zdrojích“. */
+  orientacni: "V kontrolovaných zdrojích jsme vyhlášení nenašli.",
   nedostupne: "Zdroje se nepodařilo přečíst, takže tenhle údaj nemusí být aktuální. Zůstává poslední známý stav.",
 };
 

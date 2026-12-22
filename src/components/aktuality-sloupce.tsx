@@ -11,6 +11,7 @@ import { vetaPrekladu } from "@/lib/preklad";
 import { ZnackaOdchylky, VYZNAM_ODCHYLKY } from "./odchylka";
 import { PoznamkaPrekladu } from "./poznamka-prekladu";
 import type { OdchylkaKandidata } from "@/lib/odchylky";
+import { jeDolozeno } from "@/lib/doklad";
 import { naliehavaBezRedakci, naliehavaDo, naliehavostSkupiny, nazevNaliehave, type NaliehavostSkupiny } from "@/lib/naliehave";
 import { jeSignal, jeVecnaVeta, pocetZdroju, seskupSignaly, seskupUdalosti, type SkupinaSignalu, type UdalostSignalu } from "@/lib/signaly";
 import { dulezitostUdalosti, jeZasadniVyvoj, type Dulezitost, type ZaznamProDulezitost } from "@/lib/dulezitost";
@@ -147,7 +148,7 @@ function zZaznamu(z: Zaznam, klic: string, kam: string, stitek: Radek["stitek"],
       bez názvu a odkazu kvůli velikosti stránky. Počet se bere z délky,
       do seznamu jdou jen pojmenované; celý seznam je na stránce záznamu.
     */
-    zdroje: z.zdroje.filter((s) => s.nazev && s.url && s.url !== "#").map((s, i) => ({ klic: `${i}-${s.url}`, nazev: s.nazev, url: s.url, kdy: null, titulek: null })),
+    zdroje: z.zdroje.filter((s) => s.nazev && s.url && !s.url.startsWith("#")).map((s, i) => ({ klic: `${i}-${s.url}`, nazev: s.nazev, url: s.url, kdy: null, titulek: null })),
     pocetZdroju: z.zdroje.length,
   };
 }
@@ -232,7 +233,8 @@ function PolozkaRadku({ r, ted, otevreno, prepni, slovo = "naléhavé", trida = 
         onClick={prepni}
         className={`group -mx-2 flex w-[calc(100%+16px)] items-center gap-2.5 rounded-[10px] px-2 text-left hover:bg-plocha2/60 ${n ? `h-[60px] bg-akcent/[0.06] ring-inset ${n.stupen === 1 ? "ring-2 ring-akcent" : "ring-1 ring-akcent/60"}` : "h-[64px]"} ${otevreno ? "bg-plocha2/60" : ""}`}
       >
-        <span aria-hidden className={`h-[28px] w-[3px] shrink-0 rounded-full ${n ? "bg-akcent" : r.pruh}`} />
+        {/* Proužek jen dvoubarevně (22. 12. 2026, copywriter: „vše působí velmi barevně“): červený u důležitého, jinak neutrální. Stupeň a doklad nese štítek. */}
+        <span aria-hidden className={`h-[28px] w-[3px] shrink-0 rounded-full ${n ? "bg-akcent" : "bg-linka"}`} />
         <span className="w-[22px] shrink-0 text-center leading-none">{r.kodZeme ? <Vlajka kod={r.kodZeme} /> : <span className="text-tlum2">·</span>}</span>
         <span className="min-w-0 flex-1">
           {n ? (
@@ -276,7 +278,7 @@ function PolozkaRadku({ r, ted, otevreno, prepni, slovo = "naléhavé", trida = 
   );
 }
 
-function Sloupec({ nadpis, ikona, ton, radky, prazdne, paticka, ted, napoveda, trida = "" }: { nadpis: string; ikona: "fajfka" | "otaznik"; ton: "klid" | "pozor"; radky: Radek[]; prazdne: string; paticka?: React.ReactNode; ted: number; napoveda?: string; trida?: string }) {
+function Sloupec({ nadpis, ikona, ton, radky, prazdne, paticka, ted, napoveda, trida = "" }: { nadpis: string; ikona: "fajfka" | "otaznik"; ton: "klid" | "pozor"; radky: Radek[]; prazdne: string; paticka?: React.ReactNode; ted: number; napoveda?: React.ReactNode; trida?: string }) {
   const [limit, setLimit] = useState(KROK);
   const [otevreny, setOtevreny] = useState<string | null>(null);
   /* Naléhavé a klíčové jsou vidět vždy, i když jich je víc než osm (21. 12. 2026). */
@@ -438,7 +440,7 @@ function radkyTematu(tema: Tema, zaznamy: Zaznam[], nepotvrzene: Zaznam[], zachy
   const udalosti = seskupUdalosti(seskupSignaly(zachycene.filter((k) => temaZpravy(k) === tema)), zazTematu);
   const kZaznamu = new Map(udalosti.filter((u) => u.zaznam).map((u) => [u.zaznam!.id, u.vnorene]));
   const zaz = zazTematu.map((z) => {
-    const dolozeno = z.overeni !== "neovereno";
+    const dolozeno = jeDolozeno(z);
     const r = zZaznamu(z, `${tema}-${z.slug}`, `/incident/${z.slug}/`, dolozeno ? "doloženo" : "jen média", dolozeno ? PASMA[UROVNE[z.zavaznost].pasmo].tecka : "bg-jantar");
     const vnorene = kZaznamu.get(z.id) ?? [];
     return { ...sVnorenymi({ ...r, naliehavost: dulezitostZaznamu(z, r.kdy, ted) }, vnorene, ted), dulezitost: dulezitostRadku({ zaznam: z, hlavni: null, vnorene }, ted) };
@@ -454,9 +456,11 @@ function radkyTematu(tema: Tema, zaznamy: Zaznam[], nepotvrzene: Zaznam[], zachy
  * do dalšího (skrytého) sloupce — vidět jsou jen celé řádky, nikdy
  * useknutý. Po rozbalení řádku se seznam uvnitř boxu posouvá.
  */
-function TemaBox({ id, nadpis, ikona, napoveda, radky, celkem, ted, zalozky = false, prazdne, odkaz, maxMobil, trida = "", oriznout = true }: {
+function TemaBox({ id, nadpis, ikona, napoveda, radky, celkem, ted, zalozky = false, prazdne, odkaz, maxMobil, trida = "", oriznout = true, maxPocitac }: {
   /* Mezi 1024 a 1279 px je sloupec úzký (vedle je postranní panel): box hranic tam má kratší nadpis, jinak by přetekl přes počet. */
-  id: string; nadpis: React.ReactNode; ikona: "hranice" | "voda"; napoveda: string; radky: Radek[]; celkem?: number; ted: number; zalozky?: boolean; prazdne: string; odkaz?: { kam: string; text: string }; maxMobil: number; trida?: string; oriznout?: boolean;
+  id: string; nadpis: React.ReactNode; ikona: "hranice" | "voda"; napoveda: React.ReactNode; radky: Radek[]; celkem?: number; ted: number; zalozky?: boolean; prazdne: string; odkaz?: { kam: string; text: string }; maxMobil: number; trida?: string; oriznout?: boolean;
+  /** Kolik řádků ukázat na počítači, když box neořezává podle výšky (3 sloupce, 22. 12. 2026). */
+  maxPocitac?: number;
 }) {
   const [zeme, setZeme] = useState("");
   const [otevreny, setOtevreny] = useState<string | null>(null);
@@ -472,7 +476,7 @@ function TemaBox({ id, nadpis, ikona, napoveda, radky, celkem, ted, zalozky = fa
         <div role="tablist" aria-label="Země" className="pas-scroll flex shrink-0 gap-1 overflow-x-auto px-3 pb-2 pt-1">
           {[{ k: "", nazev: "Hranice NATO", n: radky.length }, ...zemeSRadky.map((x) => ({ ...x, nazev: x.k as string }))].map((z) => (
             <button key={z.k || "vse"} type="button" role="tab" aria-selected={zeme === z.k} onClick={() => vyber(z.k)}
-              className={`flex min-h-[32px] shrink-0 items-center gap-1.5 rounded-full px-3 text-mikro font-semibold transition-colors ${zeme === z.k ? "bg-akcent text-papir" : "bg-plocha2/70 text-tlum hover:text-inkoust"}`}>
+              className={`flex min-h-[32px] shrink-0 items-center gap-1.5 rounded-full px-3 text-mikro font-semibold transition-colors ${zeme === z.k ? "bg-plocha2 text-inkoust ring-1 ring-inset ring-tlum2/70" : "bg-plocha2/40 text-tlum hover:text-inkoust"}`}>
               {z.k && <Vlajka kod={z.k} />}{z.nazev}<span className="cislice opacity-70">{z.n}</span>
             </button>
           ))}
@@ -483,36 +487,13 @@ function TemaBox({ id, nadpis, ikona, napoveda, radky, celkem, ted, zalozky = fa
         <ul className={`px-3 pb-2 ${oriznout ? `md:min-h-0 md:flex-1 ${otevreny ? "md:overflow-y-auto" : "md:flex md:flex-col md:flex-wrap md:content-start md:overflow-hidden"}` : ""}`}>
           {videt.map((r, i) => (
             <PolozkaRadku key={r.klic} r={r} ted={ted} slovo="důležité" otevreno={otevreny === r.klic} prepni={() => setOtevreny(otevreny === r.klic ? null : r.klic)}
-              trida={`md:w-full ${i >= maxMobil ? "max-md:hidden" : ""}`} />
+              trida={`md:w-full ${i >= maxMobil ? "max-md:hidden" : ""} ${maxPocitac !== undefined && i >= maxPocitac && !r.naliehavost ? "md:hidden" : ""}`} />
           ))}
         </ul>
       ) : (
         <p className="px-4 pb-4 pt-1 text-male text-tlum2">{prazdne}</p>
       )}
     </section>
-  );
-}
-
-/*
-  Levý sloupec úvodu (20. 11. 2026, provozovatelka): místo „Doloženo zdroji“
-  dva boxy — Incidenty na hranicích se záložkami zemí a pod ním Mezinárodní
-  vody. Na počítači lícují s horní i dolní hranou sloupce Signály z médií:
-  sloupec je absolutně v buňce mřížky, takže výšku řádku určují Signály,
-  a box hranic vyplní, co zbude pod boxem vod.
-*/
-function TemataSloupec({ hranice, vody, ted, poradi }: { hranice: Radek[]; vody: Radek[]; ted: number; poradi: { hranice: string; vody: string } }) {
-  return (
-    /* Na mobilu jsou oba obaly „display: contents“: boxy se stanou přímými položkami mřížky a dají se seřadit se Signály podle aktuálnosti. */
-    <div className="relative min-w-0 max-md:contents md:min-h-[520px]">
-      <div className="flex flex-col gap-4 max-md:contents md:absolute md:inset-0">
-        <TemaBox id="box-hranice" nadpis={<><span className="lg:max-xl:hidden">Incidenty na hranicích</span><span className="hidden lg:max-xl:inline">Na hranicích</span></>} ikona="hranice" radky={hranice} ted={ted} zalozky maxMobil={6} trida={`md:flex-1 ${poradi.hranice}`}
-          napoveda={`Hranice NATO s Ruskem a Běloruskem a drony nad Rumunskem: záznamy za ${OKNO_TEMAT_DNI} dní a zprávy zachycené sběrem. Štítek u řádku říká, co je doložené. Důležité (v rámečku): o zprávě píšou aspoň dvě nezávislé redakce, nebo jde o záznam se závažností Vysoká či Vážná za posledních 7 dní.`}
-          prazdne={`Za ${OKNO_TEMAT_DNI} dní nic zachyceno.`} odkaz={{ kam: "/udalosti/?tab=cekajici&tema=hranice", text: "vše" }} />
-        <TemaBox id="box-vody" nadpis="Mezinárodní vody" ikona="voda" radky={vody.slice(0, 2)} celkem={vody.length} ted={ted} maxMobil={2} trida={`md:shrink-0 ${poradi.vody}`} oriznout={false}
-          napoveda={`Incidenty na moři a nepřátelské akce vedené z mezinárodních vod proti zemím NATO a Evropy: drony vypuštěné z lodí, rušení GPS, válečné lodě u pobřeží, stínová flotila, podmořské kabely — Balt, Černé, Severní a Středozemní moře. Stejná pravidla jako u hranic. Vidět jsou dvě nejdůležitější nebo nejnovější.`}
-          prazdne={`Za ${OKNO_TEMAT_DNI} dní nic zachyceno.`} />
-      </div>
-    </div>
   );
 }
 
@@ -567,7 +548,7 @@ export function AktualitySloupce({ zaznamy, nepotvrzene = [], kandidati = [], te
   const radkyUdalosti = udalosti.map(({ u, d }) => {
     if (!u.zaznam) return { ...sVnorenymi(zeSkupiny(u.hlavni!, ted), u.vnorene, ted), dulezitost: d };
     const z = u.zaznam;
-    const dolozeno = z.overeni !== "neovereno";
+    const dolozeno = jeDolozeno(z);
     return { ...sVnorenymi(zZaznamu(z, `z-${z.slug}`, `/incident/${z.slug}/`, dolozeno ? "doloženo" : "jen média", dolozeno ? PASMA[UROVNE[z.zavaznost].pasmo].tecka : "bg-jantar"), u.vnorene, ted), dulezitost: d };
   });
   const sDulezitosti = (z: Zaznam, r: Radek): Radek => ({ ...r, dulezitost: dulezitostUdalosti([], ted, { zaznam: proDulezitost(z) }) });
@@ -598,12 +579,26 @@ export function AktualitySloupce({ zaznamy, nepotvrzene = [], kandidati = [], te
   return (
     <section aria-labelledby="aktuality-nadpis">
       <h2 id="aktuality-nadpis" className="sr-only">Aktuality</h2>
-      <div className="grid gap-10 md:grid-cols-2 md:gap-x-16">
-        {/* Místo „Doloženo zdroji“ boxy hranic a vod (20. 11. 2026); doložené záznamy jsou na stránce Události. */}
-        <TemataSloupec hranice={hranice} vody={vody} ted={ted} poradi={{ hranice: poradiNaMobilu.hranice, vody: poradiNaMobilu.vody }} />
-        {/* Mobil: sloupce podle aktuálnosti varování (21. 11. 2026). Na počítači zůstávají boxy vlevo a Signály vpravo. */}
-        <Sloupec trida={poradiNaMobilu.signaly} ted={ted} nadpis="Signály z médií" ikona="otaznik" ton="pozor" radky={neoverene} prazdne="Právě žádný nový signál." napoveda="Zachycené zprávy médií — neověřené, do počtů ani hodnocení nevstupují. Zprávy o téže události jsou pod její hlavní zprávou, nebo pod zveřejněným záznamem (štítek Doloženo); zásadní vývoj (oběti, kdo za tím je, zatčení, obnova) první. Nahoře naléhavé, pak důležité podle toho, co se stalo, jak blízko, zda se to týká Česka, kolik redakcí o tom píše a jak je to čerstvé — ne podle klíčového slova. Proč je zpráva nahoře, řekne rozbalení. Hranice NATO a moře jsou v boxech vedle."
+      {/*
+        Tři sloupce vedle sebe (22. 12. 2026, copywriter): Signály z médií
+        první (zprávy psané česky), pak Na hranicích a Mezinárodní vody.
+        Horní hrany lícují; každý sloupec je stejná karta. Na mobilu pořadí
+        podle aktuálnosti varování (poradiSloupcu, 21. 11. 2026).
+      */}
+      <div className="grid items-start gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <Sloupec trida={`rounded-[22px] bg-plocha px-4 pb-3 pt-3 ${poradiNaMobilu.signaly}`} ted={ted} nadpis="Signály z médií" ikona="otaznik" ton="pozor" radky={neoverene} prazdne="Právě žádný nový signál."
+          napoveda="Tyto zprávy nejsou ověřené a do statistik ani hodnocení se nezapočítávají."
           paticka={dalsich > 0 ? <Link href="/udalosti/?tab=cekajici" className="text-drobne text-tlum2 hover:text-tlum">+ {dalsich} dalších ve frontě →</Link> : <span className="text-drobne text-tlum2">Do počtů ani hodnocení nevstupují.</span>} />
+        <TemaBox id="box-hranice" nadpis={<><span className="lg:max-xl:hidden">Incidenty na hranicích</span><span className="hidden lg:max-xl:inline">Na hranicích</span></>} ikona="hranice" radky={hranice} ted={ted} zalozky maxMobil={6} maxPocitac={8} oriznout={false} trida={poradiNaMobilu.hranice}
+          napoveda={<>
+            Zde jsou uvedeny zprávy z hranice NATO s ostatními státy (např. Ruskem a Běloruskem). Jedná se o záznamy za posledních {OKNO_TEMAT_DNI} dní.
+            <span className="mt-1.5 block">Štítek <i>Doloženo</i> má jen zpráva, kterou potvrdil úřad nebo aspoň dvě nezávislé redakce; ostatní jsou <i>Zachyceno</i> nebo <i>Jen média</i>.</span>
+            <span className="mt-1.5 block">Zprávy, označené v červeném rámečku jako <i>Důležité</i>, jsou naléhavé zprávy, o kterých píšou alespoň dvě nezávislé redakce, nebo záznamy s <i>Vysokým</i> či <i>Vážným</i> stupněm závažnosti z posledních 7 dní.</span>
+          </>}
+          prazdne={`Za ${OKNO_TEMAT_DNI} dní nic zachyceno.`} odkaz={{ kam: "/udalosti/?tab=cekajici&tema=hranice", text: "vše" }} />
+        <TemaBox id="box-vody" nadpis="Mezinárodní vody" ikona="voda" radky={vody.slice(0, 2)} celkem={vody.length} ted={ted} maxMobil={2} trida={poradiNaMobilu.vody} oriznout={false}
+          napoveda="Incidenty na moři a nepřátelské akce vedené z mezinárodních vod proti zemím NATO a Evropy: drony vypuštěné z lodí, rušení GPS, válečné lodě u pobřeží, stínová flotila, podmořské kabely. Označení zpráv je stejné jako v sekci Incidenty na hranicích. Vidět jsou vždy dvě nejdůležitější nebo nejnovější zprávy."
+          prazdne={`Za ${OKNO_TEMAT_DNI} dní nic zachyceno.`} />
       </div>
     </section>
   );

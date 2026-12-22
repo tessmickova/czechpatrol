@@ -13,7 +13,8 @@ import { TipyBox } from "./tipy";
 import { AktualitySloupce } from "./aktuality-sloupce";
 import { Znacka } from "./znacka";
 import { casyProPanel } from "@/lib/casy-panelu";
-import { SidebarUvodu } from "./sidebar-uvodu";
+import { PomocniciUvodu, SituaceTed, SouhrnRada, TlacitkaUvodu } from "./sidebar-uvodu";
+import { PulzKratky } from "./pulz-kratky";
 import type { Pulz } from "@/lib/pulz";
 import type { SouhrnSituace } from "@/lib/souhrn-situace";
 import { VetaSituace } from "./veta-situace";
@@ -23,7 +24,7 @@ import { UspechySlozek } from "./uspechy-slozek";
 import type { Uspech } from "@/lib/uspechy";
 import type { KonfiguraceCerstvosti } from "@/lib/prehled/model";
 import type { SnimekPrehledu } from "@/lib/prehled/typy";
-import { UVOD_V2 } from "@/config/web";
+import { SPUSTENO, UVOD_V2 } from "@/config/web";
 import Link from "next/link";
 import { pripady, type Zaznam } from "@/lib/agregace";
 import { cerstvost, datumCasPraha, datumPraha } from "@/lib/cas";
@@ -203,7 +204,7 @@ function dlazdiceProvoz(p: ProvozniPolozka): Dlazdice {
   relativní čas byl jediný údaj — absolutní se dal zjistit jen najetím myší,
   což na dotyku ani klávesnici nejde.
 */
-function Stari({ cas, popisek, ted }: { cas: string | null; popisek: Dlazdice["popisekCasu"]; ted: number }) {
+function Stari({ cas, popisek, ted, podSebou = false }: { cas: string | null; popisek: Dlazdice["popisekCasu"]; ted: number; /** Datum a čas každé na vlastním řádku. */ podSebou?: boolean }) {
   if (!cas) return <span className="shrink-0 text-mikro text-tlum2">bez kontroly</span>;
   // Čas je předaný, ne braný z Date.now() — jinak se vykreslení neshodnou.
   const c = cerstvost(cas, ted);
@@ -212,7 +213,7 @@ function Stari({ cas, popisek, ted }: { cas: string | null; popisek: Dlazdice["p
     <span className={`shrink-0 text-right text-mikro leading-tight ${barva}`}>
       {popisek}
       <br />
-      <span className="cislice">{datumCasPraha(cas)}</span>
+      {podSebou ? <><span className="cislice">{datumPraha(cas)}</span><br /><span className="cislice">{casPraha(cas)}</span></> : <span className="cislice">{datumCasPraha(cas)}</span>}
     </span>
   );
 }
@@ -565,52 +566,47 @@ export function Dashboard({
         původní úvod níž.
       */}
       {UVOD_V2 ? (
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:grid-rows-[auto_1fr] lg:gap-x-16 lg:gap-y-8">
+        <>
+        {/*
+          První pohled (22. 12. 2026, copywriter): jeden jednoduchý úvod —
+          značka, nadpis a jedna věta přes celou šířku, vpravo jen tlačítka
+          (a Situace teď, až se vrátí). Postranní sloupec s boxy je pryč:
+          Souhrn situace a Internet v Česku stojí roztažené hned pod úvodem,
+          pod nimi tři sloupce zpráv a pomocné boxy až za nimi.
+        */}
+        <div className="grid gap-5 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-x-16">
           <div className="min-w-0">
             <div className="mb-2 flex items-center gap-2">
               <Znacka velikost={26} tmave />
-              <span className="stitek-znacky">{t("Přehled místo paniky")}</span>
+              <span className="stitek-znacky">{t("Přehled namísto paniky")}</span>
             </div>
             <h1 className="titul-sekce">{t("Bezpečnostní hlídka pro Česko")}</h1>
-            {/*
-              Rychlý přehled (26. 9. 2026) nahrazuje větu z úředního stavu.
-              Ta tvrdila „v kontrolovaných zdrojích žádné celostátní omezení“
-              bez ohledu na to, jestli sběr běží — přehled to říká i s časem
-              kontroly a stavem zdrojů. Shrnutí ověřovatele zůstává, jen když je.
-            */}
             {/* Bez Rychlého přehledu (RYCHLY_PREHLED = false) zůstává původní věta pod nadpisem. */}
             {prehled ? (
               <>
-                {souhrn?.veta && <VetaSituace souhrn={souhrn} veta={veta} kontrola={pulz?.kdy ?? overeno} ted={tedMs} />}
+                {souhrn?.veta && <VetaSituace souhrn={souhrn} veta={veta} kontrola={pulz?.kdy ?? overeno} />}
                 <RychlyPrehled snimek={prehled.snimek} konfigurace={prehled.konfigurace} ted={ted} />
               </>
             ) : (
-              <VetaSituace souhrn={souhrn ?? { veta: null, aktualizovano: null, podklady: [] }} veta={veta} kontrola={pulz?.kdy ?? overeno} ted={tedMs} />
+              <VetaSituace souhrn={souhrn ?? { veta: null, aktualizovano: null, podklady: [] }} veta={veta} kontrola={pulz?.kdy ?? overeno} />
             )}
-            {/*
-              Naléhavé zprávy ze sběru tu jako blok nejsou (2. 11. 2026, provozovatelka:
-              „příliš poplašné a velké“). Jsou v boxu Souhrn situace vpravo — počet
-              a druh, titulky až po rozkliknutí fronty.
-            */}
-            {/*
-              Velký rámeček „Internet v Česku: probíhá vlna útoků“ z úvodu pryč
-              (20. 11. 2026, provozovatelka: „tento box není třeba“). Stav
-              internetu zůstává v boxu Internet v Česku v postranním panelu.
-            */}
-            {/* Na mobilu je „Upozornění“ hned pod tím v řadě tlačítek — dvakrát totéž nepotřebujeme. */}
-            <div className="mt-4 max-lg:hidden"><Tlacitko kam="/odber/" varianta="obrys" velikost="m" ikona="zvonek">Odběr zpráv</Tlacitko></div>
           </div>
           {/*
-            Mobil (21. 11. 2026, provozovatelka): sloupce s nejaktuálnějšími
-            varováními hned pod úvodem, postranní boxy až za nimi. Počítač
-            (lg) má pořadí dané mřížkou a nemění se.
+            Tlačítka vpravo, dole u věty; na mobilu pod ní. Pod nimi stav
+            sběru bez tečky (tečky mají jen boxy Souhrn situace a Internet).
           */}
-          <div id="podrobny-monitoring" className="order-2 min-w-0 scroll-mt-20 lg:order-none lg:col-start-1 lg:row-start-2"><AktualitySloupce zaznamy={vse} nepotvrzene={nepotvrzene} kandidati={kandidati} temata={kandidatiTemat} ted={tedMs} /></div>
-          <div className="order-3 min-w-0 lg:order-none lg:col-start-2 lg:row-span-2 lg:row-start-1">
-          <SidebarUvodu stav={stav} cr={cr} crHistoricky={crHistoricky} crPocet={crPocet} crKampane={crKampane} internet={internet} obcane={obcane} pulz={pulz} priprava={priprava} {...casyProPanel(vse, kampane)} kandidati={kandidati} zkontrolovano={overeno} ted={tedMs}
-            tipy={<TipyBox ted={tedMs} />} />
+          <div className="flex min-w-0 flex-col gap-3 lg:items-end lg:justify-end">
+            {SPUSTENO.situaceTed && <div className="w-full"><SituaceTed stav={stav} cr={cr} crHistoricky={crHistoricky} crPocet={crPocet} crKampane={crKampane} obcane={obcane} {...casyProPanel(vse, kampane)} ted={tedMs} /></div>}
+            <TlacitkaUvodu trida="lg:justify-end" />
+            {pulz && <span className="text-mikro"><PulzKratky pulz={pulz} ted={ted} bezTecky /></span>}
           </div>
         </div>
+
+        <div className="mt-6"><SouhrnRada internet={internet} pulz={pulz} kandidati={kandidati} zkontrolovano={overeno} ted={tedMs} /></div>
+
+        {/* Tři sloupce zpráv: Signály z médií (česky psané), Na hranicích, Mezinárodní vody. */}
+        <div id="podrobny-monitoring" className="mt-10 min-w-0 scroll-mt-20"><AktualitySloupce zaznamy={vse} nepotvrzene={nepotvrzene} kandidati={kandidati} temata={kandidatiTemat} ted={tedMs} /></div>
+        </>
       ) : (
       <>
 
@@ -680,11 +676,8 @@ export function Dashboard({
       <>
       {/* ===== ÚVOD V2 — spodní část (24. 9. 2026) ===== */}
 
-      {/* Partneři uprostřed stránky, ale až pod aktualitami a stavem — to podstatné je vždy nad nimi (26. 9. 2026). */}
-      <div className="mt-10"><PartnerskyProstor umisteni="uvod" ted={tedMs} obal={false} /></div>
-
       {/* Úřední stav: jedna karta, dlaždice; v klidu jen klíčové, zbytek za „všech N“. */}
-      <div className="nalet mt-16 sm:mt-24">
+      <div className="nalet mt-12 sm:mt-16">
         <NadpisSekce stitek={t("Co právě platí")} ikona="vaha" nadpis={t("Úřední stav v Česku")} />
       </div>
       <div className="grid gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-x-16">
@@ -708,7 +701,12 @@ export function Dashboard({
                   ikona={IKONY_SKUPIN[sk.predpona] ?? "stit"}
                   nazev={sk.nazev}
                   podtitul={souhrnTonu(sk.polozky.map((d) => d.ton), sk.predpona === "n" ? "aktivní" : sk.predpona === "v" ? "narušeno" : "platí", sk.predpona === "v" ? { nedolozeno: "bez hlášení" } : {})}
-                  meta={<span className="flex items-center gap-3"><span className="hidden sm:block"><Paleta polozky={sk.polozky.map((d) => ({ nazev: d.nazev, tecka: TON[d.ton].tecka, slovo: d.stav }))} /></span><Stari cas={sk.cas} popisek={sk.popisekCasu} ted={tedMs} /></span>}
+                  /*
+                    Bez řady šedých teček v hlavičce (22. 12. 2026, copywriter): většinu
+                    času jsou všechny šedé a nic neříkají. Rozsvítí se tečka u položky,
+                    které se něco týká. Čas kontroly pod sebou: popisek, datum, čas.
+                  */
+                  meta={<Stari cas={sk.cas} popisek={sk.popisekCasu} ted={tedMs} podSebou />}
                 />
                 <ul className={`grid grid-cols-2 gap-2 p-3 lg:grid-cols-3 ${zvlastni.some(dulezite) ? "" : "max-lg:hidden"}`}>{zvlastni.map((d) => dlazdice(d, dulezite(d) ? "" : "max-lg:hidden"))}</ul>
                 {(klidne.length > 0 || skrytNaMobilu.length > 0) && (
@@ -725,9 +723,6 @@ export function Dashboard({
             );
           })}
         </section>
-          {/* Zásahy složek pod úředním stavem, „Co se změnilo“ až pod nimi jako nízký posuvný log (26. 9. 2026). */}
-          <div className="mt-6"><UspechySlozek uspechy={uspechy} /></div>
-          <div className="mt-6"><CoSeZmenilo zaznamy={vse} snimky={snimky} ted={tedMs} osa log /></div>
         </div>
 
         {/* Postranní sloupec stejné šířky jako nahoře: dodávky a služby, výpadky provozovatelů, ceny paliv, tipy. */}
@@ -759,6 +754,22 @@ export function Dashboard({
             </section>
           )}
         </aside>
+      </div>
+
+      {/*
+        Pomocníci (Co naladit, Tipy k přípravě, AI radí) až pod úředním stavem,
+        jako jedna řada (22. 12. 2026, copywriter). Úřední stav je tak hned pod
+        zprávami — „lidi rádi přehled“.
+      */}
+      <div className="nalet mt-10"><PomocniciUvodu internet={internet} priprava={priprava} tipy={<TipyBox ted={tedMs} />} /></div>
+
+      {/* Partneři až pod aktualitami, stavem a pomocníky — to podstatné je vždy nad nimi (26. 9. 2026). */}
+      <div className="mt-10"><PartnerskyProstor umisteni="uvod" ted={tedMs} obal={false} /></div>
+
+      {/* Zásahy složek a „Co se změnilo“ jako nízký posuvný log (26. 9. 2026). */}
+      <div className="mt-10 grid gap-6 lg:grid-cols-2 lg:gap-x-16">
+        <div className="min-w-0"><UspechySlozek uspechy={uspechy} /></div>
+        <div className="min-w-0"><CoSeZmenilo zaznamy={vse} snimky={snimky} ted={tedMs} osa log /></div>
       </div>
 
       {/* Manipulace: karusel jako dřív. */}

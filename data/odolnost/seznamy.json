@@ -1,5 +1,5 @@
 {
-  "_poznamka": "Tři seznamy k přípravě domácnosti. „72h“ vychází z doporučení HZS ČR pro zásoby a evakuační zavazadlo; „rozsireny“ je rozšířený seznam z praxe komunit připravenosti; „ai“ jsou tipy projektu pro běžný život, sepsané s pomocí AI a označené tak. Každá položka má hrozby, na které odpovídá — podle nich se počítá karta „Připravit teď“ (src/lib/priprava.ts). Množství jsou orientační, ne úřední norma. „satelity“ (23. 11. 2026) je nový typ rizika: dlouhý a rozsáhlý výpadek služeb z družic po útoku ve vesmíru — ne krátký výpadek jednoho zařízení.",
+  "_poznamka": "Tři seznamy k přípravě domácnosti. „72h“ vychází z doporučení HZS ČR pro zásoby a evakuační zavazadlo; „rozsireny“ je rozšířený seznam z praxe komunit připravenosti; „ai“ jsou tipy projektu pro běžný život, sepsané s pomocí AI a označené tak. Každá položka má hrozby, na které odpovídá — podle nich se počítá karta „Připravit teď“ (src/lib/priprava.ts). Množství jsou orientační, ne úřední norma. „satelity“ (23. 11. 2026) je nový typ rizika: dlouhý a rozsáhlý výpadek služeb z družic po útoku ve vesmíru — ne krátký výpadek jednoho zařízení. „ja“ (22. 12. 2026) je táž položka v první osobě („Mám…“, „Vím…“) pro kartu AI radí na úvodu.",
   "verze": "2026-11-24",
   "hrozby": {
     "elektrina": "výpadek elektřiny",
@@ -26,6 +26,7 @@
         {
           "klic": "voda-3-dny",
           "nazev": "Pitná voda na 3 dny",
+          "ja": "Mám pitnou vodu na 3 dny",
           "mnozstvi": "3 l na osobu a den",
           "popis": "Balená nebo ve vymytých PET lahvích, obměňovat po půl roce.",
           "hrozby": [
@@ -37,6 +38,7 @@
         {
           "klic": "jidlo-3-dny",
           "nazev": "Trvanlivé jídlo na 3 dny",
+          "ja": "Mám trvanlivé jídlo na 3 dny",
           "mnozstvi": "bez vaření a bez chlazení",
           "popis": "Konzervy, sušenky, ořechy, tyčinky; otvírák.",
           "hrozby": [
@@ -48,6 +50,7 @@
         {
           "klic": "leky-lekarnicka",
           "nazev": "Léky na týden a lékárnička",
+          "ja": "Mám léky na týden a lékárničku",
           "popis": "Vlastní léky s rezervou, obvazy, náplasti, dezinfekce, léky proti horečce.",
           "hrozby": [
             "zdravi",
@@ -58,6 +61,7 @@
         {
           "klic": "radio-baterie",
           "nazev": "Rádio na baterie nebo kliku",
+          "ja": "Mám rádio na baterie nebo kliku",
           "popis": "Krizové vysílání Českého rozhlasu jde i bez sítě a internetu.",
           "hrozby": [
             "informace",
@@ -69,6 +73,7 @@
         {
           "klic": "svetlo",
           "nazev": "Baterka a náhradní baterie",
+          "ja": "Mám baterku a náhradní baterie",
           "popis": "Čelovka nechá volné ruce; svíčky jen s dozorem.",
           "hrozby": [
             "elektrina"
@@ -78,6 +83,7 @@
         {
           "klic": "powerbanka",
           "nazev": "Nabitá powerbanka a kabely",
+          "ja": "Mám nabitou powerbanku a kabely",
           "mnozstvi": "aspoň 10 000 mAh",
           "popis": "Mobil vydrží dny, když se nabíjí jen na zprávy.",
           "hrozby": [
@@ -90,6 +96,7 @@
         {
           "klic": "hotovost",
           "nazev": "Hotovost v malých bankovkách",
+          "ja": "Mám hotovost v malých bankovkách",
           "mnozstvi": "na pár dní nákupů",
           "popis": "Při výpadku plateb terminály a bankomaty nejedou.",
           "hrozby": [
@@ -101,6 +108,7 @@
         {
           "klic": "doklady",
           "nazev": "Doklady a kopie na jednom místě",
+          "ja": "Mám doklady a jejich kopie na jednom místě",
           "popis": "Občanka, pas, kartička pojišťovny, klíče; kopie i v telefonu offline.",
           "hrozby": [
             "evakuace"
@@ -110,6 +118,7 @@
         {
           "klic": "hygiena",
           "nazev": "Hygiena a toaletní potřeby",
+          "ja": "Mám zásobu hygienických a toaletních potřeb",
           "popis": "Vlhčené ubrousky, toaletní papír, pytle na odpad, dezinfekce rukou.",
           "hrozby": [
             "voda"
@@ -119,6 +128,7 @@
         {
           "klic": "teplo-obleceni",
           "nazev": "Teplé oblečení a deka",
+          "ja": "Mám teplé oblečení a deku",
           "popis": "Vrstvení a jedna vytápěná místnost šetří teplo.",
           "hrozby": [
             "teplo",
@@ -129,6 +139,7 @@
         {
           "klic": "evakuacni-zavazadlo",
           "nazev": "Evakuační zavazadlo",
+          "ja": "Mám sbalené evakuační zavazadlo",
           "popis": "Batoh s výše uvedeným na 1–2 dny, připravený u dveří.",
           "hrozby": [
             "evakuace",
@@ -139,6 +150,7 @@
         {
           "klic": "plan-kontakt",
           "nazev": "Domluvené místo setkání a kontakt",
+          "ja": "Mám s blízkými domluvené místo setkání a kontakt",
           "popis": "Kde se sejdete, když nejde síť, a kdo mimo město je spojka.",
           "hrozby": [
             "komunikace",
@@ -148,7 +160,8 @@
         },
         {
           "klic": "sireny-znam",
-          "nazev": "Vím, co znamenají sirény a kde je úkryt",
+          "nazev": "Vím, co znamenají sirény a kde se ukrýt",
+          "ja": "Vím, co znamenají sirény a kde se ukrýt",
           "popis": "Kolísavý tón 140 s = všeobecná výstraha; pak zapnout rádio.",
           "hrozby": [
             "informace",
@@ -159,6 +172,7 @@
         {
           "klic": "detektor-hasici",
           "nazev": "Detektor kouře a hasicí sprej",
+          "ja": "Mám detektor kouře a hasicí sprej",
           "popis": "Při svíčkách a vařičích doma stoupá riziko požáru.",
           "hrozby": [
             "pozar",
@@ -169,6 +183,7 @@
         {
           "klic": "uzavery",
           "nazev": "Vím, kde zavřít vodu, plyn a hlavní jistič",
+          "ja": "Vím, kde zavřít vodu, plyn a hlavní jistič",
           "popis": "Při evakuaci, požáru nebo vytopení na tom záleží. Ukažte to všem doma, i dětem.",
           "hrozby": [
             "evakuace",
@@ -184,6 +199,7 @@
         {
           "klic": "otvirak-nadobi",
           "nazev": "Otvírák na konzervy a základní nádobí",
+          "ja": "Mám otvírák na konzervy a základní nádobí",
           "popis": "Hrnek, miska a příbor na osobu. Bez otvíráku jsou konzervy k ničemu.",
           "hrozby": [
             "elektrina",
@@ -198,6 +214,7 @@
         {
           "klic": "kontakty-papir",
           "nazev": "Důležitá čísla na papíře a kartička v kapse",
+          "ja": "Mám důležitá čísla na papíře a kartičku v kapse",
           "popis": "Rodina, lékař, soused. Dětem a seniorům kartička se jménem, adresou a kontaktem.",
           "hrozby": [
             "komunikace",
@@ -213,6 +230,7 @@
         {
           "klic": "zvirata",
           "nazev": "Zásoby a přepravka pro domácí zvíře",
+          "ja": "Mám zásoby a přepravku pro domácí zvíře",
           "popis": "Krmivo a léky na pár dní, miska, vodítko nebo přepravka a plán, co s ním při odchodu.",
           "hrozby": [
             "evakuace",
@@ -234,6 +252,7 @@
         {
           "klic": "voda-14-dni",
           "nazev": "Voda na 14 dní a filtr",
+          "ja": "Mám vodu na 14 dní a filtr",
           "mnozstvi": "kanystry 20 l, filtr nebo tablety",
           "popis": "Užitková voda zvlášť od pitné; filtr řeší i studnu a potok.",
           "hrozby": [
@@ -245,6 +264,7 @@
         {
           "klic": "jidlo-14-dni",
           "nazev": "Jídlo na 14 dní v rotaci",
+          "ja": "Mám jídlo na 14 dní a průběžně ho obměňuji",
           "popis": "Co jíte běžně, jen víc: rýže, luštěniny, konzervy, olej, sůl. Spotřebovávat a doplňovat.",
           "hrozby": [
             "doprava",
@@ -255,6 +275,7 @@
         {
           "klic": "varic",
           "nazev": "Vařič na kartuše a zásoba kartuší",
+          "ja": "Mám vařič na kartuše a zásobu kartuší",
           "popis": "Vařit jde i při výpadku plynu a elektřiny; větrat.",
           "hrozby": [
             "elektrina",
@@ -265,6 +286,7 @@
         {
           "klic": "power-station",
           "nazev": "Bateriová stanice nebo solární panel",
+          "ja": "Mám bateriovou stanici nebo solární panel",
           "popis": "Lednice, router, zdravotní přístroj na hodiny až dny.",
           "hrozby": [
             "elektrina",
@@ -275,6 +297,7 @@
         {
           "klic": "vysilacky",
           "nazev": "PMR vysílačky pro rodinu",
+          "ja": "Mám pro rodinu vysílačky PMR",
           "popis": "Bez sítě na kilometry; domluvit kanál předem.",
           "hrozby": [
             "komunikace"
@@ -284,6 +307,7 @@
         {
           "klic": "radio-dab",
           "nazev": "Rádio s DAB+ i FM",
+          "ja": "Mám rádio s DAB+ i FM",
           "popis": "Varování ASA jde od 2026 i digitálně; FM zůstává záloha.",
           "hrozby": [
             "informace"
@@ -293,6 +317,7 @@
         {
           "klic": "leky-30",
           "nazev": "Léky na 30 dní",
+          "ja": "Mám léky na 30 dní",
           "popis": "Domluvit s lékařem předpis na delší období.",
           "hrozby": [
             "zdravi",
@@ -303,6 +328,7 @@
         {
           "klic": "palivo-rezerva",
           "nazev": "Kanystr paliva a nádrž nad polovinou",
+          "ja": "Mám kanystr paliva a nádrž nad polovinou",
           "popis": "Kanystr skladovat bezpečně mimo byt; pravidlo poloviny nádrže.",
           "hrozby": [
             "doprava",
@@ -313,6 +339,7 @@
         {
           "klic": "mapy-papir",
           "nazev": "Papírové mapy a vytištěné kontakty",
+          "ja": "Mám papírové mapy a vytištěné kontakty",
           "popis": "Navigace bez signálu a čísla, když je mobil vybitý.",
           "hrozby": [
             "komunikace",
@@ -324,6 +351,7 @@
         {
           "klic": "spacaky",
           "nazev": "Spacáky a izolace jedné místnosti",
+          "ja": "Mám spacáky a izolaci pro jednu místnost",
           "popis": "Přežít mráz v bytě bez topení: jedna místnost, okna zakrytá.",
           "hrozby": [
             "teplo"
@@ -333,6 +361,7 @@
         {
           "klic": "co-detektor",
           "nazev": "Detektor CO a hasicí přístroj",
+          "ja": "Mám detektor CO a hasicí přístroj",
           "popis": "Vařiče a nouzové topení uvnitř zabíjejí oxidem uhelnatým.",
           "hrozby": [
             "pozar",
@@ -343,6 +372,7 @@
         {
           "klic": "hotovost-vetsi",
           "nazev": "Hotovost na měsíc",
+          "ja": "Mám hotovost na měsíc",
           "popis": "Rozdělená na víc míst; drobné bankovky.",
           "hrozby": [
             "hotovost"
@@ -352,6 +382,7 @@
         {
           "klic": "sousedi",
           "nazev": "Domluva se sousedy",
+          "ja": "Mám domluvu se sousedy",
           "popis": "Kdo má studnu, kdo auto, kdo umí první pomoc.",
           "hrozby": [
             "komunikace",
@@ -363,6 +394,7 @@
         {
           "klic": "suche-wc",
           "nazev": "Náhradní WC a pytle",
+          "ja": "Mám náhradní WC a pytle",
           "popis": "Bez vody nejde splachovat; kbelík, pytle, stelivo.",
           "hrozby": [
             "voda"
@@ -372,6 +404,7 @@
         {
           "klic": "misto-setkani-b",
           "nazev": "Druhé místo setkání a kontakt mimo region",
+          "ja": "Mám druhé místo setkání a kontakt mimo region",
           "popis": "Když uzavřou okolí domova. Vzdálený příbuzný předává zprávy mezi členy rodiny, když nejde volat.",
           "hrozby": [
             "komunikace",
@@ -386,6 +419,7 @@
         {
           "klic": "zranitelni",
           "nazev": "Batoh a baterie do pomůcek pro zranitelné",
+          "ja": "Mám batoh a baterie do pomůcek pro zranitelné",
           "popis": "Senior, malé dítě nebo člověk s postižením: vlastní batoh, léky, baterie do sluchadla či glukometru a kdo ho vyzvedne.",
           "hrozby": [
             "zdravi",
@@ -400,6 +434,7 @@
         {
           "klic": "respiratory",
           "nazev": "Respirátory FFP2 do zásoby",
+          "ja": "Mám respirátory FFP2 do zásoby",
           "popis": "Při zhoršeném ovzduší, požáru v okolí nebo úniku nebezpečné látky.",
           "hrozby": [
             "zdravi",
@@ -414,6 +449,7 @@
         {
           "klic": "utesneni",
           "nazev": "Lepicí páska a fólie na utěsnění oken",
+          "ja": "Mám lepicí pásku a fólii na utěsnění oken",
           "popis": "Při úniku nebezpečné látky se zavírají okna, utěsňují otvory a vypíná ventilace.",
           "hrozby": [
             "zdravi"
@@ -427,6 +463,7 @@
         {
           "klic": "zalohy-digital",
           "nazev": "Zálohy dokumentů offline a zabezpečený telefon",
+          "ja": "Mám zálohy dokumentů offline a zabezpečený telefon",
           "popis": "Skeny dokladů v telefonu i na flash disku v batohu. Aktualizace a dvoufázové ověření — v krizi přibývá podvodů.",
           "hrozby": [
             "informace",
@@ -442,6 +479,7 @@
         {
           "klic": "multitool",
           "nazev": "Nůž nebo multitool, zápalky a zapalovač",
+          "ja": "Mám nůž nebo multitool, zápalky a zapalovač",
           "popis": "Do evakuačního batohu i domů; skladovat bezpečně mimo dosah dětí.",
           "hrozby": [
             "teplo",
@@ -456,6 +494,7 @@
         {
           "klic": "kontrola-2x",
           "nazev": "Kontrola zásob dvakrát ročně",
+          "ja": "Kontroluji zásoby dvakrát ročně",
           "popis": "Voda, baterie a léky mají trvanlivost. Co končí, spotřebujte a doplňte.",
           "hrozby": [
             "voda",
@@ -471,6 +510,7 @@
         {
           "klic": "listek-dvere",
           "nazev": "Lístek na dveře při evakuaci",
+          "ja": "Mám připravený lístek na dveře pro evakuaci",
           "popis": "Kdo odešel, kdy a kam. Pomůže záchranářům při kontrole evakuované oblasti.",
           "hrozby": [
             "evakuace"
@@ -491,6 +531,7 @@
         {
           "klic": "vana",
           "nazev": "Při výstraze napustit vanu",
+          "ja": "Při výstraze napustím vanu",
           "popis": "150 litrů užitkové vody na splachování a mytí během minut.",
           "hrozby": [
             "voda"
@@ -500,6 +541,7 @@
         {
           "klic": "mrazak-lahve",
           "nazev": "Lahve s vodou do prázdných míst v mrazáku",
+          "ja": "Mám v mrazáku lahve s vodou",
           "popis": "Plný mrazák drží chlad déle a po rozmrznutí je to zásoba vody.",
           "hrozby": [
             "elektrina",
@@ -510,6 +552,7 @@
         {
           "klic": "nedele-nabijeni",
           "nazev": "Powerbanku nabíjet každou neděli",
+          "ja": "Nabíjím powerbanku každou neděli",
           "popis": "Jedna pevná připomínka; vybitá powerbanka je jen závaží.",
           "hrozby": [
             "elektrina",
@@ -520,6 +563,7 @@
         {
           "klic": "screenshoty",
           "nazev": "Screenshoty čísel a adres v telefonu",
+          "ja": "Mám v telefonu screenshoty čísel a adres",
           "popis": "Fungují bez signálu: lékař, škola, pojišťovna, mapa okolí.",
           "hrozby": [
             "komunikace",
@@ -530,6 +574,7 @@
         {
           "klic": "kabel-v-kabatu",
           "nazev": "Kabel a malá powerbanka v kabátu",
+          "ja": "Nosím v kabátu kabel a malou powerbanku",
           "popis": "Nejčastěji chybí to, co je doma v šuplíku.",
           "hrozby": [
             "komunikace"
@@ -539,6 +584,7 @@
         {
           "klic": "obalka-v-knize",
           "nazev": "Hotovost v obálce mimo peněženku",
+          "ja": "Mám hotovost v obálce mimo peněženku",
           "popis": "Ztráta peněženky nebo výpadek terminálu nezruší nákup.",
           "hrozby": [
             "hotovost"
@@ -548,6 +594,7 @@
         {
           "klic": "nadrz-polovina",
           "nazev": "Tankovat při polovině nádrže",
+          "ja": "Tankuji, když je nádrž v polovině",
           "popis": "Fronty u pump vznikají do hodiny od zprávy; kdo má půl nádrže, nestojí.",
           "hrozby": [
             "doprava",
@@ -558,6 +605,7 @@
         {
           "klic": "jedno-misto",
           "nazev": "Jedno místo setkání, jeden vzdálený kontakt",
+          "ja": "Mám jedno místo setkání a jeden vzdálený kontakt",
           "popis": "Při přetížené síti projde SMS příbuznému mimo město dřív než hovor sousedovi.",
           "hrozby": [
             "komunikace",
@@ -568,6 +616,7 @@
         {
           "klic": "radio-v-aute",
           "nazev": "Autorádio jako záložní rádio",
+          "ja": "Vím, že autorádio poslouží jako záložní rádio",
           "popis": "Krizové vysílání ČRo chytíte v autě, i když doma rádio nemáte.",
           "hrozby": [
             "informace",
@@ -578,6 +627,7 @@
         {
           "klic": "leky-tyden-dopredu",
           "nazev": "Vyzvedávat léky týden před koncem",
+          "ja": "Vyzvedávám léky týden před koncem balení",
           "popis": "Rezerva vzniká sama, bez hromadění.",
           "hrozby": [
             "zdravi"
@@ -587,6 +637,7 @@
         {
           "klic": "termoska",
           "nazev": "Termoska a horká voda předem",
+          "ja": "Mám termosku a horkou vodu předem",
           "popis": "Při hlášeném výpadku uvařit vodu do termosek: čaj, kojenecká výživa, mytí.",
           "hrozby": [
             "elektrina",
@@ -597,6 +648,7 @@
         {
           "klic": "zdroj-overit",
           "nazev": "Před sdílením zprávy najít úřední zdroj",
+          "ja": "Před sdílením zprávy hledám úřední zdroj",
           "popis": "Policie, HZS, ČRo, obec. Když ho není, počkat. Tenhle web to dělá za vás.",
           "hrozby": [
             "informace"
@@ -606,6 +658,7 @@
         {
           "klic": "druzice-zavislosti",
           "nazev": "Sepsat, co doma a v práci stojí na družicích",
+          "ja": "Vím, co doma a v práci stojí na družicích",
           "popis": "Satelitní internet a televize, navigace, sledování aut a zásilek, přesný čas v serverovně. Ke každé věci jedna náhrada, která jede bez družic.",
           "hrozby": [
             "satelity",
@@ -617,6 +670,7 @@
         {
           "klic": "mapa-bez-navigace",
           "nazev": "Autoatlas v autě a trasy bez navigace",
+          "ja": "Mám v autě autoatlas a znám trasy bez navigace",
           "popis": "Cestu do práce, do školy a za rodinou znát i bez GPS. Papírová mapa nepotřebuje signál ani baterii.",
           "hrozby": [
             "satelity",
@@ -627,6 +681,7 @@
         {
           "klic": "internet-druha-cesta",
           "nazev": "Druhá cesta na internet a k televizi",
+          "ja": "Mám druhou cestu na internet a k televizi",
           "popis": "Kdo má jen satelitní internet nebo satelitní televizi, potřebuje zálohu: mobilní data, pevné připojení nebo anténu pro pozemní vysílání DVB-T2.",
           "hrozby": [
             "satelity",
@@ -637,6 +692,7 @@
         {
           "klic": "zaloha-v-krabici",
           "nazev": "Náhradní rádio a starý telefon v kovové krabici",
+          "ja": "Mám náhradní rádio a starý telefon v kovové krabici",
           "popis": "Zabalené v alobalu nebo v uzavřené plechové krabici, mimo zásuvku. Tak to doporučuje americká agentura CISA pro zálohy elektroniky.",
           "hrozby": [
             "satelity",

@@ -12,6 +12,14 @@ export function odlehci<T extends Incident>(i: T): T {
 
 const PUL_ROKU = 183 * 86_400_000;
 
+function hostZdroje(url: string): string {
+  try {
+    return new URL(url).hostname;
+  } catch {
+    return "";
+  }
+}
+
 /*
   Záznamy pro úvod (26. 9. 2026, výkon: LCP 2,8 s, INP 300 ms). Úvod je
   klientská komponenta, takže každý záznam jde do HTML jako data — 155
@@ -40,14 +48,19 @@ export function odlehciProUvod<T extends Incident>(i: T, ted = Date.now()): T {
     neznameho: stary ? [] : z.neznameho,
     /*
       Celý se nese jen první zdroj a první úřední (ty úvod ukazuje); ostatní
-      jen typ a to, zda mají odkaz — kvůli počtu („+2“) a pravidlům
-      doloženo/úřední (agregace.ts). Odkaz „#“ se nikde nevykresluje.
+      jen typ a doménu — kvůli počtu („+2“) a pravidlům doloženo/úřední
+      (agregace.ts, doklad.ts). Odkaz začínající „#“ se nikde nevykresluje.
     */
     zdroje: i.zdroje.map((s, n) => {
       const ukazuje = n === 0 || s === i.zdroje.find((x) => x.primarni);
       return (ukazuje
         ? { nazev: stary ? s.nazev.split(" — ")[0] : s.nazev, url: s.url, typ: s.typ, primarni: s.primarni }
-        : { nazev: "", url: s.url ? "#" : "", typ: s.typ, primarni: false }) as T["zdroje"][number];
+        /*
+          Místo odkazu „#doména“ (22. 12. 2026): bez názvu se nevykreslí, ale
+          podle domény úvod spočítá nezávislé redakce — štítek „doloženo“
+          nesmí stát u zprávy z jednoho média (src/lib/doklad.ts).
+        */
+        : { nazev: "", url: s.url ? `#${hostZdroje(s.url)}` : "", typ: s.typ, primarni: false }) as T["zdroje"][number];
     }),
   };
 }

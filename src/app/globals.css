@@ -321,7 +321,13 @@ p, li, dd, dt, summary {
   font-size: 12.5px;
   font-weight: 600;
   line-height: 1;
-  letter-spacing: 0.16em;
+  /*
+    Proložení 0,06 em (22. 12. 2026, copywriter): při 0,16 em byla mezera
+    mezi písmeny skoro stejná jako mezi slovy a štítek „Přehled namísto
+    paniky“ se četl jako řada písmen, ne tři slova.
+  */
+  letter-spacing: 0.06em;
+  word-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--color-akcent);
 }
@@ -493,6 +499,19 @@ html, body { overflow-x: clip; }
 }
 /* Otevřenou vysvětlivku jde označit a proklikat; zavírá se klepnutím mimo. */
 .napoveda-obal[data-otevreno] > .napoveda { pointer-events: auto; }
+/*
+  Na tabletu (do 1023 px) se nápověda ukotví ke spodnímu okraji obrazovky,
+  vystředěná. Ukotvená ke spouštěči se v kartách s overflow-hidden ořízla
+  (22. 12. 2026, copywriter: „na tabletu se nezobrazí celé“ — Na hranicích,
+  Mezinárodní vody).
+*/
+@media (min-width: 641px) and (max-width: 1023px) {
+  .napoveda, .napoveda-obal:has(> .napoveda-vpravo) > .napoveda-vpravo {
+    position: fixed; top: auto; left: 0; right: 0; margin-inline: auto;
+    width: min(32rem, calc(100vw - 1.5rem));
+    bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+}
 /* Na úzkém displeji se nápověda ukotví ke spodnímu okraji, aby se vždy vešla. */
 @media (max-width: 640px) {
   .napoveda, .napoveda-obal:has(> .napoveda-vpravo) > .napoveda-vpravo {
