@@ -1,5 +1,43 @@
 [
   {
+    "id": "k-4ee35e6832ea0927",
+    "zachyceno": "2026-12-22T17:02:51.996Z",
+    "publikovano": "2026-12-22T16:31:00.000Z",
+    "zdroj": {
+      "nazev": "Denník N (Slovensko)",
+      "url": "https://dennikn.sk/6458056/litovcan-zo-starych-mobilov-postavil-radar-na-sahidy-zachytava-aj-drony-ktore-ine-systemy-prehliadnu/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Litovčan zo starých mobilov postavil radar na Šáhidy. Zachytáva aj drony, ktoré iné systémy prehliadnu",
+    "titulekPuvodni": "Litovčan zo starých mobilov postavil radar na Šáhidy. Zachytáva aj drony, ktoré iné systémy prehliadnu",
+    "shrnuti": "Litva tento rok opakovane vyhlásila letecký poplach pre drony, ktoré vleteli do jej vzdušného priestoru. Zachytenie dronov vo vlastnom vzdušnom priestore je však naďalej veľmi ťažké, lebo letia nízko a pomaly, na čo bežné radary nie sú prispôsobené. Litovský podnikateľ Audrius Zujus preto do ich sle",
+    "kodZeme": "LT",
+    "zeme": "Litva",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "letecky poplach",
+      "dron"
+    ],
+    "naliehave": {
+      "druh": "letecky-poplach-nato",
+      "stupen": 2,
+      "proc": "poplach+letecky poplach"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-22T17:02:54.461Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-933b571ef22979eb",
     "zachyceno": "2026-12-19T17:33:02.498Z",
     "publikovano": "2026-12-19T17:25:00.000Z",
@@ -1428,42 +1466,6 @@
     }
   },
   {
-    "id": "k-d7d38836ef171476",
-    "zachyceno": "2026-12-01T19:33:31.190Z",
-    "publikovano": "2026-12-01T16:38:09.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/polska/przechwycono-rosyjski-samolot-rozpoznawczy-il-20-50-kilometrow-od-ustki-szef-mon-wladyslaw-kosiniak-kamysz-o-szczegolach-st9367073?source=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Przechwycono rosyjski samolot rozpoznawczy Ił-20. Szef MON o szczegółach",
-    "titulekPuvodni": "Przechwycono rosyjski samolot rozpoznawczy Ił-20. Szef MON o szczegółach",
-    "shrnuti": "Po południu 50 kilometrów na północ od Ustki, na wodach międzynarodowych Bałtyku nasza para myśliwców z Malborka przechwyciła rosyjski rozpoznawczy Ił-20 - poinformował szef MON Władysław Kosiniak-Kamysz. Dodał, że nie doszło do naruszenia przestrzeni powietrznej Polski.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "drony"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "narusz+przestrzeni powietrzn"
-    ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "narusz+przestrzeni powietrzn"
-    },
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Przechwycono rosyjski samolot rozpoznawczy Ił-20 50 kilometrów na północ od Ustki. Szef MON Władysław Kosiniak-Kamysz o szczegółach - TVN24\nSUBSKRYBUJ Przejdź do\nSzukaj\nZnaleziono 0 materiałów zawierających:\nRedakcja poleca:\nZobacz więcej wyników\nMoje konto\nPobrane materiały\nOglądaj dalej\nObserwowane\nNewslettery\nPreferencje treści\nMoje zakupy i karty\nSklep\nZrealizuj voucher\nPomoc\nZgłoś problem\nEdytuj dane\nWyloguj się\nZaloguj się\nMenu\nZamknij\nOglądaj TVN24\nNajnowsze\nFakty\nŚwiat\nPolska\nRegionalne\nWarszawa\nŁódź\nKatowice\nKraków\nPoznań\nTrójmiasto\nWrocław\nKielce\nKujawsko-pomorskie\nLublin\nLubuskie\nOlsztyn\nOpole\nRzeszów\nSzczecin\nBiałystok\nWięcej\nBiznes\nMeteo\nSport\nZdrowie\nTechnologia\nKultura i styl\nKonkret24\nKontakt24\nCiekawostki\nNewslettery\nQuizy\nTematy\nChińska ekspansja\nMęskie zdrowie\nWybory w USA\nCzytaj\nSłuchaj\nOglądaj\nEskalacja działań Rosji. Generał Pacek: Rosjanie zdają sobie sprawę naszych obaw\nŹródło wideo: TVN24\nŹródło zdj. gł.: x.com/DowOperSZ\nPosłuchaj artykułu Czyta lektor AI\nWykup subskrypcję TVN24+, aby posłuchać artykułu. Masz subskrypcję? Zaloguj się.\nDowiedz się więcej\nUdostępnij Facebook Kopiuj link\nDodaj do preferowanych źródeł w Google Dodaj nas do listy preferowanych…",
-      "stazeno": "2026-12-01T19:33:34.082Z",
-      "stav": 200
-    }
-  },
-  {
     "id": "k-606e2ac2865954ec",
     "zachyceno": "2026-12-22T16:32:49.135Z",
     "publikovano": "2026-12-22T16:30:14.000Z",
@@ -1495,6 +1497,40 @@
     "vyrez": {
       "text": "More than 1,000 pharmacies across Russia affected by suspected cyberattack as major chains remain shut for second day — Meduza\nSkip to main content\nMore than 1,000 pharmacies across Russia affected by suspected cyberattack as major chains remain shut for second day\nDecember 22, 2026, 4:30 pm\nSource: Vademecum\nFour Russian pharmacy chains — Ozerki, Doktor Stoletov, Samson-Pharma, and Superapteka — have been out of operation for a second consecutive day, medical industry outlet Vademecum reported .\nThe pharmacy chains stopped operating December 21. According to Vademecum’s sources, the outage stemmed from a large-scale hacker attack that hit both the chains’ websites and their physical stores, at least in Moscow and St. Petersburg.\nAll of the pharmacy chains are part of the Erkafarm group of companies, owned by Katren, one of Russia’s largest drug distributors. Erkafarm did not confirm the hacker attack but said it hoped the pharmacies would resume operating as early as December 22.\nVademecum initially reported that the pharmacy chain Tabletka.ru, which is not affiliated with Erkafarm, was also hit by the hacker attack. The chain said its pharmacies are operating normally and that…",
       "stazeno": "2026-12-22T16:32:49.247Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-103fec66d6790aff",
+    "zachyceno": "2026-12-22T17:02:54.297Z",
+    "publikovano": "2026-12-22T16:21:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068962/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russian attack damages nine-storey apartment building in Kyiv",
+    "titulekPuvodni": "Russian attack damages nine-storey apartment building in Kyiv",
+    "shrnuti": "A nine-storey apartment building was damaged in a Russian attack on Kyiv on the evening of 22 December.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attack damages nine-storey apartment building in Kyiv | Ukrainska Pravda\nA drone. Stock photo: Getty Images\nA nine-storey apartment building was damaged in a Russian attack on Kyiv on the evening of 22 December.\nSource: Kyiv City Military Administration ; Kyiv Mayor Vitali Klitschko\nQuote: \"A nine-storey apartment building in Kyiv's Dniprovskyi district has been damaged in an enemy attack.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe appropriate services are on their way to the scene.\"\nDetails: An air-raid warning has been issued in the capital shortly before the attack due to the threat of Russian attack drones.\nKyiv Mayor Vitali Klitschko later added that a nine-storey residential building was damaged and a fire broke out in the Dniprovkyi district.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by humans who understand the context behind the news.\n\r\nSupport our work on Patreon \r\n\r\n\r\n\r\n\r\n\r\nYour support helps us keep reporting from Ukraine and making stories like this one accessible to readers around the world.\n\r\nBecome a Patreon…",
+      "stazeno": "2026-12-22T17:02:54.602Z",
       "stav": 200
     }
   },
@@ -1732,6 +1768,43 @@
     "vyrez": {
       "text": "Bilanțul victimelor exploziei din Serbia a ajuns la 20 de morți\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Articole » Bilanțul victimelor exploziei din Serbia a ajuns la 20 de morți / Rusia continuă să nege orice implicare\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nBilanțul victimelor exploziei din Serbia a ajuns la 20 de morți / Rusia continuă să nege orice implicare\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n22 dec. 2026 \r\n\r\n\r\n\r\n\r\nRareș Constantin &bull;\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nScreenshot\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nDouăzeci de persoane și-au pierdut viața în urma exploziei devastatoare de la fabrica de muniții „Prva Iskra” din Barič, produsă la începutul acestei luni, a declarat ministrul interimar de interne al Serbiei, scrie BBC .\nIvica Dačić a declarat pentru televiziunea sârbă că încă o persoană a decedat la spital, iar alte trei au fost confirmate drept victime, pe lângă cele 16 identificate anterior. Autoritățile sârbe nu au exclus varianta unui sabotaj drept cauză a exploziei de la obiectivul situat la sud-vest de Belgrad, în timp ce Rusia a negat vehement un raport american…",
       "stazeno": "2026-12-22T15:44:58.360Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-5a1012dfc4045b54",
+    "zachyceno": "2026-12-22T17:02:54.301Z",
+    "publikovano": "2026-12-22T15:39:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068952/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "German defence company targeted in arson plot makes drone parts for Ukraine",
+    "titulekPuvodni": "German defence company targeted in arson plot makes drone parts for Ukraine",
+    "shrnuti": "Two Latvian nationals have been detained over an alleged arson plot targeting a German defence company that makes drone components used in Ukraine.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "sabotaz",
+      "zpravodajske",
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "arson",
+      "detained+dron",
+      "dron",
+      "drone"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "German defence firm making drone components for Ukraine targeted in suspected arson plot | Ukrainska Pravda\nStock photo: Getty Images\nA foiled attempt to set fire to a defence company in Germany's Baden-Württemberg state, which came to light on Tuesday, targeted a business that manufactures drone components for Ukraine. The suspected saboteurs were two Latvian nationals.\nSource: German news magazine Der Spiegel , as reported by European Pravda\nDetails: The two people detained on suspicion of attempting to set fire to the company are Latvian nationals, the Stuttgart Public Prosecutor General's Office said. They allegedly left the materials needed to make Molotov cocktails near the company's premises. The materials were discovered on Sunday.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nAccording to investigators, the men aged 26 and 34 had entered Germany shortly before the incident. The suspects, or rather their handlers, believed that the company manufactures technical components for drones suitable for military use.\nBaden-Württemberg Interior Minister Manuel Hagel commented on the suspected target, saying that the company produces components for drones that are used in Ukraine.\n\"Technology from…",
+      "stazeno": "2026-12-22T17:02:54.645Z",
       "stav": 200
     }
   },
@@ -10444,81 +10517,6 @@
     "vyrez": {
       "text": "The New York Times: Serviciul de informații militare al Rusiei ar fi fost implicat în exploziile de la fabrica de explozibili din Serbia \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n×\n\r\n\r\n\r\nLoghează-te\n\r\nFii la curent cu cele mai recente știri\n\r\n\r\n\r\nCrează cont\n\r\nFii la curent cu cele mai recente știri\n\r\n\r\n\r\nAutentificare\n\r\nCrează cont\n\r\n\r\n\r\n\r\n\r\nLogheazăte cu \r\nCrează-ți cont cu \r\n\r\n\r\n\r\n\r\nGoogle\r\n\r\n\r\nFacebook\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nDespre noi\n\r\n\r\n\r\n\r\n\r\nDespre instituție \r\n\r\n\r\n\r\n\r\nConducerea \r\n\r\n\r\n\r\n\r\nOrganigrama \r\n\r\n\r\n\r\n\r\nLegislație \r\n\r\n\r\n\r\n\r\nPlanuri și rapoarte de activitate \r\n\r\n\r\n\r\n\r\nAchiziții publice \r\n\r\n\r\n\r\n\r\nDecizii ale Consiliului \r\n\r\n\r\n\r\n\r\nDeclarația de răspundere managerială \r\n\r\n\r\n\r\n\r\nRegulamente \r\n\r\n\r\n\r\n\r\nContacte \r\n\r\n\r\n\r\n\r\nServicii\n\r\n\r\n\r\n\r\n\r\nProduse și Servicii \r\n\r\n\r\n\r\n\r\nAbonamente știri \r\n\r\n\r\n\r\n\r\nServicii foto \r\n\r\n\r\n\r\n\r\nCentrul de presă \r\n\r\n\r\n\r\n\r\nArhiva de documente (Documentare) \r\n\r\n\r\n\r\n\r\nArhiva de știri \r\n\r\n\r\n\r\n\r\nNews widget \r\n\r\n\r\n\r\n\r\nRSS \r\n\r\n\r\n\r\nMonitorul Oficial \r\n\r\n\r\n\r\n\r\nTermeni și condiții \r\n\r\n\r\n\r\n\r\nLogare\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nExterne \r\n\r\n19 Decembrie, 2026 / 20:32…",
       "stazeno": "2026-12-19T18:32:58.882Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ce53496542364b73",
-    "zachyceno": "2026-12-19T18:32:58.632Z",
-    "publikovano": "2026-12-19T18:28:06.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/dominic-fritz-psd-retragere-sprijin-mircia-chelaru-aur-comisia-aparare.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Dominic Fritz cere PSD să îi retragă „urgent” sprijinul generalului Mircia Chelaru, un rusofil AUR, din funcția de președinte al Comisiei de apărare din Senat / „Nu există patriotism mai fals decât cel care se îmbracă în tricolor, dar ne pune pe tavă rușilor”",
-    "titulekPuvodni": "Dominic Fritz cere PSD să îi retragă „urgent” sprijinul generalului Mircia Chelaru, un rusofil AUR, din funcția de președinte al Comisiei de apărare din Senat / „Nu există patriotism mai fals decât cel care se îmbracă în tricolor, dar ne pune pe tavă rușilor”",
-    "shrnuti": "Președintele USR, Dominic Fritz, a cerut sâmbătă PSD să îi retragă „urgent” sprijinul generalului Mircia Chelaru (AUR), președintele Comisiei de apărare din Senat, în contextul informațiilor privind implicarea Rusiei în exploziile de la fabrica de muniție din Serbia și al pătrunderii unor drone ruse",
-    "kodZeme": "RO",
-    "zeme": "Rumunsko",
-    "kategorie": [
-      "sabotaz",
-      "drony"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explozi",
-      "explozii",
-      "exploziile",
-      "patrun+spatiul aerian",
-      "dron",
-      "drone"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Dominic Fritz cere PSD să îi retragă sprijinul generalului AUR Mircia Chelaru\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Articole » Dominic Fritz cere PSD să îi retragă „urgent” sprijinul generalului Mircia Chelaru, un rusofil AUR, din funcția de președinte al Comisiei de apărare din Senat / „Nu există patriotism mai fals decât cel care se îmbracă în tricolor, dar ne pune pe tavă rușilor”\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nDominic Fritz cere PSD să îi retragă „urgent” sprijinul generalului Mircia Chelaru, un rusofil AUR, din funcția de președinte al Comisiei de apărare din Senat / „Nu există patriotism mai fals decât cel care se îmbracă în tricolor, dar ne pune pe tavă rușilor”\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n19 dec. 2026 \r\n\r\n\r\n\r\n\r\nFlorina Adam &bull;\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSursa foto: Ilona Andrei / G4Media.ro\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nPreședintele USR, Dominic Fritz, a cerut sâmbătă PSD să îi retragă „urgent” sprijinul generalului Mircia Chelaru (AUR), președintele Comisiei de apărare din Senat, în contextul informațiilor privind implicarea Rusiei în exploziile…",
-      "stazeno": "2026-12-19T18:32:59.578Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-16c7d11bd75e331a",
-    "zachyceno": "2026-12-19T19:02:52.452Z",
-    "publikovano": "2026-12-19T18:26:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/za-explozemi-v-srbske-tovarne-stoji-podle-usa-ruska-gru-pise-nyt/2917915?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Za explozemi v srbské továrně stojí podle USA ruská GRU, píše NYT",
-    "titulekPuvodni": "Za explozemi v srbské továrně stojí podle USA ruská GRU, píše NYT",
-    "shrnuti": "Washington - Za smrtícími explozemi v srbské továrně na výbušniny nedaleko Bělehradu stojí podle amerických zpravodajců Rusko, konkrétně vojenská tajná služba GRU. Napsal to web amerického deníku The...",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz",
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "exploze",
-      "explozemi",
-      "gru",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Za explozemi v srbské továrně stojí podle USA ruská GRU, píše NYT | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nZa explozemi v srbské továrně stojí podle USA ruská GRU, píše NYT\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n19.12.2026, 19:26 \r\n● aktualizace 19.12., 19:49 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nNásledky výbuchů v srbské továrně na výbušniny nedaleko Bělehradu, 15. prosince 2026. \r\nAP/Uncredited \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nWashington - Za smrtícími explozemi v srbské továrně na výbušniny nedaleko Bělehradu stojí podle amerických zpravodajců Rusko, konkrétně vojenská tajná služba GRU. Napsal to web amerického deníku The New York Times (NYT). Výbuchy, které se odehrály před týdnem v noci na sobotu, si vyžádaly 16 životů…",
-      "stazeno": "2026-12-19T19:02:59.797Z",
       "stav": 200
     }
   }
