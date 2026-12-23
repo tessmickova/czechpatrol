@@ -1303,6 +1303,106 @@
     }
   },
   {
+    "id": "k-5d3b3ab50b9a31b1",
+    "zachyceno": "2026-12-23T14:03:06.919Z",
+    "publikovano": null,
+    "zdroj": {
+      "nazev": "RTL Today (Lucembursko)",
+      "url": "https://today.rtl.lu/news/world/finlands-air-force-says-it-shot-down-suspected-drone-2114222561",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "'Exceptional event' Finland's air force says it shot down suspected drone",
+    "titulekPuvodni": "'Exceptional event' Finland's air force says it shot down suspected drone",
+    "shrnuti": "",
+    "kodZeme": "FI",
+    "zeme": "Finsko",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "shot down",
+      "dron",
+      "drone"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "'Exceptional event': Finland's air force says it shot down suspected drone - RTL Today\n'Exceptional event' Finland's air force says it shot down suspected drone\nAFP\nPublished: 23.12.26 14:43 , Update: 23.12.26 14:46\nA Finnish air force F/A-18 Hornet fighter like one that shot down an unidentified drone on Wednesday\n© LEHTIKUVA/AFP\nA Finnish fighter jet on Wednesday shot down a suspected drone over central Finland, the air force said as officials launched an investigation into the origin of the unmanned aircraft.\nFinland has a 1,340-kilometre (830-mile) border with Russia and joined NATO in 2023 following its neighbour's invasion of Ukraine. There have been several incidents this year when drones have strayed into its territory.\n\"The Finnish Air Force detected and began tracking a likely unmanned aircraft that had entered Finnish airspace, and engaged it with defensive fire in the Havukkamaki area,\" said an air force statement.\nThe drone was shot down at 11:55 am (0955 GMT) about 20 kilometres (13 miles) northeast of the municipality of Pihtipudas, it said.\n\"The incident is being investigated as a suspected violation of territorial sovereignty. The authorities are cordoning off the…",
+      "stazeno": "2026-12-23T14:03:10.249Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-6ef9f4b2dd3b75e2",
+    "zachyceno": "2026-12-23T14:03:10.042Z",
+    "publikovano": "2026-12-23T13:33:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4198259-russian-mass-attack-on-kyiv-kills-five-people-in-podilskyi-district.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian mass attack on Kyiv kills five people in Podilskyi district",
+    "titulekPuvodni": "Russian mass attack on Kyiv kills five people in Podilskyi district",
+    "shrnuti": "Five people were killed in the Podil district of Kyiv as a result of a Russian attack on the afternoon of 23 December.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian mass attack on Kyiv kills five people in Podilskyi district\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 23 December 2026, 16:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nFive people were killed in the Podil district of Kyiv as a result of a Russian attack on the afternoon of 23 December.\nAccording to Ukrinform, Kyiv Mayor Vitalii Klitschko reported this on Telegram .\n\r\n\r\n\r\n\r\n\r\n\r\nHe said that in the Podil district, where a missile struck the road surface and 14 cars were on fire, the blaze had been brought under control.\n\r\n\r\n\r\n\r\n\r\n\r\n&ldquo;According to preliminary information, four people have died,&rdquo; the mayor said.\n\r\n\r\n\r\n\r\n\r\n\r\nRead also: Russia attempts to damage Kyiv Hydroelectric Plant Dam, Sybiha calls on…",
+      "stazeno": "2026-12-23T14:03:10.513Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-2d09396def7b9569",
+    "zachyceno": "2026-12-23T14:03:07.016Z",
+    "publikovano": "2026-12-23T13:32:58.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+    "titulekPuvodni": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+    "shrnuti": "Ex-central bank governor Dejan Šoškić wins nomination as country grapples with aftermath of explosions Nearly two months after its historic election win, the Serbian student movement has nominated a former governor of the country’s central bank, Dejan Šoškić, to become prime minister. The vote, whic",
+    "kodZeme": "RS",
+    "zeme": "Srbsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Serbia’s student movement picks new PM in aftermath of deadly factory blast | Serbia | The Guardian\nSkip to main content Skip to navigation\nA series of blasts at a munitions factory near Belgrade this month killed 20 people. Photograph: AFP/Getty Images\nView image in fullscreen\nA series of blasts at a munitions factory near Belgrade this month killed 20 people. Photograph: AFP/Getty Images\nSerbia’s student movement picks new PM in aftermath of deadly factory blast\nEx-central bank governor Dejan Šoškić wins nomination as country grapples with aftermath of explosions\nNearly two months after its historic election win, the Serbian student movement has nominated a former governor of the country’s central bank, Dejan Šoškić, to become prime minister.\nThe vote, which took place in the early hours of Wednesday, was the latest development in the seismic political shift unfolding in Serbia after the student-led movement won a landslide victory in October’s parliamentary elections.\nSerbia is also grappling with the aftermath of a series of blasts at an explosives factory near Belgrade this month that killed at least 20 people and injured more than 1,700.\nWill Russia attack Europe? Spy…",
+      "stazeno": "2026-12-23T14:03:11.811Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-f2c9e3beff2cb933",
     "zachyceno": "2026-12-23T13:32:35.837Z",
     "publikovano": "2026-12-23T13:31:40.000Z",
@@ -10376,109 +10476,6 @@
     "vyrez": {
       "text": "Investigation reveals French students sent to help Israeli army - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: Disclose reveals French students sent to help Israeli army © france24\n09:24\nVideo content\nVideo\nInvestigation reveals French students sent to help Israeli army\nIssued on: 20/12/2026 - 21:53 Modified: 20/12/2026 - 21:58\nShare\nFrench media outlet Disclose has revealed that French schoolchildren have been helping the Israeli army as part of organised school trips. More than 150 pupils from private Jewish schools receiving French state funding have reportedly volunteered on Israeli military bases since the October 7 attacks. Their tasks included repairing tanks and preparing supplies for soldiers deployed in Gaza. The trips took place during school time, with some of the supervising teachers paid by the French state. French Education Minister Édouard Geffray has ordered an administrative…",
       "stazeno": "2026-12-21T00:02:56.867Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-7396a24d296e636b",
-    "zachyceno": "2026-12-20T21:02:44.361Z",
-    "publikovano": "2026-12-20T20:48:46.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/12/20/france-two-teenagers-charged-over-alleged-plot-to-attack-lfi-hq",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "France: Two teenagers charged over alleged plot to attack LFI HQ",
-    "titulekPuvodni": "France: Two teenagers charged over alleged plot to attack LFI HQ",
-    "shrnuti": "Information revealed in the press has been confirmed by Interior Minister Laurent Nuñez, who says the suspects appear to support ideologies close to the far right and Islamic State.",
-    "kodZeme": "FR",
-    "zeme": "Francie",
-    "kategorie": [
-      "hybridni"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "plot to attack"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "France: Two teenagers charged over alleged plot to attack LFI HQ | Euronews\nAdvertisement\nBy&nbsp Romain Gutkind\nPublished on\n20 December 2026 - 21:48 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nInformation revealed in the press has been confirmed by Interior Minister Laurent Nuñez, who says the suspects appear to support ideologies close to the far right and Islamic State.\nTwo teenagers are confirmed to have been detained in France over an alleged plot to target the headquarters of Jean-Luc Mélenchon's left-wing France Unbowed (LFI) party, including plans to send it poison, newspaper Le Monde reported on Sunday.\nADVERTISEMENT\nADVERTISEMENT\nThat information has been verified by Interior Minister Laurent Nuñez, who says the suspects appear to subscribe to theories close to the ultra-right and to the Islamic State group.\nThe two young men, aged 17 and 18, were placed in pre-trial detention in November, and are accused of having plotted a plan for an attack targeting in particular the headquarters of the radical left party La France Insoumise (LFI). The two defendants under formal investigation are also thought to have…",
-      "stazeno": "2026-12-20T21:02:47.286Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-35b4f8ddf8bc58be",
-    "zachyceno": "2026-12-20T20:03:06.826Z",
-    "publikovano": "2026-12-20T19:39:01.000Z",
-    "zdroj": {
-      "nazev": "la Repubblica (Itálie)",
-      "url": "https://www.repubblica.it/esteri/2026/12/20/news/intervista_rogozin_falco_putin_non_vogliamo_negoziare_pronti_a_usare_atomica_per_prendere_donbass-425813719/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Il falco putiniano: “Non vogliamo negoziare siamo pronti a usare l’atomica per prendere il Donbass”",
-    "titulekPuvodni": "Il falco putiniano: “Non vogliamo negoziare siamo pronti a usare l’atomica per prendere il Donbass”",
-    "shrnuti": "L’ex ambasciatore presso la Nato Rogozin: “In uno scontro nucleare l’Europa perderà, la Russia invece è grande e sopravvivrà",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "nato",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "putin+nato+nuclear",
-      "nato",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Il falco putiniano: “Non vogliamo negoziare siamo pronti a usare l’atomica per prendere il Donbass” - la Repubblica\n\r\n\r\n\r\nPromo Natale\nOfferta 2x1\nScarica l'app\nMenu\nRicerca\nNotifiche\nPromo Natale\nOfferta 2x1\nPromo Natale\nOfferta 2x1\nEdicola\nRedazione\nScriveteci\nEsteri\n20 Dicembre 2026 alle 20:39\n1 minuti di lettura\nAbbonati per leggere anche\nLeggi i commenti",
-      "stazeno": "2026-12-20T20:03:07.711Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ce8486a07557196c",
-    "zachyceno": "2026-12-20T19:32:48.016Z",
-    "publikovano": "2026-12-20T19:19:29.000Z",
-    "zdroj": {
-      "nazev": "Le Monde (Francie)",
-      "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
-    "titulekPuvodni": "EN DIRECT, guerre en Ukraine : Kiev visée par des frappes russes ; le pont de Kerch de nouveau endommagé par des bombardements ukrainiens",
-    "shrnuti": "Des attaques russes, dimanche, contre la capitale ukrainienne ont blessé deux personnes, a fait savoir le maire de la ville, Vitali Klitschko, sur Telegram. L’armée ukrainienne a revendiqué une « attaque massive par drones ukrainiens » du pont de Kertch, en Crimée occupée, proclamant son « but » de ",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "drony"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "dron",
-      "drone"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
-      "stazeno": "2026-12-20T19:32:49.203Z",
       "stav": 200
     }
   }
