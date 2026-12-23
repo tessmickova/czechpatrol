@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { UROVNE } from "../src/lib/skala";
+import { druhZaznamu as pripad, vstupujeDoHodnoceni } from "../src/lib/vstup-hodnoceni";
 import type { CelkovyStav, Incident, MimoradnySignal, Uroven } from "../src/lib/typy";
 
 /*
@@ -61,18 +62,10 @@ export function platneSignaly(signaly: MimoradnySignal[], ted = Date.now()): Mim
 const OKNO_DNI = 14;
 const DEN = 86_400_000;
 
-const pripad = (i: Incident) => (i.druh ?? (i.puvodce ? "pripad" : "reakce"));
 const kdy = (i: Incident) => new Date(i.datumZjisteni ?? i.datumUdalosti).getTime();
 const cislo = (u: Uroven) => UROVNE[u].poradi;
 const PORADI = (Object.keys(UROVNE) as Uroven[]).sort((a, b) => cislo(a) - cislo(b));
 const zDeseti = (u: Uroven) => Math.round((UROVNE[u].poradi / 13) * 10 * 10) / 10;
-
-export function vstupujeDoHodnoceni(i: Incident): boolean {
-  const d = pripad(i);
-  if (d !== "pripad" && d !== "aktualizace") return false;
-  if (i.historicky || i.archivniZaznam) return false;
-  return i.lidskyOvereno === true || i.overeni === "automaticke";
-}
 
 const pripadu = (n: number) => `${n} ${n === 1 ? "případ" : n >= 2 && n <= 4 ? "případy" : "případů"}`;
 

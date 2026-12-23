@@ -138,13 +138,26 @@ export function vystrahyUvodu(s: SnimekPrehledu, kraj: KrajWebu | null, k: Konfi
   return { stav, moje, jinde, cteno, zdroj, ...texty({ stav, moje, vystrahy, jinde, kraj, cteno, ted }) };
 }
 
+/**
+ * Co je v jiných krajích: platí to, teprve začne, nebo je to jen výhled?
+ * „V jiném kraji platí“ stálo i u výhledu, který platnou výstrahou není (23. 12. 2026).
+ */
+export function jindeSlovy(jinde: readonly Pick<VystrahaUvodu, "predbezne" | "zacala">[]): { veta: string; kratce: string } {
+  const vystrahy = jinde.filter((v) => !v.predbezne), plati = vystrahy.filter((v) => v.zacala).length, zacne = vystrahy.length - plati;
+  const kde = (n: number) => `najdete ${n === 1 ? "ji" : "je"} níž.`;
+  if (plati) return { veta: `V jiných krajích ${plati === 1 ? "platí jedna" : plati < 5 ? `platí ${plati}` : `jich platí ${plati}`}, ${kde(plati)}`, kratce: "platí v jiném kraji" };
+  if (zacne) return { veta: `V jiných krajích ${zacne === 1 ? "jedna teprve začne" : zacne < 5 ? `${zacne} teprve začnou` : `${zacne} teprve začne`}, ${kde(zacne)}`, kratce: "začne v jiném kraji" };
+  return { veta: "Pro jiné kraje vydal ČHMÚ předběžné varování, najdete ho níž.", kratce: "výhled v jiném kraji" };
+}
+
 function texty({ stav, moje, vystrahy, jinde, kraj, cteno, ted }: { stav: StavVystrah; moje: VystrahaUvodu[]; vystrahy: VystrahaUvodu[]; jinde: VystrahaUvodu[]; kraj: KrajWebu | null; cteno: string | null; ted: number }): { odpoved: string; doplnek: string } {
   const l = lokalitaKraje(kraj);
   const koho = oblastProKoho(l);
+  /* Bez výmluvy, proč odpověď nemáme; jen kam pro ni. Poslední známé výstrahy se nezatají. */
   if (stav === "neoverime") {
     return {
-      odpoved: "Výstrahy ČHMÚ teď neověříme.",
-      doplnek: `${cteno ? `Naposledy jsme je načetli ${kdyKratce(cteno, ted)}.` : "Zatím se je nepodařilo načíst."} ${moje.length ? "Níž jsou poslední známé, mohly se změnit. " : ""}Aktuální najdete přímo na webu ČHMÚ.`,
+      odpoved: "Aktuální výstrahy najdete na webu ČHMÚ.",
+      doplnek: moje.length ? `Níž jsou poslední známé${cteno ? ` z ${kdyKratce(cteno, ted)}` : ""}, mohly se změnit.` : "Týkají se počasí a povodní.",
     };
   }
   if (stav === "plati") {
@@ -152,13 +165,17 @@ function texty({ stav, moje, vystrahy, jinde, kraj, cteno, ted }: { stav: StavVy
     const plati = vystrahy.some((v) => v.zacala);
     const kolik = vystrahy.length;
     if (!kraj) {
-      const kraju = new Set(vystrahy.flatMap((v) => v.kraje)).size;
+      /* Výstraha bez výčtu krajů platí pro celé Česko, pokud ČHMÚ území neuvedl nejasně. */
+      const kraju = vystrahy.some((v) => !v.kraje.length && !v.uzemiNejasne) ? 14 : new Set(vystrahy.flatMap((v) => v.kraje)).size;
       return {
         odpoved: `${plati ? "Platí" : "Začne platit"} ${kolik === 1 ? "výstraha" : `${kolik} ${kolik < 5 ? "výstrahy" : "výstrah"}`}: ${vycet(jevy)}.`,
         doplnek: kraju ? `Týká se ${kraju === 14 ? "všech krajů" : `${kraju} ${kraju === 1 ? "kraje" : "krajů"}`}. Vyberte svůj kraj a uvidíte jen to, co se týká vás.` : "Vyberte svůj kraj a uvidíte jen to, co se týká vás.",
       };
     }
     const jenCast = vystrahy.every((v) => v.mista.length > 0);
+    /* ČHMÚ neuvedl, kde platí: o zvoleném kraji se nic netvrdí. */
+    const nejasne = vystrahy.every((v) => v.uzemiNejasne && !v.mista.length && !v.kraje.includes(kraj.nazev));
+    if (nejasne) return { odpoved: `${plati ? "Platí" : "Začne platit"} ${kolik === 1 ? "výstraha" : `${kolik} ${kolik < 5 ? "výstrahy" : "výstrah"}`}: ${vycet(jevy)}.`, doplnek: `Jestli i pro ${koho}, ověřte u ČHMÚ.` };
     return {
       odpoved: `Pro ${jenCast ? `část ${oblastCeho(l)}` : koho} ${plati ? "platí" : "začne platit"} ${kolik === 1 ? "výstraha" : `${kolik} ${kolik < 5 ? "výstrahy" : "výstrah"}`}: ${vycet(jevy)}.`,
       doplnek: "Řiďte se zněním ČHMÚ. Rozklikněte výstrahu a uvidíte celý text i doporučení.",
@@ -173,7 +190,7 @@ function texty({ stav, moje, vystrahy, jinde, kraj, cteno, ted }: { stav: StavVy
   if (stav === "jinde") {
     return {
       odpoved: `Pro ${koho} teď ČHMÚ výstrahu nemá.`,
-      doplnek: `V jiných krajích ${jinde.length === 1 ? "platí jedna" : jinde.length < 5 ? `platí ${jinde.length}` : `jich platí ${jinde.length}`}, najdete ${jinde.length === 1 ? "ji" : "je"} níž.`,
+      doplnek: jindeSlovy(jinde).veta,
     };
   }
   return {
@@ -184,8 +201,8 @@ function texty({ stav, moje, vystrahy, jinde, kraj, cteno, ted }: { stav: StavVy
 
 /** Kratší odpověď do panelu Dnes v Česku. */
 export function vystrahyKratce(v: VystrahyUvodu, ted: number): { slovo: string; doplnek: string; pozor: boolean } {
-  const cteno = v.cteno ? `počasí a povodně · čteno ${kdyKratce(v.cteno, ted)}` : "počasí a povodně";
-  if (v.stav === "neoverime") return { slovo: "Teď je neověříme", doplnek: v.cteno ? `naposledy čteno ${kdyKratce(v.cteno, ted)}` : "zatím nenačteno", pozor: true };
+  const cteno = v.cteno ? `počasí a povodně · zkontrolováno ${kdyKratce(v.cteno, ted)}` : "počasí a povodně";
+  if (v.stav === "neoverime") return { slovo: "Na webu ČHMÚ", doplnek: "počasí a povodně", pozor: false };
   const platne = v.moje.filter((x) => !x.predbezne);
   if (platne.length) {
     const p = platne[0];
@@ -193,5 +210,5 @@ export function vystrahyKratce(v: VystrahyUvodu, ted: number): { slovo: string; 
     return { slovo: p.stupen ? `${p.jev}, ${NAZEV_STUPNE[p.stupen].split(",")[0]}` : p.jev, doplnek: `${platnostVystrahy(p, ted)}${dalsich ? ` · a ${dalsich} ${dalsich < 5 ? "další" : "dalších"}` : ""}`, pozor: true };
   }
   if (v.moje.length) return { slovo: "Předběžné varování", doplnek: `${platnostVystrahy(v.moje[0], ted)} · výstraha zatím neplatí`, pozor: true };
-  return { slovo: "Žádná výstraha ČHMÚ", doplnek: v.jinde.length ? `v jiných krajích platí ${v.jinde.length}` : cteno, pozor: false };
+  return { slovo: "Žádná výstraha ČHMÚ", doplnek: v.jinde.length ? jindeSlovy(v.jinde).kratce : cteno, pozor: false };
 }

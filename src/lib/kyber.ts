@@ -156,9 +156,9 @@ export const CO_TO_JE: Record<DruhKyber, { slovo: string; vysvetleni: string }> 
 };
 
 export const TIPY_KYBER = [
-  "Banka, policie ani úřad po vás nikdy nechtějí heslo, PIN ani kód z SMS.",
+  "Banka, policie ani úřad se vás nikdy nezeptají na heslo, PIN ani kód z SMS.",
   "Když zpráva spěchá nebo straší, zastavte se. Spěch je znak podvodu.",
-  "Pochybujete? Zavolejte bance nebo blízkému sami — na číslo, které znáte.",
+  "Pochybujete? Zavolejte bance nebo blízkému sami, na číslo, které znáte.",
 ] as const;
 
 export const ZDROJE_KYBER_POPIS = "Úřady (NÚKIB, Policie ČR, Ministerstvo vnitra) a česká média z jejich vlastních kanálů. Jen veřejné zprávy, nic neskenujeme.";

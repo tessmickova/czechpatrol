@@ -21,6 +21,8 @@ export interface UdalostVypadku {
   nazev: string;
   /** Jedna věta do boxu na úvodu. */
   kratce: string;
+  /** Do dlaždice Úřady na úvodu: co je omezené, dvěma slovy a jednou větou. */
+  popis?: { slovo: string; veta: string };
   od: string;
   stav: "probiha" | "skoncila";
   aktualizovano: string;
@@ -35,7 +37,7 @@ export const NAZVY_STAVU: Record<StavVypadku, string> = {
   nefunguje: "nefunguje",
   omezeno: "omezeno",
   obnoveno: "obnoveno",
-  nejasne: "stav neověřen",
+  nejasne: "ověřte u úřadu",
 };
 
 export function udalostiVypadku(): UdalostVypadku[] {
@@ -47,10 +49,17 @@ export function aktivniVypadek(): UdalostVypadku | null {
   return udalostiVypadku().filter((u) => u.stav === "probiha").sort((a, b) => b.od.localeCompare(a.od))[0] ?? null;
 }
 
+/** Bez aktualizace déle než 14 dní: pořád poslední známý stav, ale ne „teď“. Stejná lhůta jako na úvodu (sluzby-uvodu.ts). */
+export const jeStaryVypadek = (u: Pick<UdalostVypadku, "aktualizovano">, ted = Date.now()): boolean => ted - new Date(u.aktualizovano).getTime() > 14 * 86_400_000;
+
 /** Všech 14 krajů v obvyklém pořadí, ke každému úřady, které výpadek ohlásily. */
 export function podleKraju(u: UdalostVypadku): { kraj: string; urady: UradVypadek[] }[] {
   return KRAJE.map((kraj) => ({ kraj, urady: u.urady.filter((x) => x.kraj === kraj).sort((a, b) => a.obec.localeCompare(b.obec, "cs")) }));
 }
+
+/** Co nejde, první; co už zase funguje, na konec. */
+const PORADI_STAVU: StavVypadku[] = ["nefunguje", "omezeno", "nejasne", "obnoveno"];
+export const podleStavu = (c: readonly CelostatniVypadek[]): CelostatniVypadek[] => [...c].sort((a, b) => PORADI_STAVU.indexOf(a.stav) - PORADI_STAVU.indexOf(b.stav));
 
 export function pocetKraju(u: UdalostVypadku): number {
   return new Set(u.urady.map((x) => x.kraj)).size;

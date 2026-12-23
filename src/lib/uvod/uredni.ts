@@ -1,4 +1,3 @@
-import { datumPraha, kdyKratce } from "../cas";
 import { stavZdroje, type KonfiguraceCerstvosti } from "../prehled/model";
 import type { SnimekPrehledu, ZdrojVeSnimku } from "../prehled/typy";
 
@@ -10,10 +9,13 @@ import type { SnimekPrehledu, ZdrojVeSnimku } from "../prehled/typy";
   to ale znamenalo šestkrát „bez údaje“ jen proto, že od 20. 11. nejde číst
   web Senátu — a že vláda i Sněmovna odpověděly, se nedozvěděl.
 
-  Tady se proto nesčítá do jednoho slova, ale vypíše se obojí: co se podařilo
-  přečíst a co ne, odkdy. „Neověříme“ je položka teprve tehdy, když neodpověděl
-  žádný z jejích úředních zdrojů. Zápor zůstává slabý („nenašli jsme“) i při
-  plném pokrytí: žádný z těch webů není úplný seznam vyhlášení.
+  Položka je bez odpovědi teprve tehdy, když neodpověděl žádný z jejích
+  úředních zdrojů. Zápor zůstává slabý („nenašli jsme“) i při plném pokrytí:
+  žádný z těch webů není úplný seznam vyhlášení.
+
+  Že se nějaký web nepodařilo přečíst, se čtenáři nepíše (23. 12. 2026,
+  provozovatelka: „čtenáře to nezajímá“). Z nepřečteného zdroje ale ani
+  neplyne klid: položka pak místo tvrzení řekne, kde si stav ověřit.
 */
 export type SkupinaUredni = "vyhlaseni" | "omezeni" | "nato";
 
@@ -58,12 +60,6 @@ export const kratceZdroj = (z: Pick<ZdrojVeSnimku, "klic" | "nazev">): string =>
 
 const vycet = (x: string[]) => (x.length <= 1 ? x.join("") : `${x.slice(0, -1).join(", ")} a ${x[x.length - 1]}`);
 
-/** „20. 11.“; rok jen u loňského a staršího. */
-function odKdy(iso: string, ted: number): string {
-  const [d, m, y] = datumPraha(iso).split(". ");
-  return Number(y) === new Date(ted).getFullYear() ? `${d}. ${m}.` : `${d}. ${m}. ${y}`;
-}
-
 /**
  * Které z daných zdrojů se podařilo přečíst a které ne.
  * Zdroj, který automaty trvale odmítá (e-Sbírka, web prezidenta), se mezi
@@ -87,6 +83,16 @@ const NAVESTI: Record<SkupinaUredni, string> = {
   nato: "Aktivaci jsme nenašli",
 };
 
+/**
+ * Co platí, od nejvážnějšího. Mobilizace smí platit jen se stavem ohrožení
+ * nebo válečným stavem, takže sama nahoře nikdy stát nemá. Článek 4 je
+ * porada spojenců, ne opatření pro občana: patří až na konec.
+ */
+export const PORADI_PLATI = ["valecny-stav", "stav-ohrozeni", "mobilizace", "nouzovy-stav", "vycestovani", "hranice", "clanek-5", "clanek-4"];
+const poradiPlati = (klic: string) => { const i = PORADI_PLATI.indexOf(klic); return i < 0 ? PORADI_PLATI.indexOf("clanek-5") : i; };
+/** „Článek 4 NATO: společné porady“ → „článek 4 NATO“; do věty a do dlaždice. */
+export const kratceOpatreni = (nazev: string): string => { const n = nazev.split(":")[0].trim(); return n.charAt(0).toLowerCase() + n.slice(1); };
+
 /** Ve větě v boxu stojí jen úřady, které o stavu země rozhodují; zbytek je u položky. */
 const DO_VETY = ["vlada", "psp", "senat", "mvcr", "army", "mzv", "policie"];
 
@@ -95,7 +101,7 @@ export function uredniPrehled(vstup: readonly UredniVstup[], s: SnimekPrehledu, 
     const { precteno, nejde } = cteniZdroju(p.zdroje, s, k, ted);
     return { ...p, precteno: precteno.map(kratceZdroj), nejde: nejde.map((z) => ({ nazev: kratceZdroj(z), od: z.posledniUspech })) };
   });
-  const plati = polozky.filter((p) => p.plati === true);
+  const plati = polozky.filter((p) => p.plati === true).sort((a, b) => poradiPlati(a.klic) - poradiPlati(b.klic));
   const zbytek = polozky.filter((p) => p.plati !== true);
   const neoverime = zbytek.filter((p) => p.precteno.length === 0);
   const klid = zbytek.filter((p) => p.precteno.length > 0);
@@ -104,29 +110,28 @@ export function uredniPrehled(vstup: readonly UredniVstup[], s: SnimekPrehledu, 
     .filter((g) => g.polozky.length > 0);
 
   const vsechny = [...new Set(vstup.flatMap((p) => p.zdroje))];
-  const { precteno, nejde } = cteniZdroju(vsechny, s, k, ted);
+  const { precteno } = cteniZdroju(vsechny, s, k, ted);
   const casy = precteno.map((z) => z.posledniUspech!).sort();
   const cteno = casy[casy.length - 1] ?? null;
 
   const vetne = (zdroje: ZdrojVeSnimku[]) => DO_VETY.map((klic) => zdroje.find((z) => z.klic === klic)).filter((z): z is ZdrojVeSnimku => Boolean(z));
   const ano = vetne(precteno).map(kratceZdroj);
-  const ne = vetne(nejde).map((z) => `${kratceZdroj(z)}${z.posledniUspech ? ` (od ${odKdy(z.posledniUspech, ted)})` : ""}`);
-  const cteni = `${ano.length ? `Přečteno: ${vycet(ano)}.` : ""}${ne.length ? ` Nejde načíst: ${vycet(ne)}.` : ""}`.trim();
+  const cteni = ano.length ? `Zkontrolováno: ${vycet(ano)}.` : "";
 
-  if (plati.length) return { plati, skupiny, neoverime, cteno, odpoved: `Platí: ${vycet(plati.map((p) => p.nazev.charAt(0).toLowerCase() + p.nazev.slice(1)))}.`, doplnek: cteni };
+  if (plati.length) return { plati, skupiny, neoverime, cteno, odpoved: `Platí: ${vycet(plati.map((p) => kratceOpatreni(p.nazev)))}.`, doplnek: cteni };
   if (!klid.length) {
     return {
       plati, skupiny, neoverime, cteno,
-      odpoved: "Úřední stav teď neověříme.",
-      doplnek: `Weby úřadů se nám nedaří načíst${cteno ? `, naposledy ${kdyKratce(cteno, ted)}` : ""}. Vyhlášení hledejte na webu vlády nebo v České televizi a Českém rozhlasu.`,
+      odpoved: "Vyhlášená opatření najdete na webu vlády.",
+      doplnek: "Hlásí je i Česká televize a Český rozhlas.",
     };
   }
   return { plati, skupiny, neoverime, cteno, odpoved: "Žádné mimořádné opatření jsme na úředních webech nenašli.", doplnek: cteni };
 }
 
 /** Kratší odpověď do panelu Dnes v Česku. */
-export function uredniKratce(u: UredniPrehled, ted: number): { slovo: string; doplnek: string; pozor: boolean } {
-  if (u.plati.length) return { slovo: `Platí: ${vycet(u.plati.map((p) => p.nazev.charAt(0).toLowerCase() + p.nazev.slice(1)))}`, doplnek: "podrobnosti a zdroj níž", pozor: true };
-  if (!u.skupiny.length) return { slovo: "Teď ho neověříme", doplnek: u.cteno ? `naposledy čteno ${kdyKratce(u.cteno, ted)}` : "úřední weby nejdou načíst", pozor: true };
+export function uredniKratce(u: UredniPrehled): { slovo: string; doplnek: string; pozor: boolean } {
+  if (u.plati.length) return { slovo: `Platí: ${vycet(u.plati.map((p) => kratceOpatreni(p.nazev)))}`, doplnek: "podrobnosti a zdroj níž", pozor: true };
+  if (!u.skupiny.length) return { slovo: "Na webu vlády", doplnek: "nouzový stav, mobilizace, hranice", pozor: false };
   return { slovo: "Nic vyhlášeného jsme nenašli", doplnek: "nouzový stav, mobilizace, hranice", pozor: false };
 }

@@ -54,11 +54,13 @@
       "Spočítejte si, jak dlouho domácnost vydrží bez proudu a vody, a doplňte, co chybí."
     ],
     "kdyzNastane": [
-      "Při výpadku nevolejte na 112; tísňové linky jsou pro ohrožení života. Poruchu hlaste dodavateli.",
-      "Poslouchejte informace z krizového vysílání Českého rozhlasu a České televize a z kanálu obce; kmitočty najdete výše.",
-      "Při hlášeném výpadku uvařte vodu do termosek. Svíčky nechte hořet jen pod dozorem. Když potřebujete zapnout vařič nebo nouzové topení, vždy zároveň větrejte — hrozí otrava oxidem uhelnatým."
+      "Kvůli samotnému výpadku nevolejte na 112; tísňové linky jsou pro ohrožení života, zdraví nebo majetku. Poruchu hlaste dodavateli.",
+      "Poslouchejte informace z krizového vysílání Českého rozhlasu a České televize a z kanálu obce; kmitočty najdete v části Co naladit.",
+      "Při hlášeném výpadku uvařte vodu do termosek. Svíčky nechte hořet jen pod dozorem.",
+      "Elektrocentrálu, gril ani kempingový vařič nepoužívejte uvnitř, hrozí otrava oxidem uhelnatým. Když zapnete nouzové topení, vždy větrejte. Při bolesti hlavy, závratích nebo nevolnosti jděte ven a volejte 155."
     ],
     "odkazy": [
+      { "nazev": "Policie ČR: oxid uhelnatý", "url": "https://policie.gov.cz/clanek/priduseni-plynovou-karmou.aspx" },
       { "nazev": "Hasičský záchranný sbor ČR", "url": "https://www.hzscr.cz/" },
       { "nazev": "Kalkulačka odolnosti", "url": "/odolnost/" },
       { "nazev": "Průvodce připraveností", "url": "/pripravenost/" }
@@ -92,7 +94,7 @@
     "signaly": "podvod|data",
     "typ": "podvod",
     "predem": [
-      "Pamatujte: banka, policie ani úřad po vás nikdy nechtějí heslo, PIN ani kód z SMS.",
+      "Pamatujte: banka, policie ani úřad se vás nikdy nezeptají na heslo, PIN ani kód z SMS.",
       "Domluvte si s blízkými slovo, kterým se poznáte, když přijde „nutná“ žádost o peníze.",
       "Pro každou důležitou službu si nastavte jiné heslo a dvoufázové ověření; jedno uniklé heslo pak neotevře ostatní účty."
     ],

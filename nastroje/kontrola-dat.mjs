@@ -21,6 +21,7 @@ import { jeJenProjev, jeSankcionovane, nalepkyVTextu } from "./zasady-textu.mjs"
 import { zkontrolujZaznam } from "./bezpecnost-obsahu.mjs";
 import { chybySouhrnu } from "./souhrn-situace.mjs";
 import { klicAdresy } from "./klic-adresy.mjs";
+import { frontyUdalosti } from "./fronty.mjs";
 import { podobnaUdalost } from "./podobna-udalost.mjs";
 import { jeFalesnaRedakce, nezavisleRedakce, potrebnychRedakci } from "./napadane-redakce.mjs";
 
@@ -86,6 +87,9 @@ for (const i of incidenty) {
   }
   if (d === "pripad" && !sUrl) varovani.push(`${i.slug}: případ bez zdroje s URL${i.archivniZaznam ? " (označen jako archivní)" : ""}`);
   if (!i.lidskyOvereno && !i.overeni) varovani.push(`${i.slug}: neprošel lidskou kontrolou — na webu se nezobrazí`);
+  /* Úvod skládá mapu a dlaždice z oblastí. Doložený případ bez oblasti by na nich nebyl vidět (23. 12. 2026). */
+  if (d === "pripad" && i.overeni !== "neovereno" && Date.now() - new Date(i.datumUdalosti).getTime() < 30 * 86_400_000 && !frontyUdalosti({ kategorie: i.kategorie, titulek: i.kratkyTitulek || i.titulek, sluzby: i.sluzby }).length)
+    varovani.push(`${i.slug}: nepatří do žádné oblasti úvodu, mapa ani dlaždice ho neukážou — doplň kategorii`);
   for (const z of i.zdroje ?? []) if (z.url && !/^https?:\/\//.test(z.url)) chyby.push(`${i.slug}: zdroj „${z.nazev}“ má neplatnou adresu`);
   // Neznámý typ zdroje shodí sestavení webu (30. 9. 2026, „uredni“ místo „primary“).
   for (const z of i.zdroje ?? []) if (!["primary", "wire", "media", "local", "analysis", "social"].includes(z.typ)) chyby.push(`${i.slug}: zdroj „${z.nazev}“ má neznámý typ „${z.typ}“`);

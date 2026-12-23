@@ -4,7 +4,7 @@ import { Ikona, type NazevIkony } from "./ikony";
 import { IkonaKruh } from "./widgety";
 
 /*
-  Stavebnice boxů (22. 12. 2026, docs/DASHBOARD.md, část 3).
+  Stavebnice boxů (22. 12. 2026, docs/DASHBOARD.md, část 5).
 
   Jeden box odpovídá na jednu otázku člověka. Pořadí uvnitř je pevné:
   nadpis běžnou větou, odpověď, z čeho to víme, řádky oddělené linkou

@@ -31,9 +31,11 @@ export interface PolozkaSeznamu {
 export interface Seznam { klic: KlicSeznamu; nazev: string; popis: string; zdroj: { nazev: string; url: string } | null; polozky: PolozkaSeznamu[] }
 export type KlicSeznamu = "72h" | "rozsireny" | "ai";
 
-const DATA = seznamyData as unknown as { verze: string; hrozby: Record<Hrozba, string>; seznamy: Record<KlicSeznamu, Omit<Seznam, "klic">> };
+const DATA = seznamyData as unknown as { verze: string; hrozby: Record<Hrozba, string>; kdyz: Record<Hrozba, string>; seznamy: Record<KlicSeznamu, Omit<Seznam, "klic">> };
 
 export const NAZVY_HROZEB = DATA.hrozby;
+/** Kdy se věc hodí, do věty „hodí se, když…“ (23. 12. 2026): „když hrozí výpadek vody“ znělo jako předpověď. */
+export const KDYZ_HROZBA = DATA.kdyz;
 export const VERZE_SEZNAMU = DATA.verze;
 export const PORADI_SEZNAMU: KlicSeznamu[] = ["72h", "rozsireny", "ai"];
 

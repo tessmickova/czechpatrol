@@ -27,6 +27,15 @@ export function datumPraha(iso: string): string {
   return `${c.d}. ${c.m}. ${c.y}`;
 }
 
+/** „20. 12.“; rok jen když není letošní. Rok je pražský: na Silvestra po jedenácté večer je v UTC ještě ten starý. */
+export function denPraha(iso: string, ted = Date.now()): string {
+  const den = datumPraha(iso);
+  return den.endsWith(` ${casti(new Date(ted)).y}`) ? den.slice(0, -5) : den;
+}
+
+/** „20. 11.“ se v textu nesmí rozlomit do dvou řádků. */
+export const pevneDatum = (t: string): string => t.replace(/(\d{1,2})\. (\d{1,2})\./g, "$1.\u00A0$2.");
+
 export function datumCasPraha(iso: string): string {
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return iso;

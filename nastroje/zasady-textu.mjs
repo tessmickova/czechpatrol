@@ -105,6 +105,7 @@ const NAZOR = [
   "řeší dobře", "řeší špatně", "zvládl", "nezvládl", "selhal", "selhala", "selhání", "ostuda", "skandál", "lže", "lhal", "lhala",
   "pozdě?", "optimální", "není připraven", "nejsou připraven", "nepřipraven", "něco jiného", "tvrdí opak",
   "kritizuje", "kritizoval", "kritizovala", "kritika", "obviňuje", "očerň", "odstoupení", "rezignaci", "demisi", "nedůvěr", "hádk", "spor o", "přestřelk", "vysmál", "posmív",
+  "důvodem odvolání", "důvod odvolání", // spor o to, proč byl kdo odvolán (22. 12. 2026); samo odvolání je rozhodnutí a projde
   "nesabotuje", "sabotuje přípravu", "spory mezi", "spor mezi", "nést odpovědnost", "nechce nést",
   // názorové rubriky (21. 12. 2026: „Pointa N: Je mimo mísu Babiš, nebo odvolaný šéf kyberúřadu?“)
   "pointa n", "komentář:", "glosa:", "názor:", "sloupek:",
@@ -141,6 +142,60 @@ const STAV = ["obnoven", "zprovozn", "funguj", "nefunguj", "nesouvis", "souvisí
 */
 const O_SOBE = /(^|[^\p{L}])(mi|mě|mně|jsem|můj|moje|mého)(?=[^\p{L}]).*,\s*(říká|řekl|řekla|tvrdí|uvedl|uvedla|prohlásil|prohlásila|míní)(?=[^\p{L}])/u;
 
+/*
+  Fakt a za ním výrok politika v uvozovkách („Vláda odvolala šéfa NÚKIB. ‚Úřad
+  měl být mnohem aktivnější,‘ tvrdí Babiš po kyberútoku“, 22. 12. 2026).
+  Jako samostatná zpráva projde — fakt v ní je. Pod záznamem, který ten fakt
+  už nese, by z ní zbyl jen spor, proto se tam nevypisuje (radky.ts).
+  Výrok o tom, co se stalo („‚Systémy jsou obnoveny,‘ řekl Metnar“), projde.
+*/
+const CITACE_A_KDO = /[„“"‚‘'][^„“"‚‘']{8,}[“”"‘’',.!?]+\s*(tvrdí|říká|řekl|řekla|uvedl|uvedla|prohlásil|prohlásila|míní|napsal|napsala|vzkázal|vzkázala)\s+\p{Lu}/u;
+export function jeVyrokSCitaci(titulek) {
+  const puvodni = String(titulek ?? "").normalize("NFC");
+  const m = puvodni.match(CITACE_A_KDO);
+  if (!m) return false;
+  const citace = normal(m[0]);
+  return !STAV.some((x) => citace.includes(x)) && !SLOVESA_CINU.some((x) => citace.includes(x));
+}
+
+/*
+  Kdo za tím stojí, bez protistrany (23. 12. 2026). „Za výbuchy stojí ruská
+  GRU“ jako věta pod řádkem „příčina se vyšetřuje“ zní jako hotová věc. Komu
+  se útok připisuje, kdo to říká a co na to druhá strana, má říct záznam,
+  kde je místo na obě. Platí pro kterýkoli stát. Stejně tak nálepka o člověku.
+*/
+const STAT_V_TITULKU = "(?<!\\p{L})(rusk|rus(?:i|ové|ům|ů|y)(?!\\p{L})|moskv|kreml|gru(?!\\p{L})|fsb(?!\\p{L})|čín|běloru|írán|ukrajin|americk|usa(?!\\p{L})|izrael)";
+/* Stát jako ten, kdo to udělal: „nařídila Moskva“, „provedla ruská GRU“. „Provedla razii v ruském středisku“ ne. */
+const STAT_JAKO_PACHATEL = "(?<!\\p{L})(?:(?:rusko|rusi|rusové|moskva|kreml|gru|fsb|čína|číňané|írán|íránci|bělorusko|ukrajina|ukrajinci|usa|izrael)(?!\\p{L})|(?:rus|čín|bělorus|ukrajin|íráns|americ|izrael)\\p{L}* (?:gru|fsb|tajn|zpravodaj|rozvěd|agent|voják|hacker|služb|drony|letadl))";
+const SLOVESO_UTOKU = "(?:provedl|naplánoval|zosnoval|spáchal|zorganizoval|nařídil|vyslal|objednal|poslal)\\p{L}*";
+const OBVINENI_STATU = new RegExp([
+  /* „Rusko stojí za výbuchy“, „za výbuchy stojí (byly, jsou) … GRU“ — v obou pořadích */
+  `(stoj[ií]|stál[aoiy]?|byl[aoiy]?|jsou|je|vid[ií]\\p{L}*) za [^,]{0,60}${STAT_V_TITULKU}`,
+  `${STAT_V_TITULKU}\\p{L}*[^,]{0,40}(stoj[ií]|stál[aoiy]?) za`,
+  `(?<!\\p{L})za [^,]{3,60} (stoj[ií]|stál[aoiy]?|byl[aoiy]?|jsou|je|vid[ií]\\p{L}*) [^,]{0,60}${STAT_V_TITULKU}`,
+  `(vin[ií]|obviňuj|obvinil|ukazuj\\p{L}* na|připisuj|podezřív|podezír|podozriev)\\p{L}* [^,]{0,30}${STAT_V_TITULKU}`,
+  `na svědomí [^,]{0,30}${STAT_V_TITULKU}|${STAT_V_TITULKU}\\p{L}*[^,]{0,30} na svědomí`,
+  `${SLOVESO_UTOKU} ${STAT_JAKO_PACHATEL}`,
+  `stop[ay] (vede|vedou|míří|směřuj\\p{L}*) (do|k|ke|na) ${STAT_V_TITULKU}`,
+  /* tajné služby a jejich „sabotáže“ jako jméno státu s činností */
+  `(?<!\\p{L})(rusk|čínsk|bělorusk|ukrajinsk|americk|íránsk|izraelsk)\\p{L}* (gru(?!\\p{L})|fsb(?!\\p{L})|tajn|zpravodajsk|rozvěd|vojensk\\p{L}* rozvěd|agent|špion|sabot)`,
+  `(na příkaz|na pokyn|na rozkaz|objednávk\\p{L}*|z pokynu) [^,]{0,20}${STAT_V_TITULKU}`,
+].join("|"), "iu");
+/* Popření bez obvinění nedává smysl („Důrazně to odmítáme. Rusko na výbuchu podíl nemělo“): obojí je v záznamu vedle sebe. */
+const POPRENI_STATU = new RegExp(`^(?=.*${STAT_V_TITULKU})(?=.*(útok|výbuch|exploz|sabot|žhář|obvin|podíl|zapojen)).*(odmít|popír|popřel|nemá nic společného|podíl\\p{L}*[^,]{0,25}(neměl|nemá)|nestojí za|nestál)`, "iu");
+/* Rozhodnutí soudu nebo vlády o člověku je věc, která se stala: „Česko vyhostilo dva ruské agenty“. */
+const URADNI_KROK = /(vyhost|vypov[íě]|odsoud|odsouz|soud\p{L}* poslal)\p{L}* [^,]{0,25}(?<!\p{L})(rusk|čínsk|bělorusk|ukrajinsk|americk|íránsk|izraelsk)\p{L}* (agent|špion|diplomat|zpravodaj)/iu;
+const NALEPKA_O_CLOVEKU = /(^|[^\p{L}])(fanati|šílen(ec|ce|ci)|blázn|maniak|zrůd|psychopat)/iu;
+
+/** Titulek připisuje útok státu nebo nálepkuje člověka: do věty pod řádkem nepatří, do záznamu s oběma stranami ano. */
+export function jePripsaniNeboNalepka(titulek) {
+  const t = String(titulek ?? "").normalize("NFC");
+  return (OBVINENI_STATU.test(t) && !URADNI_KROK.test(t)) || POPRENI_STATU.test(t) || NALEPKA_O_CLOVEKU.test(t);
+}
+
+/** Předpověď („Kyberútoků bude rychle přibývat, varuje NÚKIB“) není nic, co by se s událostí stalo; pod řádek nepatří (23. 12. 2026). */
+export const jePredpoved = (titulek) => /(^|[^\p{L}])(bude|budou|can|could|will|may) (\p{L}+ ){0,2}(přibýv|pokračov|růst|sílit|opakovat|příst|increase|continue|grow)/iu.test(String(titulek ?? ""));
+
 /** Titulek je politický názor, spor, hodnocení nebo komentář — ne to, co se stalo. */
 export function jePolitickyNazor(titulek) {
   const t = normal(titulek);
@@ -176,6 +231,37 @@ export function jeJenProjev(titulek) {
   const rec = SLOVESA_RECI.some((s) => t.includes(s));
   if (!rec) return false;
   return !SLOVESA_CINU.some((s) => t.includes(s));
+}
+
+/*
+  Pracovní poznámky ověřovatele (23. 12. 2026). V „Co zatím není známo“ stálo
+  u čtyřiceti záznamů „původní odkaz kandidáta jsem neotevřel“ nebo „vrátil
+  HTTP 403“. To je zápisník, ne informace: čtenáři nepomůže a záznam shodí.
+  Do textu pro čtenáře smí jen to, co z poznámky plyne — že údaje jsou
+  z médií, která úřad citují. V datech poznámka zůstává, kvůli kontrole.
+*/
+const PRACOVNI = /neotevřel|(nepodařilo|nešlo) (se )?(ho |ji |je )?(otevřít|načíst|přečíst)|nejde (otevřít|načíst)|HTTP \d{3}|odkaz\p{L}* kandidáta|\(kandidát\)|ověřovatel|deduplikac|paywall|přímou adresu|doloženy přímým odkazem/iu;
+const Z_MEDII = /(údaje jsou|informace je převzat\p{L}*|vše je) z [^;.]{0,60}(redakc|médi|cituj)|údaje jsou z Novin/iu;
+const Z_MEDII_VETA = (t) => (/úřady citují|citujících úřed/i.test(t) ? "Údaje jsou z médií, která citují úřady." : "Údaje jsou z médií, ne přímo od úřadů.");
+
+/** Je v poznámce řeč o tom, jak se zdroj (ne)podařilo otevřít? Hlídá i kontrola dat. */
+export function jePracovniPoznamka(text) {
+  return PRACOVNI.test(String(text ?? ""));
+}
+
+/** „Co zatím není známo“ bez pracovních poznámek; prázdné, když nic jiného neneslo. */
+export function bezPracovnichPoznamek(neznameho) {
+  const ven = [];
+  for (const puvodni of neznameho ?? []) {
+    if (!jePracovniPoznamka(puvodni)) { ven.push(puvodni); continue; }
+    if (Z_MEDII.test(puvodni)) { ven.push(Z_MEDII_VETA(puvodni)); continue; }
+    const text = puvodni
+      .replace(/ \(kandidát\)/g, "").replace(/ na otevřené stránce/g, "")
+      .split(/;\s+/).map((c) => c.replace(/,\s+[^,]*neotevřel[^,.;]*/g, ""))
+      .filter((c) => c.trim() && !jePracovniPoznamka(c)).join("; ").trim().replace(/[.;,]*$/, "");
+    if (text) ven.push(`${text}.`);
+  }
+  return [...new Set(ven)];
 }
 
 /** Pokyny pro model — přidávají se ke každému zadání, které píše text pro čtenáře. */

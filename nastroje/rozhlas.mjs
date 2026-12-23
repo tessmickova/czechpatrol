@@ -1269,8 +1269,8 @@ export function sestavKyber(snimek, volba) {
   if (volba.duvod === "vlna") {
     return [
       "🛡 <b>Internet v Česku: probíhá vlna útoků</b>",
-      "Některé weby úřadů a firem se teď mohou načítat pomalu nebo vůbec. Peníze ani data tím ohrožené nejsou — weby jsou jen přetížené.",
-      "Pozor na podvodníky: banka ani policie po vás nikdy nechtějí heslo, PIN ani kód z SMS.",
+      "Některé weby úřadů a firem se teď mohou načítat pomalu nebo vůbec.",
+      "Pozor na podvodníky: banka ani policie se vás nikdy nezeptají na heslo, PIN ani kód z SMS.",
       ...(zdroj ? [`Zdroj: ${esc(zdroj.vydavatel ?? "zpráva médií")}`] : []),
       `Podrobnosti: ${WEB}/#internet`,
     ].join("\n");

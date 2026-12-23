@@ -33,10 +33,16 @@ export interface SluzbaVstup {
   /** Co u služby sledujeme. */
   detail: string;
   zdroje: string[];
+  /** Kde si stav ověřit přímo u úřadu nebo provozovatele. */
+  odkazy?: { nazev: string; url: string }[];
 }
+
+/** Čeho se hlášení týká, slovy člověka: „omezený velkoobchod“ a k tomu věta. Bez něj zbývá jen „hlášení“. */
+export interface PopisSluzby { slovo: string; veta: string }
 
 export interface VypadekVstup {
   aktualizovano: string;
+  popis?: PopisSluzby;
   /** Celostátní služby, které člověk zapsal jako omezené nebo nefunkční. */
   omezene: string[];
 }
@@ -46,12 +52,15 @@ export interface SouvislostVstup {
   titulek: string;
   kam: string;
   kdy: string;
+  popis?: Partial<Record<KlicSluzby, PopisSluzby>>;
 }
 
 export interface SluzbaUvodu extends SluzbaVstup {
   ton: "vazne" | "pozor" | "klid" | "nevime";
   slovo: string;
   doplnek: string;
+  /** Do dlaždice a do věty nad ní; jen když ho člověk zapsal. */
+  popis: PopisSluzby | null;
   souvislosti: SouvislostVstup[];
   precteno: string[];
   nejde: string[];
@@ -87,15 +96,17 @@ export function prehledSluzeb(v: {
     const souvislosti = v.souvislosti
       .filter((x) => x.sluzby.includes(p.klic) && ted - new Date(x.kdy).getTime() <= OKNO_SOUVISLOSTI)
       .sort((a, b) => b.kdy.localeCompare(a.kdy));
-    const zaklad = { ...p, souvislosti, precteno: precteno.map(kratceZdroj), nejde: nejde.map(kratceZdroj) };
+    const zaklad = { ...p, popis: null, souvislosti, precteno: precteno.map(kratceZdroj), nejde: nejde.map(kratceZdroj) };
     if (p.stav === "narusen") return { ...zaklad, ton: "vazne", slovo: "narušeno", doplnek: souvislosti[0]?.titulek ?? "podle úředního zdroje" };
     if (p.stav === "sledujeme") return { ...zaklad, ton: "pozor", slovo: "ověřujeme hlášení", doplnek: souvislosti[0]?.titulek ?? "zmínka na webu úřadu" };
-    if (p.klic === "urady" && v.vypadek?.omezene.length) return { ...zaklad, ton: "pozor", slovo: "zčásti omezené", doplnek: `${v.vypadek.omezene.join(", ")}. Stav k ${den(v.vypadek.aktualizovano)}` };
+    /* Přehled výpadků vede člověk. Po čtrnácti dnech bez změny z něj neplyne, že něco nejde, ale ani že už jde: dlaždice pošle ověřit. */
+    if (p.klic === "urady" && v.vypadek?.omezene.length && ted - new Date(v.vypadek.aktualizovano).getTime() > OKNO_SOUVISLOSTI && !souvislosti.length) return { ...zaklad, ton: "nevime", slovo: "kde ověřit", doplnek: "" };
+    if (p.klic === "urady" && v.vypadek?.omezene.length && ted - new Date(v.vypadek.aktualizovano).getTime() <= OKNO_SOUVISLOSTI) return { ...zaklad, popis: v.vypadek.popis ?? null, ton: "pozor", slovo: "zčásti omezené", doplnek: `${v.vypadek.omezene.join(", ")}. Stav k ${den(v.vypadek.aktualizovano)}` };
     const signal = v.signaly?.[p.klic] ?? [];
     if (signal.length) return { ...zaklad, ton: "pozor", slovo: "výpadek u provozovatele", doplnek: `hlásí ${vycet(signal)}` };
-    if (souvislosti.length) return { ...zaklad, ton: "pozor", slovo: "související událost", doplnek: `${souvislosti[0].titulek} · ${den(souvislosti[0].kdy)}` };
+    if (souvislosti.length) return { ...zaklad, popis: souvislosti[0].popis?.[p.klic] ?? null, ton: "pozor", slovo: "související událost", doplnek: `${souvislosti[0].titulek} · ${den(souvislosti[0].kdy)}` };
     // Úřady nemají vlastní stavový zdroj: bez výpadku se o nich nic netvrdí, řádek se neukáže.
-    if (p.klic !== "urady" && !precteno.length) return { ...zaklad, ton: "nevime", slovo: "teď neověříme", doplnek: nejde.length ? `nejde načíst: ${vycet(nejde.map(kratceZdroj))}` : "nemáme veřejný zdroj" };
+    if (p.klic !== "urady" && !precteno.length) return { ...zaklad, ton: "nevime", slovo: "kde ověřit", doplnek: "" };
     return { ...zaklad, ton: "klid", slovo: "bez hlášení", doplnek: "" };
   });
 
@@ -110,7 +121,7 @@ export function prehledSluzeb(v: {
   const cteno = casy[casy.length - 1] ?? null;
 
   if (!precteno.length && !hlasene.length) {
-    return { hlasene, klidne, neoverime, cteno, odpoved: "Stav služeb teď neověříme.", doplnek: "Weby úřadů a provozovatelů se nám nedaří načíst." };
+    return { hlasene, klidne, neoverime, cteno, odpoved: "Stav služeb ověříte u jejich provozovatelů.", doplnek: "Odkazy jsou u každé z nich." };
   }
   const n = videt.length;
   return {
@@ -124,8 +135,8 @@ export function prehledSluzeb(v: {
 
 /** Kratší odpověď do panelu Dnes v Česku. */
 export function sluzbyKratce(p: PrehledSluzeb): { slovo: string; doplnek: string; pozor: boolean } {
-  const klid = p.klidne.map((x) => x.veVete);
-  if (p.hlasene.length) return { slovo: `Hlášení: ${p.hlasene.map((x) => x.veVete).join(", ")}`, doplnek: klid.length ? `${vycet(klid.slice(0, 3))} bez hlášení` : "podrobnosti níž", pozor: true };
-  if (!klid.length) return { slovo: "Teď je neověříme", doplnek: "weby úřadů nejdou načíst", pozor: true };
+  const klid = p.klidne.map((x) => x.veVete), vety = p.hlasene.flatMap((x) => x.popis?.veta ?? []);
+  if (p.hlasene.length) return { slovo: `Hlášení: ${vycet(p.hlasene.map((x) => x.veVete))}`, doplnek: vety.length ? vety.join(", ") : klid.length ? `${vycet(klid.slice(0, 3))} bez hlášení` : "podrobnosti níž", pozor: true };
+  if (!klid.length) return { slovo: "U provozovatelů", doplnek: "elektřina, plyn, banky, sítě", pozor: false };
   return { slovo: "Bez hlášeného omezení", doplnek: vycet(klid.slice(0, 4)), pozor: false };
 }

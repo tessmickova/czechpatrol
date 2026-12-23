@@ -4,11 +4,15 @@
     {
       "klic": "mv-kyberutok-2026-12",
       "nazev": "Kyberútok na ministerstvo vnitra",
-      "kratce": "Doklady a evidence obyvatel na úřadech znovu fungují (12. 12.); Portál občana a eDoklady se postupně zpřístupňují.",
+      "kratce": "Doklady, Portál občana i eDoklady znovu fungují. Omezené zůstávají služby pro cizince.",
+      "popis": {
+        "slovo": "omezené služby pro cizince",
+        "veta": "doklady úřady vyřizují"
+      },
       "od": "2026-12-10",
       "stav": "probiha",
-      "aktualizovano": "2026-12-13T06:28:21.298Z",
-      "shrnuti": "Ministerstvo vnitra 10. 12. večer po zjištěném kybernetickém útoku preventivně odpojilo své informační systémy. V sobotu 12. 12. ministr Metnar oznámil, že systémy evidence obyvatel, občanských a řidičských průkazů a pasů jsou plně obnoveny a funguje i Czech POINT. Portál občana, Portál veřejné správy a eDoklady Digitální a informační agentura od soboty postupně zpřístupňuje.",
+      "aktualizovano": "2026-12-23T08:55:00.000Z",
+      "shrnuti": "Ministerstvo vnitra 10. 12. večer kvůli kyberútoku odpojilo své systémy. Doklady úřady vyřizují znovu od soboty 12. 12., další služby měly podle ministerstva od pondělí 14. 12. fungovat normálně. Omezené zůstávají služby pro cizince a web ministerstva. Únik osobních údajů se podle ministra v prvních dnech nepotvrdil, vyšetřování pokračuje.",
       "kontakt": {
         "nazev": "Krizová linka ministerstva vnitra",
         "telefon": "950 819 500",
@@ -43,52 +47,71 @@
         {
           "klic": "portaly",
           "nazev": "Portál občana, Portál veřejné správy, eDoklady",
-          "stav": "omezeno",
+          "stav": "obnoveno",
           "kde": "na internetu a v aplikaci",
-          "coDelat": "Od soboty 12. 12. se postupně zpřístupňují. Když něco ještě nejde, zkuste to později.",
+          "coDelat": "Podle ČTK jsou znovu v provozu. Když vám něco nejde, zkuste to později nebo zajděte na úřad.",
           "zdroje": [
             {
-              "nazev": "Novinky — Po kybernetickém útoku se postupně zpřístupňují státní weby",
-              "url": "https://www.novinky.cz/clanek/domaci-uzivatelum-se-po-kybernetickem-utoku-postupne-zpristupnuji-portaly-obcana-a-verejne-spravy-40613557"
+              "nazev": "ČT24 — Služby omezené kvůli kyberútoku budou od pondělí fungovat normálně, sdělilo vnitro",
+              "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sluzby-omezene-kvuli-kyberutoku-budou-od-pondeli-fungovat-normalne-sdelilo-vnitro-380450"
+            },
+            {
+              "nazev": "E15 — Kyberútok na ministerstvo vnitra: většina systémů opět funguje",
+              "url": "https://www.e15.cz/domaci/vetsina-systemu-ministerstva-vnitra-jiz-po-kybernetickem-utoku-opet-funguje-1438036"
             },
             {
               "nazev": "ČTK — DIA: Po útoku se zpřístupňují portály občana, veřejné správy, eDoklady",
               "url": "https://www.ceskenoviny.cz/zpravy/dia-po-utoku-se-zpristupnuji-portaly-obcana-verejne-spravy-edoklady/2913857"
+            }
+          ]
+        },
+        {
+          "klic": "cizinci",
+          "nazev": "Služby pro cizince (pobyty, víza, dočasná ochrana)",
+          "stav": "omezeno",
+          "kde": "krizová pracoviště v Praze, Brně a Plzni",
+          "coDelat": "Vyřizují se jen neodkladné věci. Pobyty: 950 819 311, dočasná ochrana: 950 819 322, pondělí až čtvrtek 8:00–16:00, pátek 8:00–14:00. Další pracoviště v krajích se mají otevírat postupně, jejich seznam a otevírací dobu má Informační portál pro cizince.",
+          "zdroje": [
+            {
+              "nazev": "Ministerstvo vnitra — Krizová pracoviště pro cizince",
+              "url": "https://mv.gov.cz/_vypadek/krizova-pracoviste-pro-cizince.html",
+              "uredni": true
             },
             {
-              "nazev": "ČT24 — Kvůli útoku na weby vnitra jsou nedostupné i stránky policie či Portál občana",
-              "url": "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382"
+              "nazev": "ČTK — Vnitro: Pro cizince jsou otevřeny tři pobočky, informace k volbám jsou na webu",
+              "url": "https://www.ceskenoviny.cz/zpravy/vnitro-pro-cizince-jsou-otevreny-tri-pobocky-informace-k-volbam-jsou-na-webu/2918344"
+            },
+            {
+              "nazev": "Seznam Zprávy — Ministerstvo vnitra po kyberútoku otevřelo pro cizince tři náhradní pobočky",
+              "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-vnitra-otevrelo-pro-cizince-tri-krizova-pracoviste-323493"
             }
           ]
         },
         {
           "klic": "weby-mv",
-          "nazev": "Weby ministerstva vnitra, policie a hasičů",
-          "stav": "nejasne",
+          "nazev": "Web ministerstva vnitra",
+          "stav": "omezeno",
           "kde": "na internetu",
-          "coDelat": "Státní weby se od soboty 12. 12. postupně zpřístupňují; jak jsou na tom weby ministerstva, policie a hasičů, jsme neověřili. Policie a hasiči pracují normálně a tísňové linky fungují.",
+          "coDelat": "Běží provizorně a najdete na něm jen část obsahu. Tísňových linek ani práce policistů a hasičů se útok podle ministerstva nedotkl.",
           "zdroje": [
             {
-              "nazev": "Novinky — Po kybernetickém útoku se postupně zpřístupňují státní weby",
-              "url": "https://www.novinky.cz/clanek/domaci-uzivatelum-se-po-kybernetickem-utoku-postupne-zpristupnuji-portaly-obcana-a-verejne-spravy-40613557"
-            },
-            {
-              "nazev": "Novinky — Česko je po útoku hackerů ochromené",
-              "url": "https://www.novinky.cz/clanek/internet-a-pc-bezpecnost-ochromene-cesko-40613283"
-            },
-            {
-              "nazev": "Ekonomický deník — Kyberútok vypnul weby ministerstva vnitra",
-              "url": "https://ekonomickydenik.cz/kyberutok-vypnul-weby-vnitra-nevyridi-doklady/"
+              "nazev": "ČTK — Vnitro: Pro cizince jsou otevřeny tři pobočky, informace k volbám jsou na webu",
+              "url": "https://www.ceskenoviny.cz/zpravy/vnitro-pro-cizince-jsou-otevreny-tri-pobocky-informace-k-volbam-jsou-na-webu/2918344"
             }
           ]
         },
         {
           "klic": "financni-sprava",
           "nazev": "Weby Finanční správy",
-          "stav": "nejasne",
+          "stav": "obnoveno",
           "kde": "na internetu",
-          "coDelat": "Útok na své weby ohlásila 10. 12. odpoledne. Jak to vypadá teď, jsme neověřili.",
+          "coDelat": "Finanční správa je 10. 12. kvůli kybernetickému útoku preventivně omezila, od 11. 12. jsou podle ní znovu dostupné.",
           "zdroje": [
+            {
+              "nazev": "Finanční správa — Weby Finanční správy jsou opět dostupné",
+              "url": "https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/weby-fs-dostupne-moje-dane-bez-dat-schranky",
+              "uredni": true
+            },
             {
               "nazev": "Novinky — Česko pod palbou hackerů. Mimo provoz jsou weby státu, policie i hasičů",
               "url": "https://www.novinky.cz/clanek/internet-a-pc-utok-na-weby-vnitra-nefunguji-ani-stranky-policie-a-hasicu-40613258"
@@ -240,6 +263,14 @@
       ],
       "zdroje": [
         {
+          "nazev": "ČTK — Vnitro: Pro cizince jsou otevřeny tři pobočky, informace k volbám jsou na webu",
+          "url": "https://www.ceskenoviny.cz/zpravy/vnitro-pro-cizince-jsou-otevreny-tri-pobocky-informace-k-volbam-jsou-na-webu/2918344"
+        },
+        {
+          "nazev": "ČT24 — Služby omezené kvůli kyberútoku budou od pondělí fungovat normálně, sdělilo vnitro",
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sluzby-omezene-kvuli-kyberutoku-budou-od-pondeli-fungovat-normalne-sdelilo-vnitro-380450"
+        },
+        {
           "nazev": "Ministerstvo vnitra na X (11. 12. 2026)",
           "url": "https://x.com/vnitro/status/2131167901084205184"
         },
@@ -250,6 +281,10 @@
         {
           "nazev": "ČTK — Kvůli odstávce webů vnitra po kyberútoku si dnes lidé nevyřídí průkazy",
           "url": "https://www.ceskenoviny.cz/zpravy/kvuli-odstavce-webu-vnitra-po-kyberutoku-si-dnes-lide-nevyridi-prukazy-/2913857"
+        },
+        {
+          "nazev": "Forbes — Česko obnovuje tři státní služby po kybernetickém útoku, únik dat se nepotvrdil",
+          "url": "https://forbes.cz/cesko-obnovuje-tri-statni-sluzby-po-kybernetickem-utoku-unik-dat-se-nepotvrdil/"
         }
       ]
     }

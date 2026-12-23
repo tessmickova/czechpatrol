@@ -83,7 +83,7 @@ export function vyhodnotZdroje(s: SnimekPrehledu, k: KonfiguraceCerstvosti, ted:
     for (const klic of sk.zdroje) {
       const z = podleKlice.get(klic);
       // Zdroj v konfiguraci, který snímek nezná, je nedostupný — ne tiše vynechaný.
-      const zaklad: ZdrojVeSnimku = z ?? { klic, nazev: klic, odkaz: "", blokovany: false, posledniUspech: null, posledniPokus: null, posledniVysledek: "chyba", chyba: "zdroj chybí v datech sběru", neuspechuZaSebou: 0 };
+      const zaklad: ZdrojVeSnimku = z ?? { klic, nazev: klic, odkaz: "", blokovany: false, posledniUspech: null, posledniVysledek: "chyba" };
       vysledek.push({ ...zaklad, skupina: sk.klic, nazevSkupiny: sk.nazev, zasadni: sk.zasadni, stav: stavZdroje(zaklad, sk, ted) });
     }
   }

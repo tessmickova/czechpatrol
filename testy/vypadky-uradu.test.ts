@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { KRAJE } from "../src/config/web";
-import { aktivniVypadek, podleKraju, udalostiVypadku } from "../src/lib/vypadky-uradu";
+import { aktivniVypadek, podleKraju, podleStavu, udalostiVypadku } from "../src/lib/vypadky-uradu";
 
 /*
   Výpadky úřadů (11. 12. 2026). Služba občanům stojí na tom, že u každé
@@ -27,6 +27,10 @@ describe("výpadky úřadů", () => {
       if (u.kontakt) expect(https(u.kontakt.zdroj.url)).toBe(true);
       expect(JSON.stringify(u)).not.toContain("[DOPLNIT]");
     }
+  });
+  it("co nejde, stojí před tím, co už zase funguje", () => {
+    const c = (stav: string) => ({ klic: stav, stav }) as never;
+    expect(podleStavu([c("obnoveno"), c("nejasne"), c("omezeno"), c("nefunguje")]).map((x) => x.stav)).toEqual(["nefunguje", "omezeno", "nejasne", "obnoveno"]);
   });
   it("kraje jsou všechny a úřady se v nich neztratí", () => {
     const u = aktivniVypadek();

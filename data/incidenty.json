@@ -17169,8 +17169,8 @@
   {
     "id": "i-2026-12-10-kyberutok-ministerstvo-vnitra",
     "slug": "cesko-kyberutok-ministerstvo-vnitra-vypadek-dokladu-2026",
-    "titulek": "Česko: po kybernetickém útoku na ministerstvo vnitra jsou systémy pro doklady a evidenci obyvatel od 12. 12. znovu v provozu; Portál občana, Portál veřejné správy a eDoklady se postupně zpřístupňují",
-    "kratkyTitulek": "Kyberútok na vnitro: doklady se znovu vyřizují, portály se postupně obnovují",
+    "titulek": "Česko: po kybernetickém útoku na ministerstvo vnitra úřady znovu vyřizují doklady a fungují Portál občana i eDoklady; omezené zůstávají služby pro cizince",
+    "kratkyTitulek": "Kyberútok na vnitro: doklady i Portál občana znovu fungují, omezené jsou služby pro cizince",
     "zeme": "Česko",
     "kodZeme": "CZ",
     "kategorie": [
@@ -17179,7 +17179,7 @@
     ],
     "datumUdalosti": "2026-12-10T00:00:00Z",
     "datumZjisteni": "2026-12-10T00:00:00Z",
-    "aktualizovano": "2026-12-21T21:56:07.656Z",
+    "aktualizovano": "2026-12-23T08:55:00.000Z",
     "zavaznost": "O1",
     "jistota": "vysoka",
     "stav": "probiha",
@@ -17187,16 +17187,19 @@
     "puvodce": "neznamy",
     "druh": "pripad",
     "fakta": [
-      "V sobotu 12. 12. ministr Metnar oznámil, že systémy evidence obyvatel, občanských a řidičských průkazů a pasů jsou plně obnoveny; Portál občana a eDoklady od soboty postupně zpřístupňuje DIA.",
-      "Vláda 21. 12. odvolala ředitele NÚKIB Lukáše Kintra a schválila nasazení vojáků na pomoc s kybernetickou obranou po útoku.",
-      "Ve čtvrtek 10. 12. 2026 krátce před 18. hodinou ministerstvo vnitra oznámilo kybernetický útok a odpojilo své systémy. Nejdou weby ministerstva, policie a hasičů a podle DIA ani Portál občana, Portál veřejné správy a eDoklady.",
-      "Úřady nevyřídí občanské průkazy, pasy, řidičské průkazy ani evidenci obyvatel; ministerstvo mluví o preventivní odstávce. Zasedá krizový štáb ministra vnitra, pomáhá NÚKIB.",
+      "Od soboty 12. 12. úřady znovu vyřizují občanské a řidičské průkazy, pasy i evidenci obyvatel (ministr Metnar). Portál občana a eDoklady jsou podle ČTK znovu v provozu; další omezené služby měly podle ministerstva od pondělí 14. 12. fungovat normálně.",
+      "Omezené zůstávají služby pro cizince: ministerstvo pro ně otevřelo krizová pracoviště v Praze, Brně a Plzni, která vyřizují jen neodkladné věci. Provizorní je i web ministerstva.",
+      "Únik osobních údajů se podle ministra Metnara v prvních dnech po útoku nepotvrdil, vyšetřování pokračuje.",
       "Policie a hasiči podle ministerstva pracují bez omezení a tísňové linky fungují normálně.",
-      "Útok na všechny své weby ohlásila 10. 12. odpoledne i Finanční správa; zda incidenty souvisejí, není jasné."
+      "Ve čtvrtek 10. 12. 2026 krátce před 18. hodinou ministerstvo vnitra oznámilo kybernetický útok a odpojilo své systémy. Nešly weby ministerstva, policie a hasičů a podle DIA ani Portál občana, Portál veřejné správy a eDoklady.",
+      "V pátek 11. 12. úřady nevyřizovaly občanské průkazy, pasy, řidičské průkazy ani evidenci obyvatel; ministerstvo mluvilo o preventivní odstávce. Zasedal krizový štáb ministra vnitra, pomáhal NÚKIB.",
+      "Útok podle ministerstva vnitra přišel přes aplikaci odborového svazu, která byla připojená k internetu (náměstek Klučka, 14. 12.).",
+      "Vláda 21. 12. odvolala ředitele NÚKIB Lukáše Kintra a schválila nasazení vojáků na pomoc s kybernetickou obranou po útoku.",
+      "Finanční správa 10. 12. kvůli kybernetickému útoku preventivně omezila přístup na své weby, od 11. 12. jsou podle ní znovu dostupné. Jestli šlo o tentýž útok, není jasné."
     ],
     "neznameho": [
-      "Kdo útok provedl a jak, ministerstvo ani NÚKIB neuvedly.",
-      "Zda jsou už zpět všechny weby ministerstva, policie a hasičů, zdroje zatím neuvádějí."
+      "Kdo za útokem stojí, ministerstvo vnitra podle svého vyjádření ze 14. 12. zatím neví.",
+      "Kdy se služby pro cizince plně obnoví, ministerstvo neoznámilo."
     ],
     "vyznam": "",
     "eskalacniSpousteče": [],
@@ -17305,6 +17308,62 @@
         "publikovano": "2026-12-21T13:58:00Z",
         "primarni": false,
         "jazyk": "cs"
+      },
+      {
+        "nazev": "ČTK — Kyberútok na MV přišel přes aplikaci odborového svazu",
+        "url": "https://www.ceskenoviny.cz/zpravy/kyberutok-na-mv-prisel-pres-aplikaci-odboroveho-svazu-/2915624",
+        "typ": "wire",
+        "publikovano": "2026-12-14T18:18:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Český rozhlas — Kyberútok na ministerstvo vnitra přišel přes aplikaci odborů, uvedl resort. Kdo za ním stojí, zatím neví",
+        "url": "https://www.irozhlas.cz/zpravy-domov/utok-na-site-ministerstva-vnitra-prisel-pres-aplikaci-odboru-uvedl-resort-kdo-za_2612141956_dci",
+        "typ": "media",
+        "publikovano": "2026-12-14T18:56:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ČT24 — Služby omezené kvůli kyberútoku budou od pondělí fungovat normálně, sdělilo vnitro",
+        "url": "https://ct24.ceskatelevize.cz/clanek/domaci/sluzby-omezene-kvuli-kyberutoku-budou-od-pondeli-fungovat-normalne-sdelilo-vnitro-380450",
+        "typ": "media",
+        "publikovano": "2026-12-13T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Ministerstvo vnitra — Krizová pracoviště pro cizince",
+        "url": "https://mv.gov.cz/_vypadek/krizova-pracoviste-pro-cizince.html",
+        "typ": "primary",
+        "publikovano": "2026-12-21T00:00:00Z",
+        "primarni": true,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ČTK — Vnitro: Pro cizince jsou otevřeny tři pobočky, informace k volbám jsou na webu",
+        "url": "https://www.ceskenoviny.cz/zpravy/vnitro-pro-cizince-jsou-otevreny-tri-pobocky-informace-k-volbam-jsou-na-webu/2918344",
+        "typ": "wire",
+        "publikovano": "2026-12-21T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Finanční správa — Weby Finanční správy jsou opět dostupné",
+        "url": "https://financnisprava.gov.cz/cs/financni-sprava/novinky/novinky-2026/weby-fs-dostupne-moje-dane-bez-dat-schranky",
+        "typ": "primary",
+        "publikovano": "2026-12-11T00:00:00Z",
+        "primarni": true,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Forbes — Česko obnovuje tři státní služby po kybernetickém útoku, únik dat se nepotvrdil",
+        "url": "https://forbes.cz/cesko-obnovuje-tri-statni-sluzby-po-kybernetickem-utoku-unik-dat-se-nepotvrdil/",
+        "typ": "media",
+        "publikovano": "2026-12-12T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
       }
     ],
     "souvisejici": [],
@@ -17322,6 +17381,11 @@
       {
         "kdy": "2026-12-21T21:56:07.656Z",
         "text": "Vláda 21. 12. odvolala ředitele NÚKIB a schválila pomoc vojáků po kyberútoku (ČT24, iDNES).",
+        "novySignal": false
+      },
+      {
+        "kdy": "2026-12-23T08:55:00.000Z",
+        "text": "Portál občana a eDoklady znovu fungují, omezené zůstávají služby pro cizince (krizová pracoviště v Praze, Brně a Plzni). Doplněno, kudy útok přišel a co se ví o úniku údajů.",
         "novySignal": false
       }
     ],
@@ -17541,18 +17605,28 @@
     "aiZpracovano": true,
     "lidskyOvereno": true,
     "druh": "pripad",
-    "aktualizovano": "2026-12-21T21:56:07.656Z",
+    "aktualizovano": "2026-12-23T09:26:00.000Z",
     "historie": [
       {
         "kdy": "2026-12-21T21:56:07.656Z",
         "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
         "novySignal": true
+      },
+      {
+        "kdy": "2026-12-23T08:20:00.000Z",
+        "text": "Počet obětí stoupl na 20 (srbský ministr vnitra 22. 12.; ČTK, ČT24, Euronews). Krátký titulek zní neutrálněji: příčina se vyšetřuje.",
+        "novySignal": false
+      },
+      {
+        "kdy": "2026-12-23T09:26:00.000Z",
+        "text": "Doplněna zpráva The New York Times z 22. 12., že výbuchy nejspíš způsobily drony (ČTK, ČT24). Rusko účast odmítá, srbské úřady příčinu neurčily.",
+        "novySignal": false
       }
     ],
     "id": "i-2026-12-12-srbsko-baric-vybuch-tovarny",
     "slug": "srbsko-baric-vybuch-tovarny-prva-iskra-2026",
-    "titulek": "Srbsko: série explozí v továrně na výbušniny Prva Iskra v Bariči u Bělehradu zabila nejméně 16 lidí; americká rozvědka podle NYT předběžně viní ruskou GRU, Rusko to odmítá",
-    "kratkyTitulek": "Srbsko: výbuchy továrny na výbušniny u Bělehradu, 16 mrtvých; USA podezírají ruskou GRU",
+    "titulek": "Srbsko: série explozí v továrně na výbušniny Prva Iskra v Bariči u Bělehradu zabila nejméně 20 lidí; příčina se vyšetřuje, americká rozvědka podle NYT předběžně viní ruskou GRU, Rusko to odmítá",
+    "kratkyTitulek": "Srbsko: výbuchy v továrně na výbušniny u Bělehradu, nejméně 20 mrtvých; příčina se vyšetřuje",
     "zeme": "Srbsko",
     "kodZeme": "RS",
     "kategorie": [
@@ -17567,15 +17641,56 @@
     "atribuce": "nepotvrzena",
     "puvodce": "rusko",
     "fakta": [
-      "V továrně na výbušniny Prva Iskra v Bariči u Bělehradu došlo 12. 12. 2026 k sérii explozí; podle NZZ zemřelo nejméně 16 lidí a přes 1 700 bylo zraněno.",
+      "V továrně na výbušniny Prva Iskra v Bariči u Bělehradu došlo 12. 12. 2026 k sérii explozí. Počet obětí 22. 12. stoupl na 20, oznámil srbský ministr vnitra; podle NZZ bylo přes 1 700 lidí zraněno.",
       "Podle The New York Times americká rozvědka předběžně usoudila, že za výbuchy stojí ruská vojenská rozvědka GRU. Rusko to odmítá a označuje za informační útok.",
+      "The New York Times 22. 12. s odvoláním na západní představitele napsal, že výbuchy nejspíš způsobily drony vypuštěné na pokyn Ruska. Důkazy jsou podle nich předběžné a kdo drony řídil, se neví. Rusko účast odmítá.",
       "Evropská komise je zprávami o ruské účasti „hluboce znepokojena“, Srbsku poskytne 60 milionů eur; na vyšetřování se má podílet tým Eurojustu."
     ],
     "neznameho": [
-      "Příčinu výbuchů srbské úřady zatím úředně neurčily; vyšetřování pokračuje.",
+      "Příčinu výbuchů srbské úřady zatím neurčily, sabotáž nevylučují; vyšetřování pokračuje.",
       "Americké hodnocení je předběžné a srbské úřady ho zatím nepotvrdily."
     ],
     "zdroje": [
+      {
+        "nazev": "ČTK — Kreml odmítl zprávy o podílu Ruska na výbuchu v Srbsku; obětí je už 20",
+        "url": "https://www.ceskenoviny.cz/zpravy/kreml-odmitl-zpravy-o-podilu-ruska-na-vybuchu-v-srbsku-obeti-je-uz-20/2918799",
+        "typ": "wire",
+        "publikovano": "2026-12-22T10:33:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ČTK — NYT: Za explozemi v srbské továrně byly pravděpodobně drony",
+        "url": "https://www.ceskenoviny.cz/zpravy/nyt-za-explozemi-v-srbske-tovarne-byly-pravdepodobne-drony/2919086",
+        "typ": "wire",
+        "publikovano": "2026-12-22T22:40:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ČT24 — Výbuchy v srbské továrně zřejmě způsobily drony nasazené na pokyn Ruska, píší NYT",
+        "url": "https://ct24.ceskatelevize.cz/clanek/svet/vybuchy-v-srbske-tovarne-zrejme-zpusobily-drony-nasazene-na-pokyn-ruska-pisi-nyt-380705",
+        "typ": "media",
+        "publikovano": "2026-12-22T22:53:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ČT24 — Obětí výbuchu v srbské továrně je už dvacet",
+        "url": "https://ct24.ceskatelevize.cz/clanek/svet/obeti-vybuchu-v-srbske-tovarne-je-uz-dvacet-380684",
+        "typ": "media",
+        "publikovano": "2026-12-22T11:10:39Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Euronews — Death toll from Serbian explosives factory blasts climbs to 20, interior minister says",
+        "url": "https://www.euronews.com/2026/12/22/death-toll-from-serbian-explosives-factory-blasts-climbs-to-20-interior-minister-says",
+        "typ": "media",
+        "publikovano": "2026-12-22T10:59:45Z",
+        "primarni": false,
+        "jazyk": "en"
+      },
       {
         "nazev": "NZZ — Explosion in Munitionsfabrik bei Belgrad: EU-Team unterstützt Ermittlungen",
         "url": "https://www.nzz.ch/international/explosion-in-sprengstofffabrik-bei-belgrad-keine-neuen-offenen-flammen-auf-dem-gelaende-dreitaegige-staatstrauer-verhaengt-ld.1",
@@ -17643,18 +17758,23 @@
     "aiZpracovano": true,
     "lidskyOvereno": true,
     "druh": "pripad",
-    "aktualizovano": "2026-12-21T21:56:07.656Z",
+    "aktualizovano": "2026-12-23T08:20:00.000Z",
     "historie": [
       {
         "kdy": "2026-12-21T21:56:07.656Z",
         "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
         "novySignal": true
+      },
+      {
+        "kdy": "2026-12-23T08:20:00.000Z",
+        "text": "Upřesněn krátký titulek: omezení v Česku se týkalo velkoobchodu, čerpací stanice měly paliva dost.",
+        "novySignal": false
       }
     ],
     "id": "i-2026-12-17-orlen-kyberutok",
     "slug": "polsko-orlen-kyberutok-cerpaci-stanice-unipetrol-2026",
     "titulek": "Polsko: kybernetický útok na energetickou skupinu Orlen; v Česku Orlen Unipetrol omezil velkoobchod s palivy, v Litvě a na Slovensku se zavíraly čerpací stanice",
-    "kratkyTitulek": "Kyberútok na Orlen: omezení v Česku, zavřené pumpy v Litvě a na Slovensku",
+    "kratkyTitulek": "Kyberútok na Orlen: v Česku omezil velkoobchod, čerpací stanice měly paliva dost",
     "zeme": "Polsko",
     "kodZeme": "PL",
     "kategorie": [
@@ -17745,7 +17865,18 @@
     ],
     "sluzby": [
       "palivo"
-    ]
+    ],
+    "zasazeneZeme": [
+      "CZ",
+      "LT",
+      "SK"
+    ],
+    "sluzbyPopis": {
+      "palivo": {
+        "slovo": "omezený velkoobchod",
+        "veta": "čerpací stanice měly paliva dost"
+      }
+    }
   },
   {
     "vyznam": "",
@@ -17767,7 +17898,7 @@
     "id": "i-2026-12-21-gdansk-zmareny-zhar-gru",
     "slug": "polsko-gdansk-zmareny-zharsky-utok-gru-2026",
     "titulek": "Polsko: kontrarozvědka zmařila žhářský útok na sklad pneumatik pro ukrajinskou armádu v Gdaňsku; čtyři zadržení podle vlády jednali na příkaz ruské GRU",
-    "kratkyTitulek": "Gdaňsk: zmařený žhářský útok na sklad, Polsko viní ruskou GRU",
+    "kratkyTitulek": "Gdaňsk: kontrarozvědka zmařila žhářský útok na sklad, čtyři lidé zadržení",
     "zeme": "Polsko",
     "kodZeme": "PL",
     "kategorie": [

@@ -53,19 +53,17 @@ export function sestavSnimek(v: VstupySnimku): SnimekPrehledu {
   const zdroje: ZdrojVeSnimku[] = [...ZDROJE, ...DALSI_ZDROJE].map((z) => {
     const trvaly = v.stavZdroju[z.klic];
     const vBehu = beh?.zdroje?.find((x) => x.klic === z.klic);
-    const odvozeny: ZaznamZdroje = {
+    const stav: Pick<ZaznamZdroje, "posledniUspech" | "posledniVysledek"> = trvaly ?? {
       posledniUspech: vBehu?.ok && (vBehu.vysledek ?? "ok") === "ok" ? beh?.kdy ?? null : null,
-      posledniPokus: vBehu ? beh?.kdy ?? null : null,
-      posledniVysledek: vBehu ? (vBehu.ok ? vBehu.vysledek ?? "ok" : "chyba") : "chyba",
-      chyba: vBehu?.chyba ?? (vBehu ? null : "v posledním běhu chybí"),
-      neuspechuZaSebou: vBehu?.ok ? 0 : 1,
+      posledniVysledek: vBehu?.ok ? vBehu.vysledek ?? "ok" : "chyba",
     };
     return {
       klic: z.klic,
       nazev: z.nazev,
       odkaz: ("odkaz" in z && z.odkaz) || ("url" in z ? z.url : ""),
       blokovany: "ocekavaneBlokovani" in z && Boolean(z.ocekavaneBlokovani),
-      ...(trvaly ?? odvozeny),
+      posledniUspech: stav.posledniUspech,
+      posledniVysledek: stav.posledniVysledek,
     };
   });
 

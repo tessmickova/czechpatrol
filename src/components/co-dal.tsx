@@ -11,7 +11,7 @@ import { Ikona, type NazevIkony } from "./ikony";
   cesta, jak se dozvědět novinku, aniž by člověk web sám otevíral.
 */
 const KROKY: { klic: string; kam: string; ven?: boolean; ikona: NazevIkony; nadpis: string; popis: string }[] = [
-  ...(KANALY.telegram ? [{ klic: "telegram", kam: KANALY.telegram, ven: true, ikona: "zvonek" as NazevIkony, nadpis: "Upozornění do Telegramu", popis: "Vážné ověřené zprávy přijdou samy, nemusíte web hlídat." }] : []),
+  ...(KANALY.telegram ? [{ klic: "telegram", kam: KANALY.telegram, ven: true, ikona: "zvonek" as NazevIkony, nadpis: "Upozornění do Telegramu", popis: "Vážné ověřené zprávy posíláme na Telegram. Úřední varování nenahrazují." }] : []),
   { klic: "/pripravenost/", kam: "/pripravenost/", ikona: "stit", nadpis: "Jste připraveni?", popis: "Průvodce za pět minut: co si nastavit a mít doma." },
   { klic: "/odolnost/", kam: "/odolnost/", ikona: "terc", nadpis: "Kalkulačka odolnosti", popis: "Jak dlouho vydržíte bez proudu, vody a obchodů." },
   { klic: "/udalosti/", kam: "/udalosti/", ikona: "dokument", nadpis: "Všechny události", popis: "Každý záznam se zdroji, filtry podle země a tématu." },

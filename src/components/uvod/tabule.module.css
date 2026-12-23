@@ -1,0 +1,206 @@
+/*
+  Tabule úvodu: mapa, oblasti a stavy (22. 12. 2026, docs/DASHBOARD.md).
+
+  Vlastní soubor, ne globals.css: načte se jen na úvodu a ostatní stránky
+  ho neplatí. Hýbe se jen transform a opacity, takže to jede na grafice
+  telefonu a text nikdy nečeká. Pohyb pouští html[data-pohyb="zapnuty"]
+  (src/components/pohyb.tsx); bez něj všechno stojí ve výsledném stavu.
+*/
+
+/* ---------- barvy míry: jedna proměnná --b, zbytek se z ní odvodí ---------- */
+.zelena { --b: var(--color-klid); }
+.zluta { --b: var(--color-pozor); }
+.prechod { --b: var(--color-stari); }
+.oranzova { --b: var(--color-oranz); }
+.cervena { --b: var(--color-akcent); }
+.zadna { --b: var(--color-tlum2); }
+
+/* ---------- scéna s mapou ---------- */
+.scena {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid var(--color-linka);
+  background: #0b0b08;
+}
+:root[data-motiv="svetly"] .scena { background: #fdfcf9; }
+/*
+  Výřez (src/lib/uvod/vyrez.ts) přichází u prvku ve dvou sadách: --x1 … pro
+  telefon, --x2 … pro širší scénu. Přepíná je jen tahle dvojice pravidel;
+  kdyby prvek nesl rovnou --x, styl by ho nepřebil. Podklad, obrysy i značky
+  se umisťují stejným výpočtem, takže se nemůžou rozejít.
+*/
+.platno { position: absolute; inset: 0; --x: var(--x1); --y: var(--y1); --s: var(--s1); --v: var(--v1); }
+/* Telefon: verdikt nad mapou, ne na ní. Přes značky a jména zemí se nedal přečíst. */
+.verdikt { padding: 13px 16px 10px; }
+.mapa { position: relative; aspect-ratio: 1.6; overflow: hidden; }
+.podklad, .svit {
+  position: absolute;
+  left: calc(var(--x) / var(--s) * -100%);
+  top: calc(var(--y) / var(--v) * -100%);
+  width: calc(880 / var(--s) * 100%);
+  height: calc(740 / var(--v) * 100%);
+}
+.podklad { background: url("/mapa-evropy.svg") 0 0 / 100% 100% no-repeat; }
+:root[data-motiv="svetly"] .podklad { background-image: url("/mapa-evropy-svetla.svg"); }
+@media (min-width: 640px) {
+  .scena { aspect-ratio: 1.5; }
+  .mapa { position: absolute; inset: 0; aspect-ratio: auto; }
+  .verdikt { position: absolute; z-index: 4; left: 24px; top: 20px; width: 44%; max-width: 312px; padding: 0; pointer-events: none; }
+  .platno { --x: var(--x2); --y: var(--y2); --s: var(--s2); --v: var(--v2); }
+}
+/* Pod verdiktem mapa ustoupí, ať se text čte bez obrysů pobřeží; na telefonu jen změkne horní hrana. */
+.zavoj { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(#0b0b08, transparent 16%); }
+:root[data-motiv="svetly"] .zavoj { background: linear-gradient(#fdfcf9, transparent 16%); }
+@media (min-width: 640px) {
+  .zavoj { background: radial-gradient(76% 82% at 0% 0%, #0b0b08 0 34%, rgb(11 11 8 / 0.72) 58%, transparent 100%); }
+  :root[data-motiv="svetly"] .zavoj { background: radial-gradient(76% 82% at 0% 0%, #fdfcf9 0 34%, rgb(253 252 249 / 0.78) 58%, transparent 100%); }
+}
+
+.zeme { fill: var(--b); stroke: color-mix(in srgb, var(--b) 60%, #fff); stroke-width: 1.2; stroke-linejoin: round; transition: opacity 0.35s ease; }
+.valka { fill: url(#srafy-valka); stroke: var(--color-tlum2); stroke-width: 1; }
+/* Značka na mapě: ikona fronty v barvě míry a jméno země. */
+.znacka {
+  position: absolute;
+  z-index: 2;
+  /* Finsko a Turecko naráz se do širokého výřezu nevejdou: značka se zastaví u okraje, nezmizí. */
+  left: clamp(26px, calc((var(--px) - var(--x)) / var(--s) * 100%), calc(100% - 26px));
+  top: clamp(26px, calc((var(--py) - var(--y)) / var(--v) * 100%), calc(100% - 26px));
+  margin: -15px 0 0 -15px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #14140f;
+  background: var(--b);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--b) 26%, transparent), 0 6px 16px rgb(0 0 0 / 0.5);
+  transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+:root[data-motiv="svetly"] :is(.znacka:not(.bezUdalosti), .svetlo) { color: #fff; }
+/* Dotyk 44 px, i když je kolečko menší. */
+.znacka::before { content: ""; position: absolute; inset: -7px; border-radius: 50%; }
+.znacka::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--b); opacity: 0; pointer-events: none; }
+.znacka:hover { transform: scale(1.1); }
+.doma { width: 44px; height: 44px; margin: -22px 0 0 -22px; z-index: 3; box-shadow: 0 0 0 4px color-mix(in srgb, var(--b) 32%, transparent), 0 0 0 6px #0b0b08, 0 10px 26px rgb(0 0 0 / 0.6); }
+.bezUdalosti { color: var(--color-inkoust); background: var(--color-plocha2); box-shadow: 0 0 0 3px var(--color-linka), 0 6px 16px rgb(0 0 0 / 0.5); }
+.mimo { opacity: 0; pointer-events: none; }
+.jmeno { position: absolute; top: 50%; left: calc(100% + 6px); margin-top: -0.5em; font-size: 12.5px; font-weight: 600; line-height: 1; letter-spacing: -0.01em; color: var(--color-inkoust); text-shadow: 0 0 3px #0b0b08, 0 0 6px #0b0b08; white-space: nowrap; pointer-events: none; }
+.jmeno svg { margin-right: 3px; }
+.vlevo { left: auto; right: calc(100% + 6px); }
+.dole { top: calc(100% + 8px); left: 50%; margin-top: 0; font-size: 14px; font-weight: 700; }
+.dole > span { display: block; margin-left: -50%; }
+:root[data-motiv="svetly"] .jmeno { text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
+.popisekValky { position: absolute; z-index: 1; left: clamp(10px, calc((var(--px) - var(--x)) / var(--s) * 100%), calc(100% - 64px)); top: calc((var(--py) - var(--y)) / var(--v) * 100%); font-size: 12.5px; line-height: 1.15; font-weight: 600; color: var(--color-tlum); text-shadow: 0 0 3px #0b0b08, 0 0 6px #0b0b08; pointer-events: none; }
+:root[data-motiv="svetly"] .popisekValky { text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
+@media (min-width: 640px) {
+  .znacka { width: 38px; height: 38px; margin: -19px 0 0 -19px; }
+  .doma { width: 56px; height: 56px; margin: -28px 0 0 -28px; }
+  .jmeno { font-size: 14.5px; left: calc(100% + 8px); }
+  .vlevo { left: auto; right: calc(100% + 8px); }
+  .dole { left: 50%; font-size: 16px; top: calc(100% + 10px); }
+  .popisekValky { font-size: 14px; }
+}
+
+/* Čas stojí na mapě; bez stínu by se přes obrysy zemí nečetl. */
+.cas, .mapa .legenda { text-shadow: 0 0 3px #0b0b08, 0 0 6px #0b0b08; }
+:root[data-motiv="svetly"] .cas, :root[data-motiv="svetly"] .mapa .legenda { text-shadow: 0 0 3px #fff, 0 0 6px #fff; }
+/* Legenda: stupně slovem, ať barva nestojí sama. */
+.legenda { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.legenda > span { display: inline-flex; align-items: center; gap: 5px; }
+.legenda > span::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--b); }
+
+/* ---------- stupnice 0–10: pásma ve svých barvách ---------- */
+.stupnice { display: flex; gap: 4px; }
+.stupnice > span { min-width: 0; }
+.dilky { display: flex; gap: 3px; }
+.dilky > span { flex: 1; height: 8px; border-radius: 3px; background: color-mix(in srgb, var(--b) 26%, transparent); transform-origin: left; }
+.dilky > .plny { background: var(--b); }
+
+/* ---------- fronty: velké, kde se v Česku něco děje, malé jinde ---------- */
+.velka, .mala {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  border: 1px solid transparent;
+  background: var(--color-plocha);
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.velka { display: block; border-radius: 20px; padding: 12px 13px 13px; border-color: color-mix(in srgb, var(--b) 42%, transparent); background: linear-gradient(160deg, color-mix(in srgb, var(--b) 15%, var(--color-plocha)), var(--color-plocha) 62%); }
+@media (min-width: 1024px) { .tesna { padding-block: 9px 10px; } }
+.mala { display: flex; flex-direction: column; border-radius: 16px; padding: 11px 13px 12px; }
+.velka:hover, .mala:hover { transform: translate3d(0, -2px, 0); border-color: color-mix(in srgb, var(--b) 70%, transparent); }
+.velka[aria-expanded="true"], .mala[aria-expanded="true"] { border-color: var(--b); background: var(--color-plocha2); }
+.prstenec { position: relative; display: grid; place-items: center; flex: none; width: 46px; height: 46px; color: var(--color-inkoust); }
+.prstenec > svg:first-child { position: absolute; inset: 0; width: 100%; height: 100%; rotate: -220deg; }
+.draha { fill: none; stroke: color-mix(in srgb, var(--color-inkoust) 18%, transparent); stroke-width: 4.5; stroke-linecap: round; }
+.hodnota { fill: none; stroke: var(--b); stroke-width: 4.5; stroke-linecap: round; }
+.slovo { color: color-mix(in srgb, var(--b) 74%, var(--color-inkoust)); }
+:root[data-motiv="svetly"] .slovo { color: var(--b); }
+.tecka { display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--b); }
+.teckaPrazdna { background: transparent; border: 1.5px solid var(--color-tlum2); }
+
+/*
+  Podrobnosti: na telefonu pod dlaždicemi, na počítači přes levou část mapy.
+  Zakryjí celý verdikt, ne jeho půlku, a novinky pod mapou nechají být: prvek
+  s absolutní polohou se drží svého políčka mřížky a nezvětší ho.
+*/
+.detail { scroll-margin-top: 96px; }
+@media (min-width: 1024px) {
+  .detail { position: absolute; grid-area: 1 / 1 / 2 / 2; inset: 12px auto 12px 12px; z-index: 6; width: min(470px, 58%); pointer-events: none; }
+  .detail[data-otevreno] { pointer-events: auto; }
+  .detail > div > div { height: 100%; overflow-y: auto; box-shadow: 0 18px 50px rgb(0 0 0 / 0.55); }
+}
+
+/* ---------- stavy služeb a státu ---------- */
+.stav {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 88px;
+  padding: 12px 4px 10px;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  background: var(--color-plocha);
+  text-align: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.stav:hover { background: var(--color-plocha2); transform: translate3d(0, -2px, 0); }
+.stav[aria-expanded="true"] { border-color: var(--b); background: var(--color-plocha2); }
+.svetlo { position: absolute; top: 7px; right: 7px; display: grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: var(--b); color: #14140f; }
+.svetloPrazdne { background: transparent; border: 1.5px dashed var(--color-tlum2); color: var(--color-tlum2); }
+.hlasi { border-color: color-mix(in srgb, var(--b) 60%, transparent); background: color-mix(in srgb, var(--b) 11%, var(--color-plocha)); }
+/* Opatření, které jsme nenašli: žádná fajfka. „Mobilizace ✓“ se čte jako „mobilizace platí“. */
+.ticha { background: transparent; border-color: var(--color-linka); }
+
+/* ---------- znak události: ikona fronty v barvě míry ---------- */
+.znak { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; color: var(--b); background: color-mix(in srgb, var(--b) 17%, transparent); }
+.znak { position: relative; }
+/* Vlajka na znaku: místo události se pozná dřív než titulek. */
+.vlajka { position: absolute; right: -5px; bottom: -3px; line-height: 0; border-radius: 4px; padding: 2px; background: var(--color-papir); }
+.vlajka > *, .vlajka svg { font-size: 15px !important; display: block; }
+.znakNeovereny { background: transparent; border: 1.5px dashed color-mix(in srgb, var(--b) 60%, transparent); }
+
+/* ---------- plynulé rozbalení ---------- */
+.rozbal { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease; }
+.rozbal > div { overflow: hidden; min-height: 0; visibility: hidden; transition: visibility 0.32s; }
+.rozbal[data-otevreno] { grid-template-rows: 1fr; opacity: 1; }
+/* Otevřené je vidět hned, ne až s koncem přechodu: neviditelný nadpis by nešel zaostřit klávesnicí ani čtečkou. */
+.rozbal[data-otevreno] > div { visibility: visible; transition: none; }
+
+/* ---------- pohyb ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-pohyb="zapnuty"] .znacka::after { animation: vlna 2.8s ease-out infinite; }
+  :root[data-pohyb="zapnuty"] .znacka { animation: priletne 0.5s cubic-bezier(0.22, 1.4, 0.36, 1) backwards; }
+  :root[data-pohyb="zapnuty"] .hodnota { animation: natahni 0.9s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+  :root[data-pohyb="zapnuty"] .dilky > .plny { animation: naplnit 0.5s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+  @keyframes vlna { 0% { transform: scale(1); opacity: 0.8; } 70%, 100% { transform: scale(2.1); opacity: 0; } }
+  @keyframes priletne { from { transform: scale(0.4); opacity: 0; } }
+  @keyframes natahni { from { stroke-dasharray: 0 200; } }
+  @keyframes naplnit { from { transform: scaleX(0); } }
+}

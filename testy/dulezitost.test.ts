@@ -58,6 +58,34 @@ describe("důležitost události", () => {
     expect(["dulezite", "klicove"]).toContain(cerstva.uroven);
   });
 
+  it("slovo „vyhrožuje“ v jedné zprávě neschová skutečný útok; planou výhrůžku ano", () => {
+    const utok = dulezitostUdalosti([
+      zp("Kyberútok vyřadil systémy krajské nemocnice, odkládá operace", "CZ", 30), zp("Nemocnice po kyberútoku přesměrovala sanitky", "CZ", 28), zp("Útočník nemocnici vyhrožuje zveřejněním dat", "CZ", 24),
+    ], TED);
+    expect(utok.uroven).not.toBe("bezne");
+    expect(utok.staraVyhruzka).toBeUndefined();
+    const plana = dulezitostUdalosti([zp("Neznámý volal o bombě, policie evakuovala soud", "CZ", 30), zp("Kvůli anonymní výhrůžce evakuovali soud", "CZ", 30)], TED);
+    expect(plana.staraVyhruzka).toBe(true);
+    /* Hackerská skupina Anonymous není anonymní oznámení a nevybuchlá bomba není výbuch. */
+    expect(dulezitostUdalosti([zp("Skupina Anonymous vyřadila weby českých úřadů", "CZ", 30)], TED).staraVyhruzka).toBeUndefined();
+    expect(dulezitostUdalosti([zp("Policie evakuovala školu kvůli výhrůžce, nic nevybuchlo", "CZ", 30)], TED).staraVyhruzka).toBe(true);
+  });
+
+  it("co se opravdu stalo, výhrůžka v titulku neschová", () => {
+    const zaznam = (titulek: string) => ({ titulek, kodZeme: "CZ", zavaznost: 5, aktualizovano: new Date(TED - 24 * 3_600_000).toISOString(), zdroje: [{ nazev: "ČTK" }, { nazev: "ČT24" }, { nazev: "Novinky" }] });
+    for (const t of ["Praha: výbuch otřásl budovou soudu, předtím přišla anonymní výhrůžka", "Brno: žhář zapálil synagogu, dřív chodily anonymní výhrůžky", "Ostrava: požár zničil radnici po anonymní výhrůžce", "Kyberútok vyřadil systémy krajského soudu, útočník poslal výhrůžku"]) {
+      expect(dulezitostUdalosti([], TED, { zaznam: zaznam(t) }), t).not.toMatchObject({ uroven: "bezne" });
+      expect(dulezitostUdalosti([], TED, { zaznam: zaznam(t) }).staraVyhruzka, t).toBeUndefined();
+    }
+    expect(dulezitostUdalosti([], TED, { zaznam: zaznam("Brno: kvůli anonymnímu oznámení o bombě evakuovali obchodní centrum") }).staraVyhruzka).toBe(true);
+    expect(dulezitostUdalosti([zp("Žhář zapálil školu v Brně", "CZ", 24), zp("Školu v Brně zapálil muž, který posílal výhrůžky", "CZ", 24)], TED).staraVyhruzka).toBeUndefined();
+  });
+
+  it("titulek a čas záznamu platí, i když u něj zdroje chybí", () => {
+    const zaznam = { titulek: "Praha: útok dronem zabil tři lidi", kodZeme: "CZ", zavaznost: 9, aktualizovano: new Date(TED - 24 * 3_600_000).toISOString(), zdroje: [] };
+    expect(dulezitostUdalosti([], TED, { zaznam })).toMatchObject({ uroven: "klicove", duvody: expect.arrayContaining(["oběti"]) });
+  });
+
   it("ověřený záznam přidá svou závažnost a své zdroje", () => {
     const bez = dulezitostUdalosti([zp("Orlen Unipetrol čelí kyberútoku a omezil služby", "PL", 30)], TED);
     const se = dulezitostUdalosti([zp("Orlen Unipetrol čelí kyberútoku a omezil služby", "PL", 30)], TED, { zaznam: {

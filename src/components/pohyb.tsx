@@ -5,39 +5,41 @@ import { useEffect, useState } from "react";
 /*
   Přepínač pohybu na stránce.
 
-  Pohyb je vypnutý, dokud si ho někdo sám nezapne. Parallax, odkrývací nálety
-  a běžící pás zemí jsou pro část návštěvníků — migréna, světloplachost,
-  vestibulární obtíže, rozptýlená pozornost — překážka, ne ozdoba. Pauza při
-  najetí myší jim nepomůže: na dotyku ani při ovládání klávesnicí není kam najet.
+  Od 22. 12. 2026 je pohyb ZAPNUTÝ (provozovatelka: „plynulé animační efekty“);
+  do té doby byl vypnutý, dokud si ho někdo sám nezapnul. Zůstává, co chrání
+  lidi s migrénou, vestibulárními obtížemi a rozptýlenou pozorností:
+  - nastavení systému „omezit pohyb“ vypne všechno a nikdo ho nepřepíše,
+  - vypnout jde jedním klepnutím přímo u mapy na úvodu i v patičce,
+  - text je čitelný od prvního okamžiku; hýbe se jen to, co ho doplňuje
+    (paprsek radaru, měřáky, značky na mapě).
 
   Volba se ukládá do prohlížeče a nastavuje se ještě před vykreslením
-  (skript v layoutu), aby stránka nezačala běžet a pak se nezastavila.
+  (skript v layoutu), aby se stránka nezačala hýbat a pak nezastavila.
 */
 
 export const KLIC_POHYBU = "cp-pohyb";
 export const KLIC_MOTIVU = "cp-motiv";
 
-/** Běží v <head> před vykreslením. Bez něj by pohyb na okamžik problikl. */
+const UDALOST_POHYBU = "cp:pohyb";
+
+/** Běží v <head> před vykreslením. Bez něj by se stránka na okamžik hýbala i tomu, kdo to nechce. */
 export const SKRIPT_POHYBU =
-  `try{var d=document.documentElement;` +
-  `if(localStorage.getItem("${KLIC_POHYBU}")==="zapnuty")d.dataset.pohyb="zapnuty";` +
+  `var d=document.documentElement;d.dataset.pohyb="zapnuty";` +
+  `try{if(localStorage.getItem("${KLIC_POHYBU}")==="vypnuty"||matchMedia("(prefers-reduced-motion: reduce)").matches)delete d.dataset.pohyb;` +
   `var m=localStorage.getItem("${KLIC_MOTIVU}");if(m==="svetly"||m==="tmavy")d.dataset.motiv=m;` +
   `}catch(e){}`;
 
-export function PrepinacPohybu() {
-  const [zapnuty, setZapnuty] = useState(false);
-
+/** Stav pohybu a jeho přepnutí; patička i tlačítko u mapy ukazují totéž. */
+export function usePohyb(): [boolean, () => void] {
+  const [zapnuty, setZapnuty] = useState(true);
   useEffect(() => {
-    try {
-      setZapnuty(localStorage.getItem(KLIC_POHYBU) === "zapnuty");
-    } catch {
-      // Zamčené úložiště. Pohyb zůstane vypnutý — to je bezpečná strana.
-    }
+    const cti = () => setZapnuty(document.documentElement.dataset.pohyb === "zapnuty");
+    cti();
+    addEventListener(UDALOST_POHYBU, cti);
+    return () => removeEventListener(UDALOST_POHYBU, cti);
   }, []);
-
-  function prepni() {
-    const novy = !zapnuty;
-    setZapnuty(novy);
+  const prepni = () => {
+    const novy = document.documentElement.dataset.pohyb !== "zapnuty";
     if (novy) document.documentElement.dataset.pohyb = "zapnuty";
     else delete document.documentElement.dataset.pohyb;
     try {
@@ -45,14 +47,21 @@ export function PrepinacPohybu() {
     } catch {
       // Neuložilo se. Pro tuhle návštěvu to platí, po zavření se to vrátí.
     }
-  }
+    dispatchEvent(new Event(UDALOST_POHYBU));
+  };
+  return [zapnuty, prepni];
+}
+
+/** `vMenu`: přepínače stojí i v postranním menu, kde je ve světlém režimu světlý podklad; patička je tmavá vždycky. */
+export function PrepinacPohybu({ vMenu = false }: { vMenu?: boolean }) {
+  const [zapnuty, prepni] = usePohyb();
 
   return (
     <button
       type="button"
       onClick={prepni}
       aria-pressed={zapnuty}
-      className="min-h-[44px] text-left text-zaklad text-noc-tlum underline underline-offset-4 hover:text-noc-text"
+      className={`min-h-[44px] text-left underline underline-offset-4 ${vMenu ? "text-male text-tlum hover:text-inkoust" : "text-zaklad text-noc-tlum hover:text-noc-text"}`}
     >
       Pohyb na stránce: {zapnuty ? "zapnutý" : "vypnutý"}
     </button>
@@ -80,7 +89,7 @@ const NAZVY_MOTIVU: Record<Motiv, string> = {
   nesnesitelná. Volba se ukládá a nastavuje se před vykreslením, aby
   stránka neproblikla opačným motivem.
 */
-export function PrepinacMotivu() {
+export function PrepinacMotivu({ vMenu = false }: { vMenu?: boolean }) {
   const [motiv, setMotiv] = useState<Motiv>("system");
 
   useEffect(() => {
@@ -106,7 +115,7 @@ export function PrepinacMotivu() {
 
   return (
     <fieldset className="border-0 p-0">
-      <legend className="text-zaklad text-noc-tlum">Vzhled</legend>
+      <legend className={vMenu ? "sr-only" : "text-zaklad text-noc-tlum"}>Vzhled</legend>
       <div className="mt-1.5 flex flex-wrap gap-1.5">
         {(["system", "svetly"] as Motiv[]).map((m) => (
           <button
@@ -115,7 +124,8 @@ export function PrepinacMotivu() {
             onClick={() => nastav(m)}
             aria-pressed={motiv === m}
             className={`min-h-[44px] rounded-full px-3.5 text-male ${
-              motiv === m ? "bg-noc-text text-noc2 font-semibold" : "text-noc-tlum hover:text-noc-text"
+              vMenu ? (motiv === m ? "bg-inkoust font-semibold text-papir" : "text-tlum hover:text-inkoust")
+                : motiv === m ? "bg-noc-text text-noc2 font-semibold" : "text-noc-tlum hover:text-noc-text"
             }`}
           >
             {NAZVY_MOTIVU[m]}

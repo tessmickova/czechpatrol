@@ -30,6 +30,7 @@ import ostreOverujeme from "../../data/overujeme.json";
 import ostreOdmitnute from "../../data/fronta/odmitnute.json";
 import ostreNavrhy from "../../data/navrhy.json";
 import ostraOpatreni from "../../data/opatreni-zemi.json";
+import { bezPracovnichPoznamek, jePracovniPoznamka } from "../../nastroje/zasady-textu.mjs";
 
 import ukazkoveIncidenty from "../../data/ukazka/incidenty.json";
 import ukazkovyStav from "../../data/ukazka/stav.json";
@@ -58,10 +59,14 @@ export type SUkazkou<T> = T & { ukazka?: boolean };
 /** Zúžení typu z JSONu: struktura je hlídaná testy nad daty. */
 const jako = <T,>(x: unknown): T => x as T;
 
+/** Poznámky ověřovatele („odkaz jsem neotevřel“) čtenáři nic neřeknou; v datech zůstávají (23. 12. 2026). */
+const proCtenare = <T extends Incident>(i: T): T => (i.neznameho.some(jePracovniPoznamka) ? { ...i, neznameho: bezPracovnichPoznamek(i.neznameho) } : i);
+
 export function incidenty(): SUkazkou<Incident>[] {
-  // Na produkci se zobrazují jen záznamy, které prošly lidskou kontrolou.
   /* Zveřejněné je to, co prošlo člověkem, nebo co je doložené dvěma zdroji včetně úředního. */
-  const ostre = jako<Incident[]>(ostreIncidenty).filter((i) => i.lidskyOvereno || i.overeni === "automaticke" || i.overeni === "neovereno");
+  const ostre = jako<Incident[]>(ostreIncidenty)
+    .filter((i) => i.lidskyOvereno || i.overeni === "automaticke" || i.overeni === "neovereno")
+    .map(proCtenare);
   const ukazkove = JE_UKAZKA
     ? jako<Incident[]>(ukazkoveIncidenty).map((i) => ({ ...i, ukazka: true }))
     : [];
@@ -382,7 +387,7 @@ export function stavObcanuZ(
 ): StavObcanu {
   const neovereno = pr.filter((p) => p.plati === null).length + pv.filter((p) => p.stav === "bez-zdroje").length;
   const plati = pr.filter((p) => p.plati === true);
-  if (plati.length) return { uroven: "R1", slovo: "Platí opatření", popis: `Úředně platí: ${plati.map((p) => p.nazev.toLowerCase()).join(", ")}. Podrobnosti a pokyny úřadů níže v Úředním stavu.`, neovereno, neutralni: false };
+  if (plati.length) return { uroven: "R1", slovo: "Platí opatření", popis: `Úředně platí: ${plati.map((p) => p.nazev.toLowerCase()).join(", ")}. Podrobnosti a pokyny úřadů jsou níž v Mimořádných opatřeních státu.`, neovereno, neutralni: false };
   const narusene = pv.filter((p) => p.stav === "narusen");
   if (narusene.length) return { uroven: "O1", slovo: "Narušeno", popis: `Narušeno: ${narusene.map((p) => p.nazev.toLowerCase()).join(", ")}.`, neovereno, neutralni: false };
   const sledovane = pv.filter((p) => p.stav === "sledujeme");
@@ -390,7 +395,7 @@ export function stavObcanuZ(
   const vecneOvereno = pr.some((p) => p.overeno) || pv.some((p) => p.overeno);
   return vecneOvereno
     ? { uroven: "G1", slovo: "Bez omezení", popis: "Úřední zdroje neuvádějí žádné omezení ani mimořádné opatření.", neovereno, neutralni: false }
-    : { uroven: "G1", slovo: "Nic nenalezeno", popis: "V kontrolovaných zdrojích jsme nenašli vyhlášené omezení ani mimořádné opatření. Úplný úřední seznam zatím nečteme, proto to není potvrzený klid.", neovereno, neutralni: true };
+    : { uroven: "G1", slovo: "Nic nenalezeno", popis: "V kontrolovaných zdrojích jsme nenašli vyhlášené omezení ani mimořádné opatření. Místní situace se může lišit.", neovereno, neutralni: true };
 }
 
 /** Měsíční řada od roku 2013. Měsíce bez doloženého záznamu jsou prázdné. */
@@ -555,7 +560,7 @@ export function kandidatiUvodu(ted = Date.now()): Kandidat[] {
 export function nepotvrzeneZaznamy(): Incident[] {
   return jako<Incident[]>(ostreNavrhy)
     .filter((n) => (n as Incident & { kam?: string }).kam === "zaznam" && !n.lidskyOvereno)
-    .slice()
+    .map(proCtenare)
     .sort((a, b) => (b.datumZjisteni ?? b.datumUdalosti).localeCompare(a.datumZjisteni ?? a.datumUdalosti));
 }
 

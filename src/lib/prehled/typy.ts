@@ -54,7 +54,12 @@ export interface ZaznamZdroje {
  */
 export type StavZdroje = "aktualni" | "zpozdeny" | "nedostupny" | "neuplny" | "neoveritelny";
 
-export interface ZdrojVeSnimku extends ZaznamZdroje {
+/**
+ * Do veřejného snímku (/prehled.json) jde jen to, z čeho prohlížeč počítá
+ * čerstvost. Text chyby a počet marných pokusů jsou provozní zápis: zůstávají
+ * v data/fronta/zdroje-stav.json (23. 12. 2026).
+ */
+export interface ZdrojVeSnimku extends Pick<ZaznamZdroje, "posledniUspech" | "posledniVysledek">, Partial<Omit<ZaznamZdroje, "posledniUspech" | "posledniVysledek">> {
   klic: string;
   nazev: string;
   odkaz: string;

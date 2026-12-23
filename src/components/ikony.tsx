@@ -14,7 +14,8 @@ export type NazevIkony =
   | "uzivatel" | "zvonek" | "kava" | "telefon" | "sirena" | "zamek" | "srdce" | "menu" | "instalace" | "odeslat"
   | "info" | "plus" | "minus" | "vykricnik" | "otaznik" | "mapa" | "lupa" | "rss"
   | "obalka" | "bublina"
-  | "voda" | "plamen" | "svetlo" | "jidlo" | "snih" | "pizza";
+  | "voda" | "plamen" | "svetlo" | "jidlo" | "snih" | "pizza"
+  | "odchod" | "auto" | "radio" | "nemocnice" | "pocitac" | "vybuch" | "vojsko" | "seznam";
 
 const TVARY: Record<NazevIkony, string> = {
   radar:
@@ -83,6 +84,16 @@ const TVARY: Record<NazevIkony, string> = {
   jidlo: "M7 3.5v7a2 2 0 0 0 2 2v9 M5.5 3.5v5 M8.5 3.5v5 M16.5 3.5c-1.5 1-2.5 3-2.5 5.5s1 3 2.5 3v9.5",
   // Dílek pizzy: kůrka nahoře, špička dole, tři kousky salámu.
   pizza: "M3.5 6.2C9 3.3 15 3.3 20.5 6.2L12 21.2z M5.2 9.2c4.4-2 9.2-2 13.6 0 M9.6 11.6h.01 M14.2 12.8h.01 M11.8 16.2h.01",
+  // 22. 12. 2026, dlaždice stavů a návodů na úvodu.
+  odchod: "M13 3.5H5v17h8 M9.5 12h11 M16.8 8.2l3.7 3.8-3.7 3.8",
+  auto: "M3.5 17v-4.2l2.1-5.6A1.8 1.8 0 0 1 7.3 6h9.4a1.8 1.8 0 0 1 1.7 1.2l2.1 5.6V17z M5.2 17v2 M18.8 17v2 M4.6 12h14.8 M7.4 14.6h.01 M16.6 14.6h.01",
+  radio: "M3.5 8.5h17v11h-17z M6.5 8.5 17 4 M9 16.4a2.4 2.4 0 1 0 0-4.8 2.4 2.4 0 0 0 0 4.8 M14.5 12.4h3 M14.5 15.6h3",
+  // Zámek a štít se čtou jako „zabezpečeno“; fronty proto mají vlastní znaky.
+  pocitac: "M3.5 4.5h17v11.5h-17z M8.5 20h7 M12 16v4 M12 7.4v3.8 M12 13.4h.01",
+  vybuch: "M12 2.6l1.9 4.6 4.4-2.4-1.3 4.9 4.8 1.3-4.4 2.4 2.9 4-4.9-.5.1 5-3.5-3.5-3.5 3.5.1-5-4.9.5 2.9-4-4.4-2.4 4.8-1.3-1.3-4.9 4.4 2.4z",
+  vojsko: "M4.8 15.2h14.4a2.4 2.4 0 0 1 0 4.8H4.8a2.4 2.4 0 0 1 0-4.8z M6.3 15.2l1.4-3.4h8.9l1.4 3.4 M9 11.8V8.6h5.2l1 3.2 M14.4 9.6H21 M7.4 17.6h.01 M12 17.6h.01 M16.6 17.6h.01",
+  seznam: "M9.5 6.5H20 M9.5 12H20 M9.5 17.5H20 M3.8 6.6l1.2 1.2 2-2.3 M3.8 12.1l1.2 1.2 2-2.3 M3.8 17.6l1.2 1.2 2-2.3",
+  nemocnice: "M4 4.5h16v15H4z M12 8.4v7.2 M8.4 12h7.2",
   snih: "M12 3v18 M4.2 7.5l15.6 9 M4.2 16.5l15.6-9 M12 3l-2.5 2.5M12 3l2.5 2.5 M12 21l-2.5-2.5M12 21l2.5-2.5 M4.2 7.5l3.4-.9M4.2 7.5l.9 3.4 M19.8 16.5l-3.4.9M19.8 16.5l-.9-3.4",
 };
 

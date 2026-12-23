@@ -5,7 +5,7 @@ import type { PripravitTed } from "@/lib/priprava";
 import { usePrehledDne, type VstupyPrehledu } from "@/lib/uvod/klient";
 import { AkceBoxu, Box, Radek, Radky } from "../box";
 import { Ikona } from "../ikony";
-import { VyberKraje } from "./dnes";
+import { VyberKraje } from "./vyber-kraje";
 import { BoxZivota } from "./zivot";
 
 /*
@@ -28,7 +28,7 @@ export function SidebarPrehledu({ prehled, internet, priprava }: { prehled: Vstu
       </Box>
       <BoxZivota kraj={d.klicKraje} radky={internet?.cerstve ? internet.radky : []} />
       {priprava && priprava.polozky.length > 0 && (
-        <Box id="cim-zacit" ikona="stit" nadpis="Čím začít" doplnek="Vybírá to pravidlo podle toho, co se teď v Evropě děje. Znění navrhla AI." akce={<AkceBoxu kam="/odolnost/" mereni="Sloupec: kalkulačka">Jak dlouho vydržíme</AkceBoxu>}>
+        <Box id="cim-zacit" ikona="stit" nadpis="Čím začít" doplnek="AI radí podle aktuální situace. Základ doporučují hasiči (HZS ČR)." akce={<AkceBoxu kam="/odolnost/" mereni="Sloupec: kalkulačka">Jak dlouho vydržíme</AkceBoxu>}>
           <Radky>
             {priprava.polozky.map((p, i) => (
               <Radek key={p.klic} kam={`/odolnost/?seznam=${p.seznam}&zvyrazni=${p.klic}`} znak={<span className="text-zaklad font-bold tabular-nums">{i + 1}</span>} nazev={p.ja ?? p.nazev} mereni={`Sloupec: příprava ${i + 1}`} />

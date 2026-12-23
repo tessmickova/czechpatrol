@@ -1,6 +1,7 @@
 // @ts-nocheck — nástroje jsou prosté ES moduly.
 import { describe, expect, it } from "vitest";
-import { jeJenProjev, jePolitickyNazor, jeSankcionovane, nalepkyVTextu, POKYNY_TEXTU } from "../nastroje/zasady-textu.mjs";
+import { incidenty, nepotvrzeneZaznamy } from "../src/lib/data";
+import { bezPracovnichPoznamek, jeJenProjev, jePolitickyNazor, jePracovniPoznamka, jePripsaniNeboNalepka, jeSankcionovane, jeVyrokSCitaci, nalepkyVTextu, POKYNY_TEXTU } from "../nastroje/zasady-textu.mjs";
 
 describe("zásady textu", () => {
   it("pozná sankcionovaná média i subdomény, jiná ne", () => {
@@ -67,5 +68,48 @@ describe("politické názory, spory a komentáře nejsou zpráva", () => {
       "Skupina převzala odpovědnost za útok na rozvodnu",
       "Bezpečnostní expert zadržen kvůli špionáži",
     ]) expect(jePolitickyNazor(t)).toBe(false);
+  });
+});
+
+/* 23. 12. 2026: pod útokem na vnitro visel spor premiéra s úřadem. Fakt (odvolání) už nesl záznam, z titulku zbyl jen výrok. */
+describe("fakt a za ním výrok politika v uvozovkách", () => {
+  it("pod záznam nepatří, jako samostatná zpráva projde", () => {
+    const t = "Vláda odvolala šéfa NÚKIB. „Úřad měl být mnohem aktivnější,“ tvrdí Babiš po kyberútoku";
+    expect(jeVyrokSCitaci(t)).toBe(true);
+    expect(jePolitickyNazor(t)).toBe(false);
+  });
+  it("výrok o tom, co se stalo, a titulek bez citace projdou", () => {
+    for (const t of ["„Systémy jsou plně obnoveny,“ řekl Metnar", "„Nikdo není zraněn,“ uvedla Policie ČR po evakuaci", "Vláda odvolala šéfa NÚKIB Kintra", ""]) expect(jeVyrokSCitaci(t)).toBe(false);
+  });
+  it("spor o důvod odvolání je politika", () => {
+    expect(jeJenProjev("Kyberútok na vnitro nebyl podle Babiše hlavním důvodem odvolání Kintra")).toBe(true);
+    expect(jePolitickyNazor("Vláda odvolala šéfa NÚKIB Kintra")).toBe(false);
+  });
+});
+
+/* 23. 12. 2026: „původní odkaz kandidáta jsem neotevřel“ stálo ve čtyřiceti zveřejněných záznamech. */
+describe("pracovní poznámky ověřovatele", () => {
+  it("do textu pro čtenáře projde jen to, co z nich plyne", () => {
+    expect(bezPracovnichPoznamek(["Úřední sdělení se nepodařilo otevřít; údaje jsou z redakcí, které úřady citují."])).toEqual(["Údaje jsou z médií, která citují úřady."]);
+    expect(bezPracovnichPoznamek(["Oficiální tiskovou zprávu ministerstva (vrm.lt) jsem neotevřel; údaje jsou z Ukrinformu a LRT, které ji citují."])).toEqual(["Údaje jsou z médií, ne přímo od úřadů."]);
+    expect(bezPracovnichPoznamek(["Původní odkaz kandidáta (irozhlas.cz) jsem přímo neotevřel, vrátil HTTP 403."])).toEqual([]);
+    expect(bezPracovnichPoznamek(["Původ a typ dronu ministerstvo neuvedlo; úřední potvrzení jsem neotevřel."])).toEqual(["Původ a typ dronu ministerstvo neuvedlo."]);
+  });
+  it("skutečná neznámá zůstane, jak je", () => {
+    const n = ["Kdo útok provedl, firma ani úřady zatím neuvedly.", "Údaj nikdo nezávisle neověřil.", "Policie zatím neuvedla, proč napadený kandidát na místě byl."];
+    expect(bezPracovnichPoznamek(n)).toEqual(n);
+  });
+  it("na webu žádná není", () => {
+    for (const i of [...incidenty(), ...nepotvrzeneZaznamy()]) for (const t of [...i.neznameho, ...i.fakta]) expect(jePracovniPoznamka(t), `${i.slug}: ${t}`).toBe(false);
+  });
+});
+
+/* 23. 12. 2026: komu se útok připisuje, patří do záznamu s oběma stranami, ne do věty pod řádkem „příčina se vyšetřuje“. Platí pro každý stát. */
+describe("připsání útoku a nálepky", () => {
+  it("pozná je", () => {
+    for (const t of ["Za explozemi stojí podle USA ruská GRU", "NYT: Rusko stojí za výbuchy v Srbsku", "Ruské tajné služby si poprvé najaly polské zločince k sabotážím, řekl Tusk", "Rusko viní Ukrajinu z útoku", "Útok plánoval náboženský fanatik", "USA viní Rusko z výbuchů", "Žháři jednali na příkaz ruské GRU", "Za výbuchy jsou podle USA ruské tajné služby", "Výbuch továrny v Bariči způsobily drony, píší americká média. Dále podezřívají Rusko", "Výbuchy v Srbsku má na svědomí Rusko, píše NYT", "Výbuch v Srbsku nařídila Moskva", "Drony na továrnu vyslalo Rusko, píše list", "Rusi stojí za výbuchy v Srbsku", "Útok naplánovali Rusové", "Důrazně to odmítáme. Rusko na výbuchu v Srbsku podíl nemělo, tvrdí Peskov", "Kreml odmítl zprávy o podílu Ruska na výbuchu v Srbsku"]) expect(jePripsaniNeboNalepka(t), t).toBe(true);
+  });
+  it("co se stalo, nechá", () => {
+    for (const t of ["Počet obětí výbuchů v Srbsku stoupl na 20", "Policie obvinila muže z přípravy útoku", "Rusko ohlásilo posílení armády", "Za výpadkem stojí technická závada", "Stíhačky vzlétly kvůli ruským dronům", "Volební kandidát převzal vyznamenání", "Policie provedla razii v ruském kulturním středisku v Praze", "Hasiči provedli kontrolu amerických raket po požáru", "Policie naplánovala u ruské ambasády uzavírku", "Česko vyhostilo dva ruské agenty", "Soud poslal ruského špiona na deset let do vězení", "Rusko odmítlo návrh na příměří", "Exploze v srbské továrně na výbušniny způsobily nejspíš drony, píše deník", "Vláda schválila pomoc až 70 vojáků po kybernetickém útoku na vnitro"]) expect(jePripsaniNeboNalepka(t), t).toBe(false);
   });
 });

@@ -86,7 +86,8 @@ describe("internet v Telegramu", () => {
   it("zpráva je krátká, klidná a bez pokynů k evakuaci a podobně", () => {
     const t = sestavKyber(snimek({}), { duvod: "vlna" });
     expect(t.split("\n").length).toBeLessThanOrEqual(5);
-    expect(t).toContain("Peníze ani data tím ohrožené nejsou");
+    /* Že data ohrožená nejsou, by bylo tvrzení bez zdroje (23. 12. 2026). */
+    expect(t).not.toMatch(/ohrožen|v bezpečí/);
     expect(privilegovanePokyny(t)).toEqual([]);
     expect(radekKyber(snimek({}), ted)).toContain("vlna útoků");
     expect(radekKyber(snimek({ stav: "klid" }), ted)).toBeNull();

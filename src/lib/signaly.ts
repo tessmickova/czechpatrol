@@ -1,6 +1,7 @@
 import { jeJenProjev } from "../../nastroje/zasady-textu.mjs";
 import { nasledkyTitulku } from "./dulezitost";
 import { jeCesky } from "./jazyk";
+import { bezDiakritiky, cileTextu, hromadnyPredmet, pocetLidi, poctyVeci } from "./pocty";
 
 /*
   Které zachycené zprávy patří do sloupce „Signály z médií“ na úvodu.
@@ -101,10 +102,12 @@ export function seskupSignaly<K extends ProSkupinu>(kandidati: readonly K[]): Sk
     bombová, přistál) nesmí vyjít jako častá — pak by se neslilo nic.
   */
   const mez = Math.max(6, Math.floor(kandidati.length * 0.05));
+  const zadrzeniZpravy = new Map(kandidati.map((k) => [k.id, zadrzeni(k.titulek, jmenaTitulku(k.titulek))]));
   const vzacne = (id: string) => new Set([...(kmeny.get(id) ?? [])].filter((x) => (df.get(x) ?? 0) <= mez));
   const patriKSobe = (a: K, b: K) => {
     if (a.kodZeme !== b.kodZeme || Math.abs(casZpravy(a) - casZpravy(b)) > OKNO_SKUPINY) return false;
     if (a.naliehave && b.naliehave && a.naliehave.druh === b.naliehave.druh) return true;
+    if (ruznaZadrzeni(zadrzeniZpravy.get(a.id)!, zadrzeniZpravy.get(b.id)!)) return false;
     const moje = vzacne(a.id);
     let spolecne = 0;
     for (const x of vzacne(b.id)) if (moje.has(x)) spolecne += 1;
@@ -200,6 +203,8 @@ const shodaKategorii = (a: readonly string[], b: readonly string[]) => a.some((x
 /* Slova, která v českých zprávách padají pořád a o události nic neříkají. */
 const OBECNE_KMENY = new Set([
   "cesko", "ceska", "ceske", "cesku", "ceskem", "cesky", "czech", "evrop", "europ",
+  /* 23. 12. 2026: čím delší záznam, tím víc obecných slov má společných s čímkoli („budou“, „otevřel“, „od pondělí“). */
+  "budou", "jeste", "stale", "znovu", "otevr", "norma", "infor", "ponde", "utery", "ctvrt", "sobot", "nedel", "vecer", "behem", "kolem",
   "podle", "ktery", "ktera", "ktere", "kteri", "kvuli", "jejic", "proto", "uvedl", "napsa", "after", "about", "their", "which", "would", "could", "peopl", "there", "while", "under",
 ]);
 /*
@@ -215,11 +220,15 @@ const DRUHOVA_SLOVA = new Set([
   "kyber", "cyber", "hacke", "ranso", "phish", "utoku", "utoky", "utoke", "utoci", "utocn", "attac", "napad", "napade",
   "vybuc", "explo", "blast", "sabot", "dronu", "drony", "drone", "popla", "evaku", "bomba", "bombo", "bomby", "sestr", "narus",
   "incid", "hrozb", "ohroz", "bezpe", "unikl", "uniku", "vypad",
+  /* 23. 12. 2026: „Kyberútok ochromil několik českých měst“ stál pod útokem na vnitro jen proto, že jeden jeho zdroj má v názvu „ochromené“. */
+  "ochro", "odsta", "serve",
   "minis", "vlady", "vlada", "statu", "statn", "syste", "sluzb", "sluze", "obnov", "provo", "postu", "zatim", "dalsi",
   // co se komu stalo a kdo co udělal — druh, ne předmět („Russian forces strike…“ u dvou různých měst)
   "strik", "force", "injur", "kille", "wound", "zabil", "zrani", "zrane", "mrtvi", "obeti", "zahyn", "raket", "missi", "balli", "rocke",
   "deplo", "troop", "milit", "vojak", "vojen", "armad", "obvin", "accus", "hybri", "valky", "valce", "vojny", "bombi",
   "posil", "rozmi", "obran", "obrany", "nasaz",
+  // policejní a soudní běžná slova: zadržení pro vraždu není zadržení kvůli plánovanému útoku (23. 12. 2026)
+  "zadrz", "zatce", "vazbe", "vazba", "vazby", "polic", "vyset", "vyse", "detai", "arres", "polit", "podez", "suspe",
   // obecná anglická slova zpráv o úderech („building“, „facility“ u dvou různých měst)
   "build", "resid", "facil", "indus", "regio", "overn", "photo", "video",
 ]);
@@ -233,8 +242,24 @@ const JMENA_POLITIKU = new Set(["putin", "zelen", "trump", "babis", "fiala", "pa
 const JMENA_ZEMI = new Set([
   "rusko", "ruska", "ruske", "rusky", "ruske", "russi", "ukraj", "polsk", "nemec", "nemci", "germa", "franc", "brita", "britsk", "ameri", "spoje",
   "cinsk", "china", "japon", "izrae", "turec", "litva", "litev", "lotys", "eston", "finsk", "slove", "madar", "rakou", "rumun", "molda", "belor",
+  "roman", "bulga", "bulha", "norsk", "norwe", "svede", "swede", "dansk", "denma", "danis", "spane", "itals", "itali", "recko", "greec",
   "russe", "dutch", "nizoz", "austr", "zelan", "ukrai", "polan", "polis", "serbi", "europ", "rusie", "rusia", "rusii",
 ]);
+const ZADRZENI = "zmařená sabotáž nebo zatčení";
+const VYBUCH = "výbuch nebo požár";
+/* Stejný začátek, jiná věc: „vnitrozemí“ není „vnitro“ (23. 12. 2026, německé hraniční kontroly visely pod útokem na ministerstvo). */
+const kmenyTextu = (text: string): Set<string> => kmenyTitulku(text.replace(/vnitrozem\p{L}*/giu, " ")) as Set<string>;
+/** Jména míst a firem v titulku. Země a hlavy států ne: těmi se od sebe dvě události neliší. */
+const jmenaTitulku = (t: string): Set<string> => (jeVelkymiSlovy(t) ? new Set() : new Set([...kmenyJmen(t)].filter((x) => !OBECNE_KMENY.has(x) && !JMENA_ZEMI.has(x) && !JMENA_POLITIKU.has(x))));
+interface Zadrzeni { kolik: number | null; jmena: Set<string> }
+const zadrzeni = (text: string, jmena: Set<string>): Zadrzeni | null => (nasledkyTitulku(text).includes(ZADRZENI) ? { kolik: pocetLidi(text), jmena } : null);
+/**
+ * O zadržení se píše pořád stejnými slovy („podezřelí z plánovaného útoku“).
+ * Dvě v téže zemi jsou proto dvě věci, když nesedí počet lidí, nebo když
+ * každé jmenuje jiné místo (23. 12. 2026).
+ */
+const ruznaZadrzeni = (a: Zadrzeni | null, b: Zadrzeni | null): boolean =>
+  Boolean(a && b) && ((a!.kolik !== null && b!.kolik !== null && a!.kolik !== b!.kolik) || (a!.jmena.size > 0 && b!.jmena.size > 0 && ![...a!.jmena].some((x) => b!.jmena.has(x))));
 const kmenZeme = (zeme: string | null | undefined) => {
   const n = String(zeme ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   return /^[a-z]{5,}$/.test(n) ? n.slice(0, 5) : null;
@@ -262,7 +287,6 @@ const zminujeZemi = (titulky: string, zeme: string | null | undefined) => {
   const kmeny = [kmenZeme(zeme), ...(DALSI_KMENY_ZEMI[String(zeme ?? "").replace(/\s*\(.*$/, "")] ?? [])].filter(Boolean);
   return kmeny.some((k) => new RegExp(`(^|[^a-z])${k}[a-z]*`).test(titulky));
 };
-const bezDiakritiky = (s: string) => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
 /**
  * Seskupí skupiny zpráv do událostí. `zaznamy` jsou zveřejněné záznamy,
@@ -278,14 +302,14 @@ export function seskupUdalosti<K extends ProUdalost, Z extends ZaznamProPripojen
   */
   const df = new Map<string, number>();
   const vse = skupiny.flatMap((g) => g.polozky);
-  for (const k of vse) for (const x of kmenyTitulku(k.titulek) as Set<string>) df.set(x, (df.get(x) ?? 0) + 1);
+  for (const k of vse) for (const x of kmenyTextu(k.titulek)) df.set(x, (df.get(x) ?? 0) + 1);
   const mezVzacne = Math.max(6, Math.floor(vse.length * 0.04));
   const mezObecne = Math.max(10, Math.floor(vse.length * 0.2));
   /* Věcná slova = předmět události: ne obecná, ne druhová (DRUHOVA_SLOVA). */
   const vecna = (s: Iterable<string>) => new Set([...s].filter((x) => (df.get(x) ?? 0) <= mezObecne && !OBECNE_KMENY.has(x) && !DRUHOVA_SLOVA.has(x) && !JMENA_ZEMI.has(x)));
   const vzacna = (s: Set<string>) => new Set([...s].filter((x) => (df.get(x) ?? 0) <= mezVzacne));
   const textSkupiny = (g: SkupinaSignalu<K>) => g.polozky.map((p) => p.titulek).join(" ");
-  const kmenySkupiny = new Map(skupiny.map((g) => [g, vecna(kmenyTitulku(textSkupiny(g)) as Set<string>)]));
+  const kmenySkupiny = new Map(skupiny.map((g) => [g, vecna(kmenyTextu(textSkupiny(g)))]));
   /* Jména: jen ta, která nejsou ve většině titulků („Rusko“, „Putin“ by spojily všechno). Titulky se spojí tečkou, ať první slovo dalšího nevypadá jako jméno. */
   const mezJmen = Math.max(8, Math.floor(vse.length * 0.08));
   const jmena = (text: string) => new Set([...kmenyJmen(text)].filter((x) => (df.get(x) ?? 0) <= mezJmen && !OBECNE_KMENY.has(x) && !JMENA_ZEMI.has(x) && !JMENA_POLITIKU.has(x)));
@@ -298,10 +322,24 @@ export function seskupUdalosti<K extends ProUdalost, Z extends ZaznamProPripojen
   /* 1. k záznamu: stejná země, a k tomu jméno a další slovo, nebo slovo a týž skutek */
   /* Slovník záznamu: titulek, fakta a titulky článků, ze kterých je zapsaný (za pomlčkou v názvu zdroje). */
   const textZaznamu = (z: Z) => `${z.titulek}. ${z.kratkyTitulek ?? ""}. ${z.fakta.join(" ")} ${(z.zdroje ?? []).map((s) => s.nazev.split(" — ").slice(1).join(" — ") || "").filter(Boolean).join(". ")}`;
-  const slovnikZaznamu = new Map(zaznamy.map((z) => [z, vecna(kmenyTitulku(textZaznamu(z)) as Set<string>)]));
-  const vsechnaSlovaZaznamu = new Map(zaznamy.map((z) => [z, kmenyTitulku(textZaznamu(z)) as Set<string>]));
+  const slovnikZaznamu = new Map(zaznamy.map((z) => [z, vecna(kmenyTextu(textZaznamu(z)))]));
+  const vsechnaSlovaZaznamu = new Map(zaznamy.map((z) => [z, kmenyTextu(textZaznamu(z))]));
   const jmenaZaznamu = new Map(zaznamy.map((z) => [z, jmena(`${z.titulek}. ${z.kratkyTitulek ?? ""}. ${z.fakta.join(" ")}`)]));
   const nasledkyZaznamu = new Map(zaznamy.map((z) => [z, new Set(nasledkyTitulku(`${z.titulek}. ${z.kratkyTitulek ?? ""}`))]));
+  /* O čem záznam je: slova před dvojtečkou v krátkém titulku („Kyberútok na vnitro“ → vnitro), bez dvojtečky celý titulek. */
+  const predmetZaznamu = new Map(zaznamy.map((z) => { const t = z.kratkyTitulek ?? z.titulek; return [z, vecna(kmenyTextu(t.includes(": ") ? t.split(": ")[0] : t))]; }));
+  const cileZaznamu = new Map(zaznamy.map((z) => [z, { hromada: hromadnyPredmet(textZaznamu(z)), druhy: cileTextu(textZaznamu(z)) }]));
+  /*
+    Jiný cíl než v záznamu (23. 12. 2026): „servery několika měst“ nebo
+    „kyberútok zasáhl radnici, lidé si nevyřídí řidičáky“ visely pod útokem na
+    ministerstvo, protože sdílejí slova o následcích. Kdo ale jmenuje to, o čem
+    záznam je („po útoku na vnitro posilují i nemocnice“), k němu patří.
+  */
+  const jinyCil = (g: SkupinaSignalu<K>, z: Z) => {
+    const text = textSkupiny(g), hromada = hromadnyPredmet(text), znamy = cileZaznamu.get(z)!;
+    const jiny = (hromada !== null && hromada !== znamy.hromada) || [...cileTextu(text)].some((x) => !znamy.druhy.has(x));
+    return jiny && spolecne(kmenyTextu(text), predmetZaznamu.get(z)!) === 0;
+  };
   const kZaznamu = (g: SkupinaSignalu<K>): Z | null => {
     if (jeNaliehava(g)) return null;
     const t = casSkupiny(g);
@@ -311,7 +349,8 @@ export function seskupUdalosti<K extends ProUdalost, Z extends ZaznamProPripojen
       const posledni = Math.max(new Date(z.datumZjisteni ?? z.datumUdalosti).getTime() || 0, new Date(z.aktualizovano ?? "").getTime() || 0);
       if (!(t >= od && t <= posledni + 5 * DEN_MS)) continue;
       const moje = kmenySkupiny.get(g)!;
-      const n = spolecne(moje, slovnikZaznamu.get(z)!);
+      /* Jméno země není předmět: „Povodně v Srbsku“ s výbuchem v srbské továrně nesdílí nic (23. 12. 2026). */
+      const n = [...moje].filter((x) => x !== kmenZeme(z.zeme) && slovnikZaznamu.get(z)!.has(x)).length;
       const stejnaZeme = g.hlavni.kodZeme === z.kodZeme || (!CASTE_ZEME.has(z.kodZeme) && zminujeZemi(bezDiakritiky(textSkupiny(g)), z.zeme));
       /*
         Předmět musí sedět (17. 12. 2026): dvě společná věcná slova, nebo
@@ -326,13 +365,19 @@ export function seskupUdalosti<K extends ProUdalost, Z extends ZaznamProPripojen
       const ciziJmeno = [...jmenaSkupiny.get(g)!].some((x) => !vsechnaSlovaZaznamu.get(z)!.has(x));
       /*
         Malá země (Srbsko, Rumunsko…) má za pár dní jednu velkou věc: u ní stačí
-        jedno věcné slovo nebo týž skutek. U denně omílaných zemí dvě slova,
-        nebo jedno a týž skutek.
+        jedno věcné slovo nebo týž skutek. U denně omílaných zemí jedno slovo
+        a týž skutek, jinak tři slova.
       */
       const mala = !CASTE_ZEME.has(z.kodZeme);
       const kat = shodaKategorii(katSkupiny(g), z.kategorie);
-      /* U malé země i týž následek („explozia“ v rumunském titulku u výbuchu v Srbsku). */
-      const nasledek = mala && nasledkyTitulku(textSkupiny(g)).some((x) => nasledkyZaznamu.get(z)!.has(x));
+      /*
+        U malé země i týž následek. Sám o sobě ale stačí jen výbuch („explozia“
+        v rumunském titulku u výbuchu v Srbsku): evakuace při povodních nebo
+        jiné zatčení je společné i věcem, které k sobě nepatří (23. 12. 2026).
+      */
+      const spolecneNasledky = mala ? nasledkyTitulku(textSkupiny(g)).filter((x) => nasledkyZaznamu.get(z)!.has(x)) : [];
+      const nasledek = spolecneNasledky.length > 0, vybuch = spolecneNasledky.includes(VYBUCH);
+      if (jinyCil(g, z) && !(kat && nasledek)) continue;
       /*
         Jiná země, ale tentýž předmět: jméno ze záznamu (firma, místo — ne
         hlava státu) a k tomu další věcné slovo nebo týž skutek. „Kyberútok
@@ -349,21 +394,43 @@ export function seskupUdalosti<K extends ProUdalost, Z extends ZaznamProPripojen
       */
       const cizi = ciziJmeno && spolecnaJmena === 0;
       const ok = pres || (stejnaZeme && (mala
-        ? (n >= 1 || kat || nasledek) && (!cizi || (kat && nasledek) || n >= 2)
-        : cizi ? n >= 3 : n >= 2 || (n >= 1 && kat)));
+        ? (n >= 1 || kat || vybuch) && (!cizi || (kat && nasledek) || n >= 2)
+        /* Bez téhož skutku musí sedět tři slova: dvě mívá se záznamem společná i zpráva o něčem jiném. */
+        : cizi || !kat ? n >= 3 : n >= 1));
       if (ok && (!nej || n > nej.n)) nej = { z, n };
     }
     return nej?.z ?? null;
   };
   const kZaznamum = new Map<Z, SkupinaSignalu<K>[]>();
-  const zbytek: SkupinaSignalu<K>[] = [];
+  const nepripojene: SkupinaSignalu<K>[] = [];
   for (const g of skupiny) {
     const z = kZaznamu(g);
+    if (z) kZaznamum.set(z, [...(kZaznamum.get(z) ?? []), g]);
+    else nepripojene.push(g);
+  }
+  /* Druhé kolo: tentýž počet téhož jako ve zprávě, která už u záznamu je, nebo totéž zadržení v jiném jazyce. */
+  const blizko = (g: SkupinaSignalu<K>, z: Z) => [z.datumUdalosti, z.datumZjisteni, z.aktualizovano].some((d) => d && Math.abs(casSkupiny(g) - new Date(d).getTime()) <= OKNO_UDALOSTI);
+  /* Shodné číslo nestačí, když zpráva jmenuje místo nebo firmu, o které záznam neví („70 vojáků“ v jiné nemocnici). */
+  const cizi = (g: SkupinaSignalu<K>, z: Z) => jinyCil(g, z) || [...jmenaSkupiny.get(g)!].some((x) => !vsechnaSlovaZaznamu.get(z)!.has(x));
+  const doplnkem = (g: SkupinaSignalu<K>): Z | null => {
+    if (jeNaliehava(g)) return null;
+    const moje = poctyVeci(textSkupiny(g)), zadrzeno = zadrzeni(textSkupiny(g), new Set())?.kolik ?? null;
+    return zaznamy.find((z) => {
+      if (z.kodZeme !== g.hlavni.kodZeme || !shodaKategorii(katSkupiny(g), z.kategorie) || cizi(g, z)) return false;
+      const pripojene = (kZaznamum.get(z) ?? []).filter((x) => Math.abs(casSkupiny(x) - casSkupiny(g)) <= OKNO_UDALOSTI);
+      if (moje.size && pripojene.some((x) => spolecne(moje, poctyVeci(textSkupiny(x))) >= 1)) return true;
+      return zadrzeno !== null && zadrzeno === zadrzeni(`${z.titulek}. ${z.kratkyTitulek ?? ""}`, new Set())?.kolik && blizko(g, z);
+    }) ?? null;
+  };
+  const zbytek: SkupinaSignalu<K>[] = [];
+  for (const g of nepripojene) {
+    const z = doplnkem(g);
     if (z) kZaznamum.set(z, [...(kZaznamum.get(z) ?? []), g]);
     else zbytek.push(g);
   }
 
   /* 2. skupiny mezi sebou (sjednocení přes všechny dvojice) */
+  const zadrzeniSkupiny = new Map(zbytek.map((g) => [g, zadrzeni(textSkupiny(g), jmenaSkupiny.get(g)!)]));
   const rodic = zbytek.map((_, i) => i);
   const najdi = (i: number): number => (rodic[i] === i ? i : (rodic[i] = najdi(rodic[i])));
   const patri = (a: SkupinaSignalu<K>, b: SkupinaSignalu<K>) => {
@@ -373,6 +440,14 @@ export function seskupUdalosti<K extends ProUdalost, Z extends ZaznamProPripojen
     const n = spolecne(ka, kb);
     const za = a.hlavni.kodZeme, zb = b.hlavni.kodZeme;
     if (za && za === zb) {
+      /* Každá jmenuje jiné místo nebo jinou firmu: „několik bank“ v Praze a na Moravě nejsou tytéž banky. */
+      const ja = jmenaSkupiny.get(a)!, jb = jmenaSkupiny.get(b)!;
+      const jinaJmena = ja.size > 0 && jb.size > 0 && spolecne(ja, jb) === 0;
+      const predmet = hromadnyPredmet(textSkupiny(a));
+      if (!jinaJmena && predmet && predmet === hromadnyPredmet(textSkupiny(b)) && shodaKategorii(katSkupiny(a), katSkupiny(b))) return true;
+      const da = zadrzeniSkupiny.get(a)!, db = zadrzeniSkupiny.get(b)!;
+      if (ruznaZadrzeni(da, db)) return false;
+      if (da && db && da.kolik !== null && da.kolik === db.kolik && shodaKategorii(katSkupiny(a), katSkupiny(b)) && Math.abs(casSkupiny(a) - casSkupiny(b)) <= DEN_MS) return true;
       /*
         Malá země: dvě věcná slova, nebo jedno a týž skutek. Samotný druh
         nestačí ani tady — v Nizozemsku se 16. 12. slilo pět různých

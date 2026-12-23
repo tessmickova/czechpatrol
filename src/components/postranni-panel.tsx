@@ -10,6 +10,7 @@ import { KruhyKomunity } from "./komunita";
 import { ZnackaKanalu, type Znacka } from "./znacky";
 import { Tlacitko } from "./ui";
 import { CoNaladitVMenu } from "./krizove-vysilani";
+import { PrepinacMotivu, PrepinacPohybu } from "./pohyb";
 
 /** Kdokoli může panel otevřít — hlavička, spodní lišta, odkaz v textu. */
 export function otevriPanel() {
@@ -245,6 +246,12 @@ export function PostranniPanel() {
               ))}
             </ul>
           </nav>
+
+          {/* Vzhled a pohyb i tady (23. 12. 2026): přepínač byl jen v patičce, kam na telefonu nikdo nedojde. */}
+          <section aria-label="Vzhled" className="flex flex-wrap items-center justify-between gap-x-4 border-t border-linka px-4 py-2">
+            <PrepinacMotivu vMenu />
+            <PrepinacPohybu vMenu />
+          </section>
 
           {/* odběr — Telegram nahoře, ostatní kanály pod ním */}
           <section aria-label="Odběr" className="border-t border-linka px-4 py-3">

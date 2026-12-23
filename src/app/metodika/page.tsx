@@ -157,14 +157,56 @@ export default function Metodika() {
       </Sekce>
 
       {/*
-        Situace teď (4. 11. 2026, provozovatelka): tři ukazatele na úvodu
-        a přesně to, z čeho se počítají. Na úvodu je to jen po najetí;
-        tady celé, aby šlo zkontrolovat, že výsledek dává smysl.
+        Oblasti a mapa (22.–23. 12. 2026; v kódu „fronty“): úvod ukazuje stav obrázkem, tady je
+        přesně, z čeho vzniká. Pravidla jsou v src/lib/uvod/fronty.ts
+        a verdikt.ts.
+      */}
+      <Sekce
+        id="fronty"
+        nadpis="Mapa a oblasti na úvodu"
+        popis="Co znamená nadpis tabule, stupnice, barva země a dlaždice s oblastmi. Je to měření z doložených událostí, ne předpověď, varování ani úřední stupeň ohrožení."
+      >
+        <div className="grid gap-5 lg:grid-cols-3">
+          <Karta className="p-5 sm:p-6">
+            <h3 className="podnadpis mb-3 text-zaklad">Nadpis a stupnice</h3>
+            <ul className="space-y-2 text-male leading-relaxed text-tlum">
+              <li>Nadpis říká, co je v Česku za posledních 14 dní <b className="font-semibold text-inkoust">nejvážnější</b>, kdy se to stalo a jak to je teď. Přednost má vyhlášené opatření, hlášené narušení služby a vysoká výstraha ČHMÚ.</li>
+              <li>Tabule má čtyři stupně: nízká, střední, vysoká a vážná. „Střední“ tu zahrnuje i úrovně Mírně zvýšená a Zvýšená z podrobné stupnice níž.</li>
+              <li>Když za 14 dní nejsou alespoň dva ověřené případy, úroveň nestanovujeme. Neznamená to klid ani ohrožení.</li>
+              <li>Počasí má vlastní stupnici: barvy výstrah ČHMÚ. S naší závažností se nesčítá.</li>
+            </ul>
+          </Karta>
+          <Karta className="p-5 sm:p-6">
+            <h3 className="podnadpis mb-3 text-zaklad">Oblasti</h3>
+            <ul className="space-y-2 text-male leading-relaxed text-tlum">
+              <li>Závažnost oblasti určuje <b className="font-semibold text-inkoust">nejvážnější doložená událost</b> za 14 dní. Počet událostí ji nezvyšuje.</li>
+              <li>Česko a Evropu hodnotíme zvlášť. Do Česka se počítá, co se tu stalo, i útok jinde, který na Česko doloženě dopadl.</li>
+              <li>Oblast určuje, co se stalo: dron nad přístavem je dron, i když jde o hranici NATO. Mezi Výbuchy a sabotáže patří i výbuch nebo požár, jehož příčina se teprve vyšetřuje. Kyberútok na rafinerii je kyberútok i zásah do energie.</li>
+              <li>„Bez události“ znamená, že za 14 dní nemáme doloženou událost. Neznamená to, že se nic nestalo.</li>
+            </ul>
+          </Karta>
+          <Karta className="p-5 sm:p-6">
+            <h3 className="podnadpis mb-3 text-zaklad">Mapa a novinky</h3>
+            <ul className="space-y-2 text-male leading-relaxed text-tlum">
+              <li>Vybarvená je země, kde se událost stala, a země, na kterou doloženě dopadla. Barva ukazuje nejvyšší závažnost, ikona oblast a vlajka zemi.</li>
+              <li>Ukazujeme celé země, jen ruskou Kaliningradskou oblast zvlášť. Nikdy přesná místa, polohy ani pohyby jednotek.</li>
+              <li>„Co je nového“ vybírá čtyři zprávy podle důležitosti, čerstvosti a vztahu k Česku. Neověřená zpráva má čárkovaný kroužek, na mapě není a do hodnocení se nezapočítává.</li>
+              <li>Komu se útok připisuje, kdo to říká a co na to druhá strana, je v záznamu události. Na úvodu to neuvádíme.</li>
+              <li>Obrysy zemí jsou z volného díla Natural Earth. Hranice kreslíme podle postoje Česka a OSN, Krym tedy jako součást Ukrajiny.</li>
+            </ul>
+          </Karta>
+        </div>
+      </Sekce>
+
+      {/*
+        Situace teď (4. 11. 2026, provozovatelka): tři ukazatele a přesně to,
+        z čeho se počítají. Na úvodu od 22. 12. 2026 nejsou: střední hodnota
+        vedle nejvážnější události čtenáře mátla. V datech a na Vývoji zůstávají.
       */}
       <Sekce
         id="situace-ted"
-        nadpis="Co ukazuje Situace teď"
-        popis="Tři ukazatele na úvodu, každý z jiného zdroje. Žádný z nich není předpověď ani úřední stupeň ohrožení."
+        nadpis="Celková úroveň a další ukazatele"
+        popis="Celková úroveň se počítá jen z ověřených případů za 14 dní. Další dva ukazatele stojí zvlášť a do ní nevstupují. Vývoj úrovně je na stránce Vývoj."
       >
         <div className="grid gap-5 lg:grid-cols-3">
           <Karta className="p-5 sm:p-6">
@@ -172,7 +214,7 @@ export default function Metodika() {
             <ul className="space-y-2 text-male leading-relaxed text-tlum">
               <li>Vstupují zveřejněné případy a nová zjištění k nim: lidsky ověřené, nebo doložené dvěma zdroji včetně úředního.</li>
               <li>Okno 14 dní podle data zjištění. Úroveň je střední závažnost těch případů; případ mimo Česko se počítá o stupeň níž.</li>
-              <li>Jediná událost úroveň nezvedne. Méně než dva případy v okně: <b className="font-semibold text-inkoust">Nestanoveno</b>, ne „Nízká“.</li>
+              <li>Jediná událost úroveň nezvedne; při dvou případech rozhoduje ten mírnější. Méně než dva případy v okně: <b className="font-semibold text-inkoust">Nestanoveno</b>, ne „Nízká“.</li>
               <li>Mimořádný signál redakce zvedne úroveň nejvýš o stupeň a nejvýš na 14 dní; u hodnocení je vždy vidět proč a jaká by byla bez něj.</li>
               <li>Trend: součet závažnosti za posledních 7 dní proti týdnu předtím (nahoru od +25 % a +3 body, dolů od −20 % a −3). Nepočítá se, když sběr den neběžel.</li>
             </ul>
@@ -189,7 +231,7 @@ export default function Metodika() {
           <Karta className="p-5 sm:p-6">
             <h3 className="podnadpis mb-3 text-zaklad">Běžný život · teď</h3>
             <ul className="space-y-2 text-male leading-relaxed text-tlum">
-              <li>Úřední stav: nouzový stav, mobilizace, omezení pohybu a podobně, podle úředních zdrojů s datem ověření.</li>
+              <li>Mimořádná opatření státu: nouzový stav, mobilizace, omezení pohybu a podobně, podle úředních zdrojů s datem ověření.</li>
               <li>Provoz služeb: doprava, energie, platby, spojení — narušeno, sledujeme, bez omezení.</li>
               <li>Pořadí: platí opatření → narušeno → sledujeme → bez omezení. Když zdroj chybí, ukazatel to říká („nic nenalezeno“, ne „klid“).</li>
               <li>Zprávy z médií sem nevstupují vůbec.</li>
@@ -199,7 +241,7 @@ export default function Metodika() {
         <Karta className="mt-5 p-5 sm:p-6">
           <h3 className="podnadpis mb-3 text-zaklad">Co do ukazatelů nevstupuje</h3>
           <p className="max-w-[46rem] text-male leading-relaxed text-tlum">
-            Zachycené zprávy ve frontě (ani naléhavé), zprávy z jediného média, reakce a prohlášení bez skutku, údery uvnitř Ukrajiny a Ruska bez doloženého následku pro sledované země, příspěvky ze sociálních sítí, historické záznamy. Kolující tvrzení, která ověřujeme, mají vlastní box „Právě ověřujeme“ a do úrovně nevstupují, dokud nejsou doložená.
+            Neověřené zprávy z médií (ani naléhavé), zprávy z jediného média, reakce a prohlášení bez skutku, údery uvnitř Ukrajiny a Ruska bez doloženého následku pro sledované země, příspěvky ze sociálních sítí, historické záznamy. Kolující tvrzení, která ověřujeme, mají vlastní box „Právě ověřujeme“ a do úrovně nevstupují, dokud nejsou doložená.
           </p>
         </Karta>
       </Sekce>

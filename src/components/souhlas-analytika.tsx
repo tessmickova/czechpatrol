@@ -103,13 +103,13 @@ export function SouhlasAnalytika() {
   };
   return (
     <div role="dialog" aria-label="Souhlas s analytikou" className="souhlas-lista fixed inset-x-0 bottom-[calc(60px+env(safe-area-inset-bottom))] z-[75] px-3 md:bottom-4">
-      <div className="mx-auto flex max-w-[680px] flex-wrap items-center gap-3 rounded-[18px] border border-linka bg-plocha px-4 py-3 shadow-[0_12px_40px_rgb(0_0_0/0.35)]">
-        <p className="min-w-[16rem] flex-1 text-male leading-snug text-tlum">
-          Smíme měřit, jak se web používá (Microsoft Clarity, PostHog)? Pomáhá nám to zlepšovat přehlednost. Ukládá to cookies; bez souhlasu nic z toho neběží. <a href="/soukromi/#analytika" className="odkaz">Podrobnosti</a>
+      <div className="mx-auto flex max-w-[640px] flex-wrap items-center justify-between gap-x-4 gap-y-2.5 rounded-[18px] border border-linka bg-plocha px-4 py-3 shadow-[0_12px_40px_rgb(0_0_0/0.35)]">
+        <p className="min-w-[15rem] flex-1 text-drobne leading-snug text-tlum">
+          Smíme měřit, jak se web používá? Microsoft Clarity a PostHog ukládají cookies; bez souhlasu neběží. <a href="/soukromi/#analytika" className="odkaz">Podrobnosti</a>
         </p>
-        <div className="flex shrink-0 gap-2">
-          <button type="button" onClick={() => rozhodni("ne")} className="min-h-[40px] rounded-full border border-linka px-4 text-male font-semibold text-inkoust hover:border-akcent">Odmítnout</button>
-          <button type="button" onClick={() => rozhodni("ano")} className="min-h-[40px] rounded-full border border-linka px-4 text-male font-semibold text-inkoust hover:border-akcent">Povolit</button>
+        <div className="flex shrink-0 gap-2 max-sm:w-full [&>button]:max-sm:flex-1">
+          <button type="button" onClick={() => rozhodni("ne")} className="min-h-[44px] rounded-full border border-linka px-4 text-male font-semibold text-inkoust hover:border-akcent">Odmítnout</button>
+          <button type="button" onClick={() => rozhodni("ano")} className="min-h-[44px] rounded-full border border-linka px-4 text-male font-semibold text-inkoust hover:border-akcent">Povolit</button>
         </div>
       </div>
     </div>

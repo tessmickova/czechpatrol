@@ -1,16 +1,11 @@
 {
-  "aktualizovano": "2026-12-23T02:32:57.219Z",
+  "aktualizovano": "2026-12-23T11:33:02.349Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
-        {
-          "nazev": "Durable Objects and Downstream Service Errors in Western North America",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
-          "aktualizovano": "2026-12-23T02:30:19.364Z"
-        },
         {
           "nazev": "Incorrect geo location for some Cloudflare WARP users",
           "odkaz": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
@@ -26,9 +21,9 @@
         "Cloudflare Sites and Services",
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)",
-        "Barcelona, Spain - (BCN)"
+        "Baghdad, Iraq - (BGW)"
       ],
-      "zkontrolovano": "2026-12-23T02:32:57.219Z",
+      "zkontrolovano": "2026-12-23T11:33:02.349Z",
       "chyba": null
     },
     {
@@ -37,7 +32,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-23T02:32:57.219Z",
+      "zkontrolovano": "2026-12-23T11:33:02.349Z",
       "chyba": null
     },
     {
@@ -46,7 +41,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-23T02:32:57.219Z",
+      "zkontrolovano": "2026-12-23T11:33:02.349Z",
       "chyba": null
     }
   ]

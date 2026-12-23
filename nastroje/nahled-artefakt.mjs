@@ -44,6 +44,14 @@ const css = soubory
   // Písma sem dodává Google Fonts, tyhle pravidla by jen házela 404.
   .replace(/@font-face\s*{[^}]*\/_next\/[^}]*}/g, "");
 
+/* Náhled je jeden soubor bez serveru: obrázek z public/, na který vede styl, se do něj vloží. */
+const zPublic = {
+  name: "z-public",
+  setup(b) {
+    b.onResolve({ filter: /^\/[^/].*\.svg$/ }, (a) => (a.kind === "url-token" ? { path: path.resolve("public", a.path.slice(1)) } : null));
+  },
+};
+
 const vysledek = await build({
   entryPoints: ["src/spa/main.tsx"],
   bundle: true,
@@ -52,6 +60,10 @@ const vysledek = await build({
   target: ["es2021"],
   jsx: "automatic",
   write: false,
+  /* Kvůli stylům komponent (*.module.css) vznikají dva výstupy, nic se nezapisuje. */
+  outdir: "out-nahled",
+  loader: { ".svg": "dataurl" },
+  plugins: [zPublic],
   tsconfig: "tsconfig.json",
   logLevel: "warning",
   alias: {
@@ -62,20 +74,29 @@ const vysledek = await build({
     "process.env.NEXT_PUBLIC_REZIM": JSON.stringify(rezim),
     "process.env.NEXT_PUBLIC_API_URL": JSON.stringify(process.env.NEXT_PUBLIC_API_URL ?? ""),
     "process.env.NODE_ENV": '"production"',
+    /* Každá další proměnná je v náhledu prázdná. Bez toho spadl na „process is not defined“ a ukázal jen pozadí (zjištěno 23. 12. 2026). */
+    "process.env": "{}",
   },
 });
 
-const js = vysledek.outputFiles[0].text;
+const vystup = (pripona) => vysledek.outputFiles.find((f) => f.path.endsWith(pripona))?.text ?? "";
+/* Vlajky se na webu berou z /vlajky.svg; v náhledu jsou přímo ve stránce. */
+const js = vystup(".js").replaceAll("/vlajky.svg#", "#");
+const vlajky = fs.readFileSync("public/vlajky.svg", "utf-8").replace("<svg ", '<svg style="display:none" ');
 
-const stranka = `<meta charset="utf-8">
+/* Bez <!doctype> prohlížeč nerozlišuje velikost písmen ve jménech tříd a zkrácené styly komponent (.s a .S) se pobijí. */
+const stranka = `<!doctype html>
+<meta charset="utf-8">
 <title>CzechPatrol</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 ${css}
+${vystup(".css")}
 /* Písma dodává v náhledu Google Fonts, ne balíček z buildu. */
 :root { --font-chakra: "Chakra Petch"; --font-mono-web: "JetBrains Mono"; }
 </style>
 
+${vlajky}
 <div id="app"></div>
 
 <script>${js}</script>`;

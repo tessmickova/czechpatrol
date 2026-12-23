@@ -26,6 +26,32 @@ Jediný zdroj pravdy jsou soubory v `data/`. Web je statický export; každá zm
 
 Chybí-li `druh`, platí: má původce → případ, jinak reakce (zpětná kompatibilita; nové záznamy mají `druh` vždy).
 
+### Na které další země událost dopadla (`zasazeneZeme`)
+
+Nepovinné pole záznamu, například `"zasazeneZeme": ["CZ", "LT", "SK"]`: dvoupísmenné
+kódy zemí mimo `kodZeme`. Vyplňuje ho člověk, jen když dopad stojí ve faktech
+záznamu. Mapa a fronty na úvodu podle něj vědí, že útok na polskou firmu omezil
+i Česko (`src/lib/uvod/fronty.ts`). Bez pole se o dopadu nic netvrdí; z textu se
+nehádá.
+
+### Čeho se omezení služby týká (`sluzbyPopis`)
+
+Nepovinné pole vedle `sluzby`, například
+`"sluzbyPopis": { "palivo": { "slovo": "omezený velkoobchod", "veta": "čerpací stanice měly paliva dost" } }`.
+`slovo` jde do dlaždice na úvodu: čeho se omezení týká. `veta` stojí nad
+dlaždicemi a říká, **jak to je pro člověka**; web ji spojuje s větami jiných
+služeb, proto začíná malým písmenem a nemá tečku. Vyplňuje člověk a jen to, co stojí ve faktech. Bez
+pole je u služby jen „hlášení“, což čtenáře spíš znepokojí. Stejný tvar má pole
+`popis` u výpadku v `data/vypadky-uradu.json`.
+
+### Krátký titulek píše člověk pro úvod
+
+Úvod dělí `kratkyTitulek` u první dvojtečky: před ní je, **co se stalo** (do 32
+znaků, aspoň dvě slova), za ní, **jak to je teď**. „Kyberútok na vnitro: doklady
+znovu fungují“ dá nadpis a větu pod něj. Když před dvojtečkou stojí místo
+(„Brno: …“), použije se titulek celý. Komu se útok připisuje, do krátkého
+titulku nepatří.
+
 ### Které služby v Česku se událost dotkla (`sluzby`)
 
 Nepovinné pole záznamu, například `"sluzby": ["palivo"]`. Povolené hodnoty:

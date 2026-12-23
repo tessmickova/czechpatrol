@@ -1,10 +1,11 @@
+import { preload } from "react-dom";
 import { Uvod } from "@/components/uvod/uvod";
-import { incidenty, kampane, kandidatiTemat, kandidatiUvodu, nepotvrzeneZaznamy } from "@/lib/data";
+import { celkovyStav, kampane } from "@/lib/data";
 import { souhrnInternetu } from "@/lib/kyber-souhrn";
-import { odlehciProUvod } from "@/lib/odlehci";
 import { pripravitTed } from "@/lib/priprava-ted";
 import { souhrnSituace } from "@/lib/souhrn-situace";
-import { vstupyPrehledu } from "@/lib/uvod/data-uvodu";
+import { mapaUvodu, udalostiFront, vstupyPrehledu } from "@/lib/uvod/data-uvodu";
+import { udalostiUvodu } from "@/lib/uvod/udalosti-uvodu";
 
 /*
   Úvod = přehled pro každého v Česku (docs/DASHBOARD.md). Tady se jen
@@ -12,10 +13,8 @@ import { vstupyPrehledu } from "@/lib/uvod/data-uvodu";
   časem (src/components/uvod/uvod.tsx).
 */
 const DEN = 86_400_000;
-/** Starší záznamy úvod neukazuje; jsou na stránce Události. */
-const OKNO_ZAZNAMU = 60 * DEN;
-/** Rozbor manipulace se na úvodu hlásí půl roku od odhalení, pak je z něj archiv. */
-const OKNO_MANIPULACE = 183 * DEN;
+/** „Na co si dát pozor“ snese jen čerstvý rozbor; půlroční působí jako zapomenutý. */
+const OKNO_MANIPULACE = 45 * DEN;
 
 export default function Prehled() {
   /*
@@ -23,17 +22,22 @@ export default function Prehled() {
     první vykreslení shodlo s HTML; po připojení si vezme čas prohlížeče.
   */
   const ted = Date.now();
-  const posledni = (i: { aktualizovano?: string; datumZjisteni?: string; datumUdalosti: string }) => Math.max(Date.parse(i.aktualizovano ?? "") || 0, Date.parse(i.datumZjisteni ?? i.datumUdalosti) || 0);
   const manipulace = kampane()
     .filter((k) => ted - Date.parse(k.odhaleno) <= OKNO_MANIPULACE && k.kodyZemi.includes("CZ"))
     .sort((a, b) => b.odhaleno.localeCompare(a.odhaleno))[0];
+  const fronty = udalostiFront(ted);
+  const stav = celkovyStav();
+  /* Podklad mapy je v CSS; bez předběžného stažení by ho prohlížeč objevil až po stylech. */
+  preload("/mapa-evropy.svg", { as: "image" });
   return (
     <Uvod
       prehled={vstupyPrehledu(ted)}
-      zaznamy={incidenty().filter((i) => ted - posledni(i) <= OKNO_ZAZNAMU).map((i) => odlehciProUvod(i, ted))}
-      nepotvrzene={nepotvrzeneZaznamy().filter((i) => ted - posledni(i) <= OKNO_ZAZNAMU)}
-      kandidati={kandidatiUvodu()}
-      temata={kandidatiTemat()}
+      fronty={fronty}
+      mapa={mapaUvodu(fronty)}
+      /* Málo ověřených případů: prázdná tabule pak nesmí tvrdit klid. */
+      nestanoveno={stav.uroven === null}
+      mimoradny={stav.mimoradny ?? null}
+      udalosti={udalostiUvodu(ted)}
       internet={souhrnInternetu(ted)}
       priprava={pripravitTed(ted)}
       souhrn={souhrnSituace(ted)}

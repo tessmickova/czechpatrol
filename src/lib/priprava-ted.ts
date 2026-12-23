@@ -12,6 +12,8 @@ import { UROVNE } from "./skala";
 export interface TlakHrozby { klic: Hrozba; skore: number; duvody: string[] }
 
 const DNI = 30;
+/** Klíč položky v data/odolnost/seznamy.json. */
+const VODA = "voda-3-dny";
 
 /* Která oblast záznamu tlačí na kterou hrozbu domácnosti. */
 const OBLASTI: Record<string, Hrozba[]> = {
@@ -119,7 +121,13 @@ export function tlakHrozeb(ted = Date.now(), rizika: NoveRiziko[] = novaRizika(t
 export interface PripravitPolozka extends PolozkaSeznamu { seznam: KlicSeznamu; hrozba: Hrozba; duvod: string; skore: number }
 export interface PripravitTed { polozky: PripravitPolozka[]; hrozby: TlakHrozby[]; prepocitano: string; noveRiziko: NoveRiziko | null }
 
-/** Tři položky pro domácnost podle tlaku hrozeb; každá z jiné oblasti (funkce). */
+/**
+ * Voda na tři dny, dvě věci podle tlaku hrozeb a k nim nové riziko, když
+ * nějaké platí. Každá z jiné oblasti (funkce).
+ *
+ * Voda je první vždycky (23. 12. 2026): je to první věc v doporučení hasičů
+ * a na úvodu chyběla, protože ji pravidlo přehlasovalo rádiem a hotovostí.
+ */
 export function pripravitTed(ted = Date.now(), rizika: NoveRiziko[] = novaRizika(ted)): PripravitTed {
   const tlak = tlakHrozeb(ted, rizika);
   const podle = new Map(tlak.map((t) => [t.klic, t]));
@@ -136,9 +144,10 @@ export function pripravitTed(ted = Date.now(), rizika: NoveRiziko[] = novaRizika
     }
   }
   kandidati.sort((a, b) => b.skore - a.skore);
-  const vybrane: PripravitPolozka[] = [];
-  const funkce = new Set<string>();
-  const hrozby = new Set<Hrozba>();
+  const voda = kandidati.find((k) => k.klic === VODA);
+  const vybrane: PripravitPolozka[] = voda ? [{ ...voda, hrozba: "voda", duvod: "zásoba vody je základ na 72 hodin" }] : [];
+  const funkce = new Set<string>(vybrane.map((v) => v.funkce ?? v.klic));
+  const hrozby = new Set<Hrozba>(vybrane.map((v) => v.hrozba));
   for (const k of kandidati) {
     const f = k.funkce ?? k.klic;
     // Tři různé oblasti a tři různé hrozby, ať karta neřekne třikrát „voda“.
@@ -148,14 +157,13 @@ export function pripravitTed(ted = Date.now(), rizika: NoveRiziko[] = novaRizika
   }
   /*
     Nové riziko z platného tipu má v kartě jisté místo: když na něj žádná
-    vybraná položka neodpovídá, nahradí třetí položku ta nejlepší, která na
-    něj odpovídá a je z jiné oblasti než první dvě.
+    vybraná položka neodpovídá, přidá se čtvrtá, která na něj odpovídá a je
+    z jiné oblasti. Základ kvůli němu nevypadne.
   */
   const nove = rizika[0] ?? null;
   if (nove && !vybrane.some((v) => v.hrozba === nove.hrozba)) {
-    const zbytek = vybrane.slice(0, 2);
-    const nahrada = kandidati.find((k) => k.hrozby.includes(nove.hrozba) && !zbytek.some((v) => (v.funkce ?? v.klic) === (k.funkce ?? k.klic)));
-    if (nahrada) vybrane.splice(0, vybrane.length, ...zbytek, { ...nahrada, hrozba: nove.hrozba, duvod: `nové riziko: ${nove.nadpis}` });
+    const dalsi = kandidati.find((k) => k.hrozby.includes(nove.hrozba) && !vybrane.some((v) => v.klic === k.klic || (v.funkce && v.funkce === k.funkce)));
+    if (dalsi) vybrane.push({ ...dalsi, hrozba: nove.hrozba, duvod: `nové riziko: ${nove.nadpis}` });
   }
   return { polozky: vybrane, hrozby: tlak.slice(0, 5), prepocitano: new Date(ted).toISOString(), noveRiziko: nove && vybrane.some((v) => v.hrozba === nove.hrozba) ? nove : null };
 }

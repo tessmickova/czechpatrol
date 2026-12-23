@@ -5,7 +5,8 @@
 export const WEB = {
   /** Název záměrně nestojí na slově „válka“ — působilo by to poplašně. */
   nazev: "CzechPatrol",
-  podtitul: "Bezpečnostní přehled ČR",
+  /** „Nezávislý“ na prvním místě: ve výsledcích hledání a v náhledu odkazu nesmí web vypadat jako úřední (23. 12. 2026). */
+  podtitul: "Nezávislý přehled bezpečnosti v Česku a v Evropě",
   popis:
     "Ověřené bezpečnostní události z Česka a Evropy, jejich kontext a možné další kroky — bez zbytečného strašení.",
   /** Vlastní doména od září 2026; `czechpatrol.pages.dev` zůstává záložní vstup. Používá se pro OpenGraph, sitemap a kanál. */
@@ -42,7 +43,7 @@ export const HEROHERO_URL = "";
 export const SBER_JAK_CASTO = "zhruba jednou za hodinu";
 
 export const METODIKA_VERZE = "2";
-export const METODIKA_REVIDOVANA = "2026-09-24";
+export const METODIKA_REVIDOVANA = "2026-12-23";
 
 /**
  * Odběrové kanály.
@@ -244,7 +245,7 @@ export const SPUSTENO = {
     (src/components/situace-ted.tsx). Skrytý od 19. 11. 2026 (provozovatelka):
     při málo ověřených případech ukazoval jen „Nestanoveno“ a nuly. Výpočet
     i metodika zůstávají. Od 22. 12. 2026 na úvodu není místo, kam by se
-    vrátil sám — nejdřív se rozhodne kam (docs/DASHBOARD.md, část 10).
+    vrátil sám — nejdřív se rozhodne kam (docs/DASHBOARD.md, část 12).
   */
   situaceTed: false,
 } as const;
