@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-23T01:40:08.547Z",
+  "aktualizovano": "2026-12-23T02:03:14.170Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "Durable Objects and Downstream Service Errors in Western North America",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+          "aktualizovano": "2026-12-23T02:02:42.333Z"
+        },
         {
           "nazev": "Incorrect geo location for some Cloudflare WARP users",
           "odkaz": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
@@ -23,7 +28,7 @@
         "Arica, Chile - (ARI)",
         "Barcelona, Spain - (BCN)"
       ],
-      "zkontrolovano": "2026-12-23T01:40:08.547Z",
+      "zkontrolovano": "2026-12-23T02:03:14.170Z",
       "chyba": null
     },
     {
@@ -32,7 +37,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-23T01:40:08.547Z",
+      "zkontrolovano": "2026-12-23T02:03:14.170Z",
       "chyba": null
     },
     {
@@ -41,7 +46,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-23T01:40:08.547Z",
+      "zkontrolovano": "2026-12-23T02:03:14.170Z",
       "chyba": null
     }
   ]
