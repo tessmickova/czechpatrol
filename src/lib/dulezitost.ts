@@ -36,6 +36,8 @@ export interface Dulezitost {
   uroven: UrovenDulezitosti;
   /** Proč, slovy — pro rozbalení řádku („oběti · soused Česka · 5 redakcí“). */
   duvody: string[];
+  /** Výhrůžka starší než půl dne, po které se nic nestalo: na úvod mezi důležité nepatří ani jako výplň. */
+  staraVyhruzka?: boolean;
 }
 
 export interface ZpravaProDulezitost {
@@ -75,7 +77,7 @@ const NASLEDKY: { duvod: string; vaha: number; vzor: RegExp }[] = [
     anglicky („planning arson attack“) důležité a česky („podezřelou z přípravy
     útoku na zbrojní firmu“) běžné, takže česká verze na úvodu zapadla.
   */
-  { duvod: "zmařená sabotáž nebo zatčení", vaha: 30, vzor: /((sabot|zhar|arson|spion|espion|teror|terror|vybusn|explosive|gru\b|fsb\b|(priprav|planovan|chystan)[a-z]{0,6} ([a-z]+ )?utok|(planning|plotting) .{0,20}attack).{0,100}(zadrz|zatk|zatcen|obvin|zmaril|zmaren|odhalil|detain|arrest|charged|foil|thwart)|(zadrz|zatk|zatcen|obvin|zmaril|zmaren|odhalil|detain|arrest|charged|foil|thwart).{0,100}(sabot|zhar|arson|spion|espion|teror|terror|vybusn|explosive|gru\b|fsb\b|(priprav|planovan|chystan)[a-z]{0,6} ([a-z]+ )?utok|(planning|plotting) .{0,20}attack))/ },
+  { duvod: "zmařená sabotáž nebo zatčení", vaha: 30, vzor: /((sabot|zhar|arson|spion|espion|teror|terror|vybusn|explosive|gru\b|fsb\b|(priprav|planova|chysta)[a-z]{0,6} ([a-z]+ ){0,2}utok|(planning|plotting) .{0,20}attack).{0,100}(zadrz|zatk|zatcen|obvin|zmaril|zmaren|odhalil|detain|arrest|charged|foil|thwart)|(zadrz|zatk|zatcen|obvin|zmaril|zmaren|odhalil|detain|arrest|charged|foil|thwart).{0,100}(sabot|zhar|arson|spion|espion|teror|terror|vybusn|explosive|gru\b|fsb\b|(priprav|planova|chysta)[a-z]{0,6} ([a-z]+ ){0,2}utok|(planning|plotting) .{0,20}attack))/ },
   { duvod: "výpadek služeb", vaha: 20, vzor: /(vypadek|vypadky|nefunguj|odstavil|odstaven|odpojil|ochromil|ochromen|outage|shut down|shuts down|zavrel|uzavrel|nenatankuj|nevyridi)/ },
   { duvod: "úřední varování nebo opatření", vaha: 20, vzor: /(\brcb\b|ro-alert|poplach|varovani obyvatel|vyhlasil|mimoradn.{0,10}stav|stav nouze|uzavreni hranic|alert dla|zagrozenie atakiem)/ },
   { duvod: "připsání útoku státu", vaha: 20, vzor: /((stoji|stal|stala|stalo|stali|byl|bylo) za .{0,40}(rus|gru|fsb|kreml|cin)|(rusk|ruska|rusko|gru|fsb|kreml).{0,40}(stoji za|za utokem|za vybuch|viní|vini|obvin)|blames? (russia|moscow|the gru)|behind the (blast|attack|explosion)|attribut)/ },
@@ -88,6 +90,36 @@ const NASLEDKY: { duvod: string; vaha: number; vzor: RegExp }[] = [
 */
 const NEHODA = /(kotel|bojler|plynov[aey] (bomb|lahev|spotrebic)|tlakov[aey] nadob|dopravni nehod|srazk[ay] (aut|vlak)|havari|lesni pozar|pozar (rodinn|domu|bytu|chaty|stodoly)|uder blesku|boiler|gas leak|car crash|road accident)/;
 const UMYSL = /(utok|attack|sabot|zhar|arson|teror|terror|zamern|umysl|dron|drone|gru\b|fsb\b)/;
+
+/*
+  Anonymní výhrůžka, ze které nic nebylo (23. 12. 2026). První hodiny je to
+  zpráva pro lidi na místě; druhý den už jen výhrůžka, a právě pozornost je to,
+  oč pisateli jde.
+
+  Rozhoduje, o čem událost je, ne jedno slovo v jedné zprávě: „Hackeři vyhrožují
+  zveřejněním dat“ u útoku na ministerstvo z něj výhrůžku nedělá. Proto musí
+  výhrůžku nést titulek záznamu, nebo aspoň půlka zpráv, a z následků smí být
+  jen evakuace a slova o výbušnině. Sestřelený dron ani útok na stát to nejsou.
+  A žádný titulek nesmí říkat, že se něco stalo: „výbuch otřásl budovou soudu,
+  předtím přišla výhrůžka“ planá výhrůžka není, stejně jako žhář nebo
+  vyřazené počítače.
+*/
+const VYHRUZKA = /(anonym(?!ous)|vyhruz|nahlas(en|il)[a-z]* bomb|oznameni o bomb|bombov[a-z]* hrozb|bomb threat|hoax)/;
+const BEZ_NASLEDKU = new Set(["evakuace", "výbuch nebo požár", "výpadek služeb"]);
+const STALO_SE = new RegExp([
+  "explodoval", "(?<!ne)vybuchl", "^vybuch", "(vybuch|exploze) (v|u|na|pred|po|otras|otrias|poskod|znic|zran|zabil)", "doslo k (vybuchu|explozi)", "exploded", "went off", "blast (in|at|hits)",
+  "\\bhori\\b", "\\bhorel", "vyhorel", "zapalil", "zapalen", "podpalil", "zhar[eik]?\\b", "zharsk[a-z]* utok", "pozar (v|na|znic|poskod|zachvat|zasahl)", "arson",
+  /* Vyřazené počítače jsou útok, i když u něj leží výhrůžka. */
+  "kyber", "cyber", "hacker", "ransomware", "ddos",
+].join("|"), "m");
+const VYHRUZKA_HODIN = 12;
+
+function jePlanaVyhruzka(titulky: readonly string[], zaznam: string | null, nasledky: readonly string[]): boolean {
+  const t = titulky.map((x) => bez(x));
+  if ([...t, ...(zaznam ? [bez(zaznam)] : [])].some((x) => STALO_SE.test(x)) || !nasledky.every((n) => BEZ_NASLEDKU.has(n))) return false;
+  if (zaznam) return VYHRUZKA.test(bez(zaznam));
+  return t.length > 0 && t.filter((x) => VYHRUZKA.test(x)).length * 2 >= t.length;
+}
 
 /* Co samo o sobě není následek: pomoc, soustrast, rozbor, přehled. Jako hlavní zpráva události se o něco odsouvá. */
 const JEN_SOUVISLOSTI = /(pomoc|pomuze|podpor|solidarit|kondolenc|soustrast|co vime|otazky a odpovedi|prehledne|analyz|rozbor|explainer|what we know|what really happened|reportaz|reportage|jak se zije|ako sa zije)/;
@@ -175,11 +207,13 @@ export function dulezitostUdalosti(vstup: readonly ZpravaProDulezitost[], ted: n
   /*
     Zveřejněný záznam je sám zprávou o události: jeho titulek říká, co se
     stalo, a jeho zdroje, kolik redakcí to doložilo (Orlen: 8 zdrojů, ale
-    jen 2 nové zprávy ve frontě).
+    jen 2 nové zprávy ve frontě). Titulek a čas platí, i když zdroje chybí:
+    bez nich vyšel i útok se třemi oběťmi jako běžná zpráva (23. 12. 2026).
   */
-  const zpravy: ZpravaProDulezitost[] = zaznam
-    ? [...vstup, ...zaznam.zdroje.map((s) => ({ titulek: `${zaznam.titulek}. ${zaznam.kratkyTitulek ?? ""}`, kodZeme: zaznam.kodZeme, zdroj: { nazev: s.nazev.split(" — ")[0], typ: s.typ, primarni: s.primarni }, zachyceno: zaznam.aktualizovano ?? zaznam.datumZjisteni ?? "" }))]
-    : [...vstup];
+  const titulekZaznamu = zaznam ? `${zaznam.titulek}. ${zaznam.kratkyTitulek ?? ""}` : null;
+  const titulky = [...vstup.map((z) => z.titulek), ...(titulekZaznamu ? [titulekZaznamu] : [])];
+  const zdroje = [...vstup.map((z) => z.zdroj), ...(zaznam?.zdroje ?? []).map((s) => ({ ...s, nazev: s.nazev.split(" — ")[0] }))];
+  const casy = [...vstup.map((z) => z.publikovano ?? z.zachyceno), ...(zaznam ? [zaznam.aktualizovano ?? zaznam.datumZjisteni ?? ""] : [])];
   const zavaznostZaznamu = zaznam?.zavaznost ?? null;
   const kodZeme = zaznam?.kodZeme ?? null;
   const duvody: string[] = [];
@@ -190,7 +224,7 @@ export function dulezitostUdalosti(vstup: readonly ZpravaProDulezitost[], ted: n
     patro nahoře (src/lib/naliehave.ts). Zpráva z minulého týdne, jejíž lhůta
     skončila, má stát podle toho, co se stalo, ne podle starého poplachu.
   */
-  const naliehava = zpravy.map((z) => z.naliehave).filter(Boolean);
+  const naliehava = vstup.map((z) => z.naliehave).filter(Boolean);
   if (naliehava.length) {
     skore += naliehava.some((n) => n!.stupen === 1) ? 40 : 20;
     duvody.push("síto ji označilo k okamžité kontrole");
@@ -201,7 +235,7 @@ export function dulezitostUdalosti(vstup: readonly ZpravaProDulezitost[], ted: n
     oběti nebo připsání). Shrnutí se nepočítá: bývá v něm všechno možné
     („tagesschau 20:00 Uhr“, rozhovor o Libanonu) a dělalo šum.
   */
-  const text = bez(bezUvozovek(zpravy.map((z) => z.titulek).join(" \n ")));
+  const text = bez(bezUvozovek(titulky.join(" \n ")));
   let nalezene = NASLEDKY.filter((n) => n.vzor.test(text)).sort((a, b) => b.vaha - a.vaha);
   const nehoda = NEHODA.test(text) && !UMYSL.test(text);
   if (nalezene.length) {
@@ -212,7 +246,7 @@ export function dulezitostUdalosti(vstup: readonly ZpravaProDulezitost[], ted: n
   nalezene = nehoda ? [] : nalezene;
 
   // 2. jak blízko
-  const zeme = kodZeme ?? zpravy[0]?.kodZeme ?? null;
+  const zeme = kodZeme ?? vstup[0]?.kodZeme ?? null;
   const b = blizkost(zeme);
   if (b.body) { skore += b.body; duvody.push(b.duvod!); }
 
@@ -220,21 +254,23 @@ export function dulezitostUdalosti(vstup: readonly ZpravaProDulezitost[], ted: n
   if (zeme !== "CZ" && CESKO.test(text)) { skore += 15; duvody.push("dopad na Česko"); }
 
   // 4. kolik redakcí a úřad
-  const redakce = new Set(zpravy.map((z) => z.zdroj.nazev)).size;
+  const redakce = new Set(zdroje.map((z) => z.nazev)).size;
   if (redakce > 1) { skore += Math.min(20, 4 * (redakce - 1)); duvody.push(`${redakce} ${redakce < 5 ? "redakce" : "redakcí"}`); }
-  if (zpravy.some((z) => z.zdroj.primarni || z.zdroj.typ === "primary")) { skore += 10; duvody.push("úřední zdroj"); }
+  if (zdroje.some((z) => z.primarni || z.typ === "primary")) { skore += 10; duvody.push("úřední zdroj"); }
 
   // zveřejněný záznam
   if (zavaznostZaznamu) { skore += zavaznostZaznamu * 4; duvody.push(`ověřený záznam (${zavaznostZaznamu}/10)`); }
 
   // jen souvislosti: pomoc, rozbor, přehled, reportáž — bez následku víc, s následkem (reportáž z hranice „slyšíme výbuchy“) méně
-  if (!naliehava.length && zpravy.every((z) => JEN_SOUVISLOSTI.test(bez(z.titulek)))) skore -= nalezene.length ? 15 : 10;
+  if (!naliehava.length && titulky.every((t) => JEN_SOUVISLOSTI.test(bez(t)))) skore -= nalezene.length ? 15 : 10;
 
   // 5. čerstvost: poslední zpráva, ne první — událost, ke které právě přibylo něco nového, je živá
-  const posledni = Math.max(...zpravy.map((z) => new Date(z.publikovano ?? z.zachyceno).getTime()).filter((x) => !Number.isNaN(x)), 0);
+  const posledni = Math.max(...casy.map((x) => new Date(x).getTime()).filter((x) => !Number.isNaN(x)), 0);
   const stariHodin = posledni ? (ted - posledni) / HODINA : 999;
   skore = Math.round(skore * koeficientCasu(stariHodin));
 
-  const uroven: UrovenDulezitosti = skore >= KLICOVE ? "klicove" : skore >= DULEZITE ? "dulezite" : "bezne";
-  return { skore, uroven, duvody: [...new Set(duvody)] };
+  const planaVyhruzka = stariHodin > VYHRUZKA_HODIN && !naliehava.length
+    && jePlanaVyhruzka(vstup.map((z) => z.titulek), titulekZaznamu, nalezene.map((n) => n.duvod));
+  const uroven: UrovenDulezitosti = planaVyhruzka ? "bezne" : skore >= KLICOVE ? "klicove" : skore >= DULEZITE ? "dulezite" : "bezne";
+  return { skore, uroven, duvody: [...new Set(duvody)], ...(planaVyhruzka ? { staraVyhruzka: true } : {}) };
 }

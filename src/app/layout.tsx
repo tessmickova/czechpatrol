@@ -125,7 +125,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           sáhnout odkudkoli ze stránky.
         */}
         <DialogProvider>
-          <main id="obsah" className="pt-3 pb-[calc(60px+env(safe-area-inset-bottom))] sm:pt-5 md:pb-0">{children}</main>
+          <main id="obsah" className="pt-3 sm:pt-5">{children}</main>
         </DialogProvider>
         {/* Partneři až za obsahem stránky, před patičkou (26. 9. 2026). */}
         <div className="mb-6 mt-2"><PartnerskyProstor umisteni="paticka" /></div>

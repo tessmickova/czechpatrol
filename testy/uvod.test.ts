@@ -5,15 +5,16 @@ import { konecPlatnosti } from "../src/lib/cas";
 import { KRAJE_WEBU, krajPodleKlice, vKraji } from "../src/lib/kraje";
 import type { KonfiguraceCerstvosti } from "../src/lib/prehled/model";
 import { KRAJE, type InformaceVstup, type SnimekPrehledu } from "../src/lib/prehled/typy";
+import { jeStaryVypadek } from "../src/lib/vypadky-uradu";
 import { prehledSluzeb, sluzbyKratce, SLUZBY_UVODU, type SluzbaVstup } from "../src/lib/uvod/sluzby-uvodu";
 import { uredniKratce, uredniPrehled, type UredniVstup } from "../src/lib/uvod/uredni";
 import { platnostVystrahy, uzemiVystrahy, vystrahyKratce, vystrahyUvodu } from "../src/lib/uvod/vystrahy";
-import { radkyUdalostiUvodu, tykaSeCeska } from "../src/lib/uvod/radky";
+import { radkyUdalostiUvodu, tykaSeCeska, vyberNovinek, type Radek, type RadkyUdalosti } from "../src/lib/uvod/radky";
 import { vyberPrehledu } from "../src/components/uvod/udalosti";
 import { jeCesky } from "../src/lib/jazyk";
 // @ts-expect-error — skript bez typů (stejně jako testy/rozhlas.test.ts)
 import { jeCesky as jeCeskyRozhlas } from "../nastroje/rozhlas.mjs";
-import { jeJenProjev } from "../nastroje/zasady-textu.mjs";
+import { jeJenProjev, jePredpoved } from "../nastroje/zasady-textu.mjs";
 import { dulezitostUdalosti } from "../src/lib/dulezitost";
 import type { Kandidat } from "../src/lib/typy";
 import incidenty from "../data/incidenty.json";
@@ -64,15 +65,15 @@ describe("úřední výstrahy", () => {
     expect(v.odpoved).toBe("Pro Zlínský kraj teď ČHMÚ výstrahu nemá.");
     expect(vystrahyKratce(v, TED).pozor).toBe(false);
   });
-  it("výpadek ČHMÚ není prázdno: neověříme, odkdy a kam se podívat", () => {
+  /* Od 23. 12. 2026 se čtenáři nepíše, že se zdroj nepodařilo načíst; dostane odkaz, kde si to ověří. Klid z toho ale neplyne. */
+  it("výpadek ČHMÚ není prázdno: pošle na web ČHMÚ a netvrdí, že výstraha není", () => {
     const v = vystrahyUvodu(snimek([], [zdroj("chmi-cap", 10)]), null, K, TED);
     expect(v.stav).toBe("neoverime");
-    expect(v.odpoved).toBe("Výstrahy ČHMÚ teď neověříme.");
-    expect(v.doplnek).toContain("Naposledy jsme je načetli");
-    expect(`${v.odpoved} ${v.doplnek}`).not.toContain("nemá");
-    expect(vystrahyKratce(v, TED)).toMatchObject({ slovo: "Teď je neověříme", pozor: true });
+    expect(v.odpoved).toBe("Aktuální výstrahy najdete na webu ČHMÚ.");
+    expect(`${v.odpoved} ${v.doplnek}`).not.toMatch(/nemá|neověříme|načíst|načetli/);
+    expect(vystrahyKratce(v, TED)).toMatchObject({ slovo: "Na webu ČHMÚ", pozor: false });
   });
-  it("zdroj, který ve snímku chybí, je taky „neověříme“", () => {
+  it("zdroj, který ve snímku chybí, je taky nepřečtený", () => {
     expect(vystrahyUvodu(snimek([], []), null, K, TED).stav).toBe("neoverime");
   });
   it("část kraje: vypíše místa podle vydavatele, netvrdí celý kraj", () => {
@@ -126,7 +127,7 @@ describe("co úředně platí", () => {
     const u = uredniPrehled([polozka("nouzovy-stav", ["vlada", "psp", "senat", "e-sbirka"])], snimek([], zdroje), K, TED);
     expect(u.neoverime).toEqual([]);
     expect(u.odpoved).toBe("Žádné mimořádné opatření jsme na úředních webech nenašli.");
-    expect(u.doplnek).toBe("Přečteno: vláda a Sněmovna. Nejde načíst: Senát (od 20. 11.).");
+    expect(u.doplnek).toBe("Zkontrolováno: vláda a Sněmovna.");
     expect(u.skupiny[0].navesti).toBe("Vyhlášení jsme nenašli");
   });
   it("trvale blokovaný web se nevydává za výpadek", () => {
@@ -134,14 +135,18 @@ describe("co úředně platí", () => {
   });
   it("když neodpověděl žádný úřad, neříká, že nic nenašel", () => {
     const u = uredniPrehled([polozka("nouzovy-stav", ["vlada", "psp"])], snimek([], [zdroj("vlada", 48), zdroj("psp", 48)]), K, TED);
-    expect(u.odpoved).toBe("Úřední stav teď neověříme.");
+    expect(u.odpoved).toBe("Vyhlášená opatření najdete na webu vlády.");
     expect(u.neoverime).toHaveLength(1);
-    expect(uredniKratce(u, TED)).toMatchObject({ slovo: "Teď ho neověříme", pozor: true });
+    expect(uredniKratce(u)).toMatchObject({ slovo: "Na webu vlády", pozor: false });
   });
   it("co platí, je nahoře, i když zdroj zrovna nejde načíst", () => {
     const u = uredniPrehled([polozka("nouzovy-stav", ["vlada"], true)], snimek([], [zdroj("vlada", 48)]), K, TED);
     expect(u.odpoved).toBe("Platí: nouzový stav.");
-    expect(uredniKratce(u, TED)).toMatchObject({ slovo: "Platí: nouzový stav", pozor: true });
+    expect(uredniKratce(u)).toMatchObject({ slovo: "Platí: nouzový stav", pozor: true });
+  });
+  it("platí-li víc věcí, stojí nejvážnější první a u NATO jen jméno článku", () => {
+    const p = [polozka("nouzovy-stav", ["vlada"], true), { ...polozka("clanek-4", ["vlada"], true), nazev: "Článek 4 NATO: společné porady" }, { ...polozka("valecny-stav", ["vlada"], true), nazev: "Válečný stav" }];
+    expect(uredniPrehled(p, snimek([], zdroje), K, TED).odpoved).toBe("Platí: válečný stav, nouzový stav a článek 4 NATO.");
   });
 });
 
@@ -159,14 +164,22 @@ describe("co funguje", () => {
     const p = prehledSluzeb({ sluzby: [sluzba("urady")], vypadek: { aktualizovano: "2026-12-13T06:28:00Z", omezene: ["eDoklady"] }, souvislosti: [] }, s, K, TED);
     expect(p.hlasene[0]).toMatchObject({ slovo: "zčásti omezené", doplnek: "eDoklady. Stav k 13. 12." });
   });
+  it("výpadek dva týdny bez aktualizace: ani „nejde“, ani „bez hlášení“, jen kde to ověřit", () => {
+    const vypadek = { aktualizovano: pred(15 * 24), omezene: ["eDoklady"] };
+    const p = prehledSluzeb({ sluzby: [sluzba("urady"), sluzba("plyn")], vypadek, souvislosti: [] }, s, K, TED);
+    expect(p.hlasene).toEqual([]);
+    expect(p.neoverime.map((x) => [x.klic, x.slovo])).toEqual([["urady", "kde ověřit"]]);
+    expect(jeStaryVypadek(vypadek, TED)).toBe(true);
+    expect(jeStaryVypadek({ aktualizovano: pred(24) }, TED)).toBe(false);
+  });
   it("o úřadech bez výpadku mlčí: nemáme zdroj, který by to potvrdil", () => {
     const p = prehledSluzeb({ sluzby: [sluzba("urady"), sluzba("plyn")], vypadek: null, souvislosti: [] }, s, K, TED);
     expect([...p.hlasene, ...p.klidne, ...p.neoverime].map((x) => x.klic)).toEqual(["plyn"]);
   });
-  it("bez načteného zdroje je služba „neověříme“, ne „bez hlášení“", () => {
+  it("bez načteného zdroje služba řekne, kde stav ověřit, ne „bez hlášení“", () => {
     const p = prehledSluzeb({ sluzby: [sluzba("plyn")], vypadek: null, souvislosti: [] }, snimek([], [zdroj("mpo", 72)]), K, TED);
-    expect(p.neoverime.map((x) => x.slovo)).toEqual(["teď neověříme"]);
-    expect(sluzbyKratce(p).pozor).toBe(true);
+    expect(p.neoverime.map((x) => x.slovo)).toEqual(["kde ověřit"]);
+    expect(sluzbyKratce(p)).toMatchObject({ slovo: "U provozovatelů", pozor: false });
   });
   it("narušení má přednost před souvislostí", () => {
     expect(prehledSluzeb({ sluzby: [sluzba("palivo", "narusen")], vypadek: null, souvislosti: [orlen] }, s, K, TED).hlasene[0]).toMatchObject({ ton: "vazne", slovo: "narušeno" });
@@ -197,6 +210,68 @@ describe("co se stalo: výběr na úvod", () => {
     expect(r.cesko.map((x) => x.titulek)).toEqual(["Policie evakuuje budovu ostravského soudu. Kdosi tam nahlásil bombu"]);
     expect(vyberPrehledu(r.evropa, 5, TED2).map((x) => x.titulek)[0]).toContain("V Německu zadrželi");
     expect(vyberPrehledu(r.evropa, 5, TED2).some((x) => x.titulek.startsWith("Germany"))).toBe(false);
+    /* Tatáž dvojice ve dvou jazycích je jedna událost se dvěma redakcemi (23. 12. 2026). */
+    expect(r.evropa).toHaveLength(1);
+    expect(r.evropa[0].pocetZdroju).toBe(2);
+  });
+  const radek = (x: Partial<Radek>): Radek => ({ klic: x.kam ?? "x", kam: "/incident/x/", ven: false, kodZeme: "CZ", zeme: "Česko", kdy: new Date(TED2 - 3_600_000).toISOString(), titulek: "x", stitek: "doloženo", klice: [], kategorie: [], zdroje: [], pocetZdroju: 1, dulezitost: { skore: 80, uroven: "klicove", duvody: [] }, ...x }) as unknown as Radek;
+  const sada = (x: Partial<RadkyUdalosti>): RadkyUdalosti => ({ cesko: [], evropa: [], hranice: [], more: [], dalsich: 0, ...x });
+  it("Co je nového: naléhavé, potom Česko a dopad na něj, potom zahraničí; událost z verdiktu tam podruhé není", () => {
+    const pred2 = (h: number) => new Date(TED2 - h * 3_600_000).toISOString();
+    const s = sada({
+      cesko: [radek({ kam: "/incident/vnitro/" }), radek({ kam: "/incident/mesta/", kdy: pred2(20) })],
+      evropa: [radek({ kam: "/incident/srbsko/", kodZeme: "RS", kdy: pred2(1) }), radek({ kam: "/incident/orlen/", kodZeme: "PL", dopadCesko: true, kdy: pred2(10) })],
+      hranice: [radek({ kam: "/incident/poplach/", kodZeme: "PL", kdy: pred2(30), naliehavost: { druh: "poplach", stupen: 1, platiDo: pred2(-5) } as never })],
+    });
+    expect(vyberNovinek(s, TED2, "vnitro").map((x) => x.kam)).toEqual(["/incident/poplach/", "/incident/orlen/", "/incident/mesta/", "/incident/srbsko/"]);
+    expect(vyberNovinek(s, TED2).map((x) => x.kam)).toContain("/incident/vnitro/");
+  });
+  it("běžné zprávy skupinu jen doplní do tří, výhrůžka starší než půl dne a dění mimo Evropu ani to ne", () => {
+    const bezna = (kam: string, x: Partial<Radek> = {}) => radek({ kam, dulezitost: { skore: 10, uroven: "bezne", duvody: [] }, ...x });
+    const r = [radek({ kam: "/a/" }), bezna("/b/"), bezna("/c/"), bezna("/d/"), bezna("/bomba/", { dulezitost: { skore: 10, uroven: "bezne", duvody: [], staraVyhruzka: true } })];
+    expect(vyberPrehledu(r, 5, TED2).map((x) => x.kam)).toEqual(["/a/", "/b/", "/c/"]);
+    expect(vyberPrehledu([bezna("/usa/", { kodZeme: "US" })], 5, TED2, (x) => x.kodZeme !== "US")).toEqual([]);
+  });
+  it("výhrůžka bombou je důležitá první hodiny, druhý den už ne; výbuch zůstává", () => {
+    const z = (titulek: string, h: number) => dulezitostUdalosti([{ titulek, kodZeme: "CZ", zdroj: { nazev: "A" }, publikovano: new Date(TED2 - h * 3_600_000).toISOString(), zachyceno: "" }], TED2);
+    expect(z("Policie evakuuje budovu soudu. Kdosi tam nahlásil bombu", 3).uroven).toBe("dulezite");
+    expect(z("Policie evakuuje budovu soudu. Kdosi tam nahlásil bombu", 20)).toMatchObject({ uroven: "bezne", staraVyhruzka: true });
+    expect(z("Po anonymní výhrůžce došlo k výbuchu, čtyři mrtví", 20).uroven).not.toBe("bezne");
+  });
+  it("pod řádkem nestojí připsání útoku ani nálepka, na počet se zpráva započítá", () => {
+    const srbsko = { ...(incidenty as { slug: string }[]).find((x) => x.slug === "srbsko-baric-vybuch-tovarny-prva-iskra-2026")! } as never;
+    const zprava = (titulek: string, h: number) => k(titulek, "RS", h, { zeme: "Srbsko" } as Partial<Kandidat>);
+    const r = radkyUdalostiUvodu({ zaznamy: [srbsko], ted: TED2, kandidati: [zprava("Za výbuchy v srbské továrně v Bariči stojí podle USA ruská GRU", 2), zprava("Obětí výbuchu v srbské továrně v Bariči je už dvacet", 60)] });
+    const radka = r.evropa.find((x) => x.kam.includes("srbsko-baric"))!;
+    expect(radka.vnorene?.map((x) => x.titulek)).toEqual(["Obětí výbuchu v srbské továrně v Bariči je už dvacet"]);
+    expect(radka.vnorenychDalsich).toBe(1);
+  });
+  it("dvě redakce o stejných 70 vojácích jsou pod událostí jedna věta", () => {
+    const vnitro = (incidenty as { slug: string }[]).find((x) => x.slug === "cesko-kyberutok-ministerstvo-vnitra-vypadek-dokladu-2026")! as never;
+    const z = (titulek: string, h: number) => k(titulek, "CZ", h, { kategorie: ["kyber", "vojsko"], zeme: "Česko" } as Partial<Kandidat>);
+    const r = radkyUdalostiUvodu({ zaznamy: [vnitro], ted: TED2, kandidati: [z("Vláda schválila pomoc až 70 vojáků po kybernetickém útoku na vnitro", 28), z("Se zabezpečením sítí vnitra pomůže 70 vojáků", 27)] });
+    const radka = r.cesko.find((x) => x.kam.includes("vnitra"))!;
+    expect(radka.vnorene).toHaveLength(1);
+    expect(radka.vnorenychDalsich).toBe(1);
+  });
+  it("totéž z druhé redakce, předpověď ani popření pod událostí nestojí", () => {
+    const srbsko = (incidenty as { slug: string }[]).find((x) => x.slug === "srbsko-baric-vybuch-tovarny-prva-iskra-2026")! as never;
+    const z = (titulek: string, h: number) => k(titulek, "RS", h, { zeme: "Srbsko" } as Partial<Kandidat>);
+    const r = radkyUdalostiUvodu({ zaznamy: [srbsko], ted: TED2, kandidati: [
+      z("Exploze v srbské továrně na výbušniny způsobily nejspíš drony, píše deník", 20), z("NYT: Za explozemi v srbské továrně byly pravděpodobně drony", 90), z("Důrazně to odmítáme. Rusko na výbuchu v továrně v Bariči podíl nemělo, tvrdí Peskov", 150),
+    ] });
+    expect(r.evropa.find((x) => x.kam.includes("srbsko-baric"))!.vnorene?.map((x) => x.titulek)).toEqual(["Exploze v srbské továrně na výbušniny způsobily nejspíš drony, píše deník"]);
+    expect(jePredpoved("Kyberútoků bude rychle přibývat, varuje NÚKIB")).toBe(true);
+    expect(jePredpoved("Systémy vnitra budou v pondělí zpátky")).toBe(false);
+  });
+  it("doložený záznam má řádek, i když k němu žádná další zpráva nepřišla", () => {
+    const zaznam = { ...(incidenty as { slug: string }[]).find((x) => x.slug === "srbsko-baric-vybuch-tovarny-prva-iskra-2026")!, kodZeme: "CZ", zeme: "Česko", kategorie: ["kyber", "cr"], slug: "novy", id: "novy", datumUdalosti: "2026-12-21T00:00:00Z", datumZjisteni: "2026-12-21T00:00:00Z", aktualizovano: "2026-12-21T10:00:00Z" } as never;
+    const r = radkyUdalostiUvodu({ zaznamy: [zaznam], ted: TED2, kandidati: [] });
+    expect(r.cesko.map((x) => [x.kam, x.stitek])).toEqual([["/incident/novy/", "doloženo"]]);
+    /* Datum u řádku je den, kdy se to stalo. */
+    expect(r.cesko[0].stalo).toBe("2026-12-21T00:00:00Z");
+    /* Po čtrnácti dnech bez vývoje už mezi novinky nepatří. */
+    expect(radkyUdalostiUvodu({ zaznamy: [zaznam], ted: TED2 + 20 * 86_400_000, kandidati: [] }).cesko).toEqual([]);
   });
   it("politický výrok po lhůtě naléhavosti mezi zprávami nezůstane", () => {
     const r = radkyUdalostiUvodu({

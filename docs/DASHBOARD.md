@@ -1,98 +1,277 @@
-# Úvod jako přehled pro každého v Česku
+# Úvod jako tabule stavů
 
-Jak má úvodní stránka vypadat, z čeho se staví box, jakými slovy mluví a odkud
-bere data. Platí od 22. 12. 2026 pro úvod i pro ostatní stránky.
+Jak má úvodní stránka vypadat, co na ní musí být vidět za vteřinu, odkud bere
+data a co smí tvrdit. Platí od 23. 12. 2026. Část 5 (box) platí i pro ostatní
+stránky.
 
-> **Zadání provozovatelky (22. 12. 2026):** „Design ponechej a brand taky ale
-> pokyny k tvorbě boxu, přehlednosti a inspiraci si vem z [jiného projektu]
-> a pojdme z toho konečně udělat seriózní stránku přehlednou která působí jako
-> Dashboard pro každého občana ČR a slouží společnosti“
+**Zadání provozovatelky (22.–23. 12. 2026), zkráceně:**
 
-Co to znamená:
+- Vážná a přehledná stránka, která slouží každému v Česku. Značka zůstává.
+- Kdo přijde poprvé, má za vteřinu pochopit, co se ve které oblasti děje, jak
+  moc a jestli je to riziko. Ukazovat stavy, ne články: grafika, ikony, vlajky,
+  červené akce, plynulý pohyb, vysoká rychlost.
+- Důležité a nejnovější zprávy mají být vidět dřív. Úvod má dávat smysl člověku
+  v krizi, komunitě připravenosti i běžnému občanovi, a obstát před hasiči,
+  armádou a státní správou.
+- Tón je neutrální ke všem státům, nikoho nevyzývá a na nic nestraší. Web se
+  nejmenuje „hlídka“.
+- O zdrojích, které se nepodařilo načíst, se na webu nepíše.
+- Texty se řídí opravami copywriterky: méně slov, lidský jazyk, tatáž zpráva
+  jednou, motto „Přehled namísto paniky“.
 
-- **Zůstává vzhled značky:** tmavý podklad, jedna červená, radarová značka,
-  Archivo a IBM Plex Mono, zaoblení 22 px, klidný tón (`docs/ZNACKA.md`).
-- **Mění se stavba:** co je na stránce, v jakém pořadí, jak se dělá box
-  a jakými slovy mluví.
-- **Cíl:** člověk v Česku, i senior na telefonu, i vyděšený ve dvě ráno, do pěti
-  vteřin ví, jestli se ho něco týká, co platí, co funguje a co má udělat.
-  A věří tomu, protože vidí, odkud to je.
+Z toho plyne jedno pravidlo: **stav se ukazuje, text ho jen doplňuje.**
 
 ---
 
-## 1. Šest otázek, na které úvod odpovídá
+## 1. Co musí být vidět za vteřinu
 
-Co na žádnou z nich neodpovídá, na úvod nepatří. Má svou stránku a na úvodu
-nejvýš řádek s odkazem.
+| Otázka | Čím se odpovídá | Odkud |
+|---|---|---|
+| Co je v Česku nejvážnější a jak to je teď? | **verdikt**: událost, kdy se stala, současný stav | nejzávažnější doložená událost za 14 dní |
+| Jak moc? | **stupnice** o čtyřech dílech: nízká, střední, vysoká, vážná; „Naše hodnocení: 3. stupeň ze 4“ | závažnost té události |
+| Kde dalšího se něco děje? | **mapa**: vlajka a jméno země, ikona oblasti, barva míry | doložené události za 14 dní |
+| Co mám udělat? | **červené tlačítko** Co mám dělat? | návody a tísňová čísla |
+| Co je nového? | **čtyři zprávy** hned pod tlačítky | důležitost, čerstvost, vztah k Česku |
 
-| # | Otázka člověka | Box | Odkud jsou data |
-|---|---|---|---|
-| 1 | Týká se něco mě a mého kraje? | **Úřední výstrahy** | `data/vystrahy-chmi.json`, `data/vystraha.json` |
-| 2 | Co úředně platí? | **Co úředně platí** | `data/pravni-stav.json`, `data/nato.json`, stav zdrojů |
-| 3 | Fungují základní věci? | **Co funguje** | `data/provoz.json`, `data/vypadky-uradu.json`, `data/sluzby.json`, `data/palivo.json` |
-| 4 | Co se stalo důležitého? | **Co se stalo** | `data/incidenty.json`, `data/kandidati.json` |
-| 5 | Co mám udělat? | **Když jde o život**, **Připravte se v klidu** | `data/krizove-vysilani.json`, `/letaky/`, `/pripravenost/` |
-| 6 | Jak to víte a jak se to dozvím? | **Jak to víme**, odběr v panelu | `data/fronta/zdroje-stav.json`, `src/config/web.ts` |
+Teprve potom závažnost podle oblastí, služby, návody a zbytek. Co na
+žádnou otázku neodpovídá, na úvod nepatří.
 
 ---
 
 ## 2. Kostra úvodu
 
-Telefon čte shora dolů, počítač má dva sloupce. Pořadí v kódu je pořadí na
-telefonu, takže klávesnice i čtečka jdou stejně jako oko.
-
 ```
- TELEFON                         POČÍTAČ (od 1024 px)
- ┌───────────────────────┐       ┌──────────────────────────────┬───────────────┐
- │ nadpis + jedna věta   │       │ nadpis + jedna věta          │               │
- ├───────────────────────┤       ├──────────────────────────────┼───────────────┤
- │ DNES V ČESKU          │       │ DNES V ČESKU                 │ Co úředně     │
- │ kraj, čtyři odpovědi  │       │ kraj, čtyři odpovědi, odběr  │ platí         │
- │ odběr                 │       ├──────────────────────────────┤               │
- ├───────────────────────┤       │ Úřední výstrahy              ├───────────────┤
- │ Úřední výstrahy       │       ├──────────────────────────────┤ Co funguje    │
- │ Co se stalo           │       │ Co se stalo                  │               │
- │ Když jde o život      │       │ (přepínač: důležité, Česko,  ├───────────────┤
- │ Co úředně platí       │       │  Evropa, hranice NATO, moře) │ Podvody       │
- │ Co funguje            │       │                              │ a falešné     │
- │ Podvody a falešné     │       ├──────────────────────────────┤ zprávy        │
- │ Jak to víme           │       │ Když jde o život             ├───────────────┤
- │                       │       │                              │ Jak to víme   │
- ├───────────────────────┤       ├──────────────────────────────┴───────────────┤
- │ Připravte se v klidu  │       │ Připravte se v klidu: tři kroky              │
- │ Kam dál               │       │ Kam dál: rozcestník podle cíle člověka       │
- └───────────────────────┘       └──────────────────────────────────────────────┘
+ TELEFON (390 × 844)               POČÍTAČ (od 1024 px)
+ ┌─────────────────────────┐       ┌─────────────────────────────────────────────┐
+ │ Přehled namísto paniky  │       │ Přehled namísto paniky                 datum│
+ ├─────────────────────────┤       ├─────────────────────────────┬───────────────┤
+ │ Nejvážnější v Česku …   │       │ Nejvážnější v Česku …       │ ◔ Kyberútoky  │
+ │ KYBERÚTOK NA VNITRO     │       │ KYBERÚTOK NA VNITRO         │ ◔ Energie     │
+ │ Stalo se 10. 12. …      │       │ Stalo se 10. 12. …          ├───────┬───────┤
+ │ ▬▬ ▬▬ ▬▬ ··  3. ze 4    │       │ ▬▬ ▬▬ ▬▬ ··  mapa Evropy    │Výbuchy│ Drony │
+ │      mapa Evropy        │       │              s vlajkami     │Vojsko │Počasí │
+ ├─────────────────────────┤       │                             ├───────┴───────┤
+ │ [Co mám dělat?] [Odběr] │       │ aktualizováno dnes 9:00     │ [Co dělat?][…]│
+ ├─────────────────────────┤       ├─────────────────────────────┴───────────────┤
+ │ Co je nového (4 zprávy) │       │ Co je nového (2 × 2 zprávy)                 │
+ ├─────────────────────────┤       ├─────────────────────────────────────────────┤
+ │ Závažnost podle oblastí │       │ Služby v Česku       │ Mimořádná opatření   │
+ │ Služby v Česku          │       ├─────────────────────────────────────────────┤
+ │ Mimořádná opatření      │       │ Co mám dělat: 112 · 150 · 155 · 158 · návody│
+ │ Co mám dělat, 112       │       ├─────────────────────────────┬───────────────┤
+ │ Co mít doma připravené  │       │ Další události              │ Co mít doma   │
+ │ Pozor na podvody        │       ├─────────────────────────────┴───────────────┤
+ │ Další události          │       │ Pozor na podvody (tři pravidla vedle sebe)  │
+ │ Kam dál                 │       │ Kam dál                                     │
+ └─────────────────────────┘       └─────────────────────────────────────────────┘
 ```
 
-**Dnes v Česku** je jediný výrazný panel stránky. Čtyři řádky, čtyři odpovědi
-slovem, každý řádek vede na svůj box níž. Kdo přečte jen panel, ví to hlavní.
-Pod řádky je jediná hlavní akce obrazovky (odběr na Telegramu) a věta
-„V ohrožení života volejte 112“.
+Pořadí odpovídá pořadí otázek: co se děje, týká se mě to, co s tím, a teprve
+potom zbytek zpráv. Nad tabulí se objeví jen tři pruhy: vyhlášené opatření,
+starý přehled a mimořádný signál vyhodnocený redakcí.
 
-**Prázdný box výstrah je krátký, plný je dlouhý.** Když ČHMÚ nic nevydal, box
-má tři řádky. Když platí výstraha, je hned pod panelem se stupněm, platností
-a místy v kraji.
+**V kódu** je pořadí mapa, tlačítka, oblasti, podrobnosti, novinky. Na telefonu
+posune novinky nahoru CSS; čtečka i klávesnice jdou všude stejnou cestou.
 
-**Na telefonu se ukazuje míň, ne menším písmem.** Z každé skupiny událostí tři
-řádky, z úředního stavu jen odpověď; zbytek je na jedno klepnutí. Celý panel
-Dnes v Česku se vejde na první obrazovku telefonu (390 × 844).
-
-**Ostatní stránky** mají v postranním sloupci malý panel Dnes v Česku se stejnými
-odpověďmi ze stejného výpočtu (`src/components/uvod/sidebar.tsx`).
+**První návštěva.** Lišta souhlasu s měřením přijede až po šesti vteřinách.
+V první vteřině má člověk vidět, co se děje, ne otázku na cookies.
 
 ---
 
-## 3. Jak se staví box
+## 3. Tabule: verdikt, mapa, oblasti, novinky, světla
 
-Stavebnice je v `src/components/box.tsx`. Nový box se skládá z ní, nekreslí se
-vlastní.
+### Verdikt
+
+`src/lib/uvod/verdikt.ts`. Přednost má v tomhle pořadí: starý přehled, vyhlášené
+opatření, narušená služba, vážná událost v Česku, vysoká výstraha ČHMÚ, porada
+NATO podle článku 4, událost aspoň střední závažnosti, nižší výstraha ČHMÚ.
+
+1. **Nadpis je ta událost, ne název oblasti.** Skládá se z krátkého titulku
+   záznamu: „Kyberútok na vnitro: doklady znovu fungují“ dá nadpis „Kyberútok na
+   vnitro“ a pod něj „Stalo se 10. 12. Doklady znovu fungují.“ Kdo záznam píše,
+   má proto před dvojtečku dát, co se stalo, a za ni, jak to je teď.
+2. Nad nadpisem vždycky stojí, **ke kdy se vztahuje**. Událost stará dvanáct dní
+   nesmí vypadat jako dnešní hrozba.
+3. **Web nevaruje vlastními slovy.** Není varovný systém. Slovo „výstraha“ patří
+   jen ČHMÚ.
+4. U stupnice stojí **„Naše hodnocení“** a odkaz Jak hodnotíme. Není to úřední
+   stupeň ohrožení. Má čtyři stejné díly; deset dílků vedle „3. stupeň ze 4“
+   vypadalo jako chyba, číslo z deseti je v podrobnostech oblasti.
+5. Datum je den, kdy se to **stalo**, ne kdy se to zjistilo.
+6. Událost z verdiktu se v Co je nového neopakuje. V Dalších událostech je, tam
+   má místo na navazující zprávy.
+
+### Oblasti
+
+Pět oblastí a počasí: **Kyberútoky, Výbuchy a sabotáže, Drony, Vojsko a hranice,
+Energie.** Jmenují se stejně na dlaždici, v podrobnostech i v metodice. V kódu
+jsou to fronty (`src/lib/uvod/fronty.ts`), na webu nikdy. Čtenáři je vysvětluje
+`/metodika/#fronty`.
+
+1. Míra je závažnost **nejzávažnější doložené události za 14 dní**. Vstupuje jen
+   to, co smí hýbat i celkovou úrovní (`vstupujeDoHodnoceni`). Neověřená zpráva
+   měřák nepohne.
+2. **Česko a Evropa mají každá svou.** Měřák ukazuje Česko. Do Česka se počítá
+   i útok jinde, když záznam doloženě nese dopad (`zasazeneZeme`). U závažnosti
+   v Evropě stojí jen země, které ji opravdu mají: „Srbsko, Polsko: střední“
+   nesmí přibrat Slovensko s nízkou.
+3. Oblast určuje **skutek, ne souvislost**: dron nad přístavem je dron, i když
+   nese kategorii NATO. Druhou oblast smí mít jen energie. Pravidlo je
+   v `nastroje/fronty.mjs`; `npm run kontrola:data` podle něj upozorní na doložený
+   případ, který nepatří nikam a na mapě by chyběl.
+4. **„Výbuchy“ stojí před „sabotážemi“.** Výbuch v továrně, u kterého se příčina
+   vyšetřuje, nesmí stát pod nápisem, který ji už zná.
+5. „Bez události“ znamená, že za 14 dní nic doloženého nemáme. Je to šedý
+   prázdný kroužek, nikdy zelená.
+6. **Počasí** má vlastní stupnici: barvy výstrah ČHMÚ. S naší závažností se
+   nesčítá. Jev a počet krajů vedle sebe patří k týmž výstrahám. Co začne
+   zítra, neplatí dnes, a výhled není výstraha, ani když je pro jiný kraj.
+
+### Vlajky
+
+Vlajka říká, **kde** se to stalo, dřív než si to člověk přečte. Je to obrázek
+(`public/vlajky.svg`), protože emoji vlajky Windows nekreslí.
+
+- Vždycky se jménem země. Výjimky: víc zemí naráz (jména přečte čtečka) a česká
+  vlajka v úzké dlaždici.
+- Vlajka EU na webu není. Žádná vlajka neznamená „kdo za tím stojí“.
+
+### Mapa
+
+- Jen celé země. Nikdy místa, polohy ani pohyby (`docs/BEZPECNOST-OBSAHU.md`).
+- Svítí země, kde se to stalo, i ta, na kterou to doloženě dopadlo. Kaliningrad
+  svítí sám, ne s celým Ruskem.
+- **Krym je Ukrajina.** Podklad Natural Earth ho kreslí jinak; nástroj
+  `nastroje/mapa-evropy.mjs` to opravuje a hlídá to test.
+- **Žádný paprsek, kruhy ani terč.** Kolem Česka vypadaly jako zaměřovač. Radar
+  zůstává jen ve značce. Vojsko má ikonu hranice, ne tanku.
+- Česko je na mapě vždycky, i když se ho vybraná oblast netýká.
+- Klepnutí na značku nebo na dlaždici udělá totéž: rozsvítí země té oblasti
+  a otevře podrobnosti; událost země, na kterou se kleplo, je první. Escape je
+  zavře a vrátí klávesnici, odkud přišla.
+
+### Co je nového
+
+`vyberNovinek` v `src/lib/uvod/radky-typy.ts`. Čtyři zprávy podle bodů: klíčová 3,
+důležitá 2, k tomu bod za Česko a bod za čerstvost. Naléhavá je vždy první, po ní
+co se týká Česka, potom zahraničí.
+
+Řádek odpovídá v pořadí, v jakém se člověk ptá: **kde a kdy** (vlajka, země, den),
+**co se stalo**, **je to ověřené**. Když je událost starší než poslední zpráva
+o ní, stojí u ní datum události i „nově dnes 8:42“. V Dalších událostech je řádek
+stejný, jen pod sebou má navazující zprávy.
+
+- **Doložená událost má řádek vždycky**, i když k ní žádná další zpráva nepřišla.
+  Tabule nesmí hlásit vysokou závažnost a seznam pod ní „nic jsme nenašli“.
+- Výhrůžka bombou, po které se nic nestalo, je po dvanácti hodinách běžná zpráva
+  (`staraVyhruzka` v `src/lib/dulezitost.ts`).
+- Jedna událost = jeden řádek, i když o ní píšou česky a anglicky. Spojí je
+  předmět, jméno, stejný počet téhož („70 vojáků“) nebo totéž zadržení
+  (`src/lib/signaly.ts`).
+- **Zpráva o něčem jiném se připojit nesmí**, i když sdílí slovo. Jiné místo, jiná
+  firma, jiný druh cíle (radnice, nemocnice, „několik měst“) nebo jiný počet
+  zadržených je jiná událost. Počty a cíle čte z titulku `src/lib/pocty.ts`.
+- Pod událostí nestojí předpověď, popření bez obvinění ani totéž podruhé z jiné
+  redakce. Do počtu dalších zpráv se započítají.
+- Slovo „vyhrožuje“ v jedné zprávě událost neschová. Za planou výhrůžku platí, jen
+  když o ní mluví aspoň polovina titulků a nic se nestalo.
+
+### Světla služeb a státu
+
+`src/lib/uvod/stav-ceska.ts`.
+
+| Co je vidět | Znamená |
+|---|---|
+| fajfka, „bez hlášení“ | zdroje jsme přečetli a hlášení v nich není |
+| vykřičník a **čeho se týká**: „omezený velkoobchod“ | hlášení je; věta nad dlaždicemi řekne, jak to je: „Hlášení: palivo a úřady. Čerpací stanice měly paliva dost, doklady úřady vyřizují.“ |
+| bez světla, „kde ověřit“ | stav tu netvrdíme, v podrobnostech je odkaz k úřadu nebo provozovateli |
+| opatření státu: „bez vyhlášení“, bez fajfky | „Mobilizace ✓“ se četlo jako „mobilizace platí“ |
+
+Slova do dlaždice píše člověk k záznamu (`sluzbyPopis`) nebo k výpadku (`popis`
+v `data/vypadky-uradu.json`). Bez nich stojí u služby jen „hlášení“.
+
+„U ostatních jsme hlášení nenašli“ smí zaznít, jen když jsou ostatní opravdu
+přečtené.
+
+### Vzhled a pohyb
+
+- **Barva patří stavu.** Zelená, žlutá, oranžová a červená smí být jen na
+  měřáku, značce, světle a slově míry. Vždy s nimi stojí slovo nebo tvar.
+- **Červená plná plocha patří akci**: návod, 112, příprava. Na obrazovce
+  nejvýš jedna plná, ostatní červené akce mají obrys.
+- **Klid je tlumený.** „Bez události“ a „bez hlášení“ jsou šedě, ať vynikne to,
+  co svítí.
+- **Hýbe se jen `transform` a `opacity`**: vlna kolem značky, dojezd měřáku,
+  rozbalení podrobností. Text je čitelný od první vteřiny.
+- Pohyb je zapnutý. Vypíná ho nastavení systému „omezit pohyb“, tlačítko u mapy
+  a přepínač v patičce a v menu.
+
+### Mezní stavy
+
+| Stav | Co se ukáže |
+|---|---|
+| přehled starší než 30 hodin (stránka z mezipaměti) | pruh „Tohle je stav z …, ne dnešní“ a Obnovit; verdikt „Přehled není dnešní“ |
+| méně než dvě doložené události | „Úroveň nestanovujeme“, v oblastech „nestanoveno“ |
+| platí vyhlášené opatření | červený pruh nad tabulí, verdikt „Platí nouzový stav“, dlaždice se jménem opatření |
+| výstraha ČHMÚ | měřák počasí a pod tabulí celé znění vydavatele |
+| ČHMÚ nebo úřady nejdou načíst | „na webu ČHMÚ“, „kde ověřit“; nikdy „bez výstrahy“ |
+
+---
+
+## 4. Co víme a co smíme napsat
+
+Z toho, že jsme nic nenašli, neplyne, že nic není. Každá situace má vlastní slova.
+
+| Co víme | Napíšeme | Nenapíšeme |
+|---|---|---|
+| Úřední zdroj to potvrzuje | „Platí: nouzový stav“ + odkaz na vyhlášení | „pravděpodobně platí“ |
+| Zdroje jsme přečetli, nic v nich není | „V kontrolovaných zdrojích nejsou žádná celostátní omezení. Místní situace se může lišit.“ | „nic neplatí“, „klid“, „v normálu“ |
+| Zdroj se nepodařilo přečíst | kde si stav ověřit: „na webu ČHMÚ“, odkaz na úřad | „nejde načíst“, „neověříme“, a taky ne „bez hlášení“ |
+| Událost má jen jedna strana nebo jen média | „Zatím neověřeno, píšou 4 redakce“ | fakt bez přívlastku |
+
+**O nenačtených zdrojích se na webu nepíše** (23. 12. 2026): čtenáři to nepomůže.
+Klid se z toho ale netvrdí nikdy. Hlídají to testy `zakazane-formulace.test.ts`
+a `tabule.test.ts`. Text chyby a počty pokusů nejsou ani ve veřejném snímku
+`/prehled.json`; zůstávají v `data/fronta/zdroje-stav.json`. Pracovní poznámky
+ověřovatele („odkaz jsem neotevřel“) se z textu pro čtenáře odstraní samy
+(`bezPracovnichPoznamek` v `nastroje/zasady-textu.mjs`), v datech zůstanou.
+
+**Komu se útok připisuje** a co na to druhá strana, říká záznam události. V nadpisu,
+v novinkách ani v navazujících zprávách na úvodu připsání nestojí
+(`jePripsaniNeboNalepka`). Platí to pro každý stát stejně.
+
+**Výstrahy ČHMÚ** jsou jediný úplný seznam, který čteme. U nich smíme napsat
+„ČHMÚ teď pro tento kraj výstrahu nemá“, ale jen když se seznam podařilo načíst
+v mezích `data/cerstvost-zdroju.json`.
+
+**Zakázané formulace** (`ZAKAZANE_FORMULACE` v `src/lib/prehled/texty.ts`) hlídá
+test `testy/zakazane-formulace.test.ts` ve všech textech rozhraní: „jste
+v bezpečí“, „nic vám nehrozí“, „upozorníme vás“ a další. Doručení upozornění
+zaručit neumíme, tak ho neslibujeme.
+
+**Slova, která na web nepatří:** hlídka, sběr, fronta, zachyceno, čteno,
+signál, kandidát, nedoloženo u úředních stavů. Místo „čteno“ se píše
+„zkontrolováno“. Čtenář neví, jak web funguje uvnitř, a nepotřebuje to vědět.
+
+**Web není úřad.** „Nezávislý“ stojí v první větě pod nadpisem, v titulku stránky
+i v patičce.
+
+**Čas** je vždy absolutní („zkontrolováno 18:30“, „platí do středy 23. 12. 10:00“).
+„Před 25 minutami“ smí být jen doplněk.
+
+---
+
+## 5. Jak se staví box (ostatní stránky a podrobnosti)
+
+Tabule nahoře ukazuje, box vysvětluje. Stavebnice je v `src/components/box.tsx`.
+Nový box se skládá z ní, nekreslí se vlastní.
 
 ```
  ┌──────────────────────────────────────────────────────────────┐
- │ (ikona)  Co úředně platí                       čteno 18:30   │  hlavička
+ │ (ikona)  Opatření státu                zkontrolováno 18:30   │  hlavička
  │                                                              │
  │ Žádné mimořádné opatření jsme na úředních webech nenašli.    │  odpověď
- │ Přečteno: vláda, Sněmovna. Nejde načíst: Senát od 20. 11.    │  z čeho to víme
+ │ Zkontrolováno: vláda, Sněmovna, ministerstvo obrany.         │  z čeho to víme
  │                                                              │
  │ Vyhlášení jsme nenašli                                       │  návěští skupiny
  │ ──────────────────────────────────────────────────────────── │
@@ -124,8 +303,8 @@ vlastní.
 8. **Rytmus:** uvnitř boxu 24 px (telefon 18), mezi boxy 20, mezi sekcemi 56–80.
 9. **Sekce se poznají na první pohled.** Panel, seznam, tři očíslované kroky
    a tichý blok mají jiný tvar. Žádné řady stejných karet.
-10. **Prázdný stav vysvětluje, co znamená a co dál.** Chybový stav říká, co se
-    nepodařilo, odkdy a kde se to dá ověřit. Tyhle dva stavy se nikdy nespojují.
+10. **Prázdný stav vysvětluje, co znamená a co dál.** Když stav neznáme, box řekne,
+    kde ho ověřit, a nevymlouvá se. Tyhle dva stavy se nikdy nespojují.
 11. **U řazení je „proč“.** „Důležité“ bez důvodu je jen další štítek.
 12. **Číslo bez významu na úvod nepatří.** „80 zachyceno, 6 ověřeno“ je zpráva
     pro nás, ne pro čtenáře.
@@ -154,80 +333,48 @@ vlastní.
 
 ---
 
-## 4. Co víme a co smíme napsat
+## 6. Můj kraj
 
-Z toho, že jsme nic nenašli, neplyne, že nic není. Web proto rozlišuje čtyři
-situace a každá má vlastní slova.
+Jedna volba pro celý web: výstrahy a kmitočet rozhlasu.
 
-| Co víme | Napíšeme | Nenapíšeme |
-|---|---|---|
-| Úřední zdroj to potvrzuje | „Platí: nouzový stav“ + odkaz na vyhlášení | „pravděpodobně platí“ |
-| Zdroje jsme přečetli, nic v nich není | „Žádné mimořádné opatření jsme na úředních webech nenašli“ + které weby | „nic neplatí“, „klid“, „v normálu“ |
-| Část zdrojů nejde načíst | totéž + „Nejde načíst: Senát od 20. 11.“ | „bez údaje“ u všeho |
-| Nic jsme nepřečetli, nebo je kontrola stará | „Teď to neověříme“ + kdy naposledy a kam se podívat | poslední známý stav bez data |
-
-**Výstrahy ČHMÚ** jsou jediný úplný seznam, který čteme. U nich smíme napsat
-„ČHMÚ teď pro tento kraj výstrahu nemá“, ale jen když se seznam podařilo načíst
-v mezích `data/cerstvost-zdroju.json`.
-
-**Zakázané formulace** (`ZAKAZANE_FORMULACE` v `src/lib/prehled/texty.ts`) hlídá
-test `testy/zakazane-formulace.test.ts` ve všech textech rozhraní: „jste
-v bezpečí“, „nic vám nehrozí“, „upozorníme vás“ a další. Doručení upozornění
-zaručit neumíme, tak ho neslibujeme.
-
-**Slova, která na web nepatří:** sběr, fronta, zachyceno, signál, kandidát,
-nedoloženo u úředních stavů. Čtenář neví, jak web funguje uvnitř, a nepotřebuje
-to vědět.
-
-**Čas** je vždy absolutní („čteno 18:30“, „platí do středy 23. 12. 10:00“).
-„Před 25 minutami“ smí být jen doplněk.
-
----
-
-## 5. Můj kraj
-
-Jedna volba pro celý web: výstrahy, kmitočet rozhlasu i výpadky úřadů.
-
-- Nabídka je v panelu Dnes v Česku (na úvodu i ve sloupci). Výchozí je „Celé
-  Česko“; kraj se nikdy nedomýšlí.
-- Web nezjišťuje polohu. Volba zůstává v prohlížeči (`czechpatrol.kraj`)
-  a nikam se neposílá.
+- Na úvodu se volí tam, kde na něm záleží: v podrobnostech počasí a u „Co
+  naladit“. Na ostatních stránkách v panelu Dnes v Česku.
+- Výchozí je „Celé Česko“; kraj se nikdy nedomýšlí. Web nezjišťuje polohu. Volba
+  zůstává v prohlížeči (`czechpatrol.kraj`) a nikam se neposílá.
 - Když ČHMÚ jmenuje jen část kraje, web vypíše místa podle vydavatele a jestli
   mezi ně člověk patří, nechá na něm.
 - Kód: `src/lib/kraje.ts` (názvy a pády), `src/lib/kraj-klient.ts` (volba).
 
 ---
 
-## 6. Jeden zdroj pravdy
+## 7. Jeden zdroj pravdy
 
-Tentýž údaj se na úvodu nesmí objevit dvakrát s jiným výsledkem. Do 22. 12. byly
-„hranice“ na jedné obrazovce současně „aktuálnost neověřena“ a „běžně“.
+Tentýž údaj se na úvodu nesmí objevit dvakrát s jiným výsledkem.
 
-- Vycestování a hranice jsou jen v boxu **Co úředně platí**.
-- Elektřina, plyn, palivo, banky, sítě, doprava a školy jen v **Co funguje**.
-- **Vazba události na službu je výslovná.** Záznam může nést pole
-  `sluzby: ["palivo"]`; řádek „Palivo“ pak na událost odkáže. Nikdy se to
-  nehádá z textu. Vyplňuje ho člověk, který záznam zveřejňuje.
+- **Vazba události na službu a na další země je výslovná.** Záznam může nést
+  `sluzby: ["palivo"]`, k tomu `sluzbyPopis` a `zasazeneZeme: ["CZ", "LT"]`. Nikdy se to nehádá z textu;
+  vyplňuje to člověk, který záznam zveřejňuje, a jen když to stojí ve faktech.
 - Počítají se **události, ne články.** Čtyři zprávy o jednom útoku na jednu
   banku jsou jedna událost se čtyřmi zdroji.
+- Oblasti, počasí a verdikt se počítají jednou pro celý úvod
+  (`src/lib/uvod/stav-tabule.ts`); postranní sloupec ostatních stránek bere
+  odpovědi ze stejného výpočtu (`src/lib/uvod/klient.ts`).
+- Přehled výpadků vede člověk. Po čtrnácti dnech bez změny z něj úvod nic netvrdí,
+  jen pošle stav ověřit; stránka výpadků napíše, že je to poslední známý stav.
 
 ---
 
-## 7. Navigace podle cílů
+## 8. Navigace podle cílů
 
 Menu odpovídá na to, proč člověk přišel, ne na to, jak je web rozdělený. Pořadí
 v hlavičce i v postranním menu: Přehled, Události, Připravenost, Manipulace,
-Země, Analýzy, Zkušenosti. Na konci úvodu je rozcestník „Co potřebujete?“
-(`src/components/uvod/kam-dal.tsx`):
+Země, Analýzy, Zkušenosti. Na konci úvodu je rozcestník „Kam dál“
+(`src/components/uvod/kam-dal.tsx`); vede jen tam, kam na úvodu nevede nic jiného:
 
 | Člověk chce | Stránka |
 |---|---|
-| dohledat, co se stalo | Události |
-| připravit domácnost | Připravenost |
 | poznat manipulaci | Manipulace |
-| zjistit, co dělat při útoku | Typy útoků |
 | podívat se na jinou zemi | Země |
-| pochopit souvislosti | Analýzy |
 | poučit se z Ukrajiny | Zkušenosti |
 | nahlásit, co chybí | Zapojit se |
 
@@ -237,7 +384,26 @@ ne Manipulaci, protože je lidé otevírají pětkrát častěji (73 proti 14 zo
 
 ---
 
-## 8. Než to půjde ven
+## 9. Rychlost
+
+Seskupení stovek zpráv do událostí běží při sestavení webu
+(`src/lib/uvod/udalosti-uvodu.ts`), ne v telefonu čtenáře. Do stránky jde hotový
+výběr: z každého pohledu deset řádků.
+
+| Měřeno 23. 12. 2026, telefon 390 px, procesor čtyřikrát zpomalený | Před přestavbou | Teď |
+|---|---|---|
+| HTML úvodu | 569 kB | 267 kB |
+| po zabalení | 130 kB | 52 kB |
+| největší prvek vykreslen (LCP) | neměřeno | 0,5–0,6 s |
+| blokování hlavního vlákna po načtení | 957–1 097 ms | 260–400 ms |
+| výška stránky | 8 280 px | 6 770 px |
+
+Měřeno místně, ne na skutečném telefonu. Podklad mapy (6,6 kB po zabalení)
+a vlajky (10,8 kB) jsou samostatné obrázky.
+
+---
+
+## 10. Než to půjde ven
 
 ```bash
 npx tsc --noEmit
@@ -248,17 +414,22 @@ NEXT_PUBLIC_API_URL=https://api.czechpatrol.cz npx next build
 
 A očima, na sestaveném webu:
 
-- [ ] 320, 390, 768, 1024 a 1440 px bez vodorovného posouvání.
-- [ ] První obrazovka telefonu odpovídá na všechny čtyři řádky panelu.
-- [ ] S výstrahou i bez ní, se zvoleným krajem i bez něj, s nefunkčním zdrojem.
+- [ ] Ukaž první obrazovku telefonu někomu, kdo web nezná, na jednu vteřinu. Umí
+      říct, co se kde děje, jak moc a jestli se to týká Česka?
+- [ ] 320, 390, 768, 1024, 1440 a 1920 px bez vodorovného posouvání.
+- [ ] Běžný den, výstraha ČHMÚ, platné opatření, stará data, žádná událost.
+- [ ] Tmavý i světlý režim. S pohybem i bez něj.
 - [ ] Celý úvod jde projít klávesnicí, fokus je vidět, dotykové cíle mají 44 px.
-- [ ] Žádný údaj není na stránce dvakrát s jiným výsledkem.
-- [ ] Žádný nadpis boxu ve verzálkách, žádná karta v kartě.
+- [ ] Žádný údaj není na stránce dvakrát s jiným výsledkem a žádná zpráva na první
+      obrazovce dvakrát.
+- [ ] Jak bude úvod vypadat zítra a za týden? Událost z verdiktu po čtrnácti
+      dnech odejde sama; vyzkoušej to s posunutými hodinami.
+- [ ] Pod každou událostí visí jen zprávy o ní.
 - [ ] Každý odkaz někam vede a každé číslo má význam.
 
 ---
 
-## 9. Z čeho návrh vychází
+## 11. Z čeho návrh vychází
 
 ### Měření webu, 25. 9. – 22. 12. 2026
 
@@ -266,7 +437,26 @@ A očima, na sestaveném webu:
 - Kliká se na řádky zpráv, navigaci, přípravu a stavové boxy.
 - ⓘ se za tři měsíce otevřelo čtrnáctkrát.
 
-### Stav úvodu před přestavbou (změřeno 22. 12. 2026)
+### Zkouška srozumitelnosti, 22.–23. 12. 2026
+
+Dvě kola. **Nešlo o výzkum s lidmi:** stránku četla umělá inteligence v rolích
+člověka, který web nezná, krizového manažera, korektorky a dalších. Kde komentář
+v kódu mluví o zkoušce nebo o čtenářích, myslí tohle. Skutečný test s lidmi
+nahradit neumí; návrh na něj je v části 10.
+
+| Co zmátlo | Co to nahradilo |
+|---|---|
+| „Celková závažnost: Nízká“ vedle „Vysoká“ u kyberútoků | verdikt podle nejvážnější události, stejná míra jako na mapě |
+| „Kyberútoky“ jako nadpis: co se stalo a kdy? | nadpis je událost, pod ním datum a současný stav |
+| radar a kruhy kolem Česka | mapa bez paprsku, jen vlajky a značky |
+| „Mobilizace ✓“ | opatření bez fajfky, „bez vyhlášení“ |
+| „Hlášení: palivo“ | za jménem hned stojí, jak to je: „Čerpací stanice měly paliva dost“ |
+| deset dílků stupnice vedle „3. stupeň ze 4“ | čtyři díly |
+| tatáž událost s jiným datem v novinkách a v seznamu | jeden tvar řádku, datum události |
+| web vypadal jako státní | „Nezávislý web“ v první větě a v titulku stránky |
+| tatáž zpráva ve verdiktu, v dlaždici i v novinkách | v novinkách už podruhé není |
+
+### Stav úvodu před první přestavbou (změřeno 22. 12. 2026)
 
 | Co | Telefon 390 px | Počítač 1440 px |
 |---|---|---|
@@ -274,7 +464,7 @@ A očima, na sestaveném webu:
 | nadpisy boxů | 8, všechny 12,5 px | 17, všechny 12,5 px |
 | klikací cíle pod 44 px | 63 ze 103 | 129 z 279 |
 
-Věcné chyby, které přestavba odstraňuje:
+Věcné chyby, které přestavba odstranila:
 
 - **Úřední výstrahy ČHMÚ web četl, ale neukazoval.** Od 6. do 21. 12. platily
   výstrahy na povodně, silný vítr, sníh i náledí.
@@ -292,43 +482,54 @@ Věcné chyby, které přestavba odstraňuje:
 | „There are no current alerts“ a hned odkaz na minulé | [GOV.UK Emergency Alerts](https://www.gov.uk/alerts/current-alerts) | prázdný stav je jedna věta |
 | Nadpis stránky je rovnou stav: „No flood alerts or warnings“ | [Check for flooding](https://check-for-flooding.service.gov.uk/alerts-and-warnings) | odpověď místo názvu modulu |
 | „Ingen aktive varsler“ a „Se tidligere varsler“ v hlavičce | [Nødvarsel, Norsko](https://www.nodvarsel.no/tidligere-varsler/) | stav je vidět z každé stránky |
-| „Žádné zprávy“ a „Spojení přerušeno“ jsou dvě různá hlášení | [Alertswiss](https://www.alert.swiss/de/home.html) | prázdno není totéž co výpadek |
+| „Žádné zprávy“ a „Spojení přerušeno“ jsou dvě různá hlášení | [Alertswiss](https://www.alert.swiss/de/home.html) | prázdno se nevydává za klid, když stav neznáme |
 | Hotové je prostý text, štítek má jen to, co chybí | [GOV.UK, Task list](https://design-system.service.gov.uk/components/task-list/) | klid se nezvýrazňuje |
 
 Znění ověřeno přes vyhledávač 22. 12. 2026, ne přímým čtením stránek.
 
 ---
 
-## 10. Co z úvodu odešlo a kam
+## 12. Co z úvodu odešlo a kam
 
 | Dřív na úvodu | Teď |
 |---|---|
-| Souhrn situace, Internet v Česku, Výpadky úřadů (tři boxy) | panel Dnes v Česku, Podvody a falešné zprávy, Co funguje |
-| Signály z médií, Na hranicích, Mezinárodní vody (tři sloupce) | jeden box Co se stalo s přepínačem; pravidla řádků beze změny (`src/lib/uvod/radky.ts`) |
-| Úřední stav v Česku (mřížka dlaždic), Dodávky a služby | Co úředně platí, Co funguje |
-| Co naladit, scénáře | Když jde o život |
-| Tipy k přípravě, AI radí | Připravte se v klidu |
+| Souhrn situace, Internet v Česku, panel Dnes v Česku | tabule: verdikt, mapa, oblasti |
+| celková závažnost | stránka Vývoj a Metodika; vedle nejvážnější události mátla |
+| Úřední stav v Česku, Dodávky a služby, Výpadky úřadů | světla „Služby v Česku“ a „Mimořádná opatření státu“ |
+| Signály z médií, Na hranicích, Mezinárodní vody (tři sloupce) | Co je nového a Další události s přepínačem (`src/lib/uvod/radky.ts`) |
+| Co naladit, scénáře | ikony v „Co mám dělat“ |
+| Tipy k přípravě, AI radí | Co mít doma připravené |
 | Zásahy složek | stránka Události |
 | Co se změnilo | stránka Vývoj |
 | Karusel manipulací, Zapojit se | jejich vlastní stránky, vede na ně rozcestník |
 | Mimořádná schůze Parlamentu, pohotovost NATO, evakuace, východní křídlo | zůstávají v datech; na úvodu se objeví, jen když začnou platit |
 
-**Skryté, ale hotové:** ukazatel „Situace teď“ (`src/components/situace-ted.tsx`,
-přepínač `SPUSTENO.situaceTed`). Skrytý od 19. 11. 2026, protože při málo
-ověřených případech ukazoval samé nuly. Kam se má vrátit, je otevřená otázka.
+Ukazatel „Situace teď“ (`src/components/situace-ted.tsx`) zůstává skrytý.
 
 ---
 
-## 11. Kde je co v kódu
+## 13. Kde je co v kódu
 
 | Kde | Co |
 |---|---|
 | `src/app/page.tsx` | vstupy z dat (server) |
-| `src/lib/uvod/data-uvodu.ts` | výtah úředních položek, služeb a událostí s vazbou na službu (server) |
+| `src/components/uvod/uvod.tsx` | skladba stránky |
+| `src/components/uvod/tabule.tsx`, `tabule.module.css` | verdikt, mapa, oblasti, podrobnosti |
+| `src/components/uvod/stav-ceska.tsx` | světla služeb a státu s podrobnostmi |
+| `src/components/uvod/co-delat.tsx` | tísňová čísla a návody |
+| `src/components/uvod/udalosti.tsx` | Co je nového a Další události |
+| `src/components/uvod/priprava.tsx`, `podvody.tsx`, `kam-dal.tsx` | příprava, podvody, rozcestník |
+| `src/lib/uvod/fronty.ts` | oblasti: míra, země na mapě, událost jednou větou |
+| `nastroje/fronty.mjs` | do které oblasti událost patří; sdílí to web a kontrola dat |
+| `src/lib/signaly.ts`, `src/lib/pocty.ts` | která zpráva patří ke které události; kolik lidí a jaký cíl titulek jmenuje |
+| `src/lib/dulezitost.ts` | jak důležitá událost je a proč |
+| `nastroje/zasady-textu.mjs` | co do věty pod událostí nepatří: výrok, připsání útoku, předpověď |
+| `src/lib/uvod/verdikt.ts`, `stav-tabule.ts` | co stojí nahoře; výpočet pro celý úvod |
+| `src/lib/uvod/stav-ceska.ts`, `pocasi.ts`, `uredni.ts`, `sluzby-uvodu.ts`, `vystrahy.ts` | pravidla a texty, čisté funkce |
+| `src/lib/uvod/udalosti-uvodu.ts`, `radky.ts` | výběr a seskupení událostí při sestavení (server) |
+| `src/lib/uvod/radky-typy.ts` | výběr novinek, důležitost řádku (prohlížeč) |
+| `src/lib/zeme-nazvy.ts`, `nastroje/vlajky.mjs` | jména zemí, výroba vlajek |
 | `src/lib/uvod/klient.ts` | výpočet přehledu dne v prohlížeči, společný pro úvod i sloupec |
-| `src/lib/uvod/vystrahy.ts`, `uredni.ts`, `sluzby-uvodu.ts` | pravidla a texty boxů, čisté funkce |
-| `src/lib/uvod/radky.ts` | události: seskupení, důležitost, naléhavost, pořadí |
-| `src/lib/kraje.ts`, `kraj-klient.ts` | kraje, pády, volba |
-| `src/components/box.tsx` | stavebnice |
-| `src/components/uvod/` | boxy úvodu a postranní sloupec |
-| `testy/uvod.test.ts`, `testy/zakazane-formulace.test.ts` | co nesmí splést člověka |
+| `nastroje/mapa-evropy.mjs` | výroba mapy z Natural Earth |
+| `src/components/box.tsx` | stavebnice boxů |
+| `testy/fronty.test.ts`, `tabule.test.ts`, `signaly.test.ts`, `pocty.test.ts`, `mapa-evropy.test.ts`, `uvod.test.ts`, `zakazane-formulace.test.ts` | co nesmí splést člověka |

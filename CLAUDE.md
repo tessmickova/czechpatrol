@@ -484,17 +484,34 @@ v patičce. Popisky pod grafy vysvětlují značku na obrazovce (co znamená
 
 Piš jako copywriter: nadpis, jedna věta, konec. Ne odstavce.
 
-**Úvod je přehled pro každého v Česku (22. 12. 2026, `docs/DASHBOARD.md`).**
-Než přidáš nebo změníš box, přečti si tam části 1, 3 a 4. V kostce:
+**Úvod je tabule stavů (22.–23. 12. 2026, `docs/DASHBOARD.md`).** Nový čtenář má
+během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka. Než
+úvod změníš, přečti si tam části 1, 3 a 4. V kostce:
 
-- box odpovídá na jednu otázku člověka; odpověď je nad podrobnostmi,
-- skládá se z `src/components/box.tsx`, uvnitř řádky s linkou, ne karty v kartě,
-- nadpis je běžná věta barvou textu, ne verzálky; klid je obyčejný text,
-  tečku má jen to, co vyžaduje pozornost,
-- prázdno a výpadek jsou dva různé stavy a web je nikdy neplete,
-- tentýž údaj není na stránce dvakrát s jiným výsledkem; počítají se
-  události, ne články,
-- událost, která se dotkla základní služby v Česku, dostane pole `sluzby`.
+- nahoře stojí nejvážnější doložená událost v Česku za 14 dní s datem a tím, jak
+  to je teď; skládá se z krátkého titulku záznamu („Kyberútok na vnitro: doklady
+  znovu fungují“), takže se podle toho titulky píšou,
+- stav se ukazuje (mapa, vlajka, měřák, světlo, ikona), text ho jen doplňuje;
+  podrobnosti jsou na klepnutí,
+- míra je jen z **doložených** událostí za 14 dní; neověřená zpráva měřák nepohne,
+- fajfka znamená „přečetli jsme a hlášení tam není“. Prázdno, výpadek zdroje
+  a stará data jsou tři různé stavy a web je nikdy neplete,
+- **o zdrojích, které se nepodařilo načíst, se na webu nepíše**; místo výmluvy
+  stojí, kde si stav ověřit, a nikdy se z toho netvrdí klid,
+- **web nevaruje vlastními slovy, nikoho nevyzývá a nestraní.** Komu se útok
+  připisuje, říká záznam s oběma stranami, ne nadpis ani novinky na úvodu,
+- mapa ukazuje jen celé země, bez paprsku a terče; Krym je Ukrajina; vlajka je
+  země, kde se to stalo,
+- červená plocha patří akci nebo vyhlášenému opatření, barvu vždy doprovází slovo
+  nebo tvar,
+- tentýž údaj není na stránce dvakrát s jiným výsledkem; počítají se události, ne
+  články,
+- událost, která se dotkla služby v Česku, dostane pole `sluzby` a `sluzbyPopis`
+  (čeho se omezení týká, lidskými slovy); událost, která doloženě dopadla na další
+  země, pole `zasazeneZeme`. Z textu se to nehádá.
+
+Boxy na ostatních stránkách se skládají z `src/components/box.tsx` (část 5):
+box = jedna otázka, odpověď nahoře, uvnitř řádky s linkou, nadpis běžnou větou.
 
 ## Pravidlo č. 9 — účty vědí co nejméně a role dává jen člověk
 

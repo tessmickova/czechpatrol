@@ -11,7 +11,7 @@ import { useUcet } from "@/lib/ucet";
 
 /*
   Pořadí podle toho, proč lidé přicházejí (22. 12. 2026, docs/DASHBOARD.md,
-  část 7): zjistit, co se děje, připravit se, nenechat se napálit — a teprve
+  část 8): zjistit, co se děje, připravit se, nenechat se napálit — a teprve
   pak země, analýzy a zkušenosti pro ty, kdo chtějí víc. Připravenost stála
   šestá, i když na ni z úvodu vedlo po Událostech nejvíc klepnutí (měření
   25. 9. – 22. 12. 2026: Události 64, Připravenost 29, Analýzy 19).
@@ -77,6 +77,9 @@ export function Navigace() {
           přetekla doleva přes štítek BETA. Do 1280 px je proto písmo menší
           a bez mezer, tlačítko Podpořit vede jen přes menu; od 1280 px je
           všechno ve velikosti, kterou má zbytek webu.
+
+          Písmo textu, ne strojopisné verzálky (22. 12. 2026): byla to jediná
+          věc, kterou zkouška srozumitelnosti označila za zastaralou.
         */}
         <nav aria-label={t("Hlavní")} className="hidden items-center lg:flex xl:gap-1">
           {HLAVNI.map((o) => (
@@ -84,10 +87,9 @@ export function Navigace() {
               key={o.href}
               href={o.href}
               aria-current={aktivni(o.href) ? "page" : undefined}
-              className={`whitespace-nowrap rounded-full px-1.5 py-2 text-mikro font-semibold uppercase tracking-[0.05em] transition-colors xl:px-2.5 xl:text-drobne ${
+              className={`whitespace-nowrap rounded-full px-2 py-2 text-drobne font-semibold tracking-[-0.005em] transition-colors xl:px-3 xl:text-male ${
                 aktivni(o.href) ? "bg-[rgb(255_255_255/0.12)] text-inkoust" : "text-tlum hover:bg-[rgb(255_255_255/0.07)] hover:text-inkoust"
               }`}
-              style={{ fontFamily: "var(--font-mono)" }}
             >
               {t(o.label)}
             </Odkaz>
@@ -100,8 +102,7 @@ export function Navigace() {
               href={ucet.role === "admin" ? "/sprava/" : "/ucet/"}
               aria-current={aktivni(ucet.role === "admin" ? "/sprava/" : "/ucet/") ? "page" : undefined}
               /* Jen ikona: sedm položek nabídky + Podpořit se vedle značky nevejdou ani na širokém displeji. Slovo nese title a postranní menu. */
-              className={`hidden h-10 items-center gap-1.5 rounded-full border px-2.5 text-drobne font-semibold uppercase tracking-[0.05em] transition-colors lg:inline-flex ${ucet.role === "admin" ? "border-akcent/60 text-inkoust hover:bg-akcent/10" : "border-linka text-tlum hover:text-inkoust"}`}
-              style={{ fontFamily: "var(--font-mono)" }}
+              className={`hidden h-10 items-center gap-1.5 rounded-full border px-2.5 transition-colors lg:inline-flex ${ucet.role === "admin" ? "border-akcent/60 text-inkoust hover:bg-akcent/10" : "border-linka text-tlum hover:text-inkoust"}`}
               aria-label={ucet.role === "admin" ? "Správa" : "Účet"}
               title={ucet.role === "admin" ? "Správa — co čeká na rozhodnutí" : "Účet"}
             >
@@ -112,8 +113,7 @@ export function Navigace() {
           <Odkaz
             href="/podporit/"
             // Jediná plná plocha v hlavičce: na tmavém podkladu papír, po najetí červená.
-            className="hidden rounded-full bg-inkoust px-5 py-2.5 text-drobne font-semibold uppercase tracking-[0.06em] text-papir transition-colors hover:bg-akcent hover:text-papir xl:inline-block"
-            style={{ fontFamily: "var(--font-mono)" }}
+            className="hidden rounded-full bg-inkoust px-5 py-2.5 text-male font-semibold text-papir transition-colors hover:bg-akcent hover:text-papir xl:inline-block"
           >
             Podpořit
           </Odkaz>

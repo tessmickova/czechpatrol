@@ -232,6 +232,102 @@ describe("navazující zprávy — skutečné chyby z provozu", () => {
     expect(orlen).toHaveLength(1);
   });
 
+  /* 23. 12. 2026: útok na města visel pod útokem na vnitro (spojilo je „ochromené“ v názvu jednoho zdroje) a na telefonu nebyl vidět vůbec. */
+  it("útok na několik měst je vlastní událost, a to jedna z obou redakcí", () => {
+    const zdroje = [{ nazev: "Novinky — Česko je po útoku hackerů ochromené. Úřady nevyřídí občanky, pasy ani řidičáky" }];
+    const zpravy = [
+      zp("Kvůli kyberútokům odstavilo v posledních dnech servery několik měst v ČR", "CZ", "Česko", ["kyber"], "2026-12-16T17:54:00Z"),
+      zp("Kyberútok ochromil několik českých měst", "CZ", "Česko", ["kyber"], "2026-12-17T15:41:00Z"),
+    ];
+    const u = seskupUdalosti(seskupSignaly(zpravy), [{ ...vnitro, zdroje, aktualizovano: "2026-12-16T21:56:00Z" }]);
+    expect(u.find((x) => x.zaznam)?.vnorene ?? []).toEqual([]);
+    const mesta = u.filter((x) => !x.zaznam);
+    expect(mesta).toHaveLength(1);
+    expect(mesta[0].hlavni!.hlavni.titulek).toContain("odstavilo");
+    expect(mesta[0].vnorene).toHaveLength(1);
+    /* A zůstane vlastní, i když záznam o ministerstvu taky mluví o odstávce. */
+    const delsi = { ...vnitro, zdroje, fakta: [...vnitro.fakta, "Ministerstvo mluvilo o preventivní odstávce, úřady nevyřizovaly doklady."], aktualizovano: "2026-12-16T21:56:00Z" };
+    expect(seskupUdalosti(seskupSignaly(zpravy), [delsi]).find((x) => x.zaznam)?.vnorene ?? []).toEqual([]);
+  });
+
+  /* 23. 12. 2026: „vnitrozemí“ začíná stejně jako „vnitro“ a záznam měl nově dost textu na další společné slovo. */
+  it("německé hraniční kontroly nejsou pod útokem na ministerstvo vnitra", () => {
+    const delsi = { ...vnitro, fakta: [...vnitro.fakta, "Služby omezené kvůli útoku budou od pondělí fungovat normálně. Ministerstvo otevřelo krizová pracoviště, provizorní je i jeho web."], aktualizovano: "2026-12-23T08:55:00Z" };
+    const z = zp("Němci sníží kontroly na hranici s Českem. Víc budou hlídat pásmo ve vnitrozemí", "CZ", "Česko", ["hranice"], "2026-12-22T17:41:00Z");
+    expect(seskupUdalosti(seskupSignaly([z]), [delsi]).find((x) => x.zaznam)).toBeUndefined();
+  });
+
+  it("zpráva bez jména se připojí podle počtu: „70 vojáků“ jako ve zprávě, která už u záznamu je", () => {
+    const zaznam = { ...vnitro, aktualizovano: "2026-12-21T21:56:00Z" };
+    const jmenuje = zp("Vláda schválila pomoc až 70 vojáků po kybernetickém útoku na vnitro", "CZ", "Česko", ["kyber", "vojsko"], "2026-12-21T13:51:00Z");
+    const bezJmena = zp("Následky kybernetických útoků pomůže řešit 70 vojáků", "CZ", "Česko", ["kyber", "vojsko"], "2026-12-21T13:51:07Z");
+    const jina = zp("Na cvičení u Dukovan dorazilo 70 vojáků", "CZ", "Česko", ["vojsko"], "2026-12-21T15:00:00Z");
+    const u = seskupUdalosti(seskupSignaly([jmenuje, bezJmena, jina]), [zaznam]);
+    const pod = u.find((x) => x.zaznam)!.vnorene.flatMap((g) => g.polozky.map((p) => p.titulek));
+    expect(pod).toContain(bezJmena.titulek);
+    expect(pod).not.toContain(jina.titulek);
+  });
+
+  it("totéž zadržení česky a anglicky je jedna událost; jiný počet zadržených ne", () => {
+    const ceska = zp("V Německu zadrželi dvojici podezřelou z přípravy útoku na zbrojní firmu", "DE", "Německo", ["sabotaz"], "2026-12-22T09:52:00Z");
+    const anglicka = zp("Germany arrests 2 Latvian nationals on suspicion of planning arson attack on defense company", "DE", "Německo", ["sabotaz", "hybridni"], "2026-12-22T17:32:00Z");
+    const jina = zp("Four men arrested over planned arson attack at Berlin railway depot", "DE", "Německo", ["sabotaz"], "2026-12-22T12:00:00Z");
+    const u = seskupUdalosti(seskupSignaly([ceska, anglicka, jina]), []);
+    expect(u).toHaveLength(2);
+    const spolu = u.find((x) => x.vnorene.length)!;
+    expect(spolu.hlavni!.hlavni.titulek).toBe(ceska.titulek);
+    expect(spolu.vnorene[0].hlavni.titulek).toBe(anglicka.titulek);
+  });
+
+  it("počítají se zadržení lidé, ne věci, na které mířili", () => {
+    const ctyri = zp("V Gdaňsku zadrželi čtyři podezřelé z plánovaného žhářství", "PL", "Polsko", ["sabotaz"], "2026-12-22T09:00:00Z");
+    const veci = zp("Policie zatkla muže, který plánoval útok na čtyři rozvodny u Krakova", "PL", "Polsko", ["sabotaz"], "2026-12-22T11:00:00Z");
+    const jinde = zp("Ve Vratislavi zadrželi čtyři podezřelé ze sabotáže na železnici", "PL", "Polsko", ["sabotaz"], "2026-12-22T12:00:00Z");
+    expect(seskupUdalosti(seskupSignaly([ctyri, veci, jinde]), [])).toHaveLength(3);
+  });
+
+  it("útok na jiný cíl nevisí pod útokem na ministerstvo, i když sdílí slova o následcích", () => {
+    const delsi = { ...vnitro, fakta: [...vnitro.fakta, "Úřady nevyřizovaly řidičské průkazy a doklady, portál občana byl odstavený."], aktualizovano: "2026-12-16T21:56:00Z" };
+    for (const t of ["Kyberútok odstavil weby úřadů v několika městech", "Several Czech cities hit by cyberattack, portals offline", "Hackeři odstavili portál krajského úřadu, doklady lidé nevyřídí", "Kyberútok zasáhl radnici, lidé si nevyřídí řidičáky", "Kyberútok na ministerstvo zdravotnictví, portál nefunguje"])
+      expect(seskupUdalosti(seskupSignaly([zp(t, "CZ", "Česko", ["kyber"], "2026-12-16T15:00:00Z")]), [delsi]).find((x) => x.zaznam), t).toBeUndefined();
+    /* Kdo jmenuje vnitro, k záznamu patří, i když mluví i o jiných. */
+    const o = zp("Po kyberútoku na vnitro posilují ochranu i nemocnice", "CZ", "Česko", ["kyber"], "2026-12-16T15:00:00Z");
+    expect(seskupUdalosti(seskupSignaly([o]), [delsi]).find((x) => x.zaznam)?.vnorene).toHaveLength(1);
+  });
+
+  it("povodně v Srbsku nejsou pod výbuchem v srbské továrně, ani když se v obou evakuuje", () => {
+    const srbsko = { id: "z-rs", slug: "rs", titulek: "Srbsko: výbuchy v továrně na výbušniny u Bělehradu, evakuace okolí", kratkyTitulek: "Výbuchy v továrně na výbušniny u Bělehradu, nejméně 20 mrtvých", fakta: ["Úřady evakuovaly okolí továrny."], kategorie: ["sabotaz"], kodZeme: "RS", zeme: "Srbsko", datumUdalosti: "2026-12-12T00:00:00Z", aktualizovano: "2026-12-16T10:00:00Z" };
+    const povoden = zp("Povodně v Srbsku: evakuováno 200 lidí", "RS", "Srbsko", ["ostatni"], "2026-12-16T12:00:00Z");
+    const exploze = zp("Explozia v Srbsku, hasiči stále zasahujú", "RS", "Srbsko", ["ostatni"], "2026-12-13T12:00:00Z");
+    const pod = seskupUdalosti(seskupSignaly([povoden, exploze]), [srbsko]).find((x) => x.zaznam)!.vnorene.flatMap((g) => g.polozky.map((p) => p.titulek));
+    expect(pod).toEqual([exploze.titulek]);
+  });
+
+  it("stejný počet v jiném městě není tatáž zpráva", () => {
+    const zaznam = { ...vnitro, aktualizovano: "2026-12-21T21:56:00Z" };
+    const jmenuje = zp("Vláda schválila pomoc až 70 vojáků po kybernetickém útoku na vnitro", "CZ", "Česko", ["kyber", "vojsko"], "2026-12-21T13:51:00Z");
+    const jinde = zp("Do nemocnice v Benešově po kyberútoku dorazilo 70 vojáků", "CZ", "Česko", ["kyber", "vojsko"], "2026-12-21T15:00:00Z");
+    const pod = seskupUdalosti(seskupSignaly([jmenuje, jinde]), [zaznam]).find((x) => x.zaznam)!.vnorene.flatMap((g) => g.polozky.map((p) => p.titulek));
+    expect(pod).toEqual([jmenuje.titulek]);
+  });
+
+  it("„několik bank“ ve dvou různých krajích jsou dvě události", () => {
+    const praha = zp("Útok vyřadil několik bank, nejvíc hlásí klienti z Prahy", "CZ", "Česko", ["kyber"], "2026-12-21T09:00:00Z");
+    const morava = zp("Podvodníci zneužili jména několika bank, varuje policie v Olomouci", "CZ", "Česko", ["kyber"], "2026-12-21T11:00:00Z");
+    expect(seskupUdalosti(seskupSignaly([praha, morava]), [])).toHaveLength(2);
+  });
+
+  it("zadržení pro vraždu není pod zadržením kvůli plánovanému útoku", () => {
+    const slovensko = {
+      id: "z-sk", slug: "sk", titulek: "Slovensko: policie odhalila plánovaný útok s výbušným zařízením na měkký cíl; obviněný je ve vazbě", kratkyTitulek: "Slovensko: policie odhalila plánovaný útok s výbušninou, obviněný ve vazbě",
+      fakta: ["Zadrženého obvinila z trestného činu souvisejícího s terorismem. Soud obviněného poslal do vazby."], kategorie: ["vysetrovani"], kodZeme: "SK", zeme: "Slovensko", datumUdalosti: "2026-12-21T00:00:00Z", datumZjisteni: "2026-12-21T00:00:00Z", aktualizovano: "2026-12-21T21:56:00Z",
+    };
+    const vrazda = zp("Zadržaní pre vraždu v Bratislave sú už vo väzbe, polícia ich eskortovala z Gruzínska", "SK", "Slovensko", ["zpravodajske"], "2026-12-22T08:54:00Z");
+    const teror = zp("Na Slovensku zadrželi muže, který připravoval teroristický útok", "SK", "Slovensko", ["zpravodajske"], "2026-12-21T11:58:00Z");
+    const pod = seskupUdalosti(seskupSignaly([vrazda, teror]), [slovensko]).find((x) => x.zaznam)!.vnorene.flatMap((g) => g.polozky.map((p) => p.titulek));
+    expect(pod).toEqual([teror.titulek]);
+  });
+
   it("spor Zelenskyj–Trump není pod posílením Kaliningradu", () => {
     const z = zp("Zelenskyj obvinil Trumpa, že podporuje Rusko. Ostře odmítl jeho slova", "RU", "Rusko", ["zpravodajske", "rusko"], "2026-12-14T10:00:00Z");
     expect(seskupUdalosti(seskupSignaly([z]), [kaliningrad]).find((x) => x.zaznam)).toBeUndefined();

@@ -675,7 +675,7 @@ následku pro sledované země, sociální sítě, historické záznamy.
 ### Postranní panel: Souhrn situace a Internet v Česku (doplněno 4. 11. 2026)
 
 > **Nahrazeno 22. 12. 2026.** Oba boxy zrušil panel Dnes v Česku a box Podvody
-> a falešné zprávy (`docs/DASHBOARD.md`, část 10). Počty článků se už neukazují:
+> a falešné zprávy (`docs/DASHBOARD.md`, část 12). Počty článků se už neukazují:
 > „útok na banky ×4“ byly čtyři zprávy o jednom útoku. Níž je historie.
 
 Box „Právě ověřujeme“ je z panelu pryč (provozovatelka: Souhrn situace
@@ -1137,12 +1137,16 @@ které úřad nabízí, nebo krizovým kontaktem — služba občanům“.
   úřadů, které výpadek ohlásily, a seznam úřadů (co nejde, kontakt, odkaz na
   oznámení). Seznam úřadů není úplný a stránka to říká: celostátní výpadek
   platí všude.
-- **Na úvodu** je výpadek řádkem „Úřady a státní portály“ v boxu Co funguje,
-  jen když probíhá: co je omezené a k jakému dni to víme.
+- **Na úvodu** je výpadek dlaždicí „Úřady“ v části Služby v Česku, jen když
+  probíhá: slovo a věta z pole `popis`, v podrobnostech seznam a k jakému dni to
+  víme. Po čtrnácti dnech bez aktualizace dlaždice nic netvrdí a pošle stav
+  ověřit; stránka napíše, že je to poslední známý stav.
 - **Data `data/vypadky-uradu.json` plní člověk.** Úřad jen s odkazem na
   vlastní oznámení (`uredni: true`) nebo na zprávu, která ho jmenuje.
   Kontrola dat hlídá zdroje a kraje a varuje, když probíhající výpadek není
-  24 hodin aktualizovaný. Po obnovení: položky na `obnoveno`, událost na
+  24 hodin aktualizovaný. Co se nepodařilo ověřit, se nepíše (23. 12. 2026:
+  „jak jsou na tom weby policie, jsme neověřili“ čtenáři nepomohlo); položka bez
+  doloženého stavu do seznamu nepatří. Po obnovení: položky na `obnoveno`, událost na
   `skoncila` — box zmizí, stránka napíše, že o výpadku nevíme.
 - Weby měst a Munipolis jsou z prostředí, kde se web staví, nedostupné
   (síťová pravidla); úřady se zatím dohledávají přes vyhledávač a zprávy.

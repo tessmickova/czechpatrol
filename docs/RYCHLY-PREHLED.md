@@ -4,7 +4,7 @@
 > blok z tohoto dokumentu (vypnutý od 26. 9. 2026 jako nedodělaný) je pryč i s přepínačem
 > `RYCHLY_PREHLED`. Stavový model, čerstvost zdrojů, výstrahy ČHMÚ a zakázané
 > formulace odsud platí dál a úvod na nich stojí. Obrazovku (část 3) a volbu
-> oblasti (`cp:lokalita`) nahrazuje DASHBOARD.md, části 2 a 5.
+> oblasti (`cp:lokalita`) nahrazuje DASHBOARD.md, části 2 a 6.
 
 Zadání provozovatelky z 26. 9. 2026: dát člověku za pár sekund věcný
 přehled pro jeho oblast, bez doomscrollingu, a poctivě přiznat, že běhy

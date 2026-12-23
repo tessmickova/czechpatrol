@@ -1,8 +1,12 @@
+import { vstupujeDoHodnoceni } from "../../../sber/hodnoceni";
 import { ZDROJE } from "../../../sber/zdroje";
+import { kdyZjisteno } from "../agregace";
 import { incidenty, nato, pravniStav, provoz } from "../data";
 import { aktivniVypadek } from "../vypadky-uradu";
 import type { NatoPolozka, PravniPolozka, Zdroj } from "../typy";
 import { KONFIGURACE_CERSTVOSTI, snimekPrehledu } from "../prehled/data";
+import { frontyUdalosti, vOkneFront, zemeNaMape, type UdalostFronty } from "./fronty";
+import mapaEvropy from "./mapa-evropy.json";
 import type { VstupyPrehledu } from "./klient";
 import type { KlicSluzby, SluzbaVstup, SouvislostVstup, VypadekVstup } from "./sluzby-uvodu";
 import type { SkupinaUredni, UredniVstup } from "./uredni";
@@ -24,7 +28,7 @@ const PRAVNI: { klic: string; nazev: string; skupina: SkupinaUredni }[] = [
   { klic: "mobilizace", nazev: "Mobilizace", skupina: "vyhlaseni" },
   { klic: "stav-ohrozeni", nazev: "Stav ohrožení státu", skupina: "vyhlaseni" },
   { klic: "valecny-stav", nazev: "Válečný stav", skupina: "vyhlaseni" },
-  { klic: "vycestovani", nazev: "Vycestování z Česka", skupina: "omezeni" },
+  { klic: "vycestovani", nazev: "Omezení vycestování z Česka", skupina: "omezeni" },
   { klic: "hranice", nazev: "Uzavření hranic", skupina: "omezeni" },
 ];
 const NATO: { klic: string; nazev: string }[] = [
@@ -64,7 +68,7 @@ const SLUZBY: { klic: KlicSluzby; provoz: string | null; nazev: string; veVete: 
   { klic: "palivo", provoz: "palivo", nazev: "Palivo", veVete: "palivo", ikona: "palivo" },
   { klic: "doprava", provoz: "hranice", nazev: "Doprava", veVete: "doprava", ikona: "hranice" },
   { klic: "skoly", provoz: "bezny-zivot", nazev: "Školy a běžný provoz", veVete: "školy", ikona: "skoly" },
-  { klic: "urady", provoz: null, nazev: "Úřady a státní portály", veVete: "státní portály", ikona: "dokument" },
+  { klic: "urady", provoz: null, nazev: "Úřady a státní portály", veVete: "úřady", ikona: "dokument" },
 ];
 
 export function sluzbyVstup(): SluzbaVstup[] {
@@ -78,20 +82,56 @@ export function sluzbyVstup(): SluzbaVstup[] {
         ? "Sledujeme mimořádná dopravní omezení celostátního rozsahu. Dopravní nehody a uzavírky tu nejsou."
         : p?.detail ?? "Výpadky úřadů a státních portálů, které úřady samy ohlásily.",
       zdroje: d.provoz ? zdrojePolozky(d.provoz) : [],
+      odkazy: (p?.zdroje ?? []).filter((z) => z.url.startsWith("https://")).slice(0, 2).map((z) => ({ nazev: z.nazev, url: z.url })),
     };
   });
 }
 
 export function vypadekVstup(): VypadekVstup | null {
   const u = aktivniVypadek();
-  return u ? { aktualizovano: u.aktualizovano, omezene: u.celostatni.filter((c) => c.stav === "omezeno" || c.stav === "nefunguje").map((c) => c.nazev) } : null;
+  return u ? { aktualizovano: u.aktualizovano, popis: u.popis, omezene: u.celostatni.filter((c) => c.stav === "omezeno" || c.stav === "nefunguje").map((c) => c.nazev) } : null;
 }
 
 /** Zveřejněné záznamy, které člověk výslovně navázal na službu. */
 export function souvislostiVstup(): SouvislostVstup[] {
   return incidenty()
     .filter((i) => i.sluzby?.length && i.stav !== "uzavreno" && i.overeni !== "neovereno")
-    .map((i) => ({ sluzby: i.sluzby as KlicSluzby[], titulek: i.kratkyTitulek || i.titulek, kam: `/incident/${i.slug}/`, kdy: i.aktualizovano ?? i.datumZjisteni ?? i.datumUdalosti }));
+    .map((i) => ({ sluzby: i.sluzby as KlicSluzby[], titulek: i.kratkyTitulek || i.titulek, kam: `/incident/${i.slug}/`, kdy: i.aktualizovano ?? i.datumZjisteni ?? i.datumUdalosti, popis: i.sluzbyPopis }));
+}
+
+/**
+ * Doložené události pro fronty a mapu. Tatáž množina, ze které se počítá
+ * celková úroveň; do prohlížeče jde jen výtah, okno 14 dní hlídá i on.
+ */
+export function udalostiFront(ted: number): UdalostFronty[] {
+  return incidenty()
+    .filter((i) => vstupujeDoHodnoceni(i) && vOkneFront(kdyZjisteno(i), ted))
+    .map((i) => {
+      const zasahlo = i.zasazeneZeme ?? [];
+      const titulek = i.kratkyTitulek || i.titulek;
+      return {
+        slug: i.slug, titulek, kodZeme: i.kodZeme, zeme: i.zeme, kdy: kdyZjisteno(i), stalo: i.datumUdalosti, uroven: i.zavaznost,
+        fronty: frontyUdalosti({ kategorie: i.kategorie, titulek, sluzby: i.sluzby }),
+        vCesku: i.kodZeme === "CZ" || zasahlo.includes("CZ") || i.dopadNaCr?.stav === "potvrzeny",
+        zasahlo: [...new Set([i.kodZeme, ...zasahlo])],
+        ...(i.kodZeme === "RU" && /kaliningrad/i.test(i.zeme) ? { misto: "KGD" } : {}),
+        ...(i.kodZeme !== "CZ" && zasahlo.includes("CZ") ? { dopad: i.fakta.find((f) => /^V Česku\b/.test(f)) } : {}),
+      };
+    })
+    .filter((u) => u.fronty.length > 0);
+}
+
+export interface MapaUvodu { sirka: number; vyska: number; zeme: Record<string, { d?: string; znacka?: number[] }> }
+
+/**
+ * Z mapy jen země, které mají co rozsvítit; podklad je samostatný obrázek
+ * (public/mapa-evropy.svg). Ukrajina jde vždycky: je na ní válka, a i když
+ * v okně nemáme její událost, prázdná mapa vedle Česka by to zamlčela.
+ */
+export function mapaUvodu(udalosti: readonly UdalostFronty[]): MapaUvodu {
+  const vse = { ...mapaEvropy.zeme, ...mapaEvropy.mista } as Record<string, { d?: string; znacka?: number[] }>;
+  const kody = new Set(["CZ", "UA", "VALKA", ...zemeNaMape(udalosti, Date.now()).map((z) => z.kod)]);
+  return { sirka: mapaEvropy.sirka, vyska: mapaEvropy.vyska, zeme: Object.fromEntries([...kody].filter((k) => vse[k]).map((k) => [k, vse[k]])) };
 }
 
 /** Všechno, co potřebuje usePrehledDne: úvod i postranní sloupec ostatních stránek. */

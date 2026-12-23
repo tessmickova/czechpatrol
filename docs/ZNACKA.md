@@ -60,9 +60,21 @@ až potom, málo a v malém.
 Slovo nese význam, barva ho jen ukazuje. Úroveň je na webu vždycky napsaná,
 takže neutrální písmo nic neztrácí — jen přestane křičet.
 
-**Červená `akcent` je vyhrazená** značce, hlavní akci a mimořádné výstraze.
+**Červená `akcent` je vyhrazená** značce, akcím a mimořádné výstraze.
 Závažnost jednotlivého záznamu, počet případů, zdražení nafty ani použitá
 metoda manipulace ji nedostanou; ty mají tečku.
+
+**Výjimka: tabule stavů na úvodu (od 22. 12. 2026, `docs/DASHBOARD.md`, část 3).**
+Provozovatelka chtěla víc grafiky a červených akcí, aby nový čtenář pochopil
+stav za vteřinu. Tabule proto smí:
+
+- vybarvit zemi na mapě, měřák, značku, světlo a slovo míry barvou stupně,
+- mít plné červené tlačítko pro hlavní akci a červený obrys pro další,
+- dát ikonám akcí a návodů červenou.
+
+Pořád ale platí, že barva nestojí sama (vedle je slovo nebo tvar), že klidné
+položky jsou tlumené a že červené pozadí má jen akce nebo vyhlášené opatření.
+Mimo tabuli platí pravidla výš beze změny.
 
 > Odkud pravidlo pochází: závažnost se dřív podepisovala do rámečku, pozadí,
 > písma, tečky i pruhu naráz. Na jedné obrazovce se sešlo šest odstínů
@@ -75,6 +87,14 @@ metoda manipulace ji nedostanou; ty mají tečku.
 Archivo nese nadpisy, tlačítka i běžný text. IBM Plex Mono nese štítek značky,
 hlavní navigaci a čísla v grafech a tabulkách. Obě jdou z balíčků `@fontsource`
 a servírují se z naší domény, takže návštěvník nechodí na server třetí strany.
+
+## Vlajky
+
+Vlajka říká, kde se událost stala. Je to obrázek z `public/vlajky.svg` (výřez
+z balíčku country-flag-icons, licence MIT, `nastroje/vlajky.mjs`), protože emoji
+vlajky Windows nekreslí. Stojí vždycky se jménem země a kreslí ji jediná
+komponenta `Vlajka` (`src/components/zeme.tsx`). Vlajka EU na webu není: ruší
+a k žádné zemi nevede; u zpráv z EU stojí globus.
 
 ## Nadpisy a prostor
 
@@ -97,7 +117,7 @@ Od 24. 9. do té doby měly stejný formát jako štítek značky a na jedné ob
 jich křičelo sedmnáct stejně, nejmenším písmem na stránce. Značku u boxu nese
 ikona v červeném kroužku.
 
-Jak se staví box, je v `docs/DASHBOARD.md`, část 3.
+Jak se staví box, je v `docs/DASHBOARD.md`, část 5.
 
 Prostor: sekce od sebe dělí 56–80 px a vlasová linka, uvnitř sekce je mezi
 nadpisem a obsahem 32–40 px. Mřížky mají mezery 10–16 px místo dřívějších 6.
@@ -105,11 +125,18 @@ Cílem je, aby na jedné obrazovce nebylo víc než jedno sdělení.
 
 ## Pohyb
 
-Pozadí se posouvá pomaleji než obsah a velká značka v něm se pomalu otáčí;
-sekce naletí zespodu, jakmile se dostanou do pohledu. Vše je vázané
-na rolování, ne na časovač, a jede na kompozitoru (`animation-timeline`).
-Prohlížeč bez podpory ukáže rovnou výsledný stav, takže se nic neschová.
-Při nastavení „omezit pohyb“ se nespustí nic.
+Od 22. 12. 2026 je zapnutý (dřív si ho čtenář musel zapnout v patičce). Vypíná ho
+nastavení systému „omezit pohyb“, tlačítko u mapy na úvodu a přepínač v patičce
+(`src/components/pohyb.tsx`).
+
+- Na úvodu se kolem značek na mapě šíří vlna a měřáky jednou dojedou na hodnotu.
+  Paprsek radaru nad mapou skončil 23. 12. 2026: s kruhy kolem Česka vypadal
+  jako zaměřovač. Radar zůstává jen ve značce.
+- Pozadí se posouvá pomaleji než obsah a sekce dojedou zespodu na místo, když se
+  dostanou do pohledu.
+- Hýbe se jen `transform` a `opacity`, všechno jede na kompozitoru. **Text nikdy
+  nečeká na animaci:** při příjezdu je čitelný hned.
+- Prohlížeč bez podpory ukáže rovnou výsledný stav.
 
 ## Plochy a zaoblení
 

@@ -399,7 +399,7 @@ p, li, dd, dt, summary {
 /* Hlavička je sklo, ale pod ní se rolují dlaždice s textem — musí být hustá.
    Slabší sklo by z ní udělalo nečitelnou kaši. */
 .sklo-hlavicka {
-  background: rgb(18 18 14 / 0.86);
+  background: rgb(18 18 14 / 0.95);
   backdrop-filter: blur(22px) saturate(150%);
   -webkit-backdrop-filter: blur(22px) saturate(150%);
   border: 1px solid rgb(255 255 255 / 0.14);
@@ -602,9 +602,9 @@ html, body { overflow-x: clip; }
 /*
   Pohyb vázaný na rolování — parallax pozadí, vzdálení hlavičky, nálety sekcí.
 
-  Výchozí stav je VYPNUTO. Obyčejné odrolování musí okamžitě ukázat plně
-  čitelný obsah; odkrývací animace na bezpečnostním webu zdržují právě toho,
-  kdo spěchá. Kdo o pohyb stojí, zapne si ho v patičce; volba se pamatuje.
+  Od 22. 12. 2026 je zapnutý (src/components/pohyb.tsx); vypíná se v patičce,
+  u mapy na úvodu a nastavením systému „omezit pohyb“. Nálet proto nesmí
+  zdržovat čtení: text je při příjezdu čitelný hned a jen dojede na místo.
 */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: scroll()) {
@@ -645,10 +645,10 @@ html, body { overflow-x: clip; }
     html[data-pohyb="zapnuty"] .nalet {
       animation: nalet linear both;
       animation-timeline: view();
-      animation-range: entry 0% entry 46%;
+      animation-range: entry 0% entry 38%;
     }
     @keyframes nalet {
-      from { opacity: 0; transform: translate3d(0, 26px, 0); }
+      from { opacity: 0.55; transform: translate3d(0, 22px, 0); }
       to { opacity: 1; transform: none; }
     }
   }
@@ -713,7 +713,15 @@ input[type="range"] { accent-color: var(--color-akcent); }
 
 /* Lišta souhlasu: v HTML vždy, vidět jen s <html data-souhlas="ptat"> (src/lib/souhlas-skript.ts). */
 .souhlas-lista { display: none; }
-html[data-souhlas="ptat"] .souhlas-lista { display: block; }
+/*
+  Přijede až po šesti vteřinách (22. 12. 2026, provozovatelka: „přehlcené při
+  prvním spuštění“). V první vteřině má člověk vidět, co se děje, ne otázku na
+  cookies; do té doby se stejně nic neměří. Kdo se k ní dostane klávesnicí,
+  nečeká.
+*/
+html[data-souhlas="ptat"] .souhlas-lista { display: block; animation: souhlas-prijezd 0.45s cubic-bezier(0.22, 1, 0.36, 1) 6s both; }
+html[data-souhlas="ptat"] .souhlas-lista:focus-within { animation: none; }
+@keyframes souhlas-prijezd { from { transform: translate3d(0, calc(100% + 90px), 0); } to { transform: none; } }
 
 /*
   Náhradní písma se stejnými rozměry (26. 9. 2026). Než se Archivo a Plex

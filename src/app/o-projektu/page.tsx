@@ -29,16 +29,16 @@ export default function OProjektu() {
       <HlavickaStranky
         stitek="O projektu"
         nadpis="Kdo to píše a podle čeho"
-        uvod={<>{WEB.nazev} je nezávislý přehled bez inzerce — bezpečnostních událostí a úředních opatření, která se mohou dotknout lidí v Česku. Není to úřední zdroj, varovný systém ani předpověď.</>}
+        uvod={<>{WEB.nazev} je nezávislý přehled bezpečnostních událostí a úředních opatření, které se mohou dotknout lidí v Česku. Je bez inzerce. Není to úřední zdroj, varovný systém ani předpověď.</>}
       />
       <ObsahStranky />
       <div className="mt-16 space-y-12 sm:mt-20">
         <Odstavec nadpis="Co web dělá">
           <p>Sbírá veřejné informace o sabotážích, dronech, kybernetických útocích a reakcích států. Každý záznam má zdroj, datum události, datum zjištění, závažnost a jistotu.</p>
-          <p>Dnes je zveřejněno {p.pripady} případů, {p.aktualizace} aktualizací, {p.opatreni} opatření a {p.reakce} prohlášení nebo reakcí; {n} záznamů je bez dokladu a vedeno odděleně.</p>
+          <p>Dnes je zveřejněno {p.pripady} případů, {p.aktualizace} aktualizací, {p.opatreni} opatření a {p.reakce} prohlášení nebo reakcí. Záznamy bez dokladu ({n}) vedeme odděleně.</p>
         </Odstavec>
         <Odstavec nadpis="Co web nedělá">
-          <p>Nepočítá pravděpodobnost války. Nezveřejňuje nic bez zdroje. Nezjišťuje vaši polohu.</p>
+          <p>Nepočítá pravděpodobnost války. Nic nezveřejňuje bez zdroje. Nezjišťuje vaši polohu.</p>
         </Odstavec>
         <Odstavec nadpis="Odkud jsou data">
           <p>Přednost má orgán, který věc sám vyšetřuje nebo provozuje, v kterékoli zemi; pak nezávislé potvrzení z druhé strany; redakce podle toho, jak dokládají, ne odkud jsou. Sociální sítě samy hodnocení nezvyšují. Všechny zdroje jsou na stránce <Link href="/zdroje/" className="odkaz">Zdroje</Link>, pravidla hodnocení v <Link href="/metodika/" className="odkaz">Metodice</Link> (revize {datumPraha(METODIKA_REVIDOVANA)}).</p>
@@ -47,7 +47,7 @@ export default function OProjektu() {
         <Odstavec nadpis="Nezávislost a peníze">
           <p>Bez inzerce a sponzorů. Základ je a zůstane zdarma. Podpořit provoz jde dobrovolně na stránce <Link href="/podporit/" className="odkaz">Podpořit</Link>.</p>
         </Odstavec>
-        <Odstavec nadpis="Co připravujeme">
+        <Odstavec nadpis="Účet a odběr zpráv">
           <ul className="list-disc space-y-1 pl-5">
             <li>Účty, týdenní souhrn a upozornění: {UCTY_ZAPNUTE ? "běží" : "připravujeme"}.</li>
             {/*
@@ -56,10 +56,9 @@ export default function OProjektu() {
               z konfigurace, aby se rozejít nemohla.
             */}
             <li>
-              {DORUCOVANI.telegram.nazev}: {KANALY.telegram ? `běží — ${DORUCOVANI.telegram.kadence}` : "není spuštěný"}.
+              {DORUCOVANI.telegram.nazev}: {KANALY.telegram ? `běží, ${DORUCOVANI.telegram.kadence}` : "není spuštěný"}.
               {" "}Ostatní sítě (WhatsApp, Signal, Bluesky) spuštěné nejsou, proto se nenabízejí.
             </li>
-            <li>Role partnera pro záchranné složky: připravená v kódu, přiděluje ji jen správce po ověření.</li>
           </ul>
         </Odstavec>
         <Odstavec nadpis="Kdo za tím stojí">

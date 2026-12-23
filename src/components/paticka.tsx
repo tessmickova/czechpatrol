@@ -35,7 +35,9 @@ export function Paticka() {
     // Patička stojí na tmavé desce — jediné velké tmavé místo na stránce.
     // Stejný obal jako hlavička a obsah stránky, ať tmavá deska lícuje s panely
     // nad sebou. Dřív měla vlastní 1200 px a byla o 16 px zasunutá.
-    <footer className="neni-tisk pb-6">
+    // Dole místo na spodní lištu telefonu. Do 23. 12. 2026 ho měl obsah stránky:
+    // před patičkou zela díra a poslední odkazy patičky lišta skoro zakrývala.
+    <footer className="neni-tisk pb-[calc(76px+env(safe-area-inset-bottom))] md:pb-6">
       <div className="mx-auto max-w-[1280px] px-4 sm:px-6">
       <div className="noc rounded-[28px] px-6 py-8 sm:px-8 sm:py-10">
         {/*
@@ -58,9 +60,9 @@ export function Paticka() {
             {/* Motto webu (4. 11. 2026, provozovatelka): totéž, co stojí u značky na úvodu, na každé stránce. */}
             <p className="stitek-znacky mt-2 text-noc-tlum">{t("Přehled namísto paniky")}</p>
             {/* Na mobilu krátce (22. 12. 2026): lišta s touto větou nad menu je pryč, tak tu musí být vidět všude. */}
-            <p className="mt-3 text-zaklad leading-relaxed text-noc-tlum md:hidden">{t("Nezávislý AI projekt, ne úřední zdroj. V nouzi volejte 112.")}</p>
+            <p className="mt-3 text-zaklad leading-relaxed text-noc-tlum md:hidden">{t("Nezávislý AI projekt, ne úřední zdroj. Shrnutí píše AI podle uvedených zdrojů. V nouzi volejte 112.")}</p>
             <p className="mt-3 max-w-[38ch] text-zaklad leading-relaxed text-noc-tlum max-md:hidden">
-              {t("Nezávislý AI projekt: sběr, ověřování a vyhodnocení bezpečnostních událostí a změn, které mohou mít dopad na lidi v Česku. Shrnutí píše AI, zveřejňuje člověk. Není to úřední zdroj ani varovný systém. V nouzi volejte 112.")}
+              {t("Nezávislý AI projekt: sběr, ověřování a vyhodnocení bezpečnostních událostí a změn, které mohou mít dopad na lidi v Česku. Shrnutí píše AI podle uvedených zdrojů. Není to úřední zdroj ani varovný systém. V nouzi volejte 112.")}
             </p>
             <p className="mt-3 text-male text-noc-tlum/80">
               {t("Metodika revidována")} {datum(METODIKA_REVIDOVANA)}

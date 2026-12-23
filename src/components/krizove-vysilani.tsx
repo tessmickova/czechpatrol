@@ -8,6 +8,7 @@ import type { SouhrnInternetu } from "@/lib/kyber-souhrn";
 import { SCENARE_KRIZE, scenareTed } from "@/lib/scenare-krize";
 import { Ikona } from "./ikony";
 import { HlavickaWidgetu } from "./widgety";
+import { nazevZeme } from "@/lib/zeme-nazvy";
 import { Vlajka } from "./zeme";
 
 /*
@@ -66,7 +67,7 @@ export function Scenare({ radky = [] }: { radky?: readonly RadekInternetu[] }) {
                       {x.ted.map((r) => (
                         <span key={`${r.kodZeme}|${r.co}`} className="inline-flex items-center gap-1.5">
                           {r.kodZeme && r.kodZeme !== "EU" && <Vlajka kod={r.kodZeme} />}
-                          <span>{r.co}</span>
+                          <span>{r.kodZeme && r.kodZeme !== "CZ" && r.kodZeme !== "EU" ? `${nazevZeme(r.kodZeme)}: ` : ""}{r.co}</span>
                         </span>
                       ))}
                     </span>
@@ -115,7 +116,7 @@ export function Vysilani({ kraj }: { kraj: string | null }) {
             </div>
           ))}
         </dl>
-      ) : <p className="text-inkoust">Vyberte kraj nahoře v panelu Dnes v Česku a uvidíte kmitočty FM.</p>}
+      ) : <p className="text-inkoust">Vyberte kraj a uvidíte kmitočty FM.</p>}
       {d.celostatni.map((c) => (
         <p key={c.cesta}><span className="font-semibold text-inkoust">{c.cesta}: {c.co}{c.cesta === "DAB+" && vybrany?.dab?.length ? `, blok ${vybrany.dab.join(", ")}` : ""}.</span> {c.jak}</p>
       ))}

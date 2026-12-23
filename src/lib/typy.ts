@@ -149,6 +149,17 @@ export interface Incident {
    * pak na událost odkáže. Z textu se nehádá.
    */
   sluzby?: ("elektrina" | "plyn" | "palivo" | "banky" | "komunikace" | "doprava" | "skoly" | "urady")[];
+  /**
+   * Čeho se omezení služby týká, slovy člověka: do dlaždice („omezený velkoobchod“)
+   * a jednou větou bez podmětu. Bez toho stojí u služby jen „hlášení“.
+   */
+  sluzbyPopis?: Partial<Record<"elektrina" | "plyn" | "palivo" | "banky" | "komunikace" | "doprava" | "skoly" | "urady", { slovo: string; veta: string }>>;
+  /**
+   * Další země, na které událost doloženě dopadla (dvoupísmenné kódy), když to
+   * stojí ve faktech záznamu. Vyplňuje člověk; mapa a fronty na úvodu podle toho
+   * vědí, že útok na polskou firmu omezil i Česko (src/lib/uvod/fronty.ts).
+   */
+  zasazeneZeme?: string[];
   /** Nový od poslední aktualizace webu. */
   novy: boolean;
   /** Do kterého týdne se počítá. Jedna událost = jeden signál. */

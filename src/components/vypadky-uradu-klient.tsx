@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { sklon } from "./zeme";
 import { NAZVY_STAVU, type StavVypadku, type UradVypadek } from "@/lib/vypadky-uradu";
 
 /*
@@ -37,7 +38,7 @@ export function KrajeAUrady({ kraje }: { kraje: { kraj: string; urady: UradVypad
             >
               <span className="text-drobne font-semibold leading-tight text-inkoust">{kraj === "Hlavní město Praha" ? "Praha" : kraj}</span>
               <span className="mt-1 text-mikro text-tlum">
-                {urady.length ? <><b className="cislice text-male text-jantar">{urady.length}</b> {urady.length === 1 ? "úřad ohlásil" : urady.length < 5 ? "úřady ohlásily" : "úřadů ohlásilo"}</> : "bez hlášení úřadu"}
+                {urady.length ? <><b className="cislice text-male text-jantar">{urady.length}</b> {sklon(urady.length, "úřad ohlásil", "úřady ohlásily", "úřadů ohlásilo")}</> : "bez hlášení úřadu"}
               </span>
             </button>
           );
@@ -57,7 +58,7 @@ export function KrajeAUrady({ kraje }: { kraje: { kraj: string; urady: UradVypad
                 <span className="text-drobne text-tlum2">{u.urad} · {u.kraj === "Hlavní město Praha" ? "Praha" : u.kraj}</span>
                 <ZnackaStavu stav={u.stav} />
               </div>
-              <p className="mt-1 text-drobne leading-snug text-tlum">Nejde: {u.coNejde}.{u.kontakt && <> Kontakt: <b className="font-semibold text-inkoust">{u.kontakt}</b>.</>}</p>
+              <p className="mt-1 text-drobne leading-snug text-tlum">{u.stav === "obnoveno" ? "Nešlo" : "Nejde"}: {u.coNejde}.{u.kontakt && u.stav !== "obnoveno" && <> Kontakt: <b className="font-semibold text-inkoust">{u.kontakt}</b>.</>}</p>
               <a href={u.zdroj.url} target="_blank" rel="nofollow noopener noreferrer" className="odkaz mt-1 inline-block text-mikro text-tlum2">
                 {u.zdroj.uredni ? "oznámení úřadu" : u.zdroj.nazev.split(" — ")[0]} ↗
               </a>
@@ -66,7 +67,7 @@ export function KrajeAUrady({ kraje }: { kraje: { kraj: string; urady: UradVypad
         </ul>
       ) : (
         <p className="mt-2 rounded-[18px] border border-linka px-4 py-3 text-drobne leading-snug text-tlum">
-          Žádný úřad z tohoto kraje výpadek zatím neohlásil. Celostátní výpadek nahoře ale platí i tady.
+          Z tohoto kraje žádné oznámení úřadu nemáme. Co nejde v celém Česku, najdete nahoře.
         </p>
       )}
     </div>

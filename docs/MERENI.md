@@ -28,9 +28,10 @@ Pozor při čtení původu: „web“ znamená stránku tohoto webu **i** cizí 
 (odkaz z článku). Vnitřní pohyb po webu přesně ukazuje až hloubka návštěvy.
 
 Úvod má od 22. 12. 2026 novou stavbu, a tím i nové názvy prvků. Začínají
-názvem boxu: `Dnes:`, `Kraj:`, `Výstraha:`, `Události:`, `Úřední:`, `Služba:`,
-`Tíseň:`, `Podvody:`, `Příprava:`, `Kam dál:`; postranní sloupec `Sloupec:`.
-Čísla před tímto dnem se s nimi po prvcích srovnávat nedají, jen po celém boxu.
+názvem části: `Mapa:` (kód země), `Fronta:`, `Tabule:`, `Stav:` (služby a stát),
+`Tíseň:`, `Scénář:`, `Události:`, `Příprava:`, `Tip:`, `Podvody:`, `Výstraha:`,
+`Kraj:`, `Kam dál:`. Postranní sloupec ostatních stránek má `Sloupec:`. S daty
+před 22. 12. se proto porovnávají místa a účel, ne názvy.
 
 Prvek se jmenuje podle `data-mereni`, jinak podle textu odkazu nebo tlačítka.
 Chcete-li tlačítko sledovat pod stálým názvem, dejte mu `data-mereni="…"`.
