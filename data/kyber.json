@@ -1,15 +1,24 @@
 {
-  "aktualizovano": "2026-12-23T11:30:57.626Z",
-  "nacteno": "2026-12-23T11:30:57.626Z",
+  "aktualizovano": "2026-12-23T19:00:48.354Z",
+  "nacteno": "2026-12-23T19:00:48.354Z",
   "stav": "pozor",
   "zpravy": [
     {
-      "id": "o-kyberutok-nejde-brno-se-potyka-s-vypadkem-digitalnich-sluz",
+      "id": "investicni-firma-roklen-celila-utoku-overuje-unik-dat-online",
       "druh": "utok",
-      "titulek": "‚O kyberútok nejde.‘ Brno se potýká s výpadkem digitálních služeb spojených s parkováním",
-      "vydavatel": "iROZHLAS",
-      "odkaz": "https://www.irozhlas.cz/zpravy-domov/o-kyberutok-nejde-brno-se-potyka-s-vypadkem-digitalnich-sluzeb-spojenych-s_2612231200_jor",
-      "kdy": "2026-12-23T11:00:00.000Z",
+      "titulek": "Investiční firma Roklen čelila útoku, ověřuje únik dat. Online služby nefungují",
+      "vydavatel": "iDNES.cz",
+      "odkaz": "https://www.idnes.cz/ekonomika/domaci/roklen360-unik-dat-kyberneticky-utok-vypadek-investice.A261223_193017_ekonomika_aya#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "kdy": "2026-12-23T18:46:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "slovenske-urady-omezi-kvuli-riziku-kyberutoku-o-svatcich-ele",
+      "druh": "utok",
+      "titulek": "Slovenské úřady omezí kvůli riziku kyberútoků o svátcích elektronické služby",
+      "vydavatel": "Seznam Zprávy",
+      "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-slovenske-urady-omezi-kvuli-riziku-kyberutoku-o-svatcich-elektronicke-sluzby-323665",
+      "kdy": "2026-12-23T12:51:40.000Z",
       "uredni": false
     },
     {
@@ -19,15 +28,6 @@
       "vydavatel": "ČTK",
       "odkaz": "https://www.ceskenoviny.cz/zpravy/eset-v-pristim-roce-lze-cekat-kyberutoky-na-kritickou-infrastrukturu-pomoci-ai/2919206?utm_source=rss&utm_medium=feed",
       "kdy": "2026-12-23T09:44:00.000Z",
-      "uredni": false
-    },
-    {
-      "id": "asi-30-klientu-fio-banky-prislo-pri-kyberutoku-o-pul-milionu",
-      "druh": "utok",
-      "titulek": "Asi 30 klientů Fio banky přišlo při kyberútoku o půl milionu eur, uvedl list Sme",
-      "vydavatel": "ČTK",
-      "odkaz": "https://www.ceskenoviny.cz/zpravy/asi-30-klientu-fio-banky-prislo-pri-kyberutoku-o-pul-milionu-eur-uvedl-list-sme/2918910?utm_source=rss&utm_medium=feed",
-      "kdy": "2026-12-22T14:03:00.000Z",
       "uredni": false
     }
   ]
