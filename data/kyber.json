@@ -1,8 +1,17 @@
 {
-  "aktualizovano": "2026-12-23T09:30:58.440Z",
-  "nacteno": "2026-12-23T09:30:58.440Z",
-  "stav": "klid",
+  "aktualizovano": "2026-12-23T10:00:58.987Z",
+  "nacteno": "2026-12-23T10:00:58.987Z",
+  "stav": "pozor",
   "zpravy": [
+    {
+      "id": "eset-v-pristim-roce-lze-cekat-kyberutoky-na-kritickou-infras",
+      "druh": "utok",
+      "titulek": "Eset: V příštím roce lze čekat kyberútoky na kritickou infrastrukturu pomocí AI",
+      "vydavatel": "ČTK",
+      "odkaz": "https://www.ceskenoviny.cz/zpravy/eset-v-pristim-roce-lze-cekat-kyberutoky-na-kritickou-infrastrukturu-pomoci-ai/2919206?utm_source=rss&utm_medium=feed",
+      "kdy": "2026-12-23T09:44:00.000Z",
+      "uredni": false
+    },
     {
       "id": "asi-30-klientu-fio-banky-prislo-pri-kyberutoku-o-pul-milionu",
       "druh": "utok",
