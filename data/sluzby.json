@@ -1,11 +1,16 @@
 {
-  "aktualizovano": "2026-12-23T03:03:16.457Z",
+  "aktualizovano": "2026-12-23T03:32:56.024Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
+        {
+          "nazev": "Increased latency and cache purge delays in London, UK",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw",
+          "aktualizovano": "2026-12-23T03:15:00.396Z"
+        },
         {
           "nazev": "Incorrect geo location for some Cloudflare WARP users",
           "odkaz": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
@@ -23,7 +28,7 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-23T03:03:16.457Z",
+      "zkontrolovano": "2026-12-23T03:32:56.024Z",
       "chyba": null
     },
     {
@@ -32,7 +37,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-23T03:03:16.457Z",
+      "zkontrolovano": "2026-12-23T03:32:56.024Z",
       "chyba": null
     },
     {
@@ -41,7 +46,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-23T03:03:16.457Z",
+      "zkontrolovano": "2026-12-23T03:32:56.024Z",
       "chyba": null
     }
   ]
