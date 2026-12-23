@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-22T21:32:54.673Z",
+  "aktualizovano": "2026-12-23T02:32:57.219Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -7,9 +7,9 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
-          "nazev": "Cloudflare Email Sending Setup Issues",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b",
-          "aktualizovano": "2026-12-22T21:02:11.911Z"
+          "nazev": "Durable Objects and Downstream Service Errors in Western North America",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+          "aktualizovano": "2026-12-23T02:30:19.364Z"
         },
         {
           "nazev": "Incorrect geo location for some Cloudflare WARP users",
@@ -26,9 +26,9 @@
         "Cloudflare Sites and Services",
         "Albuquerque, United States - (ABQ)",
         "Arica, Chile - (ARI)",
-        "Annaba, Algeria - (AAE)"
+        "Barcelona, Spain - (BCN)"
       ],
-      "zkontrolovano": "2026-12-22T21:32:54.673Z",
+      "zkontrolovano": "2026-12-23T02:32:57.219Z",
       "chyba": null
     },
     {
@@ -37,7 +37,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-22T21:32:54.673Z",
+      "zkontrolovano": "2026-12-23T02:32:57.219Z",
       "chyba": null
     },
     {
@@ -46,7 +46,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-22T21:32:54.673Z",
+      "zkontrolovano": "2026-12-23T02:32:57.219Z",
       "chyba": null
     }
   ]
