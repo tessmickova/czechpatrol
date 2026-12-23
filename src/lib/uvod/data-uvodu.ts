@@ -1,4 +1,4 @@
-import { vstupujeDoHodnoceni } from "../../../sber/hodnoceni";
+import { vstupujeDoHodnoceni } from "../vstup-hodnoceni";
 import { ZDROJE } from "../../../sber/zdroje";
 import { kdyZjisteno } from "../agregace";
 import { incidenty, nato, pravniStav, provoz } from "../data";

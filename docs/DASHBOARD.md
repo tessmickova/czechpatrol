@@ -406,11 +406,13 @@ a vlajky (10,8 kB) jsou samostatné obrázky.
 ## 10. Než to půjde ven
 
 ```bash
-npx tsc --noEmit
-npx vitest run
-npm run -s kontrola:data          # 0 chyb
-NEXT_PUBLIC_API_URL=https://api.czechpatrol.cz npx next build
+npm run kontrola   # data, testy, typy, web, klikací náhled a API; totéž, co dělá GitHub
 ```
+
+Klikací náhled (`npm run nahled`, `nastroje/nahled-artefakt.mjs`) skládá web do
+jediného souboru jen z prohlížečového kódu. Nová komponenta ho rozbije, když do něj
+přitáhne čtení souborů z disku nebo obrázek, který neumí vložit; proto patří ke
+kontrole, i když ho web sám nepotřebuje.
 
 A očima, na sestaveném webu:
 
