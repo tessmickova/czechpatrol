@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-23T09:00:47.764Z",
+  "kdy": "2026-12-23T09:30:58.440Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -171,11 +171,10 @@
     },
     {
       "klic": "celni-sprava",
-      "ok": false,
-      "stav": 503,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "HTTP 503",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "sujb",
@@ -239,7 +238,7 @@
       "klic": "chmi-cap",
       "ok": true,
       "stav": 200,
-      "pocetPolozek": 0,
+      "pocetPolozek": 1,
       "vysledek": "ok"
     },
     {
