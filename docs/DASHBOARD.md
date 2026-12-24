@@ -67,7 +67,11 @@ a spíše uspořádané jako na tabletu, praktičtější a zajímavější rozl
 - **plakát s kroky je jediná plocha v opačných barvách**; barvu má i vybraná
   dlaždice, aby bylo vidět, co patří k sobě,
 - kde nic není, je piktogram šedý; barvu a odznak `!` má jen to, u čeho něco je,
-- na plakátu je červené tlačítko jen Co naladit: rádio je první krok většiny pokynů,
+- pod kroky jsou nejvýš tři tlačítka (`akce-pokynu.tsx`): **Co naladit** (jediné červené),
+  **Kontakty v krizi**, **Co dál** se vším ostatním, co web umí; **Nákup** na Rohlíku má tlačítko
+  jen tam, kde jde proud a úřady neříkají zůstat uvnitř nebo odejít, jinak stojí v Co dál
+  s poznámkou „až nebezpečí pomine“ (`src/lib/kontakty-krize.ts`, hlídá test),
+- Kontakty v krizi neobsahují tísňová čísla; ta stojí zvlášť a mají zůstat volná,
 - na telefonu klepnutí na situaci posune stránku ke krokům,
 - odškrtnuté zásoby sdílejí úložiště se seznamy na `/odolnost/` (`seznamy-mam.ts`)
   a neopouštějí zařízení. Počítadlo netvrdí, že je domácnost připravená,

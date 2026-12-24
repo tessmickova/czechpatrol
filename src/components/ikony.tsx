@@ -15,7 +15,7 @@ export type NazevIkony =
   | "info" | "plus" | "minus" | "vykricnik" | "otaznik" | "mapa" | "lupa" | "rss"
   | "obalka" | "bublina"
   | "voda" | "plamen" | "svetlo" | "jidlo" | "snih" | "pizza"
-  | "odchod" | "auto" | "radio" | "nemocnice" | "pocitac" | "vybuch" | "vojsko" | "seznam";
+  | "kosik" | "odchod" | "auto" | "radio" | "nemocnice" | "pocitac" | "vybuch" | "vojsko" | "seznam";
 
 const TVARY: Record<NazevIkony, string> = {
   radar:
@@ -89,6 +89,7 @@ const TVARY: Record<NazevIkony, string> = {
   // 22. 12. 2026, dlaždice stavů a návodů na úvodu.
   odchod: "M13 3.5H5v17h8 M9.5 12h11 M16.8 8.2l3.7 3.8-3.7 3.8",
   auto: "M3.5 17v-4.2l2.1-5.6A1.8 1.8 0 0 1 7.3 6h9.4a1.8 1.8 0 0 1 1.7 1.2l2.1 5.6V17z M5.2 17v2 M18.8 17v2 M4.6 12h14.8 M7.4 14.6h.01 M16.6 14.6h.01",
+  kosik: "M3 4.5h2.4l2.2 10.5h10.2l2-7.5H6 M9.2 19.5h.01 M16.4 19.5h.01",
   radio: "M3.5 8.5h17v11h-17z M6.5 8.5 17 4 M9 16.4a2.4 2.4 0 1 0 0-4.8 2.4 2.4 0 0 0 0 4.8 M14.5 12.4h3 M14.5 15.6h3",
   // Zámek a štít se čtou jako „zabezpečeno“; fronty proto mají vlastní znaky.
   pocitac: "M3.5 4.5h17v11.5h-17z M8.5 20h7 M12 16v4 M12 7.4v3.8 M12 13.4h.01",

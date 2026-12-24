@@ -152,7 +152,7 @@
 :root[data-motiv="svetly"] .odznak { color: #fff; }
 .znak { --pod: var(--color-plocha); --pikto: var(--b); display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 13px; color: var(--color-inkoust); background: var(--pod); }
 @media (min-width: 640px) { .app { border-radius: 20px; } .oblast { padding-block: 14px; } }
-@media (min-width: 1024px) { .velky { width: 60px; height: 60px; } .situace { min-height: 148px; gap: 10px; } }
+@media (min-width: 1024px) { .velky { width: 60px; height: 60px; } .situace { min-height: 153px; gap: 10px; } }
 .slovo { color: color-mix(in srgb, var(--b) 74%, var(--color-inkoust)); }
 :root[data-motiv="svetly"] .slovo { color: var(--b); }
 
@@ -184,15 +184,22 @@
   --color-akcent: #f0565d; --color-akcent-svetla: #f2848a; --color-klid: #4f9a74; --color-pozor: #c9a352;
 }
 @media (min-width: 640px) { .plakat { padding: 22px 24px 4px; } }
-@media (min-width: 1024px) { .plakat { min-height: 468px; } }
+@media (min-width: 1024px) { .plakat { min-height: 483px; } }
 .plakat { scroll-margin-top: 92px; }
 /* Krok: piktogram a na něm pořadí jako odznak. */
 .krok { --pod: var(--color-plocha2); position: relative; display: grid; place-items: center; flex: none; width: 50px; height: 50px; border-radius: 15px; color: var(--color-inkoust); background: var(--pod); }
 .cislo { position: absolute; left: -7px; top: -6px; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; font-size: 13px; font-weight: 800; line-height: 1; color: var(--color-papir); background: var(--color-akcent); box-shadow: 0 0 0 3px var(--color-papir); }
 
-/* Co naladit: v obou režimech bílá na syté červené. Barva webu by na obráceném plakátu dala tmavý text na tmavé. */
-.plakat summary.naladit { display: flex; align-items: center; justify-content: center; gap: 9px; max-width: none; min-height: 44px; border-radius: 999px; font-size: 15px; font-weight: 700; list-style: none; cursor: pointer; color: #fff; background: #c1272d; transition: background-color 0.15s ease; }
-.plakat summary.naladit:hover { color: #fff; background: #a51f25; }
+/* Tlačítka pod kroky: nejvýš tři vedle sebe, ikona nad textem, červené jen Co naladit. */
+.akce { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 8px; margin: 2px 0 10px; }
+.cta { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 58px; padding: 7px 4px; border-radius: 16px; text-align: center; font-size: 14px; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; color: var(--color-inkoust); border: 1.5px solid var(--color-linka); transition: background-color 0.15s ease, border-color 0.15s ease; }
+.cta:hover { background: var(--color-plocha2); }
+.cta[aria-expanded="true"] { border-color: var(--color-inkoust); background: var(--color-plocha2); }
+/* V obou režimech bílá na syté červené: barva webu by na obráceném plakátu dala tmavý text na tmavé. */
+.hlavni, .hlavni[aria-expanded="true"] { color: #fff; background: #c1272d; border-color: #c1272d; }
+.hlavni:hover { color: #fff; background: #a51f25; border-color: #a51f25; }
+.hlavni[aria-expanded="true"] { box-shadow: 0 0 0 2px var(--color-papir), 0 0 0 4px #c1272d; }
+.app.naPlakatu, .app.naPlakatu:hover { --pod: var(--color-plocha2); box-shadow: none; }
 
 /* ---------- filtry událostí ---------- */
 .filtr { display: inline-flex; flex: none; align-items: center; gap: 9px; min-height: 44px; padding-inline: 16px; white-space: nowrap; font-size: 15px; font-weight: 600; color: var(--color-tlum); border: 1px solid var(--color-linka); border-radius: 999px; transition: color 0.15s ease; }

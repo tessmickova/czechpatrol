@@ -1,17 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState, type ReactNode } from "react";
+import { useRef, useState } from "react";
 import { TISNOVA } from "@/config/web";
 import { KDY_VOLAT, POKYNY } from "@/lib/pokyny";
-import { SCENARE_KRIZE } from "@/lib/scenare-krize";
-import { Ikona } from "../ikony";
-import { Vysilani } from "../krizove-vysilani";
 import { Vlna } from "../letaky";
 import { Piktogram } from "../piktogram";
-import { Navod } from "./navod";
+import { AkcePokynu } from "./akce-pokynu";
 import s from "./tabule.module.css";
-import { VyberKraje } from "./vyber-kraje";
 
 /*
   Co dělat, když se něco stane: první věc na úvodu (24. 12. 2026,
@@ -26,18 +22,6 @@ import { VyberKraje } from "./vyber-kraje";
   Web není varovný systém a říká to tady, ne až v patičce.
 */
 const LINKA: Record<string, string> = { "112": "tíseň", "150": "hasiči", "155": "záchranka", "158": "policie" };
-
-/** `vyrazne`: červené tlačítko pro to jediné, co má člověk na plakátu udělat hned (24. 12. 2026, provozovatelka: „co naladit může být červené CTA“). */
-function Rozbal({ nazev, mereni, vyrazne = false, children }: { nazev: string; mereni: string; vyrazne?: boolean; children: ReactNode }) {
-  return (
-    <details className={`group/vic @container !max-w-none ${vyrazne ? "mb-2.5 mt-1" : "border-t border-linka"}`}>
-      <summary data-mereni={mereni} className={vyrazne ? s.naladit : "flex min-h-[48px] !max-w-none cursor-pointer list-none items-center justify-between gap-3 text-male font-semibold text-inkoust hover:text-akcent-svetla"}>
-        {vyrazne && <Ikona nazev="radio" velikost={19} tah={2} />}{nazev}<Ikona nazev="dolu" velikost={13} tah={2} trida={`shrink-0 transition-transform group-open/vic:rotate-180 ${vyrazne ? "" : "text-tlum2"}`} />
-      </summary>
-      <div className={`${vyrazne ? "pb-2 pt-3" : "pb-4 pt-1"} text-male leading-relaxed text-tlum`}>{children}</div>
-    </details>
-  );
-}
 
 /** Kolísavý, nebo rovný tón: u sirény jediný rozdíl, na kterém záleží, proto obrázkem. */
 function TonySiren() {
@@ -57,7 +41,6 @@ export function CoDelat({ kraj, onKraj }: { kraj: string | null; onKraj: (k: str
   const [vybrano, setVybrano] = useState(POKYNY[0].klic);
   const plakat = useRef<HTMLDivElement>(null);
   const p = POKYNY.find((x) => x.klic === vybrano) ?? POKYNY[0];
-  const scenar = p.scenar ? SCENARE_KRIZE.find((x) => x.klic === p.scenar) : undefined;
   const vyber = (k: string) => {
     setVybrano(k);
     /* Na telefonu stojí kroky pod dlaždicemi: bez posunu by klepnutí vypadalo, že nic neudělalo. */
@@ -99,9 +82,7 @@ export function CoDelat({ kraj, onKraj }: { kraj: string | null; onKraj: (k: str
               <a href={p.zdroj.url} target="_blank" rel="nofollow noopener noreferrer" data-mereni={`Pokyn: zdroj ${p.klic}`} className="odkaz">{p.zdroj.nazev} ↗</a>
               {p.odkaz && <Link href={p.odkaz.kam} data-mereni={`Pokyn: ${p.odkaz.nazev}`} className="odkaz">{p.odkaz.nazev}</Link>}
             </p>
-            {/* Klíč podle situace: rozbalený návod k proudu nesmí zůstat otevřený u evakuace. */}
-            {p.radio && <Rozbal key={`${p.klic}-radio`} vyrazne nazev="Co naladit" mereni="Co naladit: rozbalit"><div className="max-w-[70ch] space-y-3"><VyberKraje kraj={kraj} onVyber={onKraj} id="kraj-radio" /><Vysilani kraj={kraj} /></div></Rozbal>}
-            {scenar && <Rozbal key={`${p.klic}-navod`} nazev="Podrobněji a co udělat předem" mereni={`Scénář: ${scenar.nazev}`}><Navod x={scenar} /></Rozbal>}
+            <AkcePokynu key={p.klic} p={p} kraj={kraj} onKraj={onKraj} />
           </div>
         </div>
       </div>
