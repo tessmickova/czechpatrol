@@ -1,5 +1,5 @@
 {
-  "_poznamka": "Redakce, do kterých někdo prokazatelně pronikl, a napodobeniny redakcí, které kolují. Zpráva o útoku stojí na dvou nezávislých redakcích; když je mezi zdroji napadená redakce, chce to tři (provozovatelka 4. 11. 2026). Napodobenina se jako zdroj nepočítá nikdy. Každá položka se opírá o rozebranou operaci v data/kampane.json (klíč `kampan`); `do` = kdy riziko pominulo (null = platí). Doménu doplňuje provozovatelka; bez ní se položka pozná podle jména zdroje.",
+  "_poznamka": "Redakce, do kterých někdo prokazatelně pronikl, a napodobeniny redakcí, které kolují. Zpráva o útoku stojí na dvou nezávislých redakcích; když je mezi zdroji napadená redakce, chce to tři (4. 11. 2026). Napodobenina se jako zdroj nepočítá nikdy. Každá položka se opírá o rozebranou operaci v data/kampane.json (klíč `kampan`); `do` = kdy riziko pominulo (null = platí). Doména se doplňuje ručně; bez ní se položka pozná podle jména zdroje.",
   "redakce": [
     {
       "nazev": "Polský rozhlas PiK",
