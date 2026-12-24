@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { HlavickaStranky } from "@/components/nadpisy";
 import Link from "next/link";
-import { BUY_ME_A_COFFEE_URL, KOMUNITA } from "@/config/web";
+import { Ikona } from "@/components/ikony";
+import { BUY_ME_A_COFFEE_URL } from "@/config/web";
 
 export const metadata: Metadata = {
   title: "Podpořit",
@@ -22,18 +23,26 @@ export default function Podporit() {
         uvod="Události, opatření i zdroje jsou a zůstanou zdarma. Podpora je dobrovolná a jde na provoz."
       />
 
-      <section className="nalet mt-14">
-        <h2 className="titul-mensi">Jak podpořit</h2>
-        {BUY_ME_A_COFFEE_URL ? (
-          <a href={BUY_ME_A_COFFEE_URL} target="_blank" rel="nofollow noopener noreferrer" className="mt-3 inline-flex min-h-[44px] items-center rounded-[18px] border border-akcent/60 bg-akcent/15 px-5 text-zaklad font-bold text-akcent-svetla hover:bg-akcent/25">
-            Jednorázově přispět
-          </a>
-        ) : (
-          <p className="mt-2 text-zaklad leading-relaxed text-tlum">
-            Možnost přispět připravujeme. Nejvíc teď pomůže hlášení chyb a chybějících událostí.
-          </p>
-        )}
-      </section>
+      <div className="nalet mt-10 grid gap-3 sm:mt-14 sm:grid-cols-2">
+        <section className="flex flex-col items-start rounded-[20px] bg-plocha p-6">
+          <span className="grid h-12 w-12 place-items-center rounded-[14px] bg-jantar/15 text-jantar"><Ikona nazev="kava" velikost={24} tah={1.8} /></span>
+          <h2 className="mt-4 text-velke font-bold leading-tight tracking-[-0.02em] text-inkoust">Kupte nám kávu</h2>
+          {BUY_ME_A_COFFEE_URL ? (
+            <>
+              <p className="mt-2 text-zaklad leading-relaxed text-tlum">Jednorázově, kolik chcete. Platí se na webu Buy me a coffee. Je to dar, nic za něj navíc nedostanete.</p>
+              <a href={BUY_ME_A_COFFEE_URL} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Podpora: káva" className="mt-5 inline-flex min-h-[48px] items-center rounded-full bg-akcent px-6 text-zaklad font-bold text-white hover:bg-akcent/85">Přispět na kávu ↗</a>
+            </>
+          ) : (
+            <p className="mt-2 text-zaklad leading-relaxed text-tlum">Přispět zatím nejde. Až to půjde, bude tlačítko tady.</p>
+          )}
+        </section>
+        <section className="flex flex-col items-start rounded-[20px] bg-plocha p-6">
+          <span className="grid h-12 w-12 place-items-center rounded-[14px] bg-plocha2 text-inkoust"><Ikona nazev="odeslat" velikost={22} tah={1.8} /></span>
+          <h2 className="mt-4 text-velke font-bold leading-tight tracking-[-0.02em] text-inkoust">Nebo nám napište</h2>
+          <p className="mt-2 text-zaklad leading-relaxed text-tlum">Našli jste chybu nebo tu něco chybí? I to pomůže.</p>
+          <Link href="/zapojit-se/#napsat" data-mereni="Podpora: napsat" className="mt-5 inline-flex min-h-[48px] items-center rounded-full border border-linka px-6 text-zaklad font-bold text-inkoust hover:border-inkoust">Napsat nám</Link>
+        </section>
+      </div>
 
       <p className="mt-8 text-male text-tlum">Proč to takhle: <Link href="/o-projektu/" className="odkaz">O projektu</Link>.</p>
     </div>

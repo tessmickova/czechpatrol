@@ -351,7 +351,7 @@ export function PostranniPanel() {
                 <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-plocha2 text-jantar"><Ikona nazev="kava" velikost={17} tah={1.9} /></span>
                 <span className="min-w-0 flex-1">
                   <span className="block text-zaklad font-bold text-inkoust">Podpořit provoz</span>
-                  <span className="block text-drobne text-tlum">co provoz stojí a jak pomoct</span>
+                  <span className="block text-drobne text-tlum">káva nebo zpráva</span>
                 </span>
               </Link>
             )}

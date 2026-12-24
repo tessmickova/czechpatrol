@@ -12,7 +12,7 @@ const CILE: { kam: string; pikto: NazevPiktogramu; nazev: string; popis: string 
   { kam: "/manipulace/", pikto: "bublina", nazev: "Poznat manipulaci", popis: "rozebrané kampaně a jak fungovaly" },
   { kam: "/zeme/", pikto: "globus", nazev: "Podívat se na jinou zemi", popis: "přehled pro každou sledovanou zemi" },
   { kam: "/zkusenosti/", pikto: "kniha", nazev: "Poučit se z Ukrajiny", popis: "co přestalo fungovat a jak si lidé poradili" },
-  { kam: "/zapojit-se/", pikto: "poslat", nazev: "Nahlásit, co tu chybí", popis: "událost, chyba nebo nápad" },
+  { kam: "/zapojit-se/#napsat", pikto: "poslat", nazev: "Napsat nám", popis: "událost, chyba nebo nápad" },
 ];
 
 export function KamDal() {
