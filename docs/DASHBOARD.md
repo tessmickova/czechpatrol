@@ -177,6 +177,14 @@ Vlajka říká, **kde** se to stalo, dřív než si to člověk přečte. Je to 
   vlajka v úzké dlaždici.
 - Vlajka EU na webu není. Žádná vlajka neznamená „kdo za tím stojí“.
 
+### Telefon
+
+Pořadí určila provozovatelka (24. 12. 2026): **mapa, řádek s nejvážnější zprávou,
+co dělat.** Z verdiktu zůstane na telefonu název, datum a jedna otázka s odpovědí;
+celek je v záznamu. Dlaždice „právě teď“ a shrnutí od AI jsou jen na počítači,
+další zprávy a odběr stojí až za pokyny. Platné opatření, starý přehled
+a úřední výstraha mají přednost i tady.
+
 ### Mapa
 
 - Jen celé země. Nikdy místa, polohy ani pohyby (`docs/BEZPECNOST-OBSAHU.md`).

@@ -168,6 +168,9 @@
   .filtrPopis { position: absolute; z-index: 4; min-height: 0; margin: 0; left: 12px; bottom: 12px; padding: 10px 14px; border-radius: 16px; background: var(--color-plocha); box-shadow: 0 0 0 1px var(--color-linka); }
   .filtrNic { display: none; }
 }
+/* Nejvážnější zpráva na telefonu: jeden řádek, barva závažnosti na hraně. */
+.zpravaTelefon { --pod: var(--color-plocha); --pikto: var(--b); display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 10px 14px 10px 12px; border-radius: 18px; background: var(--pod); box-shadow: inset 4px 0 0 var(--b); color: var(--color-inkoust); }
+@media (min-width: 1024px) { .zpravaTelefon { display: none; } }
 /* ---------- zmenšená mapa a počet nových událostí ---------- */
 .miniPlatno { position: absolute; inset: 0; --x: var(--x1); --y: var(--y1); --s: var(--s1); --v: var(--v1); }
 .tecka { position: absolute; left: calc((var(--px) - var(--x)) / var(--s) * 100%); top: calc((var(--py) - var(--y)) / var(--v) * 100%); width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--b); }
