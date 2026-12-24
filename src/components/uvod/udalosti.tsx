@@ -54,7 +54,7 @@ const DVA_DNY = 2 * 86_400_000;
 const DOST = 3;
 
 /** Jak je to doložené: stav první, zdroje za ním. „Zatím“ tam patří, ověření může přijít za hodinu. */
-function doklad(r: Radek): string {
+export function doklad(r: Radek): string {
   const n = r.pocetZdroju;
   if (r.stitek === "doloženo") return `Doloženo, ${n} ${sklon(n, "zdroj", "zdroje", "zdrojů")}`;
   if (r.stitek === "nepotvrzeno") return "Nepotvrzeno";

@@ -14,6 +14,7 @@ import { usePrehledDne, type VstupyPrehledu } from "@/lib/uvod/klient";
 import type { UdalostFronty } from "@/lib/uvod/fronty";
 import { stavTabule } from "@/lib/uvod/stav-tabule";
 import { jeDulezity, jeKPrecteni, type RadkyUdalosti } from "@/lib/uvod/radky-typy";
+import { hlavniZpravy } from "./hlavni-zpravy";
 import { VelkeKarty } from "./velke-karty";
 import { PartnerskyProstor } from "../partnersky-prostor";
 import { KamDal } from "./kam-dal";
@@ -28,8 +29,9 @@ import { BoxVystrah } from "./vystrahy";
 /*
   Úvod jako přehled pro každého v Česku (22. 12. 2026, docs/DASHBOARD.md).
 
-  Pořadí od 24. 12. 2026 (provozovatelka): co dělat podle úřadů, další tipy,
-  pod nimi mapa a zbytek. Kdo přijde v nouzi, nesmí návod hledat pod mapou.
+  Pořadí od 24. 12. 2026 (provozovatelka: „nechceme působit jako další úřední
+  web“): mapa a hlavní zprávy, pod nimi co dělat. Kdo přijde v nouzi, má nahoře
+  červené tlačítko k pokynům; při mimořádném signálu jdou pokyny první samy.
   Nad vším stojí jen pruhy: starý přehled a vyhlášené opatření.
 
   Zprávy mají jediné místo (24. 12. 2026, provozovatelka: „Co je nového“ pod
@@ -93,26 +95,31 @@ export function Uvod(p: PropsUvodu) {
   const hlaseni = dlazdiceStavu(d.sluzby, d.uredni).filter((x) => x.druh === "sluzba" && (x.ton === "pozor" || x.ton === "vazne")).length;
   const nejnovejsi = [...p.udalosti.cesko, ...p.udalosti.evropa].filter((r) => jeDulezity(r) && jeKPrecteni(r)).map((r) => r.kdy ?? "").sort().at(-1) || null;
   const nove = stari.stare ? 0 : novychUdalosti(p.udalosti, ted);
+  const zpravy = hlavniZpravy(p.udalosti, tabule.verdikt.udalost ? `/incident/${tabule.verdikt.udalost.slug}/` : null, 2);
+  const mimoradne = Boolean(p.mimoradny && ted <= new Date(p.mimoradny.platiDo).getTime());
+  const pokyny = <CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} dalsi={<DalsiDlazdice ted={ted} nove={nove} dulezite={stari.stare ? 0 : novychUdalosti(p.udalosti, ted, true)} sluzby={hlaseni} mapa={p.mapa} udalosti={p.fronty} />} />;
   return (
     <div className="mx-auto max-w-[1280px] px-4 pb-4 pt-2.5 sm:px-6 sm:pt-5">
       <header className="mb-4 grid max-w-none items-center gap-x-6 gap-y-2.5 text-drobne text-tlum sm:mb-5 lg:grid-cols-12">
         <div className="lg:col-span-4"><h1 className="text-male font-bold text-inkoust">Přehled namísto paniky.</h1><p className="max-w-none max-sm:hidden">{velkym(denSlovy(ted))}. Nezávislý web, ne státní.</p></div>
-        <PraveTed ted={ted} tabule={tabule} sluzby={hlaseni} zpravy={nejnovejsi} nove={nove} mapa={p.mapa} udalosti={p.fronty} />
+        <PraveTed ted={ted} tabule={tabule} sluzby={hlaseni} zpravy={nejnovejsi} />
       </header>
 
       <Pruhy d={d} stari={stari} mimoradny={p.mimoradny} />
-      <CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} dalsi={<DalsiDlazdice ted={ted} dulezite={stari.stare ? 0 : novychUdalosti(p.udalosti, ted, true)} sluzby={hlaseni} mapa={p.mapa} udalosti={p.fronty} />} />
+      {/* Běžný den je první dění; když platí mimořádný signál, jdou první pokyny. */}
+      {mimoradne && <div className="mb-8 sm:mb-10">{pokyny}</div>}
       {/* Všechny části mají stejný rozestup i stejné dlaždice (sekce.tsx). */}
-      <div className="mt-8 space-y-9 sm:mt-10 sm:space-y-12">
+      <div className="space-y-9 sm:space-y-12">
         <div>
-          <Tabule d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} />
+          <Tabule nove={nove} zpravy={zpravy} d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} />
           {p.souhrn.veta && <p className="mt-5 max-w-[90ch] text-male leading-relaxed text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
           {/* Kotva vede ze sloupce ostatních stránek; bez výstrahy končí u počasí na tabuli. */}
           {!vystraha && <span id="vystrahy" className="block scroll-mt-[420px]" />}
         </div>
         {vystraha && <BoxVystrah v={d.vystrahy} kraj={d.kraj} ted={ted} />}
+        {!mimoradne && pokyny}
         <VelkeKarty />
-        {/* Hned pod mapou to, kvůli čemu web je: očištěné zprávy a vedle nich stav služeb a státu. */}
+        {/* Další, kvůli čemu web je: očištěné zprávy a vedle nich stav služeb a státu. */}
         <div className="grid items-start gap-x-4 gap-y-9 lg:grid-cols-12">
           <div className="min-w-0 lg:col-span-8 lg:pr-8"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} /></div>
           <div className="min-w-0 space-y-8 lg:col-span-4"><StavCeska d={d} /><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>

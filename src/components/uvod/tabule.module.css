@@ -148,13 +148,20 @@
 .oblast { justify-content: flex-start; }
 .oblast > span > span:last-child > span { justify-content: center; }
 /* ---------- zmenšená mapa a počet nových událostí ---------- */
-.mini { position: relative; display: block; overflow: hidden; width: 58px; aspect-ratio: 1.6; border-radius: 9px; background: #0b0b08; box-shadow: 0 0 0 1px var(--color-linka); }
-:root[data-motiv="svetly"] .mini { background: #fdfcf9; }
 .miniPlatno { position: absolute; inset: 0; --x: var(--x1); --y: var(--y1); --s: var(--s1); --v: var(--v1); }
 .tecka { position: absolute; left: calc((var(--px) - var(--x)) / var(--s) * 100%); top: calc((var(--py) - var(--y)) / var(--v) * 100%); width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--b); }
 .teckaDoma { width: 10px; height: 10px; margin: -5px 0 0 -5px; box-shadow: 0 0 0 2.5px color-mix(in srgb, var(--b) 40%, transparent); }
-.app.sMapou { padding-left: 7px; }
 .pocet { position: absolute; right: -7px; top: -7px; z-index: 2; display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 999px; font-size: 13px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; color: #fff; background: #c1272d; box-shadow: 0 0 0 2.5px var(--pod); }
+/* Totéž na velké mapě, tam i se slovy. */
+.novych { position: absolute; left: 12px; top: 12px; z-index: 4; display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px 5px 5px; border-radius: 999px; font-size: 13px; font-weight: 600; line-height: 1.2; color: var(--color-inkoust); background: var(--color-plocha); box-shadow: 0 0 0 1px var(--color-linka); pointer-events: none; }
+/* Na malé mapě by štítek zakryl značky zemí, stojí nad ní. */
+@media (max-width: 639px) { .novych { position: static; width: fit-content; margin: 10px; } }
+.pocetVRadku { display: grid; place-items: center; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 999px; font-size: 14px; font-weight: 800; font-variant-numeric: tabular-nums; color: #fff; background: #c1272d; }
+/* Cesta k pokynům: v nouzi ji nikdo nesmí hledat. */
+.app.cervena { --pod: #c1272d; --pikto: #ffc9c4; color: #fff; background: #c1272d; box-shadow: none; }
+.app.cervena:hover { background: #a91f25; }
+.app.cervena .slovo, :root[data-motiv="svetly"] .app.cervena .slovo { color: #fff; }
+:root[data-motiv="svetly"] .app.cervena { --pod: #c1272d; background: #c1272d; }
 /* Odkazové dlaždice: stejný tvar jako situace, o odstín světlejší, protože vedou jinam a plakát nepřepínají. */
 .app.odkazova { --pod: var(--color-plocha2); }
 :root[data-motiv="svetly"] .app.odkazova { --pod: #ece9e0; }

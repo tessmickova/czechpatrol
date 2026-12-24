@@ -43,14 +43,14 @@ nepatří.
 
 ```
  pruhy (jen když platí)   starý přehled · vyhlášené opatření · mimořádný signál
- PRÁVĚ TEĎ                náhled mapy s počtem nových událostí · zprávy · služby · počasí
+ PRÁVĚ TEĎ                červené „Něco se děje? Co dělat“ · zprávy · služby · počasí
+ VERDIKT, dvě zprávy      | MAPA s počtem nových událostí
+ šest dlaždic: závažnost podle oblastí
+ ÚŘEDNÍ VÝSTRAHY          | jen když platí
+ ------------------------------------------------------------------
  CO DĚLAT, KDYŽ SE NĚCO STANE
  12 situací + 4 odkazy    | PLAKÁT: název, 3–4 kroky s piktogramem, zdroj
  kdy volat a kdy ne       | 112 · 150 · 155 · 158
- ------------------------------------------------------------------
- VERDIKT, hodnocení       | MAPA
- šest dlaždic: závažnost podle oblastí
- ÚŘEDNÍ VÝSTRAHY          | jen když platí
  KALKULAČKA ODOLNOSTI     | PRŮVODCE PŘIPRAVENOSTÍ: dvě karty s pohyblivým obrázkem
  UDÁLOSTI, filtry a seznam              | SLUŽBY · OPATŘENÍ STÁTU · PODVODY
  BUĎTE PŘIPRAVENI         kolik už mám · čtyři zásoby k odškrtnutí · tipy
@@ -77,11 +77,11 @@ a spíše uspořádané jako na tabletu, praktičtější a zajímavější rozl
 - odškrtnuté zásoby sdílejí úložiště se seznamy na `/odolnost/` (`seznamy-mam.ts`)
   a neopouštějí zařízení. Počítadlo netvrdí, že je domácnost připravená,
 - verdikt stojí vedle mapy, ne na ní.
-- **pokyny nesmí zakrýt zbytek webu** (24. 12. 2026, provozovatelka: „zmenši to celkově,
-  nesmí zapadnout mapa, monitoring a zprávy, které očišťujeme od politiky“). Mapa začíná
-  na počítači do 900 px a na telefonu do 1450 px od začátku stránky; co by ji odsunulo, jde pod ni,
+- **první je dění, ne pokyny** (24. 12. 2026, provozovatelka: „nechceme působit jako další
+  úřední web“). Mapa s hlavními zprávami stojí hned pod lištou Právě teď, pokyny pod ní.
+  V nouzi k nim vede červené tlačítko nahoře; při mimořádném signálu jdou pokyny první samy,
 - monitoring a rozcestník mají dlaždice na šířku (`.radek`), aby se vešly vedle událostí,
-- slovo „Mapa“ samo nic neřeklo (provozovatelka, 24. 12. 2026): odkaz na ni je její zmenšenina
+- slovo „Mapa“ samo nic neřeklo (provozovatelka, 24. 12. 2026): odkaz na ni v dlaždicích je její zmenšenina
   a kolečko s počtem událostí za 24 hodin (`nove.ts`). Není to počet nepřečtených,
 - poslední řada dlaždic vede na mapu, zprávy, služby a přípravu; má o odstín světlejší plochu,
 - velké karty (`velke-karty.tsx`) vyprávějí obrázkem: zásoby docházejí a okna hasnou, věci se odškrtnou

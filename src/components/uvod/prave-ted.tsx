@@ -13,8 +13,8 @@ import s from "./tabule.module.css";
 /*
   Cesty k mapě, zprávám a stavu služeb (24. 12. 2026, provozovatelka: „nesmí
   zapadnout další funkce webu“). Slovo „Mapa“ samo nikomu nic neřeklo, proto je
-  místo něj zmenšená skutečná mapa a kolečko s počtem nových událostí. Totéž
-  nese i poslední řada dlaždic u pokynů. Nic nového netvrdí, jen opakuje stav.
+  místo něj zmenšená skutečná mapa a kolečko s počtem nových událostí. Stojí mezi
+  dlaždicemi u pokynů; nahoře je hned pod lištou mapa sama. Nic nového netvrdí, jen opakuje stav.
 */
 
 /** Zmenšená mapa z úvodu: stejný podklad i výřez, místo značek jen tečky v barvě závažnosti. */
@@ -37,10 +37,10 @@ function MiniMapa({ mapa, udalosti, ted, trida }: { mapa: MapaUvodu; udalosti: U
 /** Kolečko s číslem jako u aplikací v telefonu; slovem ho řekne popisek vedle nebo čtečka. */
 const Pocet = ({ n }: { n: number }) => (n > 0 ? <span aria-hidden className={s.pocet}>{n > 99 ? "99+" : n}</span> : null);
 
-export function PraveTed({ ted, tabule, sluzby, zpravy, nove, mapa, udalosti }: { ted: number; tabule: StavTabule; sluzby: number; zpravy: string | null; nove: number; mapa: MapaUvodu; udalosti: UdalostFronty[] }) {
-  const { verdikt, pocasi } = tabule;
-  const cile: { kam: string; pikto: NazevPiktogramu | null; nazev: string; stav: string; barva: string }[] = [
-    { kam: "#dnes", pikto: null, nazev: "Co se děje", stav: nove ? `${nove} za 24 hodin` : verdikt.mira ? `Česko: ${verdikt.mira.slovo}` : "Česko a okolí", barva: s.zadna },
+export function PraveTed({ ted, tabule, sluzby, zpravy }: { ted: number; tabule: StavTabule; sluzby: number; zpravy: string | null }) {
+  const { pocasi } = tabule;
+  const cile: { kam: string; pikto: NazevPiktogramu; nazev: string; stav: string; barva: string }[] = [
+    { kam: "#co-delat", pikto: "sirena", nazev: "Něco se děje?", stav: "Co dělat", barva: s.cervena },
     { kam: "#udalosti", pikto: "dulezite", nazev: "Důležité zprávy", stav: zpravy ? kdyKratce(zpravy, ted) : "bez politiky", barva: s.zadna },
     { kam: "#sluzby", pikto: "blesk", nazev: "Služby", stav: sluzby ? `${sluzby} hlášení` : "bez hlášení", barva: sluzby ? s.zluta : s.zadna },
     { kam: pocasi.bod ? "#vystrahy" : "#dnes", pikto: "mrak", nazev: "Počasí", stav: pocasi.slovo, barva: pocasi.pasmo ? s[pocasi.pasmo] : s.zadna },
@@ -50,9 +50,9 @@ export function PraveTed({ ted, tabule, sluzby, zpravy, nove, mapa, udalosti }: 
       <ul className="bez-stropu grid grid-cols-2 gap-2 sm:grid-cols-4">
         {cile.map((c) => (
           <li key={c.nazev}>
-            <a href={c.kam} data-mereni={`Právě teď: ${c.nazev}`} className={`${s.app} ${s.radek} ${s.zivy} ${c.pikto ? "" : s.sMapou} ${c.barva} ${c.barva === s.zadna ? s.klidna : s.hlasi}`}>
-              {c.pikto ? <Piktogram nazev={c.pikto} trida="h-7 w-7 shrink-0" /> : <span className="relative shrink-0"><MiniMapa mapa={mapa} udalosti={udalosti} ted={ted} trida={s.mini} /><Pocet n={nove} /></span>}
-              <span className="min-w-0"><span className="block text-male font-bold leading-tight text-inkoust">{c.nazev}</span><span className={`block text-[13px] leading-tight ${c.barva === s.zadna ? "text-tlum" : `font-semibold ${s.slovo}`}`}>{!c.pikto && nove > 0 && <span className="sr-only">{slovoNovych(nove)}: </span>}{c.stav}</span></span>
+            <a href={c.kam} data-mereni={`Právě teď: ${c.nazev}`} className={`${s.app} ${s.radek} ${s.zivy} ${c.barva} ${c.barva === s.zadna ? s.klidna : c.barva === s.cervena ? "" : s.hlasi}`}>
+              <Piktogram nazev={c.pikto} trida="h-7 w-7 shrink-0" />
+              <span className="min-w-0"><span className="block text-male font-bold leading-tight">{c.nazev}</span><span className={`block text-[13px] leading-tight ${c.barva === s.zadna ? "text-tlum" : `font-semibold ${s.slovo}`}`}>{c.stav}</span></span>
             </a>
           </li>
         ))}
@@ -62,9 +62,9 @@ export function PraveTed({ ted, tabule, sluzby, zpravy, nove, mapa, udalosti }: 
 }
 
 /** Poslední řada dlaždic u pokynů: odkazy na zbytek stránky ve stejném tvaru jako situace. */
-export function DalsiDlazdice({ ted, dulezite, sluzby, mapa, udalosti }: { ted: number; dulezite: number; sluzby: number; mapa: MapaUvodu; udalosti: UdalostFronty[] }) {
+export function DalsiDlazdice({ ted, nove, dulezite, sluzby, mapa, udalosti }: { ted: number; nove: number; dulezite: number; sluzby: number; mapa: MapaUvodu; udalosti: UdalostFronty[] }) {
   const cile: { kam: string; pikto: NazevPiktogramu | null; nazev: string; n: number; popis?: string }[] = [
-    { kam: "#dnes", pikto: null, nazev: "Mapa dění", n: 0 },
+    { kam: "#dnes", pikto: null, nazev: "Mapa dění", n: nove, popis: `${nove} ${slovoNovych(nove)} za 24 hodin` },
     { kam: "#udalosti", pikto: "dulezite", nazev: "Důležité zprávy", n: dulezite, popis: `${dulezite} ${slovoNovych(dulezite)} za 24 hodin` },
     { kam: "#sluzby", pikto: "wifi", nazev: "Co funguje", n: sluzby, popis: `${sluzby} hlášení` },
     { kam: "#priprava", pikto: "baterka", nazev: "Připravit se", n: 0 },

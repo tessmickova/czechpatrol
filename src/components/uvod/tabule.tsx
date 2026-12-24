@@ -17,6 +17,9 @@ import { Ikona, type NazevIkony } from "../ikony";
 import { Piktogram, type NazevPiktogramu } from "../piktogram";
 import { usePohyb } from "../pohyb";
 import { sklon, Vlajka } from "../zeme";
+import { slovoNovych } from "@/lib/uvod/nove";
+import type { Radek } from "@/lib/uvod/radky-typy";
+import { HlavniZpravy } from "./hlavni-zpravy";
 import s from "./tabule.module.css";
 import { VyberKraje } from "./vyber-kraje";
 
@@ -278,7 +281,7 @@ export interface PropsTabule {
   stari: { stare: boolean; kdy: string | null };
 }
 
-export function Tabule({ d, stav, udalosti, mapa, stari }: Omit<PropsTabule, "mimoradny">) {
+export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<PropsTabule, "mimoradny"> & { /** Události za 24 hodin, číslo v kolečku na mapě. */ nove: number; zpravy: Radek[] }) {
   const [vybrano, setVybrano] = useState<Vybrano>(null);
   /* Podrobnosti se při zavírání skládají i s obsahem; bez toho by se prázdné zaklaply naráz. */
   const [posledni, setPosledni] = useState<Exclude<Vybrano, null>>("kyber");
@@ -344,9 +347,10 @@ export function Tabule({ d, stav, udalosti, mapa, stari }: Omit<PropsTabule, "mi
             </Link>
           )}
           {v.stupen && <p className={`mt-2 text-zaklad font-bold leading-tight ${s.slovo}`}>{v.stupen}</p>}
-          {/* Když nahoře stojí událost, co dělat už řekly pokyny nad mapou. */}
+          {/* Když nahoře stojí událost, co dělat řeknou pokyny pod mapou. */}
           {!v.udalost && <p className="mt-3 text-zaklad leading-relaxed text-inkoust [text-wrap:pretty]">{v.proMe}</p>}
-          <div className="mt-5 lg:mt-auto lg:pt-6">
+          <HlavniZpravy zpravy={zpravy} ted={d.ted} trida="mt-5 border-t border-linka pt-4 max-lg:hidden" />
+          <div className="mt-5 lg:mt-auto lg:pt-5">
             {v.mira ? (
               <>
                 <p className="mb-2 flex max-w-none items-baseline justify-between gap-3 text-drobne leading-tight text-tlum">
@@ -357,11 +361,12 @@ export function Tabule({ d, stav, udalosti, mapa, stari }: Omit<PropsTabule, "mi
               </>
             ) : <Legenda trida="" />}
             {KANALY.telegram && (
-              <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} mt-6 max-lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>
+              <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} mt-4 max-lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>
             )}
           </div>
         </div>
         <div className={`${s.scena} min-w-0 max-lg:mt-2 lg:col-span-8 lg:row-start-1`}>
+          {nove > 0 && <p className={s.novych}><span className={s.pocetVRadku}>{nove}</span>{slovoNovych(nove)} za 24 hodin</p>}
           <div className={s.mapa}>
             <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} onVyber={vyber} fronty={fronty} />
             <p className={`${s.cas} pointer-events-none absolute bottom-2.5 left-3.5 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:left-5 lg:left-auto lg:right-14`}>{aktualizovano}</p>
@@ -369,6 +374,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari }: Omit<PropsTabule, "mi
           </div>
         </div>
 
+        <HlavniZpravy zpravy={zpravy} ted={d.ted} trida="lg:hidden" />
         <div className="min-w-0 lg:col-span-12">
           <h3 className="sr-only">Závažnost podle oblastí</h3>
           <ul className="bez-stropu grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-6">
