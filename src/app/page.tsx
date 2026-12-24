@@ -2,6 +2,7 @@ import { preload } from "react-dom";
 import { Uvod } from "@/components/uvod/uvod";
 import { celkovyStav, kampane } from "@/lib/data";
 import { souhrnInternetu } from "@/lib/kyber-souhrn";
+import { seznamy } from "@/lib/priprava";
 import { pripravitTed } from "@/lib/priprava-ted";
 import { souhrnSituace } from "@/lib/souhrn-situace";
 import { mapaUvodu, udalostiFront, vstupyPrehledu } from "@/lib/uvod/data-uvodu";
@@ -40,6 +41,7 @@ export default function Prehled() {
       udalosti={udalostiUvodu(ted)}
       internet={souhrnInternetu(ted)}
       priprava={pripravitTed(ted)}
+      veciDoma={seznamy().reduce((n, x) => n + x.polozky.length, 0)}
       souhrn={souhrnSituace(ted)}
       manipulace={manipulace ? { nazev: manipulace.nazev, slug: manipulace.slug, odhaleno: manipulace.odhaleno } : null}
     />

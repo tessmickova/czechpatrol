@@ -64,6 +64,8 @@ export interface PropsUvodu {
   udalosti: RadkyUdalosti;
   internet?: SouhrnInternetu;
   priprava?: PripravitTed;
+  /** Kolik věcí mají seznamy zásob dohromady; seznamy samy do úvodu netahá. */
+  veciDoma: number;
   souhrn: SouhrnSituace;
   manipulace: ManipulaceVstup | null;
 }
@@ -137,7 +139,7 @@ export function Uvod(p: PropsUvodu) {
           <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} /></div>
           <div className="min-w-0 space-y-14"><StavCeska d={d} /><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
         </div>
-        <Priprava priprava={p.priprava} ted={ted} />
+        <Priprava priprava={p.priprava} celkem={p.veciDoma} ted={ted} />
         <KamDal />
       </div>
       <div className="mt-14 sm:mt-[88px] empty:hidden"><PartnerskyProstor umisteni="uvod" ted={ted} obal={false} /></div>

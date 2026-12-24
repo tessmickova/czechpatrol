@@ -53,7 +53,7 @@ nepatří.
  KALKULAČKA ODOLNOSTI     | PRŮVODCE PŘIPRAVENOSTÍ: dvě karty s pohyblivým obrázkem
  OTÁZKA DNE               | JAK JE U VÁS: anonymní součty po krajích
  UDÁLOSTI, filtry a seznam              | SLUŽBY · OPATŘENÍ STÁTU · PODVODY
- BUĎTE PŘIPRAVENI         kolik už mám · čtyři zásoby k odškrtnutí · tipy
+ CO SE HODÍ MÍT DOMA      kolik už mám · čtyři zásoby · tlačítka: celý seznam, kalkulačka, průvodce · tipy
  KAM DÁL                  čtyři odkazy
 ```
 
