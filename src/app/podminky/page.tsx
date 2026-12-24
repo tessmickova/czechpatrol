@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ObsahStranky } from "@/components/obsah-stranky";
 import { HlavickaStranky, Obsah } from "@/components/hlavicka";
 import { Karta } from "@/components/zaklad";
-import { PLACENE, PROVOZOVATEL, PROVOZOVATEL_TEXT } from "@/config/web";
+import { PLACENE } from "@/config/web";
 
 export const metadata: Metadata = {
   title: "Podmínky použití",
@@ -39,13 +39,13 @@ export default function PodminkyStranka() {
         <Karta odstin="pisek" className="p-6">
           <div className="stitek mb-2">Nejdůležitější věta</div>
           <p className="text-vetsi leading-relaxed text-inkoust">
-            CzechPatrol není úřad ani varovný systém. V krizi se řiďte pokyny úřadů a záchranných složek, ne tímto webem.
+            CzechPatrol není úřad ani varovný systém. V krizi mají přednost hasiči, policie a úřady, ne tenhle web.
           </p>
         </Karta>
 
         <div className="mt-10">
           <Oddil cislo="01" nadpis="Co služba je">
-            <p>Nezávislý analytický projekt. Sbírá veřejné informace z úředních zdrojů a důvěryhodných médií, řadí je do jednotné stupnice a ukazuje, co platí a co ne. Provozuje ho {PROVOZOVATEL.nazev ? <b>{PROVOZOVATEL_TEXT}</b> : "soukromá osoba (identifikace bude doplněna se spuštěním účtů)"}.</p>
+            <p>Nezávislý analytický projekt. Sbírá veřejné informace z úředních zdrojů a důvěryhodných médií, řadí je do jednotné stupnice a ukazuje, co platí a co ne.</p>
             <p>Není součástí vlády, armády, NATO, EU ani bezpečnostních složek. Hodnocení je náš rozbor, ne úřední stupeň, předpověď ani pokyn.</p>
           </Oddil>
 
@@ -56,7 +56,7 @@ export default function PodminkyStranka() {
           <Oddil cislo="03" nadpis="Texty, AI a cizí práce">
             <p>Popisy událostí jsou <b>AI shrnutí veřejných zdrojů</b> — ne oficiální články, ne stanoviska úřadů ani projektu. Jsou tak označené u každého záznamu a štítkem „AI-assisted“ na každé stránce. Celkovou úroveň, zařazení a zveřejnění událostí schvaluje člověk; podrobnosti v <Link href="/metodika/" className="odkaz text-inkoust">metodice</Link>.</p>
             <p>Přebíráme fakta, ne znění. Články necitujeme v celku. U každého záznamu uvádíme zdroj a odkaz na originál. Fotografie nepřebíráme. Zákaz automatického čtení respektujeme.</p>
-            <p>Platí presumpce neviny. Bez rozsudku píšeme „obviněný“, „podezřelý“ nebo „podle policie“ — nikdy „pachatel“. O opravu může požádat každý přes stránku <Link href="/o-projektu/" className="odkaz text-inkoust">O projektu</Link>.</p>
+            <p>Platí presumpce neviny. Bez rozsudku píšeme „obviněný“, „podezřelý“ nebo „podle policie“ — nikdy „pachatel“. O opravu může požádat každý přes stránku <Link href="/zapojit-se/" className="odkaz text-inkoust">Zapojit se</Link>.</p>
           </Oddil>
 
           <Oddil cislo="04" nadpis="Účet">

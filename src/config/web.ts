@@ -292,17 +292,17 @@ export const TISNOVA = [
 ] as const;
 
 /**
- * Provozovatel — správce osobních údajů. Dokud je prázdné, stránky
- * o soukromí a podmínkách to řeknou na rovinu; nic se nevymýšlí.
+ * Provozovatel — správce osobních údajů. Schválně prázdný (24. 12. 2026,
+ * rozhodnutí provozovatelky): web o provozovateli nemluví vůbec. Bez něj web
+ * nepřijímá e-maily, jména, telefony ani platby.
  */
 export const PROVOZOVATEL: { nazev: string; ico: string; kontakt: string } = {
-  /* Doplněno 24. 9. 2026 podle provozovatelky. Kontakt zatím nedodán — nevymýšlí se. */
-  nazev: "Vítězslav Miček",
-  ico: "07347219",
+  nazev: "",
+  ico: "",
   kontakt: "",
 };
 
-/** „Vítězslav Miček, IČO 07347219“ — jednotná podoba pro stránky. */
+/** Jednotná podoba pro stránky, když bude vyplněný. */
 export const PROVOZOVATEL_TEXT = PROVOZOVATEL.nazev
   ? `${PROVOZOVATEL.nazev}${PROVOZOVATEL.ico ? `, IČO ${PROVOZOVATEL.ico}` : ""}`
   : "";

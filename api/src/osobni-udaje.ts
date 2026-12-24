@@ -18,6 +18,6 @@ export function osobniUdajePovoleny(env: Env): boolean {
 
 export function vyzadujOsobniUdaje(env: Env): void {
   if (!osobniUdajePovoleny(env)) {
-    throw new ChybaHttp(503, "Kontaktní údaje zatím nepřijímáme — provozovatel ještě není na webu uvedený.");
+    throw new ChybaHttp(503, "Kontaktní údaje nepřijímáme.");
   }
 }

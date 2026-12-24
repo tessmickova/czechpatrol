@@ -106,7 +106,7 @@ export function Uvod(p: PropsUvodu) {
   return (
     <div className="mx-auto max-w-[1280px] px-4 pb-4 pt-2.5 sm:px-6 sm:pt-5">
       <header className="mb-4 grid max-w-none items-center gap-x-6 gap-y-2.5 text-drobne text-tlum sm:mb-5 lg:grid-cols-12">
-        <div className="lg:col-span-4"><h1 className="text-male font-bold text-inkoust">Přehled namísto paniky.</h1><p className="max-w-none"><span className="max-sm:hidden">{velkym(denSlovy(ted))}. </span>Soukromý web, ne státní. <Link href="/o-projektu/" data-mereni="Úvod: kdo web dělá" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Kdo ho dělá</Link></p></div>
+        <div className="lg:col-span-4"><h1 className="text-male font-bold text-inkoust">Přehled namísto paniky.</h1><p className="max-w-none"><span className="max-sm:hidden">{velkym(denSlovy(ted))}. </span>Soukromý web, ne státní. <Link href="/o-projektu/" data-mereni="Úvod: jak web vzniká" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Jak vzniká</Link></p></div>
         <PraveTed ted={ted} tabule={tabule} sluzby={hlaseni} zpravy={nejnovejsi} />
       </header>
       <OdMinula radky={p.udalosti} ted={ted} stare={stari.stare} />
