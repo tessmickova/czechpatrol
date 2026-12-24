@@ -484,7 +484,8 @@ Do UI nepatří poznámky o tom, proč jsme něco udělali. Disclaimer je jeden,
 v patičce. Popisky pod grafy vysvětlují značku na obrazovce (co znamená
 „≥ N“), ne naši filozofii.
 
-Piš jako copywriter: nadpis, jedna věta, konec. Ne odstavce.
+Piš jako copywriter: nadpis, jedna věta, konec. Ne odstavce. Pravidla a příklady
+jsou v `docs/TEXTY.md`; přečti si je, než napíšeš čtenáři první větu.
 
 **Úvod je tabule stavů (22.–23. 12. 2026, `docs/DASHBOARD.md`).** Nový čtenář má
 během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka. Než
@@ -514,6 +515,8 @@ během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka.
 
 Boxy na ostatních stránkách se skládají z `src/components/box.tsx` (část 5):
 box = jedna otázka, odpověď nahoře, uvnitř řádky s linkou, nadpis běžnou větou.
+Stránka drží jednu levou hranu a místo rámečků mezery (`docs/ZNACKA.md`, Klid
+před hustotou).
 
 ## Pravidlo č. 9 — účty vědí co nejméně a role dává jen člověk
 

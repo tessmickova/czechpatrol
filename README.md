@@ -175,7 +175,7 @@ jako mimořádné.
 Nad vším stojí Pravidlo č. 0 v `CLAUDE.md`: právo ČR a EU, žádná poplašná zpráva,
 a v bezpečnostních tématech jen to, co je doložené citací se zdrojem a řešené úředně.
 
-Podrobněji: `docs/PRAVNI-KONTROLA.md`, `docs/DATOVY-MODEL.md`, `docs/PROVOZ.md`, `docs/ZNACKA.md`, `docs/DASHBOARD.md` (úvod jako přehled a stavba boxů), `docs/PREDANI-2026-12-24.md` (kde práce skončila a další kroky), `docs/DALSI-ETAPA.md`, `docs/SITUACNI-MAPA-NAVRH.md` (návrh situační mapy ČR, fáze 0), `docs/DOPISY-POSKYTOVATELUM.md` (dopisy poskytovatelům dat), `docs/ODOLNOST-NAVRH.md` (tři úrovně a odolnost domácnosti), `docs/PREMIUM-NAVRH.md` (Premium MVP a kredit 150 Kč, návrh a stav implementace), `api/README.md` (cesty, tajemství, tabulky).
+Podrobněji: `docs/PRAVNI-KONTROLA.md`, `docs/DATOVY-MODEL.md`, `docs/PROVOZ.md`, `docs/ZNACKA.md`, `docs/DASHBOARD.md` (úvod jako přehled a stavba boxů), `docs/PREDANI-2026-12-24.md` (kde práce skončila a další kroky), `docs/TEXTY.md` (jak web píše), `docs/DALSI-ETAPA.md`, `docs/SITUACNI-MAPA-NAVRH.md` (návrh situační mapy ČR, fáze 0), `docs/DOPISY-POSKYTOVATELUM.md` (dopisy poskytovatelům dat), `docs/ODOLNOST-NAVRH.md` (tři úrovně a odolnost domácnosti), `docs/PREMIUM-NAVRH.md` (Premium MVP a kredit 150 Kč, návrh a stav implementace), `api/README.md` (cesty, tajemství, tabulky).
 
 ## Struktura
 

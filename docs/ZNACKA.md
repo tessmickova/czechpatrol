@@ -123,6 +123,24 @@ Prostor: sekce od sebe dělí 56–80 px a vlasová linka, uvnitř sekce je mezi
 nadpisem a obsahem 32–40 px. Mřížky mají mezery 10–16 px místo dřívějších 6.
 Cílem je, aby na jedné obrazovce nebylo víc než jedno sdělení.
 
+### Klid před hustotou (od 24. 12. 2026)
+
+Web nesmí vypadat jako poskládaný z hotových dílů. Prozrazuje to hlavně
+natěsnanost: řada stejných karet, štítek na každém řádku, rámeček v rámečku.
+
+1. **Jedna levá hrana.** Nadpis, věta, ikony i řádky začínají na stejné svislici.
+   Skupiny vedle sebe mají i stejnou horní hranu (subgrid), i když je jedna věta
+   delší.
+2. **Místo rámečku mezera.** Kartu má jen to, co se otevírá nebo co vyžaduje
+   pozornost. Ostatní drží pohromadě prostor a vlasová linka.
+3. **Nejvýš jedna mřížka dlaždic na obrazovku.** Dvě pod sebou splynou v šum.
+4. **Barvu má jen to, co se vymyká.** Když svítí všechno, nesvítí nic.
+5. **Mezi sekcemi 56 px na telefonu a 80 px na počítači**, uvnitř nejvýš 24.
+6. **Cíl: na obrazovce nejvýš čtyři velikosti písma** a jedna červená plocha.
+7. **Pohyb jen jako odpověď na dotyk** (do 0,3 s), nebo jednou při příjezdu.
+
+Vzorem je pás Služby v Česku na úvodu (`src/components/uvod/stav-ceska.tsx`).
+
 ## Pohyb
 
 Od 22. 12. 2026 je zapnutý (dřív si ho čtenář musel zapnout v patičce). Vypíná ho

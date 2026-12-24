@@ -421,6 +421,12 @@ jediného souboru jen z prohlížečového kódu. Nová komponenta ho rozbije, k
 přitáhne čtení souborů z disku nebo obrázek, který neumí vložit; proto patří ke
 kontrole, i když ho web sám nepotřebuje.
 
+Snímky v několika šířkách naráz, s kontrolou přetečení a chyb:
+
+```bash
+node nastroje/snimky.mjs / /udalosti/ --sirky=320,390,820,1366   # nebo --svetly
+```
+
 A očima, na sestaveném webu:
 
 - [ ] Ukaž první obrazovku telefonu někomu, kdo web nezná, na jednu vteřinu. Umí
