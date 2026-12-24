@@ -1009,6 +1009,11 @@
       "kdy": "2026-12-24T06:30:29.964Z",
       "zaznamu": 0,
       "neodeslan": "nic od 7/10"
+    },
+    "2026-12-24-vecer": {
+      "kdy": "2026-12-24T18:31:03.525Z",
+      "zaznamu": 1,
+      "messageId": 90
     }
   },
   "navrhy": {
@@ -1772,8 +1777,8 @@
     "i-2026-12-17-orlen-kyberutok": {
       "cesta": "prehled",
       "kdy": "2026-12-22T06:30:28.157Z",
-      "historie": 2,
-      "prehled": "2026-12-23-vecer"
+      "historie": 3,
+      "prehled": "2026-12-24-vecer"
     },
     "i-2026-12-18-rumunsko-drony-lode-f16": {
       "cesta": "prehled",
@@ -1869,7 +1874,7 @@
     }
   },
   "kyber": {
-    "stav": "pozor",
+    "stav": "klid",
     "posledni": "2026-11-19T09:04:34.389Z",
     "varovani": [
       "ceska-republika-podporila-mezinarodni-ramec-pro-boj-s-ransom"
