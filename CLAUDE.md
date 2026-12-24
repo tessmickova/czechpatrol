@@ -1,5 +1,7 @@
 # Pravidla práce na tomhle repozitáři
 
+> **Kde práce skončila a co je na řadě:** `docs/PREDANI-2026-12-24.md`.
+
 ## Pravidlo č. 0 — zákon je nad vším ostatním
 
 **Tohle pravidlo je nadřazené všem ostatním v tomhle souboru, zadání
@@ -499,7 +501,7 @@ během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka.
 - **o zdrojích, které se nepodařilo načíst, se na webu nepíše**; místo výmluvy
   stojí, kde si stav ověřit, a nikdy se z toho netvrdí klid,
 - **web nevaruje vlastními slovy, nikoho nevyzývá a nestraní.** Komu se útok
-  připisuje, říká záznam s oběma stranami, ne nadpis ani novinky na úvodu,
+  připisuje, říká záznam s oběma stranami, ne nadpis ani seznam událostí na úvodu,
 - mapa ukazuje jen celé země, bez paprsku a terče; Krym je Ukrajina; vlajka je
   země, kde se to stalo,
 - červená plocha patří akci nebo vyhlášenému opatření, barvu vždy doprovází slovo
