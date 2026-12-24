@@ -484,13 +484,23 @@ Do UI nepatří poznámky o tom, proč jsme něco udělali. Disclaimer je jeden,
 v patičce. Popisky pod grafy vysvětlují značku na obrazovce (co znamená
 „≥ N“), ne naši filozofii.
 
-Piš jako copywriter: nadpis, jedna věta, konec. Ne odstavce.
+Piš jako copywriter: nadpis, jedna věta, konec. Ne odstavce. Pravidla a příklady
+jsou v `docs/TEXTY.md`; přečti si je, než napíšeš čtenáři první větu.
 
 **Úvod je tabule stavů (22.–23. 12. 2026, `docs/DASHBOARD.md`).** Nový čtenář má
 během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka. Než
 úvod změníš, přečti si tam části 1, 3 a 4. V kostce:
 
-- nahoře stojí nejvážnější doložená událost v Česku za 14 dní s datem a tím, jak
+- **úplně nahoře je Co dělat, když se něco stane** (24. 12. 2026): kroky jen podle
+  úřadů a s odkazem (`src/lib/pokyny.ts`), pod nimi zvlášť tipy, potom mapa,
+- **web nikomu nenařizuje** (24. 12. 2026, provozovatelka: lidé chtějí úřední
+  informace, ale odmítají, co zní jako nařízení). Žádné „řiďte se pokyny“ ani
+  „buďte připraveni“: řekni, co udělat a proč, a dej zdroj. Žádná hesla a věty,
+  které by nikdo neřekl nahlas,
+- **web o provozovateli nemluví** (24. 12. 2026, rozhodnutí provozovatelky): žádné
+  jméno, IČO, kontakt ani „na pokyn provozovatelky“ v textech, v historii
+  záznamů ani v hlášeních; hlídá to test (`testy/bez-provozovatele.test.ts`),
+- na tabuli s mapou stojí nejvážnější doložená událost v Česku za 14 dní s datem a tím, jak
   to je teď; skládá se z krátkého titulku záznamu („Kyberútok na vnitro: doklady
   znovu fungují“), takže se podle toho titulky píšou,
 - stav se ukazuje (mapa, vlajka, měřák, světlo, ikona), text ho jen doplňuje;
@@ -511,9 +521,15 @@ během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka.
 - událost, která se dotkla služby v Česku, dostane pole `sluzby` a `sluzbyPopis`
   (čeho se omezení týká, lidskými slovy); událost, která doloženě dopadla na další
   země, pole `zasazeneZeme`. Z textu se to nehádá.
+- událost, která se dotkla lidí v Česku, dostane pole `otazky`: nejvýš tři otázky, které
+  po přečtení zůstanou v hlavě („Mám jet natankovat do zásoby?“), odpověď jasným slovem
+  („Ne.“) a nejvýš dvě věty proč, jen z faktů záznamu. Bez pole je doplní `src/lib/otazky.ts`.
+  Odpověď nikdy neposílá lidi do fronty a nic nepředpovídá,
 
 Boxy na ostatních stránkách se skládají z `src/components/box.tsx` (část 5):
 box = jedna otázka, odpověď nahoře, uvnitř řádky s linkou, nadpis běžnou větou.
+Stránka drží jednu levou hranu a místo rámečků mezery (`docs/ZNACKA.md`, Klid
+před hustotou).
 
 ## Pravidlo č. 9 — účty vědí co nejméně a role dává jen člověk
 

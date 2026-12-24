@@ -11952,7 +11952,7 @@
       },
       {
         "kdy": "2026-09-29T09:30:00Z",
-        "text": "Zachyceno sběrem pod titulkem o „nové mobilizaci“ (Euronews). Ověřeno na pokyn provozovatelky proti oficiálnímu znění a dalším médiím: dekret existuje, mobilizace to není.",
+        "text": "Zachyceno sběrem pod titulkem o „nové mobilizaci“ (Euronews). Ověřeno proti oficiálnímu znění a dalším médiím: dekret existuje, mobilizace to není.",
         "novySignal": false
       }
     ],
@@ -13602,7 +13602,7 @@
       },
       {
         "kdy": "2026-10-31T10:00:00Z",
-        "text": "Doplněno na pokyn provozovatelky.",
+        "text": "Doplněno.",
         "novySignal": false
       }
     ],
@@ -16863,7 +16863,7 @@
     "historie": [
       {
         "kdy": "2026-11-21T19:20:22.471Z",
-        "text": "Ověřeno z pěti nezávislých redakcí a zveřejněno na pokyn provozovatelky.",
+        "text": "Ověřeno z pěti nezávislých redakcí a zveřejněno.",
         "novySignal": true
       }
     ],
@@ -16948,7 +16948,7 @@
     "historie": [
       {
         "kdy": "2026-11-21T19:20:22.471Z",
-        "text": "Ověřeno a zveřejněno na pokyn provozovatelky.",
+        "text": "Ověřeno a zveřejněno.",
         "novySignal": true
       }
     ],
@@ -17051,7 +17051,7 @@
     "historie": [
       {
         "kdy": "2026-11-23T23:35:05.272Z",
-        "text": "Ověřeno a zveřejněno na pokyn provozovatelky.",
+        "text": "Ověřeno a zveřejněno.",
         "novySignal": true
       },
       {
@@ -17158,7 +17158,7 @@
     "historie": [
       {
         "kdy": "2026-12-04T19:44:43.594Z",
-        "text": "Ověřeno a zveřejněno na pokyn provozovatelky.",
+        "text": "Ověřeno a zveřejněno.",
         "novySignal": true
       }
     ],
@@ -17370,7 +17370,7 @@
     "historie": [
       {
         "kdy": "2026-12-11T09:36:07.792Z",
-        "text": "Ověřeno a zveřejněno na pokyn provozovatelky; přehled úřadů podle krajů na /vypadky-uradu/.",
+        "text": "Ověřeno a zveřejněno; přehled úřadů podle krajů na /vypadky-uradu/.",
         "novySignal": true
       },
       {
@@ -17473,7 +17473,7 @@
     "historie": [
       {
         "kdy": "2026-12-11T11:37:48.808Z",
-        "text": "Zveřejněno na pokyn provozovatelky; sběr zprávu zachytil 11. 12. ve 12:34, tři minuty po vydání.",
+        "text": "Zveřejněno; sběr zprávu zachytil 11. 12. ve 12:34, tři minuty po vydání.",
         "novySignal": true
       },
       {
@@ -17588,7 +17588,7 @@
     "historie": [
       {
         "kdy": "2026-12-12T11:38:52.184Z",
-        "text": "Zveřejněno na pokyn provozovatelky — informativně, bez poplachu. Podnět: příspěvek dobrovolnické zpravodajské skupiny z 12. 12. 2026; fakta ověřena u médií výše.",
+        "text": "Zveřejněno — informativně, bez poplachu. Podnět: příspěvek dobrovolnické zpravodajské skupiny z 12. 12. 2026; fakta ověřena u médií výše.",
         "novySignal": true
       }
     ],
@@ -17609,7 +17609,7 @@
     "historie": [
       {
         "kdy": "2026-12-21T21:56:07.656Z",
-        "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
+        "text": "Zveřejněno při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
         "novySignal": true
       },
       {
@@ -17758,23 +17758,27 @@
     "aiZpracovano": true,
     "lidskyOvereno": true,
     "druh": "pripad",
-    "aktualizovano": "2026-12-23T08:20:00.000Z",
+    "aktualizovano": "2026-12-24T13:30:00.000Z",
     "historie": [
       {
         "kdy": "2026-12-21T21:56:07.656Z",
-        "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
+        "text": "Zveřejněno při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
         "novySignal": true
       },
       {
         "kdy": "2026-12-23T08:20:00.000Z",
         "text": "Upřesněn krátký titulek: omezení v Česku se týkalo velkoobchodu, čerpací stanice měly paliva dost.",
         "novySignal": false
+      },
+      {
+        "kdy": "2026-12-24T13:30:00.000Z",
+        "text": "Doplněno: velkoobchodní výdej paliv v Česku Orlen Unipetrol obnovil v pátek 18. 12. Text je kratší a přibyly odpovědi na časté otázky."
       }
     ],
     "id": "i-2026-12-17-orlen-kyberutok",
     "slug": "polsko-orlen-kyberutok-cerpaci-stanice-unipetrol-2026",
     "titulek": "Polsko: kybernetický útok na energetickou skupinu Orlen; v Česku Orlen Unipetrol omezil velkoobchod s palivy, v Litvě a na Slovensku se zavíraly čerpací stanice",
-    "kratkyTitulek": "Kyberútok na Orlen: v Česku omezil velkoobchod, čerpací stanice měly paliva dost",
+    "kratkyTitulek": "Kyberútok na Orlen: výdej paliv v Česku běží od 18. 12., čerpací stanice měly paliva dost",
     "zeme": "Polsko",
     "kodZeme": "PL",
     "kategorie": [
@@ -17790,12 +17794,12 @@
     "atribuce": "neznama",
     "puvodce": "neznamy",
     "fakta": [
-      "Ve čtvrtek 17. 12. 2026 zasáhl kybernetický útok polskou energetickou skupinu Orlen; podle zpráv o vyjádření firmy útok zřejmě přišel z východu.",
-      "V Česku Orlen Unipetrol dočasně omezil velkoobchodní prodej a výdej paliv; rafinerie v Litvínově a Kralupech vyráběly dál a čerpací stanice měly paliva dost.",
-      "Orlen kvůli útoku zavíral čerpací stanice v Litvě a na Slovensku a postupně je znovu otevírá; na Slovensku bylo 20. 12. dál omezené placení palivovými kartami."
+      "Kdo byl zasažen: polská energetická skupina Orlen, ve čtvrtek 17. 12. 2026. Podle zpráv o vyjádření firmy útok zřejmě přišel z východu.",
+      "V Česku: Orlen Unipetrol ve čtvrtek 17. 12. omezil velkoobchodní prodej a výdej paliv, v pátek 18. 12. ráno ho obnovil. Rafinerie vyráběly dál, čerpací stanice měly paliva dost.",
+      "V Litvě a na Slovensku: Orlen zavíral čerpací stanice a postupně je znovu otevírá. Na Slovensku bylo 20. 12. dál omezené placení palivovými kartami."
     ],
     "neznameho": [
-      "Kdo útok provedl, firma ani úřady zatím neuvedly."
+      "Kdo útok provedl. Firma ani úřady to zatím neuvedly."
     ],
     "zdroje": [
       {
@@ -17861,6 +17865,14 @@
         "publikovano": "2026-12-21T11:32:00Z",
         "primarni": false,
         "jazyk": "en"
+      },
+      {
+        "nazev": "e15 — Orlen obnovil v Česku velkoobchodní dodávky paliv",
+        "url": "https://e15.cz/byznys/prumysl-a-energetika/orlen-celi-kybernetickemu-utoku-omezil-sluzby-benzinu-na-pumpach-je-dostatek-1438214",
+        "typ": "media",
+        "publikovano": "2026-12-18T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
       }
     ],
     "sluzby": [
@@ -17873,10 +17885,27 @@
     ],
     "sluzbyPopis": {
       "palivo": {
-        "slovo": "omezený velkoobchod",
+        "slovo": "výdej obnovený",
         "veta": "čerpací stanice měly paliva dost"
       }
-    }
+    },
+    "otazky": [
+      {
+        "otazka": "Mám jet natankovat do zásoby?",
+        "odpoved": "Ne.",
+        "proc": "Paliva je dost a zásobování je od 18. 12. zase plynulé. Tankujte jako obvykle."
+      },
+      {
+        "otazka": "A když se to zhorší?",
+        "odpoved": "Poznáte to tady.",
+        "proc": "Kdyby stát omezil prodej, uvidíte to nahoře na úvodu. Předem kvůli tomu nic nekupujte."
+      },
+      {
+        "otazka": "Zaplatím na pumpě kartou?",
+        "odpoved": "V Česku ano.",
+        "proc": "České stanice jely bez omezení. Potíže s palivovými kartami měl Orlen na Slovensku."
+      }
+    ]
   },
   {
     "vyznam": "",
@@ -17891,7 +17920,7 @@
     "historie": [
       {
         "kdy": "2026-12-21T21:56:07.656Z",
-        "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
+        "text": "Zveřejněno při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
         "novySignal": true
       }
     ],
@@ -17975,7 +18004,7 @@
     "historie": [
       {
         "kdy": "2026-12-21T21:56:07.656Z",
-        "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
+        "text": "Zveřejněno při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
         "novySignal": true
       }
     ],
@@ -18034,7 +18063,7 @@
     "historie": [
       {
         "kdy": "2026-12-21T21:56:07.656Z",
-        "text": "Zveřejněno na pokyn provozovatelky při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
+        "text": "Zveřejněno při doplnění událostí do 21. 12. 2026; fakta ověřena u zdrojů níže.",
         "novySignal": true
       }
     ],

@@ -11,7 +11,7 @@ export const TLACITKO_TICHE = `${TLACITKO} border-linka text-inkoust hover:borde
 export const TLACITKO_VAROVNE = `${TLACITKO} border-akcent/50 text-akcent-svetla hover:bg-akcent/10`;
 
 export const POLE =
-  "w-full rounded-[18px] border border-linka bg-noc/60 px-3.5 py-2.5 text-zaklad text-inkoust placeholder:text-tlum2 focus:border-akcent focus:outline-none";
+  "w-full rounded-[18px] border border-linka bg-papir px-3.5 py-2.5 text-zaklad text-inkoust placeholder:text-tlum2 focus:border-akcent focus:outline-none";
 
 export function Popisek({ children, pro }: { children: ReactNode; pro?: string }) {
   return (

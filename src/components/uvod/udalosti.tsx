@@ -12,10 +12,12 @@ import { FRONTY, jeEvropa } from "@/lib/uvod/fronty";
 import { AkceBoxu, Radky, Stav } from "../box";
 import { Ikona, type NazevIkony } from "../ikony";
 import { ZnackaOdchylky } from "../odchylka";
+import { Piktogram } from "../piktogram";
 import { PoznamkaPrekladu } from "../poznamka-prekladu";
 import { RadaKTypu } from "../rada-k-typu";
 import { sklon, Vlajka } from "../zeme";
-import { TLACITKO_OBRYS } from "./tabule";
+import { Hlava } from "./sekce";
+import { PIKTO_OBLASTI, TLACITKO_OBRYS } from "./tabule";
 import sty from "./tabule.module.css";
 
 /*
@@ -47,14 +49,12 @@ const V_CESKU = 5;
 const V_OKOLI = 5;
 /** Na telefonu z každé skupiny první dva; další za jedním klepnutím. */
 const NA_TELEFONU = 2;
-/** Pod řádkem dvě navazující zprávy; další počtem a v rozbalení. Na telefonu jsou všechny až v rozbalení. */
-const VNORENYCH = 2;
 const DVA_DNY = 2 * 86_400_000;
 /** Tolik řádků stačí, aby skupina nepůsobila prázdně; víc se jich méně důležitými zprávami nedoplňuje. */
 const DOST = 3;
 
 /** Jak je to doložené: stav první, zdroje za ním. „Zatím“ tam patří, ověření může přijít za hodinu. */
-function doklad(r: Radek): string {
+export function doklad(r: Radek): string {
   const n = r.pocetZdroju;
   if (r.stitek === "doloženo") return `Doloženo, ${n} ${sklon(n, "zdroj", "zdroje", "zdrojů")}`;
   if (r.stitek === "nepotvrzeno") return "Nepotvrzeno";
@@ -71,11 +71,11 @@ export function kdyRadku(kdy: string | null, ted: number): string {
   return /^(dnes|včera)/.test(k) ? k : k.replace(/ \d{1,2}:\d{2}$/, "");
 }
 
-function Podrobnosti({ r, id, vidno }: { r: Radek; id: string; /** Kolik navazujících zpráv už stojí pod řádkem (na telefonu žádná). */ vidno: number }) {
+function Podrobnosti({ r, id }: { r: Radek; id: string }) {
   /* Počet redakcí stojí u řádku jako počet zdrojů; v důvodech by vedle něj bylo druhé, jiné číslo. */
   const duvody = r.dulezitost && r.dulezitost.uroven !== "bezne" ? r.dulezitost.duvody.filter((d) => !/^(síto|ověřený záznam|\d+ redakc|úřední zdroj)/.test(d)) : [];
   return (
-    <div id={id} className="space-y-2.5 pb-4 pt-1 text-male leading-relaxed text-tlum sm:pl-[54px]">
+    <div id={id} className="space-y-2.5 pb-4 pt-1 text-male leading-relaxed text-tlum sm:pl-[58px]">
       {r.prelozeno && <p className="text-drobne text-tlum2">{vetaPrekladu(r.prelozeno.z)} Původně: <span lang={r.prelozeno.z}>„{r.prelozeno.puvodni}“</span></p>}
       {r.cizojazycne && !r.prelozeno && <PoznamkaPrekladu />}
       {r.text && <p>{r.text}</p>}
@@ -90,8 +90,8 @@ function Podrobnosti({ r, id, vidno }: { r: Radek; id: string; /** Kolik navazuj
         </p>
       ))}
       {(r.vnorene?.length ?? 0) > 0 && (
-        <ul className={`space-y-1 ${r.vnorene!.length <= vidno ? "sm:hidden" : ""}`}>
-          {r.vnorene!.map((v, i) => <li key={v.klic} className={i < vidno ? "sm:hidden" : ""}><a href={v.url} target="_blank" rel="nofollow noopener noreferrer" className="odkaz">{v.titulek}</a> <span className="text-drobne text-tlum2">{v.nazev}</span></li>)}
+        <ul aria-label="Navazující zprávy" className="space-y-1">
+          {r.vnorene!.map((v) => <li key={v.klic}><a href={v.url} target="_blank" rel="nofollow noopener noreferrer" className="odkaz">{v.titulek}</a> <span className="text-drobne text-tlum2">{v.nazev}</span></li>)}
         </ul>
       )}
       {r.zdroje.length > 0 && (
@@ -110,16 +110,14 @@ function Podrobnosti({ r, id, vidno }: { r: Radek; id: string; /** Kolik navazuj
 
 /**
  * Ikona oblasti v barvě závažnosti: co se stalo, dřív než si to člověk přečte.
- * U neověřené zprávy je kroužek čárkovaný a bez barvy: závažnost jsme
+ * Neověřená zpráva je bez barvy: závažnost jsme
  * nehodnotili a barva by tvrdila opak. Vlajka stojí u jména země.
  */
 function ZnakUdalosti({ r }: { r: Radek }) {
   const f = FRONTY.find((x) => x.klic === r.fronty?.[0]);
   const pasmo = r.uroven && r.stitek === "doloženo" ? UROVNE[r.uroven].pasmo : null;
   return (
-    <span className={`${sty.znak} ${pasmo ? sty[pasmo] : `${sty.zadna} ${sty.znakNeovereny}`}`}>
-      <Ikona nazev={f?.ikona ?? "info"} velikost={20} tah={1.9} />
-    </span>
+    <span className={`${sty.znak} ${pasmo ? sty[pasmo] : sty.zadna}`}><Piktogram nazev={f ? PIKTO_OBLASTI[f.klic] : "doklad"} trida="h-6 w-6" /></span>
   );
 }
 
@@ -132,9 +130,11 @@ export function RadekUdalosti({ r, ted, otevreno, prepni, trida = "" }: { r: Rad
   const stalo = kdyRadku(r.stalo ?? r.kdy, ted);
   /* Nová zpráva o starší události: bez data by výbuch z minulého týdne vypadal jako dnešní. */
   const novejsi = r.kdy && r.stalo && datumPraha(r.kdy) !== datumPraha(r.stalo) ? kdyRadku(r.kdy, ted) : null;
+  /* Navazující zprávy stojí v rozbalení, u řádku jen jejich počet: pod devíti událostmi z nich byla druhá stránka textu (24. 12. 2026). */
+  const navazuje = (r.vnorene?.length ?? 0) + (r.vnorenychDalsich ?? 0);
   return (
     <li className={trida}>
-      <button type="button" aria-expanded={otevreno} aria-controls={id} onClick={prepni} className="group/radek -mx-2 flex min-h-[64px] w-[calc(100%+16px)] items-start gap-3.5 rounded-[14px] px-2 py-3 text-left transition-colors hover:bg-plocha2/70">
+      <button type="button" aria-expanded={otevreno} aria-controls={id} onClick={prepni} className="group/radek -mx-2 flex min-h-[64px] w-[calc(100%+16px)] items-start gap-[18px] rounded-[14px] px-2 py-4 sm:py-5 text-left transition-colors hover:bg-plocha2/70">
         <ZnakUdalosti r={r} />
         <span className="min-w-0 flex-1">
           <span className="mb-0.5 flex flex-wrap items-center gap-x-1.5 text-drobne leading-snug text-tlum">
@@ -143,34 +143,19 @@ export function RadekUdalosti({ r, ted, otevreno, prepni, trida = "" }: { r: Rad
             {stalo && <span className="whitespace-nowrap tabular-nums">{r.kodZeme && "· "}{stalo}</span>}
             {r.dopadCesko && <span className="whitespace-nowrap">· s dopadem v Česku</span>}
           </span>
-          <span className="block text-zaklad font-semibold leading-snug text-inkoust [text-wrap:pretty]">{r.prelozeno && <span className="font-normal text-tlum2">přeloženo: </span>}{r.titulek}</span>
+          <span className="block text-[18px] font-bold leading-[1.25] tracking-[-0.015em] text-inkoust [text-wrap:pretty] sm:text-[18px]">{r.prelozeno && <span className="font-normal text-tlum2">přeloženo: </span>}{r.titulek}</span>
           {/* Tečka patří k údaji před sebou, ať nezačíná řádek sama. */}
           <span className="mt-1 block text-drobne leading-snug text-tlum2">
             {doklad(r)}
             {novejsi && <>{" · "}<span className="whitespace-nowrap tabular-nums">nově {novejsi}</span></>}
+            {navazuje > 0 && <>{" · "}<span className="whitespace-nowrap">+{navazuje} {sklon(navazuje, "zpráva", "zprávy", "zpráv")}</span></>}
             {r.cizojazycne && !r.prelozeno && "\u00A0· v\u00A0cizím jazyce"}
             {r.odchylka && <>{" · "}<ZnackaOdchylky uroven={r.odchylka.uroven} text={r.odchylka.vlastni && r.odchylka.uroven === "podezrele" ? "podezřelé" : "zdroje se liší"} /></>}
           </span>
         </span>
         <Ikona nazev="dolu" velikost={13} tah={2} trida={`mt-1.5 shrink-0 text-tlum2 transition-transform group-hover/radek:text-akcent ${otevreno ? "rotate-180" : ""}`} />
       </button>
-      {/* Samotný počet bez jediné věty („a 4 další zprávy“) nic neříká; stojí jen pod větami. */}
-      {r.vnorene?.length ? (
-        <ul aria-label="Navazující zprávy" className="mb-3 ml-[54px] space-y-1.5 border-l border-linka pl-3 text-male leading-snug text-tlum max-sm:hidden">
-          {r.vnorene.slice(0, VNORENYCH).map((v) => (
-            <li key={v.klic}>
-              <a href={v.url} target="_blank" rel="nofollow noopener noreferrer" title={v.nazev} className="hover:text-inkoust">
-                {v.nove && <span className="font-semibold text-inkoust">Nově: </span>}{v.titulek} <span className="whitespace-nowrap text-drobne tabular-nums text-tlum2">{kdyRadku(v.kdy, ted)}</span>
-              </a>
-            </li>
-          ))}
-          {(() => {
-            const zbyva = (r.vnorenychDalsich ?? 0) + Math.max(0, r.vnorene!.length - VNORENYCH);
-            return zbyva > 0 ? <li className="text-drobne text-tlum2">a {zbyva} {sklon(zbyva, "další zpráva", "další zprávy", "dalších zpráv")} k téže události</li> : null;
-          })()}
-        </ul>
-      ) : null}
-      {otevreno && <Podrobnosti r={r} id={id} vidno={VNORENYCH} />}
+      {otevreno && <Podrobnosti r={r} id={id} />}
     </li>
   );
 }
@@ -211,16 +196,14 @@ export function BoxUdalosti({ radky, ted, stari }: { radky: RadkyUdalosti; ted: 
 
   return (
     <section id="udalosti" aria-labelledby="udalosti-nadpis" className="@container min-w-0 scroll-mt-[92px]">
-      <h2 id="udalosti-nadpis" className="text-[22px] font-bold leading-tight tracking-[-0.02em] text-inkoust sm:text-[26px]">Události</h2>
-      <div role="group" aria-label="Které události ukázat" className="pas-scroll pas-okraj -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+      <Hlava id="udalosti-nadpis" nadpis="Události" veta="Jen to, co se týká bezpečnosti. Řeči politiků a nedůležité zprávy vynecháváme." akce={<Link href="/udalosti/" data-mereni="Události: všechny" className="odkaz inline-block py-2 text-male">Všechny události</Link>} />
+      <div role="group" aria-label="Které události ukázat" className="pas-scroll pas-okraj -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">
         {POHLEDY.map((p) => (
-          <button key={p.klic} type="button" aria-pressed={pohled === p.klic} onClick={() => prepni(p.klic)} data-mereni={`Události: ${p.nazev}`}
-            className={`inline-flex min-h-[44px] shrink-0 items-center gap-2 whitespace-nowrap rounded-full border px-4 text-male font-semibold transition-colors ${pohled === p.klic ? "border-akcent bg-akcent text-papir" : "border-linka text-tlum hover:border-akcent hover:text-inkoust"}`}>
-            {p.vlajka ? <span className="leading-none [&_*]:!text-[15px]"><Vlajka kod={p.vlajka} /></span> : p.ikona && <Ikona nazev={p.ikona} velikost={15} tah={2.1} />}{p.nazev}
+          <button key={p.klic} type="button" aria-pressed={pohled === p.klic} onClick={() => prepni(p.klic)} data-mereni={`Události: ${p.nazev}`} className={sty.filtr}>
+            {p.vlajka ? <span className="leading-none [&_*]:!text-[15px]"><Vlajka kod={p.vlajka} /></span> : p.ikona && <Ikona nazev={p.ikona} velikost={16} tah={2} trida="shrink-0" />}{p.nazev}
           </button>
         ))}
       </div>
-
       {pohled === "dulezite" ? (
         <>
           <Radky navesti="V Česku">{cesko.length ? cesko.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v Česku")}</li>}</Radky>
@@ -230,7 +213,7 @@ export function BoxUdalosti({ radky, ted, stari }: { radky: RadkyUdalosti; ted: 
               Další důležité ({Math.max(0, cesko.length - NA_TELEFONU) + Math.max(0, okoli.length - NA_TELEFONU)})
             </button>
           )}
-          {[...cesko, ...okoli].some((r) => r.stitek !== "doloženo") && <p className="mt-4 flex items-center gap-2 text-drobne leading-snug text-tlum2"><span aria-hidden className="h-3 w-3 shrink-0 rounded-full border-[1.5px] border-dashed border-tlum2" />Neověřené zprávy se do hodnocení nepočítají.</p>}
+          {[...cesko, ...okoli].some((r) => r.stitek !== "doloženo") && <p className="mt-4 text-drobne leading-snug text-tlum2">Neověřené zprávy se do hodnocení nepočítají.</p>}
         </>
       ) : (
         <>
@@ -255,7 +238,7 @@ export function BoxUdalosti({ radky, ted, stari }: { radky: RadkyUdalosti; ted: 
       {radky.dalsich > 0 && pohled !== "dulezite" && (
         <p className="mt-3 text-drobne text-tlum2">Dalších {radky.dalsich} neověřených zpráv z médií je na stránce <Link href="/udalosti/?tab=cekajici" className="odkaz">Události</Link>.</p>
       )}
-      <p className="mt-4"><Link href="/udalosti/" data-mereni="Události: všechny" className={`${TLACITKO_OBRYS} max-sm:w-full`}>Všechny události a filtry</Link></p>
+      <p className="mt-5 sm:hidden"><Link href="/udalosti/" data-mereni="Události: všechny" className={`${TLACITKO_OBRYS} max-sm:w-full`}>Všechny události</Link></p>
     </section>
   );
 }

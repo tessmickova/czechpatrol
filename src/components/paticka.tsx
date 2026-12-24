@@ -20,7 +20,7 @@ const SLOUPCE: { nadpis: string; odkazy: [string, string][] }[] = [
   },
   {
     nadpis: "Projekt",
-    odkazy: [["/podporit/", "Podpořit"], ["/ucet/", "Účet"], ...(SPUSTENO.izs ? [["/izs/", "Pro záchranné složky"] as [string, string]] : []), ["/soukromi/", "Soukromí"], ["/podminky/", "Podmínky"]],
+    odkazy: [["/zapojit-se/#napsat", "Napsat nám"], ["/podporit/", "Podpořit"], ["/ucet/", "Účet"], ...(SPUSTENO.izs ? [["/izs/", "Pro záchranné složky"] as [string, string]] : []), ["/soukromi/", "Soukromí"], ["/podminky/", "Podmínky"]],
   },
 ];
 

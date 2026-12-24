@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import { ObsahStranky } from "@/components/obsah-stranky";
 import { HlavickaStranky } from "@/components/nadpisy";
 import Link from "next/link";
-import { DORUCOVANI, KANALY, KOMUNITA, METODIKA_REVIDOVANA, PROVOZOVATEL, SBER_JAK_CASTO, PROVOZOVATEL_TEXT, UCTY_ZAPNUTE, WEB } from "@/config/web";
+import { DORUCOVANI, KANALY, KOMUNITA, METODIKA_REVIDOVANA, SBER_JAK_CASTO, UCTY_ZAPNUTE, WEB } from "@/config/web";
 import { datumPraha } from "@/lib/cas";
 import { pocty } from "@/lib/agregace";
 import { incidenty, nepotvrzene } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "O projektu",
-  description: "Kdo za CzechPatrol stojí, z čeho jsou data, co web nedělá a jak se dá zapojit.",
+  description: "Jak CzechPatrol vzniká, z čeho jsou data, co web nedělá a jak se dá zapojit.",
 };
 
 function Odstavec({ nadpis, children }: { nadpis: string; children: React.ReactNode }) {
@@ -28,11 +28,19 @@ export default function OProjektu() {
     <div className="mx-auto max-w-[860px] px-5 py-12 sm:px-8 sm:py-16">
       <HlavickaStranky
         stitek="O projektu"
-        nadpis="Kdo to píše a podle čeho"
+        nadpis="Jak přehled vzniká"
         uvod={<>{WEB.nazev} je nezávislý přehled bezpečnostních událostí a úředních opatření, které se mohou dotknout lidí v Česku. Je bez inzerce. Není to úřední zdroj, varovný systém ani předpověď.</>}
       />
       <ObsahStranky />
       <div className="mt-16 space-y-12 sm:mt-20">
+        <Odstavec nadpis="Není to stát">
+          <p>Soukromý projekt. Nic vám nenařizuje. Když radí úřad, najdete u rady zdroj, ať si ji můžete ověřit.</p>
+          <p>
+            <Link href="/soukromi/" className="odkaz">Soukromí</Link>
+            {" · "}
+            <Link href="/podminky/" className="odkaz">Podmínky</Link>
+          </p>
+        </Odstavec>
         <Odstavec nadpis="Co web dělá">
           <p>Sbírá veřejné informace o sabotážích, dronech, kybernetických útocích a reakcích států. Každý záznam má zdroj, datum události, datum zjištění, závažnost a jistotu.</p>
           <p>Dnes je zveřejněno {p.pripady} případů, {p.aktualizace} aktualizací, {p.opatreni} opatření a {p.reakce} prohlášení nebo reakcí. Záznamy bez dokladu ({n}) vedeme odděleně.</p>
@@ -60,20 +68,6 @@ export default function OProjektu() {
               {" "}Ostatní sítě (WhatsApp, Signal, Bluesky) spuštěné nejsou, proto se nenabízejí.
             </li>
           </ul>
-        </Odstavec>
-        <Odstavec nadpis="Kdo za tím stojí">
-          <p>
-            {PROVOZOVATEL.nazev
-              ? `Provozovatel: ${PROVOZOVATEL_TEXT}${PROVOZOVATEL.kontakt ? `, kontakt ${PROVOZOVATEL.kontakt}` : ""}.`
-              : "Provozovatel zatím není v nastavení webu vyplněn — do jeho doplnění tu nic nevymýšlíme. Kód i data jsou veřejné."}
-          </p>
-          <p>
-            {" · "}
-            {" · "}
-            <Link href="/soukromi/" className="odkaz">Soukromí</Link>
-            {" · "}
-            <Link href="/podminky/" className="odkaz">Podmínky</Link>
-          </p>
         </Odstavec>
       </div>
     </div>

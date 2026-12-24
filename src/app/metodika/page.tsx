@@ -164,7 +164,7 @@ export default function Metodika() {
       <Sekce
         id="fronty"
         nadpis="Mapa a oblasti na úvodu"
-        popis="Co znamená nadpis tabule, stupnice, barva země a dlaždice s oblastmi. Je to měření z doložených událostí, ne předpověď, varování ani úřední stupeň ohrožení."
+        popis="Co znamená nadpis tabule, stupnice, barva země a filtr oblastí. Je to měření z doložených událostí, ne předpověď, varování ani úřední stupeň ohrožení."
       >
         <div className="grid gap-5 lg:grid-cols-3">
           <Karta className="p-5 sm:p-6">

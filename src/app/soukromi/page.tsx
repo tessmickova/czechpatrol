@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description: "Co o vás CzechPatrol ví, proč, jak dlouho a jak to smažete. Krátce a bez právničiny.",
 };
 
-const REVIZE = "2026-12-22";
+const REVIZE = "2026-12-24";
 
 function Oddil({ cislo, nadpis, children }: { cislo: string; nadpis: string; children: React.ReactNode }) {
   return (
@@ -49,7 +49,7 @@ export default function SoukromiStranka() {
         {!KONTAKTY_PRIJIMAME && (
           <Karta odstin="pisek" className="mb-4 p-5">
             <div className="stitek mb-2">Teď</div>
-            <p className="text-zaklad leading-relaxed text-tlum">Dokud tu není uvedený kontakt na správce údajů, <b>nepřijímáme e-maily, jména ani telefony</b>. <b>Platby web nepřijímá vůbec</b> — server je odmítne. Premium a žebříček nejsou spuštěné. Hlášení chybějící události přijímáme anonymně: uložíme jen text a odkaz; proti spamu počítáme pokusy podle soleného otisku IP, ne podle adresy samotné.</p>
+            <p className="text-zaklad leading-relaxed text-tlum"><b>Nepřijímáme e-maily, jména ani telefony.</b> <b>Platby web nepřijímá vůbec</b> — server je odmítne. Premium a žebříček nejsou spuštěné. Hlášení chybějící události přijímáme anonymně: uložíme jen text a odkaz; proti spamu počítáme pokusy podle soleného otisku IP, ne podle adresy samotné.</p>
           </Karta>
         )}
         <div className="grid gap-4 md:grid-cols-3">
@@ -68,11 +68,11 @@ export default function SoukromiStranka() {
         </div>
 
         <div className="mt-10">
-          <Oddil cislo="01" nadpis="Kdo údaje spravuje">
+          <Oddil cislo="01" nadpis={PROVOZOVATEL.nazev ? "Kdo údaje spravuje" : "Kde web běží"}>
             {PROVOZOVATEL.nazev ? (
               <p>Správcem osobních údajů je <b>{PROVOZOVATEL_TEXT}</b>{PROVOZOVATEL.kontakt ? <>, kontakt: <b>{PROVOZOVATEL.kontakt}</b></> : <>. Kontakt pro uplatnění práv doplníme; do té doby web osobní údaje nesbírá</>}.</p>
             ) : (
-              <p>Správce osobních údajů a kontakt na něj zveřejníme nejpozději se spuštěním účtů. Do té doby web žádné údaje k uživatelům neukládá.</p>
+              <p>Účet i všechno, co k němu patří, smažete sami v jeho nastavení, hned a bez žádosti.</p>
             )}
             <p>Web běží na adrese {WEB.url}.</p>
           </Oddil>
@@ -82,6 +82,8 @@ export default function SoukromiStranka() {
             <p>Návštěvnost měříme bez identifikace: prohlížeč pošle jen název stránky, odkud jste přišli (jen druh: vyhledávač, síť, jiný web), druh zařízení, na co jste klikli, hrubou polohu myši v mřížce 20 × 20, kolikátá stránka to je od otevření webu (1, 2, nebo 3 a víc — počítá se jen v paměti otevřené stránky) a jak daleko jste stránku dorolovali (po čtvrtinách). Ukládají se jen součty po dnech. Žádná IP adresa, žádný identifikátor, žádné cookies, žádné spojování stránek do cesty jednoho člověka. Prohlížeč s nastavením Do Not Track nebo Global Privacy Control neposílá nic, automatické prohlížeče se neměří.</p>
             <p>Měření si můžete vypnout i sami: otevřete web s adresou končící <code>?bezmereni=1</code> (zapnutí zpět <code>?bezmereni=0</code>). Prohlížeč si tu volbu uloží u sebe; nic dalšího se kvůli měření v prohlížeči neukládá.</p>
             <p>Poskytovatel hostingu (Cloudflare) zpracovává při doručení stránky vaši IP adresu — je to technicky nutné a děje se to v roli zpracovatele. Do naší databáze se IP adresy nezapisují.</p>
+            <p><b>Anonymní otázky na úvodu</b> („Jak je u vás?“, „Vydržíte tři dny?“): ukládáme jen počet odpovědí za kraj a hodinu, nebo za kraj a měsíc. Ze země připojení ověříme, že jste v Česku, a nezapíšeme ji. Proti opakovanému klikání držíme nejdéle dva dny otisk adresy, ze kterého se IP adresa nedá přečíst. Kraj s malým počtem odpovědí neukazujeme.</p>
+            <p><b>Kvíz a datum poslední návštěvy</b> si pamatuje jen váš prohlížeč. K nám nejdou.</p>
             <p>Když si web přidáte na plochu, prohlížeč si u sebe uloží kopii stránek pro čtení bez signálu. To je jen ve vašem zařízení.</p>
           </Oddil>
 

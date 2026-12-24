@@ -1,0 +1,108 @@
+/* Dvě velké karty pod mapou (velke-karty.tsx). Pohyb jen transform a opacity, jen s html[data-pohyb="zapnuty"]. */
+.karta {
+  --pod: var(--color-plocha);
+  position: relative; display: flex; flex-direction: column; overflow: hidden; height: 100%; border-radius: 20px; color: var(--color-inkoust);
+  background: radial-gradient(90% 120% at 50% 0%, color-mix(in srgb, var(--color-akcent) 17%, transparent), transparent 70%), var(--color-plocha);
+  box-shadow: inset 0 0 0 1px var(--color-linka); transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
+}
+.karta:hover { transform: translate3d(0, -3px, 0); box-shadow: inset 0 0 0 1.5px var(--color-akcent); }
+.scena { position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 10px; height: 116px; padding: 16px 10px 0; }
+/* Země pod domem i štítem drží obě karty na jedné lince. */
+.scena::after { content: ""; position: absolute; left: 10%; right: 10%; bottom: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--color-tlum2), transparent); }
+.text { position: relative; display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 13px 13px 13px; }
+.nadpis { font-size: 17px; font-weight: 700; line-height: 1.12; letter-spacing: -0.025em; text-wrap: balance; }
+.veta { margin-top: 6px; margin-bottom: 12px; font-size: 13px; line-height: 1.35; color: var(--color-tlum); }
+.tlacitko { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; margin-top: auto; padding: 0 14px; border-radius: 999px; font-size: 15px; font-weight: 700; border: 1.5px solid var(--color-akcent); }
+.plne { color: #fff; background: #c1272d; border-color: #c1272d; }
+.sipka { transform: rotate(90deg); transition: transform 0.2s ease; }
+.karta:hover .sipka { transform: rotate(90deg) translate3d(0, -4px, 0); }
+
+/* ---------- dům, ve kterém docházejí zásoby ---------- */
+.dum { flex: none; width: 74px; height: auto; display: block; }
+.tma { fill: var(--color-plocha); }
+.svetlo { fill: #f0b43c; }
+.pricka { stroke: var(--color-inkoust); stroke-width: 3; fill: none; }
+.sloupce { display: flex; align-items: flex-end; gap: 4px; padding-bottom: 7px; }
+.sloupec { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.trubice { position: relative; overflow: hidden; width: 14px; height: 58px; border-radius: 5px; background: color-mix(in srgb, var(--color-inkoust) 13%, transparent); }
+.napln { position: absolute; inset: 0; border-radius: 5px; background: var(--color-klid); transform-origin: bottom; }
+.znak { width: 16px; height: 16px; display: block; }
+.n0 { transform: scaleY(0.22); background: var(--color-akcent); }
+.n1 { transform: scaleY(0.46); background: var(--color-pozor); }
+.n2 { transform: scaleY(0.66); }
+.n3 { transform: scaleY(0.88); }
+
+/* ---------- štít a odškrtnuté věci ---------- */
+.stit { position: relative; flex: none; width: 62px; margin-bottom: 9px; }
+.stit svg { position: relative; display: block; width: 100%; height: auto; }
+.fajfkaStitu { fill: none; stroke: #c1272d; stroke-width: 11; stroke-linecap: round; stroke-linejoin: round; transform-origin: 50px 56px; }
+:root[data-motiv="svetly"] .fajfkaStitu { stroke: #f0565d; }
+.vlna { position: absolute; left: 50%; top: 50%; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; border: 1.5px solid var(--color-akcent); opacity: 0.22; }
+.vlna2 { transform: scale(1.35); opacity: 0.11; }
+.kroky { position: relative; display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; margin-bottom: 11px; }
+.krok { --pod: var(--color-plocha2); position: relative; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; background: var(--pod); }
+.znakKroku { width: 22px; height: 22px; display: block; }
+.hotovo { position: absolute; right: -5px; top: -5px; display: grid; place-items: center; width: 19px; height: 19px; border-radius: 50%; color: #fff; background: #2f7d57; box-shadow: 0 0 0 2px var(--color-plocha); }
+
+@media (max-width: 359px) {
+  .scena { gap: 7px; padding-inline: 6px; }
+  .dum { width: 54px; }
+  .sloupce { gap: 3px; }
+  .trubice { width: 10px; }
+  .znak { width: 13px; height: 13px; }
+  .stit { width: 44px; }
+  .krok { width: 31px; height: 31px; }
+  .znakKroku { width: 18px; height: 18px; }
+}
+@media (min-width: 640px) {
+  .karta { flex-direction: row; min-height: 208px; }
+  .scena { flex: 0 0 50%; height: auto; padding: 20px 6px 0 18px; gap: 16px; align-items: flex-end; margin-bottom: 26px; }
+  .text { justify-content: center; padding: 20px 22px 20px 16px; }
+  .nadpis { font-size: 21px; }
+  .veta { font-size: 14px; margin-bottom: 16px; }
+  .tlacitko { width: auto; margin-top: 0; padding: 0 20px; }
+  .dum { width: 96px; }
+}
+@media (min-width: 1024px) {
+  .karta { min-height: 232px; border-radius: 24px; }
+  .nadpis { font-size: 27px; }
+  .veta { font-size: 15px; }
+  .dum { width: 138px; }
+  .sloupce { gap: 8px; }
+  .trubice { width: 20px; height: 96px; border-radius: 7px; }
+  .napln { border-radius: 7px; }
+  .znak { width: 22px; height: 22px; }
+  .scena { gap: 20px; }
+  .stit { width: 108px; margin-bottom: 14px; }
+  .vlna { width: 156px; height: 156px; margin: -78px 0 0 -78px; }
+  .kroky { gap: 10px; margin-bottom: 20px; }
+  .krok { width: 54px; height: 54px; border-radius: 15px; }
+  .znakKroku { width: 32px; height: 32px; }
+  .hotovo { width: 23px; height: 23px; }
+}
+
+/* ---------- pohyb ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  :root[data-pohyb="zapnuty"] .napln { animation: dochazi 10s ease-in-out infinite; }
+  :root[data-pohyb="zapnuty"] .n0 { --do: 0.04; }
+  :root[data-pohyb="zapnuty"] .n1 { --do: 0.2; }
+  :root[data-pohyb="zapnuty"] .n2 { --do: 0.36; }
+  :root[data-pohyb="zapnuty"] .n3 { --do: 0.58; }
+  @keyframes dochazi { 0%, 8% { transform: scaleY(1); } 72%, 84% { transform: scaleY(var(--do)); } 96%, 100% { transform: scaleY(1); } }
+  /* Okna pohasnou plynule, neblikají: blikání by vadilo lidem s epilepsií. */
+  :root[data-pohyb="zapnuty"] .svetlo { animation: zhasina 10s ease-in-out infinite; }
+  @keyframes zhasina { 0%, 40% { opacity: 1; } 72%, 84% { opacity: 0.08; } 96%, 100% { opacity: 1; } }
+  :root[data-pohyb="zapnuty"] .h0 { animation: hotovo0 9s cubic-bezier(0.22, 1.3, 0.36, 1) infinite; }
+  :root[data-pohyb="zapnuty"] .h1 { animation: hotovo1 9s cubic-bezier(0.22, 1.3, 0.36, 1) infinite; }
+  :root[data-pohyb="zapnuty"] .h2 { animation: hotovo2 9s cubic-bezier(0.22, 1.3, 0.36, 1) infinite; }
+  :root[data-pohyb="zapnuty"] .h3 { animation: hotovo3 9s cubic-bezier(0.22, 1.3, 0.36, 1) infinite; }
+  @keyframes hotovo0 { 0%, 8% { transform: scale(0); } 13%, 95% { transform: scale(1); } 100% { transform: scale(0); } }
+  @keyframes hotovo1 { 0%, 20% { transform: scale(0); } 25%, 95% { transform: scale(1); } 100% { transform: scale(0); } }
+  @keyframes hotovo2 { 0%, 32% { transform: scale(0); } 37%, 95% { transform: scale(1); } 100% { transform: scale(0); } }
+  @keyframes hotovo3 { 0%, 44% { transform: scale(0); } 49%, 95% { transform: scale(1); } 100% { transform: scale(0); } }
+  :root[data-pohyb="zapnuty"] .fajfkaStitu { animation: stitem 9s cubic-bezier(0.22, 1.3, 0.36, 1) infinite; }
+  @keyframes stitem { 0%, 52% { transform: scale(0); } 58%, 95% { transform: scale(1); } 100% { transform: scale(0); } }
+  :root[data-pohyb="zapnuty"] .vlna { animation: sirise 4.5s ease-out infinite; }
+  :root[data-pohyb="zapnuty"] .vlna2 { animation-delay: 2.25s; }
+  @keyframes sirise { 0% { transform: scale(0.6); opacity: 0; } 25% { opacity: 0.4; } 100% { transform: scale(1.5); opacity: 0; } }
+}

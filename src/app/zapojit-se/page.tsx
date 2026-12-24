@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   Tón: říct, co existuje a k čemu to je. Nepřemlouvat.
 */
 
-function Krok({ cislo, ikona, nadpis, popis, children }: { cislo: string; ikona?: NazevIkony; nadpis: string; popis: string; children: React.ReactNode }) {
+function Krok({ cislo, ikona, kotva, nadpis, popis, children }: { cislo: string; kotva?: string; ikona?: NazevIkony; nadpis: string; popis: string; children: React.ReactNode }) {
   return (
-    <section className="grid gap-4 border-t border-linka py-8 md:grid-cols-[140px_minmax(0,1fr)]">
+    <section id={kotva} className="grid scroll-mt-[92px] gap-4 border-t border-linka py-8 md:grid-cols-[140px_minmax(0,1fr)]">
       <div className="flex items-center gap-3 md:block">
         <span className="cislice stitek">{cislo}</span>
         {ikona && <span className="grid h-9 w-9 place-items-center rounded-[12px] bg-plocha2 text-akcent md:mt-3"><Ikona nazev={ikona} velikost={17} tah={1.8} /></span>}
@@ -97,11 +97,12 @@ export default function ZapojitSe() {
 
           <Krok
             cislo={KONTAKTY_PRIJIMAME ? "04" : "03"}
-            ikona="lupa"
-            nadpis="Pomoct s tím, co víte"
-            popis="Nejcennější jsou zprávy z regionu a odkazy na úřední zdroje: policie, obec, hasiči, provozovatel. Bez zdroje nic nezveřejníme, ale dohledáme ho. Kontakt je dobrovolný."
+            ikona="odeslat"
+            kotva="napsat"
+            nadpis="Napište nám"
+            popis="Chyba, chybějící událost, nápad. Nejvíc pomůže odkaz na zdroj. Bez zdroje nic nezveřejníme."
           >
-            <Nahlaseni />
+            <Nahlaseni rovnou vychozi="chyba" />
           </Krok>
 
           {/*

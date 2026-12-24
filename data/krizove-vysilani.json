@@ -1,5 +1,5 @@
 {
-  "_poznamka": "Co naladit v krizi (5. 11. 2026, provozovatelka). Hlavní vysílání je ČRo Radiožurnál: na DAB+ a v televizi (ČT24) na poloze nezáleží, kmitočty FM se liší po vysílačích, a proto se vybírá kraj — polohu web nezjišťuje. Pole `fm` a `dab` u krajů plní JEN nástroj `npm run kmitocty` (nastroje/kmitocty-cro.mjs) z oficiálních dat Českého rozhlasu, stránka „Vysílače a frekvence“; datum stažení je v `kmitocty.stazeno`. Ručně se sem čísla nepíší; prázdné pole web přizná.",
+  "_poznamka": "Co naladit v krizi (5. 11. 2026). Hlavní vysílání je ČRo Radiožurnál: na DAB+ a v televizi (ČT24) na poloze nezáleží, kmitočty FM se liší po vysílačích, a proto se vybírá kraj — polohu web nezjišťuje. Pole `fm` a `dab` u krajů plní JEN nástroj `npm run kmitocty` (nastroje/kmitocty-cro.mjs) z oficiálních dat Českého rozhlasu, stránka „Vysílače a frekvence“; datum stažení je v `kmitocty.stazeno`. Ručně se sem čísla nepíší; prázdné pole web přizná.",
   "stanice": "ČRo Radiožurnál",
   "zdroj": {
     "nazev": "Český rozhlas",

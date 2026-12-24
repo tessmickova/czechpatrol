@@ -160,6 +160,11 @@ export interface Incident {
    * vědí, že útok na polskou firmu omezil i Česko (src/lib/uvod/fronty.ts).
    */
   zasazeneZeme?: string[];
+  /**
+   * Otázky, které událost v lidech vyvolá, s jasnou odpovědí („Mám jet natankovat?“ „Ne.“).
+   * Nejvýš tři; bez nich je doplní src/lib/otazky.ts. První stojí i na úvodu.
+   */
+  otazky?: { otazka: string; odpoved: string; proc: string; zdroj?: { nazev: string; url: string } }[];
   /** Nový od poslední aktualizace webu. */
   novy: boolean;
   /** Do kterého týdne se počítá. Jedna událost = jeden signál. */

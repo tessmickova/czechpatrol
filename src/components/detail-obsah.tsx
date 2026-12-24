@@ -1,13 +1,15 @@
 import Link from "next/link";
+import { Otazky } from "./otazky";
 import { RadaKTypu } from "./rada-k-typu";
 import { aktualizaceK, dolozeno, druh, jistotaZobrazena, pripadK, uredniZdroj } from "@/lib/agregace";
+import { otazkyUdalosti } from "@/lib/otazky";
 import { datumCasPraha, datumPraha } from "@/lib/cas";
-import { ATRIBUCE, KATEGORIE, PUVODCI, STAVY } from "@/lib/kategorie";
+import { datumZdroje } from "@/lib/format";
+import { ATRIBUCE, PUVODCI, STAVY, TYPY_ZDROJU } from "@/lib/kategorie";
 import { JISTOTY, UROVNE, zDeseti } from "@/lib/skala";
 import type { Incident, Oprava } from "@/lib/typy";
 import type { Zaznam } from "@/lib/agregace";
-import { Ikona } from "./ikony";
-import { SeznamZdroju } from "./zdroje";
+import { Ikona, type NazevIkony } from "./ikony";
 import { Napoveda, VykladUrovne } from "./zaklad";
 import { Vlajka } from "./zeme";
 
@@ -29,26 +31,48 @@ const DRUH_SLOVA: Record<string, string> = {
   reakce: "Prohlášení nebo reakce",
 };
 
-function Blok({ nadpis, popis, children }: { nadpis: string; popis?: string; children: React.ReactNode }) {
+/** Každá část má vlastní plochu a dost místa kolem textu; `popis` jen tam, kde bez něj hrozí omyl. */
+function Blok({ nadpis, popis, ikona, children }: { nadpis: string; popis?: string; ikona: NazevIkony; children: React.ReactNode }) {
   return (
-    <section>
-      <h3 className="text-zaklad font-bold text-inkoust">{nadpis}</h3>
-      {popis && <p className="mt-0.5 text-drobne text-tlum2">{popis}</p>}
-      <div className="mt-2.5">{children}</div>
+    <section className="rounded-[20px] bg-plocha p-5 sm:p-7">
+      <h3 className="flex items-center gap-3 text-velke font-bold leading-tight tracking-[-0.02em] text-inkoust"><span aria-hidden className="text-akcent"><Ikona nazev={ikona} velikost={20} tah={2} /></span>{nadpis}</h3>
+      {popis && <p className="mt-1.5 text-drobne text-tlum2">{popis}</p>}
+      <div className="mt-4">{children}</div>
     </section>
   );
+}
+
+/** „V Česku: Orlen omezil…“ má před dvojtečkou, čeho se fakt týká; z toho je nadpis bodu. */
+export function rozdelFakt(f: string): { oCem: string; text: string } | null {
+  const m = /^([^:.,;„“\d]{3,34}): (\S.+)$/s.exec(f);
+  return m ? { oCem: m[1], text: m[2].charAt(0).toUpperCase() + m[2].slice(1) } : null;
 }
 
 function Seznam({ polozky, tlumene = false }: { polozky: string[]; tlumene?: boolean }) {
   if (!polozky.length) return <p className="text-zaklad text-tlum2">Nic dalšího neuvádíme.</p>;
   return (
-    <ul className="space-y-2">
-      {polozky.map((f, i) => (
-        <li key={i} className={`flex gap-2.5 text-zaklad leading-relaxed ${tlumene ? "text-tlum" : "text-inkoust"}`}>
-          <span aria-hidden className={`mt-[9px] h-[4px] w-[4px] shrink-0 rounded-full ${tlumene ? "bg-tlum2" : "bg-akcent"}`} />
-          <span>{f}</span>
-        </li>
-      ))}
+    <ul className="bez-stropu divide-y divide-linka">
+      {polozky.map((f, i) => {
+        const r = rozdelFakt(f);
+        return (
+          <li key={i} className={`max-w-[72ch]! py-4 text-zaklad leading-relaxed first:pt-0 last:pb-0 ${tlumene ? "text-tlum" : "text-inkoust"}`}>
+            {r ? <><b className="mb-0.5 block text-male font-bold text-tlum">{r.oCem}</b>{r.text}</> : f}
+          </li>
+        );
+      })}
+    </ul>
+  );
+}
+
+/** Jen kdo a kdy, s odkazem. Titulek článku je cizí text a k ověření není potřeba (docs/PREDANI-2026-12-24.md, krok 1). */
+function ZdrojeDetailu({ zdroje }: { zdroje: Incident["zdroje"] }) {
+  return (
+    <ul className="grid gap-2 sm:grid-cols-2">
+      {zdroje.map((z, n) => {
+        const kdo = <><span className="font-semibold text-inkoust">{z.nazev.split(" — ")[0]}</span><span className="text-drobne text-tlum">{[(TYPY_ZDROJU[z.typ] ?? TYPY_ZDROJU.media).znacka.toLowerCase(), z.publikovano ? datumZdroje(z.publikovano) : null, z.jazyk !== "cs" ? z.jazyk : null].filter(Boolean).join(" · ")}</span></>;
+        const trida = "flex min-h-[56px] flex-col justify-center rounded-[14px] bg-plocha2 px-4 py-2.5 text-male leading-snug";
+        return <li key={z.url + n}>{z.url ? <a href={z.url} target="_blank" rel="nofollow noopener noreferrer" className={`${trida} transition-shadow hover:shadow-[inset_0_0_0_1.5px_var(--color-akcent)]`}>{kdo}</a> : <span className={trida}>{kdo}<span className="text-drobne text-tlum2">odkaz k doplnění</span></span>}</li>;
+      })}
     </ul>
   );
 }
@@ -81,49 +105,38 @@ export function HlavickaDetailu({ i, vse, velka = false }: { i: Incident; vse: Z
       */}
       {velka ? (
         <>
-        {/*
-          Krátký titulek jako H1, celá věta jako podtitulek (revize 24. 9. 2026).
-          Dřív byl H1 celá věta — na mobilu šest řádků tučného písma, než
-          se čtenář dostal k datům. Krátký titulek říká, o co jde; věta
-          pod ním říká přesně co, kde a kdy.
-        */}
-        <h1 className="mt-2 text-cislo font-bold leading-tight text-inkoust sm:text-cislo-l">{i.kratkyTitulek || i.titulek}</h1>
-        {i.kratkyTitulek && i.kratkyTitulek !== i.titulek && (
-          <p className="mt-2 max-w-[70ch] text-vetsi leading-relaxed text-tlum">{i.titulek}</p>
-        )}
+        {/* Jen krátký titulek (24. 12. 2026): dlouhá věta pod ním opakovala totéž, co stojí v prvních bodech. */}
+        <h1 className="mt-3 text-cislo font-bold leading-[1.1] tracking-[-0.03em] text-inkoust [text-wrap:balance] sm:text-cislo-l">{i.kratkyTitulek || i.titulek}</h1>
         </>
       ) : (
-        <h2 className="mt-2 text-velke font-bold leading-tight text-inkoust">{i.titulek}</h2>
+        <h2 className="mt-2 text-velke font-bold leading-tight text-inkoust">{i.kratkyTitulek || i.titulek}</h2>
       )}
       {rodic && (
         <p className="mt-2 text-male text-tlum">
           Navazuje na případ <Link href={`/incident/${rodic.slug}/`} className="odkaz">{rodic.kratkyTitulek || rodic.titulek}</Link>.
         </p>
       )}
-      <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 border-y border-linka2 py-3 text-male sm:grid-cols-4">
+      <dl className="mt-6 grid grid-cols-2 gap-2 text-male sm:grid-cols-4 [&>div]:rounded-[16px] [&>div]:bg-plocha [&>div]:px-4 [&>div]:py-3.5 [&_dd]:mt-1 [&_dd]:font-bold [&_dd]:text-inkoust [&_dt]:text-drobne [&_dt]:text-tlum">
         <div>
-          <dt className="stitek">Kdy se to stalo</dt>
-          <dd className="mt-0.5 font-medium text-inkoust">{datumPraha(i.datumUdalosti)}</dd>
+          <dt>Stalo se</dt>
+          <dd>{datumPraha(i.datumUdalosti)}{i.datumZjisteni && datumPraha(i.datumZjisteni) !== datumPraha(i.datumUdalosti) && <span className="block text-drobne font-normal text-tlum">zjištěno {datumPraha(i.datumZjisteni)}</span>}</dd>
         </div>
         <div>
-          <dt className="stitek">Kdy se to zjistilo</dt>
-          <dd className="mt-0.5 font-medium text-inkoust">{i.datumZjisteni ? datumPraha(i.datumZjisteni) : "stejný den"}</dd>
-        </div>
-        <div>
-          <dt className="stitek">Závažnost</dt>
-          <dd className="mt-0.5">
+          <dt>Závažnost</dt>
+          <dd>
             <Napoveda popis={<VykladUrovne uroven={i.zavaznost} />}>
-              <span className="font-medium text-inkoust underline decoration-dotted underline-offset-4">{d.nazev}</span>
+              <span className="underline decoration-dotted underline-offset-4">{d.nazev}</span>
             </Napoveda>
-            <span className="cislice ml-1.5 text-drobne text-tlum2">{zDeseti(i.zavaznost)} z 10</span>
+            <span className="ml-1.5 text-drobne font-normal text-tlum">{zDeseti(i.zavaznost)} z 10</span>
           </dd>
         </div>
         <div>
-          <dt className="stitek">Jistota informace</dt>
-          <dd className="mt-0.5 font-medium text-inkoust">
-            {JISTOTY[jistota].nazev}
-            {jistota !== i.jistota && <span className="block text-drobne font-normal text-tlum2">bez odkazu na zdroj nejvýš střední</span>}
-          </dd>
+          <dt>Jistota</dt>
+          <dd>{JISTOTY[jistota].nazev}{jistota !== i.jistota && <span className="block text-drobne font-normal text-tlum">chybí odkaz na zdroj</span>}</dd>
+        </div>
+        <div>
+          <dt>Stav</dt>
+          <dd>{STAVY[i.stav]}</dd>
         </div>
       </dl>
     </header>
@@ -138,35 +151,25 @@ export function DetailObsah({ i, vse, opravy: vsechnyOpravy }: { i: Incident; vs
     ...opravy.map((o) => ({ kdy: o.datum, text: `Oprava: ${o.co} ${o.proc}`, druh: "oprava" as const })),
   ].sort((a, b) => b.kdy.localeCompare(a.kdy));
   const potvrzenPachatel = i.atribuce === "oficialni" || i.atribuce === "domaci";
-  const cr = i.kodZeme === "CZ";
-
   return (
-    <div className="space-y-7">
+    <div className="space-y-3 sm:space-y-4">
       {/*
         Text záznamu je shrnutí, ne článek. Píše ho model z veřejných zdrojů
         a čtenář to má vědět dřív, než začne číst — jinak se věty čtou jako
         stanovisko projektu nebo přepis úředního textu, a ani jedno to není.
       */}
-      <Blok nadpis="Co se stalo" popis="AI shrnutí veřejných zdrojů, ne oficiální článek ani stanovisko. Každý bod je krytý zdrojem níže.">
+      <Blok ikona="seznam" nadpis="Co se stalo" popis="Shrnula AI z veřejných zdrojů. Odkazy jsou níž.">
         <Seznam polozky={i.fakta} />
-        <p className="mt-3 text-male text-tlum">
-          {/*
-            Dřív tu stálo „Pachatel: oficiální" — na místě osoby nebo státu
-            se zobrazoval typ důkazu. Teď je zvlášť původce a zvlášť to,
-            v jakém stavu je připsání odpovědnosti.
-          */}
-          Stav: {STAVY[i.stav]}
-          {i.puvodce && <> · Původce: {PUVODCI[i.puvodce]}</>}
-          {" "}· Připsání odpovědnosti: {ATRIBUCE[i.atribuce].nazev.toLowerCase()}
-          {i.puvodce && !potvrzenPachatel ? ", dosud nepotvrzeno" : ""}
-          {" · "}Oblasti: {i.kategorie.map((k) => KATEGORIE[k].nazev).join(", ")}
-        </p>
-        <div className="mt-2"><RadaKTypu kategorie={i.kategorie} /></div>
+        {/* Původce a to, jak je doložený, jsou dvě různé věci: „Pachatel: oficiální“ dřív ukazovalo typ důkazu místo osoby. */}
+        {!(i.puvodce === "neznamy" && i.neznameho.length > 0) && <p className="mt-4 max-w-none border-t border-linka pt-4 text-male text-tlum">
+          {i.puvodce ? <>Kdo za tím je: <b className="font-semibold text-inkoust">{PUVODCI[i.puvodce]}</b>{potvrzenPachatel ? `, ${ATRIBUCE[i.atribuce].nazev.toLowerCase()}` : ", nepotvrzeno"}</> : <>Připsání odpovědnosti: {ATRIBUCE[i.atribuce].nazev.toLowerCase()}</>}
+        </p>}
+        <div className="mt-4"><RadaKTypu kategorie={i.kategorie} /></div>
       </Blok>
 
       {/* Prázdná sekce se nezobrazuje (revize 24. 9. 2026): „žádná aktualizace“ zabírala místo a nic neříkala. */}
       {aktualizace.length > 0 && (
-      <Blok nadpis="Co je nového" popis="Nová zjištění k témuž případu. Aktualizace není nový útok.">
+      <Blok ikona="hodiny" nadpis="Co je nového" popis="Nová zjištění, ne nový útok.">
         {aktualizace.length ? (
           <ol className="space-y-2.5">
             {aktualizace.map((a) => (
@@ -182,14 +185,9 @@ export function DetailObsah({ i, vse, opravy: vsechnyOpravy }: { i: Incident; vs
       </Blok>
       )}
 
-      <Blok nadpis="Dopad na občany ČR" popis="Co z toho plyne pro běžný život v Česku.">
-        <p className="text-zaklad leading-relaxed text-tlum">
-          {druh(i) === "opatreni" && cr
-            ? "Jde o oficiální opatření v ČR. Co přesně platí, je uvedeno v seznamu opatření na přehledu."
-            : "Tento záznam sám o sobě nezakládá žádné oficiální opatření v ČR. Co v Česku platí, se řídí úředními vyhláškami — aktuální stav je na přehledu."}
-          {" "}
-          <Link href="/#opatreni" className="odkaz">Oficiální opatření</Link>
-        </p>
+      <Blok ikona="uzivatel" nadpis="Co to znamená pro vás">
+        <Otazky otazky={otazkyUdalosti(i)} trida="divide-y divide-linka [&_dd]:max-w-[72ch]! [&>div]:py-5 [&>div:first-child]:pt-0" />
+        <p className="max-w-none border-t border-linka pt-4 text-drobne text-tlum">Odpovídáme my, ne úřad. <Link href="/#opatreni" className="odkaz">Co stát vyhlásil</Link></p>
         {/*
           Odkud záznam pochází, musí být vidět.
 
@@ -234,7 +232,7 @@ export function DetailObsah({ i, vse, opravy: vsechnyOpravy }: { i: Incident; vs
         Obojí jen vyplněné: prázdná šablona by tvrdila, že jsme se dívali.
       */}
       {i.dopadNaCr && i.kodZeme !== "CZ" && (
-        <Blok nadpis="Dopad na Česko" popis={`Ověřeno ${datumPraha(i.dopadNaCr.overeno)}. Říká, co dnes doloženě platí — ne co by mohlo být.`}>
+        <Blok ikona="vlajka" nadpis="Dopad na Česko" popis={`Ověřeno ${datumPraha(i.dopadNaCr.overeno)}.`}>
           <p className="flex items-center gap-2 text-zaklad font-bold text-inkoust">
             <span aria-hidden className={`h-[7px] w-[7px] shrink-0 rounded-full ${i.dopadNaCr.stav === "potvrzeny" ? "bg-akcent" : i.dopadNaCr.stav === "mozny" ? "bg-pozor" : "bg-klid"}`} />
             {i.dopadNaCr.stav === "potvrzeny" ? "Potvrzený dopad" : i.dopadNaCr.stav === "mozny" ? "Možný dopad" : "Momentálně žádný"}
@@ -248,7 +246,7 @@ export function DetailObsah({ i, vse, opravy: vsechnyOpravy }: { i: Incident; vs
       )}
 
       {i.praktickyDopad && (
-        <Blok nadpis="Co to znamená prakticky" popis={`Ověřeno ${datumPraha(i.praktickyDopad.overeno)}. Jen doložené body; kde údaj chybí, není tu.`}>
+        <Blok ikona="fajfka" nadpis="Co to znamená prakticky" popis={`Ověřeno ${datumPraha(i.praktickyDopad.overeno)}.`}>
           <dl className="grid gap-x-6 gap-y-3 text-male sm:grid-cols-2">
             {i.praktickyDopad.coJePotvrzeno.length > 0 && <div><dt className="stitek">Co je potvrzeno</dt><dd className="mt-0.5 text-tlum"><ul className="list-disc pl-4">{i.praktickyDopad.coJePotvrzeno.map((x) => <li key={x}>{x}</li>)}</ul></dd></div>}
             {(i.praktickyDopad.kde || i.praktickyDopad.odKdy) && <div><dt className="stitek">Kde a od kdy</dt><dd className="mt-0.5 text-tlum">{[i.praktickyDopad.kde, i.praktickyDopad.odKdy ? `od ${datumPraha(i.praktickyDopad.odKdy)}` : null].filter(Boolean).join(" · ")}</dd></div>}
@@ -263,7 +261,7 @@ export function DetailObsah({ i, vse, opravy: vsechnyOpravy }: { i: Incident; vs
         </Blok>
       )}
 
-      <Blok nadpis="Co zůstává nejasné" popis="Stejně důležité jako fakta. Sem patří i tvrzení bez potvrzení.">
+      <Blok ikona="otaznik" nadpis="Co se zatím neví">
         <Seznam polozky={i.neznameho} tlumene />
         {i.eskalacniSpousteče.length > 0 && (
           <details className="mt-3 group">
@@ -288,7 +286,7 @@ export function DetailObsah({ i, vse, opravy: vsechnyOpravy }: { i: Incident; vs
         nahlas jako o zhoršení; jinak vypadá, že se všechno jen kazí.
       */}
       {(i.deeskalacniSignaly.length > 0 || i.vykonal) && (
-        <Blok nadpis="Co situaci zlepšuje" popis="Doložené kroky a signály, které hodnocení drží dole nebo ho snižují.">
+        <Blok ikona="stit" nadpis="Co situaci zlepšuje">
           {i.vykonal && (
             <p className="mb-2 flex gap-2.5 text-zaklad leading-relaxed text-inkoust">
               <span className="mt-[3px] shrink-0 text-klid-text"><Ikona nazev="fajfka" velikost={13} tah={2.2} /></span>
@@ -306,29 +304,32 @@ export function DetailObsah({ i, vse, opravy: vsechnyOpravy }: { i: Incident; vs
       )}
 
       <Blok
+        ikona="dokument"
         nadpis="Zdroje"
-        popis={uredniZdroj(i) ? "Obsahuje úřední zdroj — orgán, který věc sám oznámil." : dolozeno(i) ? "Bez úředního zdroje. Média a agentury." : "Bez dohledatelného odkazu — proto nejvýš střední jistota."}
+        popis={uredniZdroj(i) ? "Je mezi nimi úřad, který věc sám oznámil." : dolozeno(i) ? "Média a agentury, úřední zdroj chybí." : "Bez dohledatelného odkazu — proto nejvýš střední jistota."}
       >
-        {i.zdroje.length ? <SeznamZdroju zdroje={i.zdroje} /> : <p className="text-zaklad text-tlum2">Zdroj chybí. Záznam se zobrazuje jen jako archivní.</p>}
+        {i.zdroje.length ? <ZdrojeDetailu zdroje={i.zdroje} /> : <p className="text-zaklad text-tlum2">Zdroj chybí. Záznam se zobrazuje jen jako archivní.</p>}
       </Blok>
 
-      <Blok nadpis="Historie aktualizací a oprav" popis="Co a kdy se v tomto záznamu změnilo. Opravy se nikdy nedělají potichu.">
-        {historie.length ? (
-          <ol className="space-y-2.5">
-            {historie.map((h, n) => (
-              <li key={n} className="flex flex-col gap-0.5 text-zaklad leading-relaxed sm:flex-row sm:gap-3">
-                <span className="cislice shrink-0 text-male text-tlum sm:w-[130px]">{datumCasPraha(h.kdy)}</span>
-                <span className={h.druh === "oprava" ? "text-pozor-text" : "text-tlum"}>{h.text}</span>
-              </li>
-            ))}
-          </ol>
-        ) : (
-          <p className="text-zaklad text-tlum2">Beze změn od zveřejnění.</p>
-        )}
-        <p className="mt-3 text-drobne text-tlum2">
-          Zveřejněno {datumCasPraha(i.aktualizovano)}
-        </p>
-      </Blok>
+      {/* Opravy se nedělají potichu, proto jejich počet stojí i u zavřeného seznamu. */}
+      <details className="group rounded-[20px] bg-plocha">
+        <summary className="flex max-w-none! min-h-[60px] cursor-pointer items-center gap-3 px-5 py-4 text-zaklad font-bold text-inkoust sm:px-7">
+          <Ikona nazev="dolu" velikost={14} tah={2.2} trida="text-tlum transition-transform group-open:rotate-180" />Změny a opravy
+          <span className="ml-auto text-right text-drobne font-normal text-tlum">{opravy.length > 0 && <span className="text-pozor-text">{opravy.length} {opravy.length === 1 ? "oprava" : opravy.length < 5 ? "opravy" : "oprav"} · </span>}naposledy {datumPraha(i.aktualizovano)}</span>
+        </summary>
+        <div className="px-5 pb-6 sm:px-7">
+          {historie.length ? (
+            <ol className="divide-y divide-linka">
+              {historie.map((h, n) => (
+                <li key={n} className="py-3.5 text-male leading-relaxed">
+                  <span className="block text-drobne text-tlum2">{datumCasPraha(h.kdy)}</span>
+                  <span className={h.druh === "oprava" ? "text-pozor-text" : "text-tlum"}>{h.text}</span>
+                </li>
+              ))}
+            </ol>
+          ) : <p className="text-male text-tlum2">Beze změn od zveřejnění.</p>}
+        </div>
+      </details>
     </div>
   );
 }

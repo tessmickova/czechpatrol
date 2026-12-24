@@ -99,7 +99,7 @@ export function usePrehledDne(v: VstupyPrehledu): PrehledDne {
   );
   const odpovedi: OdpovedDne[] = [
     { klic: "vystrahy", kotva: "vystrahy", ikona: "vystraha", otazka: kraj ? `Výstrahy, ${kraj.vNabidce}` : "Úřední výstrahy", ...vystrahyKratce(vystrahy, ted) },
-    { klic: "uredni", kotva: "opatreni", ikona: "vaha", otazka: "Opatření státu", ...uredniKratce(uredni) },
+    { klic: "uredni", kotva: "opatreni", ikona: "vaha", otazka: "Co stát vyhlásil", ...uredniKratce(uredni) },
     { klic: "sluzby", kotva: "sluzby", ikona: "elektrina", otazka: "Základní služby", ...sluzbyKratce(sluzby) },
   ];
   return { ted, snimek, kraj, klicKraje, vyberKraj, vystrahy, uredni, sluzby, online, odpovedi };

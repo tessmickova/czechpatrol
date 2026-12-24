@@ -1,7 +1,8 @@
 # Úvod jako tabule stavů
 
 Jak má úvodní stránka vypadat, co na ní musí být vidět za vteřinu, odkud bere
-data a co smí tvrdit. Platí od 23. 12. 2026, pořadí částí od 24. 12. Část 5 (box)
+data a co smí tvrdit. Platí od 23. 12. 2026, pořadí částí od 24. 12. večer: nahoře
+stojí pokyny úřadů, pod nimi tipy a teprve potom tabule s mapou. Část 5 (box)
 platí i pro ostatní stránky. Co má přijít dál, je v `docs/PREDANI-2026-12-24.md`.
 
 **Zadání provozovatelky (22.–23. 12. 2026), zkráceně:**
@@ -30,7 +31,7 @@ Z toho plyne jedno pravidlo: **stav se ukazuje, text ho jen doplňuje.**
 | Co je v Česku nejvážnější a jak to je teď? | **verdikt**: událost, kdy se stala, současný stav | nejzávažnější doložená událost za 14 dní |
 | Jak moc? | **stupnice** o čtyřech dílech: nízká, střední, vysoká, vážná; „Naše hodnocení: 3. stupeň ze 4“ | závažnost té události |
 | Kde dalšího se něco děje? | **mapa**: vlajka a jméno země, ikona oblasti, barva míry | doložené události za 14 dní |
-| Co mám udělat? | **červené tlačítko** Co mám dělat? | návody a tísňová čísla |
+| Co mám udělat? | **úplně nahoře**: kroky podle situace | pokyny úřadů (`src/lib/pokyny.ts`) |
 | Funguje elektřina, palivo, banky? | **ikony služeb** hned pod tabulí | hlášení úřadů a provozovatelů |
 
 Teprve potom události, návody a zbytek. Co na žádnou otázku neodpovídá, na úvod
@@ -41,37 +42,76 @@ nepatří.
 ## 2. Kostra úvodu
 
 ```
- TELEFON (390 × 844)               POČÍTAČ (od 1024 px)
- ┌─────────────────────────┐       ┌─────────────────────────────────────────────┐
- │ Přehled namísto paniky  │       │ Přehled namísto paniky                 datum│
- ├─────────────────────────┤       ├─────────────────────────────┬───────────────┤
- │ Nejvážnější v Česku …   │       │ Nejvážnější v Česku …       │ ◔ Kyberútoky  │
- │ KYBERÚTOK NA VNITRO     │       │ KYBERÚTOK NA VNITRO         │ ◔ Energie     │
- │ Stalo se 10. 12. …      │       │ Stalo se 10. 12. …          ├───────┬───────┤
- │ ▬▬ ▬▬ ▬▬ ··  3. ze 4    │       │ ▬▬ ▬▬ ▬▬ ··  mapa Evropy    │Výbuchy│ Drony │
- │      mapa Evropy        │       │              s vlajkami     │Vojsko │Počasí │
- ├─────────────────────────┤       │                             ├───────┴───────┤
- │ [Co mám dělat?] [Odběr] │       │ aktualizováno dnes 9:00     │ [Co dělat?][…]│
- ├─────────────────────────┤       ├─────────────────────────────┴───────────────┤
- │ Služby v Česku (ikony)  │       │ Služby v Česku (8 ikon)     │ Opatření státu│
- │ Mimořádná opatření      │       ├─────────────────────────────┴───────────────┤
- ├─────────────────────────┤       │ Úřední výstrahy (jen když platí)            │
- │ Závažnost podle oblastí │       ├─────────────────────────────┬───────────────┤
- │ Úřední výstrahy         │       │ Události                    │ Co mít doma   │
- │ Události                │       ├─────────────────────────────┴───────────────┤
- │ Co mám dělat, 112       │       │ Co mám dělat: 112 · 150 · 155 · 158 · návody│
- │ Co mít doma připravené  │       ├─────────────────────────────────────────────┤
- │ Pozor na podvody        │       │ Pozor na podvody (tři pravidla vedle sebe)  │
- │ Kam dál                 │       │ Kam dál                                     │
- └─────────────────────────┘       └─────────────────────────────────────────────┘
+ pruhy (jen když platí)   starý přehled · vyhlášené opatření · mimořádný signál
+ PRÁVĚ TEĎ                červené „Něco se děje? Co dělat“ · zprávy · služby · počasí
+ VERDIKT, dvě zprávy      | MAPA s počtem nových událostí a filtrem oblastí na kraji
+ ÚŘEDNÍ VÝSTRAHY          | jen když platí
+ ------------------------------------------------------------------
+ CO DĚLAT, KDYŽ SE NĚCO STANE
+ 12 situací + 4 odkazy    | PLAKÁT: název, 3–4 kroky s piktogramem, zdroj
+ kdy volat a kdy ne       | 112 · 150 · 155 · 158
+ KALKULAČKA ODOLNOSTI     | PRŮVODCE PŘIPRAVENOSTÍ: dvě karty s pohyblivým obrázkem
+ OTÁZKA DNE               | JAK JE U VÁS: anonymní součty po krajích
+ UDÁLOSTI, filtry a seznam              | SLUŽBY · OPATŘENÍ STÁTU · PODVODY
+ BUĎTE PŘIPRAVENI         kolik už mám · čtyři zásoby k odškrtnutí · tipy
+ KAM DÁL                  čtyři odkazy
 ```
 
-Pořadí odpovídá pořadí otázek: co se děje, funguje to, co se stalo a co s tím.
-Zprávy mají na úvodu **jediné místo**, seznam Události. Dvě sekce zpráv v různém
-zarovnání (do 24. 12. 2026) se četly jako dva weby. Nad tabulí se objeví jen tři
-pruhy: vyhlášené opatření, starý přehled a mimořádný signál vyhodnocený redakcí.
+**Domovská obrazovka tabletu** (24. 12. 2026, provozovatelka: „větší piktogramy
+a spíše uspořádané jako na tabletu, praktičtější a zajímavější rozložení“):
 
-**V kódu** je pořadí mapa, tlačítka, oblasti, podrobnosti, služby. Na telefonu
+- vše, na co se klepe kvůli stavu nebo návodu, je dlaždice `.app`: velký piktogram,
+  pod ním jméno, případně stav. Jiný tvar dlaždice se nezavádí,
+- piktogramy jsou vlastní plná sada `src/components/piktogram.tsx`: tělo barvou
+  textu, podstatná část červeně, přeškrtnutí znamená „tohle ne“ nebo „nejde to“.
+  Tenké ikony (`ikony.tsx`) zůstávají pro ovládání a malé velikosti,
+- **plakát s kroky je jediná plocha v opačných barvách**; barvu má i vybraná
+  dlaždice, aby bylo vidět, co patří k sobě,
+- kde nic není, je piktogram šedý; barvu a odznak `!` má jen to, u čeho něco je,
+- pod kroky jsou nejvýš tři tlačítka (`akce-pokynu.tsx`): **Co naladit** (jediné červené),
+  **Kontakty v krizi**, **Co dál** se vším ostatním, co web umí; **Nákup** na Rohlíku má tlačítko
+  jen tam, kde jde proud a úřady neříkají zůstat uvnitř nebo odejít, jinak stojí v Co dál
+  s poznámkou „až nebezpečí pomine“ (`src/lib/kontakty-krize.ts`, hlídá test),
+- Kontakty v krizi neobsahují tísňová čísla; ta stojí zvlášť a mají zůstat volná,
+- na telefonu klepnutí na situaci posune stránku ke krokům,
+- odškrtnuté zásoby sdílejí úložiště se seznamy na `/odolnost/` (`seznamy-mam.ts`)
+  a neopouštějí zařízení. Počítadlo netvrdí, že je domácnost připravená,
+- verdikt stojí vedle mapy, ne na ní.
+- **první je dění, ne pokyny** (24. 12. 2026, provozovatelka: „nechceme působit jako další
+  úřední web“). Mapa s hlavními zprávami stojí hned pod lištou Právě teď, pokyny pod ní.
+  V nouzi k nim vede červené tlačítko nahoře; při mimořádném signálu jdou pokyny první samy,
+- monitoring a rozcestník mají dlaždice na šířku (`.radek`), aby se vešly vedle událostí,
+- slovo „Mapa“ samo nic neřeklo (provozovatelka, 24. 12. 2026): odkaz na ni v dlaždicích je její zmenšenina
+  a kolečko s počtem událostí za 24 hodin (`nove.ts`). Není to počet nepřečtených,
+- poslední řada dlaždic vede na mapu, zprávy, služby a přípravu; má o odstín světlejší plochu,
+- velké karty (`velke-karty.tsx`) vyprávějí obrázkem: zásoby docházejí a okna hasnou, věci se odškrtnou
+  a štít se zavře. Výšky sloupců nic neměří, proto u nich nejsou čísla; nic neblikne,
+- **provozovatelka nemoderuje**: nic, co by někdo musel denně schvalovat nebo psát, na web nepatří.
+  Hlas lidí jsou jen hotové odpovědi (`api/src/soucty.ts`); siréna ani útok v nabídce nejsou,
+  kvůli falešnému poplachu. Kraj pod prahem se neukáže a čísla nevstupují do hodnocení,
+- otázka dne stojí jen na doložených kampaních a vynechaný den nic nemaže,
+- `/tyden/` se skládá sám a musí se vytisknout na jednu A4,
+- fakt záznamu „V Česku: …“ má před dvojtečkou, čeho se týká; detail z toho udělá nadpis bodu,
+- **otázky, které zůstanou v hlavě** (`src/lib/otazky.ts`): odpověď začíná jasným slovem,
+  pak nejvýš dvě věty. Jedna stojí u verdiktu, tři u každé situace a tři v detailu události,
+- mezery jsou tři: 12 px dlaždice, 24/32 px skupiny, 56/88 px mezi částmi (`uvod.tsx`),
+- řádek Právě teď nic nového netvrdí, jen opakuje stav části, na kterou vede.
+
+Zadání provozovatelky z 24. 12. 2026: nahoře, co dělat, když se něco stane
+(konkrétní pokyny úřadů), pod tím mapa a zbytek; tipy od téhož dne až pod zprávami. Body jako na
+billboardu, žádná zbytečná slova, kompaktně, ale ne natěsnaně.
+
+**Pokyny a tipy se nemíchají.** V pokynech stojí jen to, co říká úřad, zkráceně
+a s odkazem hned pod kroky; krok má jednu krátkou větu a nejvýš pár slov k tomu.
+Nová situace potřebuje úřední zdroj, jinak patří do tipů. Tipy říkají, že je vybírá AI.
+
+**K volání nevyzýváme.** Tísňové linky mají v krizi zůstat volné: čísla stojí až pod
+kroky, bez červené plochy, a vedle nich, kdy volat a kdy ne. Situace myslí hlavně na
+mimořádné události v bezpečnosti Česka, výpadky jdou až po nich.
+
+Zprávy mají na úvodu **jediné místo**, seznam Události.
+
+**V kódu** tabule je pořadí mapa, odběr, oblasti, podrobnosti, služby. Na telefonu
 posune služby nahoru CSS; čtečka i klávesnice jdou všude stejnou cestou.
 
 **První návštěva.** Lišta souhlasu s měřením přijede až po šesti vteřinách.
@@ -105,7 +145,7 @@ NATO podle článku 4, událost aspoň střední závažnosti, nižší výstrah
 ### Oblasti
 
 Pět oblastí a počasí: **Kyberútoky, Výbuchy a sabotáže, Drony, Vojsko a hranice,
-Energie.** Jmenují se stejně na dlaždici, v podrobnostech i v metodice. V kódu
+Energie.** Jmenují se stejně ve filtru mapy, v podrobnostech i v metodice. V kódu
 jsou to fronty (`src/lib/uvod/fronty.ts`), na webu nikdy. Čtenáři je vysvětluje
 `/metodika/#fronty`.
 
@@ -147,8 +187,12 @@ Vlajka říká, **kde** se to stalo, dřív než si to člověk přečte. Je to 
 - **Žádný paprsek, kruhy ani terč.** Kolem Česka vypadaly jako zaměřovač. Radar
   zůstává jen ve značce. Vojsko má ikonu hranice, ne tanku.
 - Česko je na mapě vždycky, i když se ho vybraná oblast netýká.
-- Klepnutí na značku nebo na dlaždici udělá totéž: rozsvítí země té oblasti
-  a otevře podrobnosti; událost země, na kterou se kleplo, je první. Escape je
+- **Oblasti jsou filtr na kraji mapy, ne dlaždice pod ní** (provozovatelka,
+  24. 12. 2026: „zbytečně se to ukazuje pod mapou“). Na počítači sloupek pěti ikon
+  vlevo, na telefonu pruh ve stejném rámu. Klepnutí ukáže jen země té oblasti,
+  druhé klepnutí vrátí všechny. Jméno a míra vybrané oblasti stojí u filtru.
+  Počasí ve filtru není: má dlaždici nahoře a výstrahy vlastní část.
+- Podrobnosti otevře klepnutí na značku nebo „Podrobnosti“ u filtru; událost země, na kterou se kleplo, je první. Escape je
   zavře a vrátí klávesnici, odkud přišla.
 
 ### Události
@@ -421,6 +465,12 @@ jediného souboru jen z prohlížečového kódu. Nová komponenta ho rozbije, k
 přitáhne čtení souborů z disku nebo obrázek, který neumí vložit; proto patří ke
 kontrole, i když ho web sám nepotřebuje.
 
+Snímky v několika šířkách naráz, s kontrolou přetečení a chyb:
+
+```bash
+node nastroje/snimky.mjs / /udalosti/ --sirky=320,390,820,1366   # nebo --svetly
+```
+
 A očima, na sestaveném webu:
 
 - [ ] Ukaž první obrazovku telefonu někomu, kdo web nezná, na jednu vteřinu. Umí
@@ -462,7 +512,7 @@ nahradit neumí; návrh na něj je v části 10.
 | „Hlášení: palivo“ | za jménem hned stojí, jak to je: „Čerpací stanice měly paliva dost“ |
 | deset dílků stupnice vedle „3. stupeň ze 4“ | čtyři díly |
 | tatáž událost s jiným datem v novinkách a v seznamu | jeden tvar řádku, datum události |
-| web vypadal jako státní | „Nezávislý web“ v první větě a v titulku stránky |
+| web vypadal jako státní | „Soukromý web, ne státní. Jak vzniká“ v první větě i na telefonu; místo „řiďte se pokyny“ říká, co udělat a proč (24. 12.) |
 | tatáž zpráva ve verdiktu, v dlaždici i v novinkách | dlaždice ji neopakuje, novinky na úvodu od 24. 12. nejsou |
 
 ### Stav úvodu před první přestavbou (změřeno 22. 12. 2026)
@@ -507,8 +557,8 @@ Znění ověřeno přes vyhledávač 22. 12. 2026, ne přímým čtením stráne
 | Úřední stav v Česku, Dodávky a služby, Výpadky úřadů | světla „Služby v Česku“ a „Mimořádná opatření státu“ |
 | Signály z médií, Na hranicích, Mezinárodní vody (tři sloupce) | Události s přepínačem (`src/lib/uvod/radky.ts`) |
 | Co je nového (jen 23. 12. 2026) | Události; na jeho místě jsou ikony služeb |
-| Co naladit, scénáře | ikony v „Co mám dělat“ |
-| Tipy k přípravě, AI radí | Co mít doma připravené |
+| Co naladit, scénáře | rozbalení pod kroky v „Co dělat“; nemocnice a obchody v tipech |
+| Tipy k přípravě, AI radí | Další tipy |
 | Zásahy složek | stránka Události |
 | Co se změnilo | stránka Vývoj |
 | Karusel manipulací, Zapojit se | jejich vlastní stránky, vede na ně rozcestník |
@@ -526,7 +576,7 @@ Ukazatel „Situace teď“ (`src/components/situace-ted.tsx`) zůstává skryt�
 | `src/components/uvod/uvod.tsx` | skladba stránky |
 | `src/components/uvod/tabule.tsx`, `tabule.module.css` | verdikt, mapa, oblasti, podrobnosti |
 | `src/components/uvod/stav-ceska.tsx` | světla služeb a státu s podrobnostmi |
-| `src/components/uvod/co-delat.tsx` | tísňová čísla a návody |
+| `src/components/uvod/co-delat.tsx`, `src/lib/pokyny.ts` | tísňová čísla a pokyny úřadů; znění a zdroje |
 | `src/components/uvod/udalosti.tsx` | seznam Události |
 | `src/components/uvod/priprava.tsx`, `podvody.tsx`, `kam-dal.tsx` | příprava, podvody, rozcestník |
 | `src/lib/uvod/fronty.ts` | oblasti: míra, země na mapě, událost jednou větou |

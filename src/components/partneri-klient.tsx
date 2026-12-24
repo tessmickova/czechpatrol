@@ -35,8 +35,7 @@ export function PartneriFormular() {
   if (!KONTAKTY_PRIJIMAME) {
     return (
       <Hlaska typ="info">
-        Poptávky začneme přijímat, jakmile na web doplníme kontakt provozovatele — bez něj nesmíme ukládat kontaktní údaje.
-        Formulář tu pak bude hned funkční.
+        Poptávky teď nepřijímáme.
       </Hlaska>
     );
   }

@@ -1,19 +1,33 @@
 "use client";
 
 import { useState } from "react";
-import { API_URL, KOMUNITA, KONTAKTY_PRIJIMAME, TIPY_MAIL, UCTY_ZAPNUTE } from "@/config/web";
+import { API_URL, KONTAKTY_PRIJIMAME, TIPY_MAIL, UCTY_ZAPNUTE } from "@/config/web";
 import { Hlaska, POLE, Popisek, TLACITKO_AKCENT, TLACITKO_TICHE } from "./formulare";
 import { Ikona } from "./ikony";
 
 /*
-  „Chybí tu nějaká událost?“
+  Napište nám (24. 12. 2026): jeden formulář na chybu, chybějící událost,
+  nápad i cokoli jiného. Druh jde na začátek textu („[Chyba] …“), takže ho
+  správa vidí bez změny databáze. Odpověď poslat nejde (kontakty nepřijímáme),
+  a web to řekne předem, ať na ni nikdo nečeká.
 
   Formulář bez účtu. S API se hlášení uloží pro správce; bez API se
   otevře e-mail. Kontakt je dobrovolný — kdo ho nechá prázdný, hlásí
   anonymně. Nic z toho se nezveřejní automaticky.
 */
-export function Nahlaseni() {
-  const [otevreno, setOtevreno] = useState(false);
+type Druh = "chyba" | "udalost" | "napad" | "jine";
+const DRUHY: Record<Druh, { nazev: string; popis: string; vzor: string; odkaz: string }> = {
+  chyba: { nazev: "Chyba na webu", popis: "Co je špatně", vzor: "Co je špatně a jak to má být správně.", odkaz: "Adresa stránky nebo zdroj" },
+  udalost: { nazev: "Chybí událost", popis: "Co se stalo, kde a kdy", vzor: "Datum, místo, co se stalo, kdo to oznámil.", odkaz: "Odkaz na zdroj, nejlépe úřad nebo policii" },
+  napad: { nazev: "Nápad", popis: "Co by tu mělo být", vzor: "Co vám tu chybí a k čemu by to bylo.", odkaz: "Odkaz, kde to někdo dělá dobře" },
+  jine: { nazev: "Něco jiného", popis: "O co jde", vzor: "Napište to vlastními slovy.", odkaz: "Odkaz" },
+};
+
+/** `rovnou` = formulář je hned otevřený (stránka Zapojit se); jinak ho otevře tlačítko. */
+export function Nahlaseni({ rovnou = false, vychozi = "udalost" }: { rovnou?: boolean; vychozi?: Druh }) {
+  const [otevreno, setOtevreno] = useState(rovnou);
+  const [druh, setDruh] = useState<Druh>(vychozi);
+  const d = DRUHY[druh];
   const [popis, setPopis] = useState("");
   const [odkaz, setOdkaz] = useState("");
   const [jmeno, setJmeno] = useState("");
@@ -25,14 +39,14 @@ export function Nahlaseni() {
 
   const mailto = () => {
     const telo = [popis, odkaz && `Odkaz na úřední zdroj: ${odkaz}`, jmeno && `Jméno: ${jmeno}`, telefon && `Telefon: ${telefon}`].filter(Boolean).join("\n\n");
-    return `mailto:${TIPY_MAIL}?subject=${encodeURIComponent("CzechPatrol: chybějící událost")}&body=${encodeURIComponent(telo)}`;
+    return `mailto:${TIPY_MAIL}?subject=${encodeURIComponent(`CzechPatrol: ${d.nazev}`)}&body=${encodeURIComponent(telo)}`;
   };
 
   const odesli = async (e: React.FormEvent) => {
     e.preventDefault();
     setStav(null);
     if (popis.trim().length < 20) {
-      setStav({ typ: "chyba", text: "Popište prosím, co chybí — aspoň pár vět." });
+      setStav({ typ: "chyba", text: "Napište prosím aspoň jednu celou větu." });
       return;
     }
     if (!UCTY_ZAPNUTE) {
@@ -45,11 +59,11 @@ export function Nahlaseni() {
       const r = await fetch(`${API_URL}/tipy`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ popis, odkaz, jmeno, email, telefon, past }),
+        body: JSON.stringify({ popis: `[${d.nazev}] ${popis.trim()}`, odkaz, jmeno, email, telefon, past }),
       });
       const data = (await r.json().catch(() => ({}))) as { chyba?: string };
       if (!r.ok) throw new Error(data.chyba ?? "Nepovedlo se odeslat.");
-      setStav({ typ: "ok", text: KONTAKTY_PRIJIMAME ? "Díky. Hlášení máme, správce ho projde. Pokud jste nechali kontakt, ozveme se jen v případě dotazu." : "Díky. Hlášení máme, správce ho projde." });
+      setStav({ typ: "ok", text: KONTAKTY_PRIJIMAME ? "Díky, zpráva dorazila. Ozveme se, jen když se budeme potřebovat zeptat." : "Díky, zpráva dorazila." });
       setPopis(""); setOdkaz(""); setJmeno(""); setEmail(""); setTelefon("");
     } catch (err) {
       setStav({ typ: "chyba", text: err instanceof Error ? err.message : "Nepovedlo se odeslat." });
@@ -59,29 +73,30 @@ export function Nahlaseni() {
   };
 
   return (
-    <div className="mt-6 flex flex-col items-center">
-      <button
+    <div className={rovnou ? "" : "mt-6 flex flex-col items-center"}>
+      {!rovnou && <button
         type="button"
         onClick={() => setOtevreno((x) => !x)}
         aria-expanded={otevreno}
         className={`${otevreno ? TLACITKO_TICHE : TLACITKO_AKCENT}`}
       >
-        <Ikona nazev="plus" velikost={14} tah={2.2} /> Chybí tu nějaká událost? Napište nám
-      </button>
+        <Ikona nazev="plus" velikost={14} tah={2.2} /> Chybí tu něco? Napište nám
+      </button>}
 
       {otevreno && (
-        <form onSubmit={odesli} className="sklo mt-4 w-full max-w-[720px] rounded-[18px] p-5 sm:p-6">
-          <div className="stitek mb-1 !text-akcent">Hlášení události</div>
-          <p className="mb-4 text-zaklad leading-relaxed text-tlum">
-            Nejlepší je odkaz na úřad: policie, vláda, NATO, EU. Bez zdroje záznam nezveřejníme, ale dohledáme ho.{KONTAKTY_PRIJIMAME ? " Kontakt je dobrovolný, po roce ho smažeme." : " Hlášení je anonymní — kontakt zatím nepřijímáme."}
-          </p>
+        <form onSubmit={odesli} className={`w-full max-w-[720px] rounded-[20px] bg-plocha p-5 text-left sm:p-6 ${rovnou ? "" : "mt-4"}`}>
+          <div role="radiogroup" aria-label="O co jde" className="mb-5 grid grid-cols-2 gap-2 sm:grid-cols-4">
+            {(Object.keys(DRUHY) as Druh[]).map((k) => (
+              <button key={k} type="button" role="radio" aria-checked={k === druh} onClick={() => setDruh(k)} className={`min-h-[48px] rounded-[14px] border px-2 text-male font-bold leading-tight ${k === druh ? "border-inkoust bg-inkoust text-papir" : "border-linka text-inkoust hover:border-inkoust"}`}>{DRUHY[k].nazev}</button>
+            ))}
+          </div>
           <div className="space-y-4">
             <div>
-              <Popisek pro="tip-popis">Co se stalo, kde a kdy</Popisek>
-              <textarea id="tip-popis" required value={popis} onChange={(e) => setPopis(e.target.value)} rows={4} className={POLE} placeholder="Datum, místo, co se stalo, kdo to oznámil." />
+              <Popisek pro="tip-popis">{d.popis}</Popisek>
+              <textarea id="tip-popis" required value={popis} onChange={(e) => setPopis(e.target.value)} rows={4} maxLength={1900} className={POLE} placeholder={d.vzor} />
             </div>
             <div>
-              <Popisek pro="tip-odkaz">Odkaz na oficiální web</Popisek>
+              <Popisek pro="tip-odkaz">{d.odkaz} (nepovinné)</Popisek>
               <input id="tip-odkaz" type="url" value={odkaz} onChange={(e) => setOdkaz(e.target.value)} className={POLE} placeholder="https://" />
             </div>
             {KONTAKTY_PRIJIMAME && (
@@ -105,12 +120,9 @@ export function Nahlaseni() {
             {stav && <Hlaska typ={stav.typ}>{stav.text}</Hlaska>}
             <div className="flex flex-wrap items-center gap-3">
               <button type="submit" disabled={odesila} className={TLACITKO_AKCENT}>
-                <Ikona nazev="odeslat" velikost={14} tah={2} /> {odesila ? "Odesílám…" : UCTY_ZAPNUTE ? "Odeslat správci" : TIPY_MAIL ? "Odeslat e-mailem" : "Odeslat"}
+                <Ikona nazev="odeslat" velikost={14} tah={2} /> {odesila ? "Odesílám…" : UCTY_ZAPNUTE ? "Odeslat" : TIPY_MAIL ? "Odeslat e-mailem" : "Odeslat"}
               </button>
-              {KOMUNITA.diskuse && (
-                <a href={KOMUNITA.diskuse} target="_blank" rel="nofollow noopener noreferrer" className="text-male text-tlum underline underline-offset-4 hover:text-inkoust">
-                </a>
-              )}
+              <p className="min-w-0 flex-1 basis-[240px] text-drobne leading-snug text-tlum">{KONTAKTY_PRIJIMAME ? "Kontakt je dobrovolný, po roce ho smažeme." : "Anonymně. Odpovědět nemůžeme, proto sem nepište jméno, telefon ani e-mail."}</p>
             </div>
           </div>
         </form>

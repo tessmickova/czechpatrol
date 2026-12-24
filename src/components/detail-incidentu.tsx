@@ -31,7 +31,7 @@ export function DetailIncidentu({ slug }: { slug: string }) {
       </div>
       {i.ukazka && <div className="mb-3"><OdznakUkazky /></div>}
       <HlavickaDetailu i={i} vse={incidenty()} velka />
-      <div className="mt-8"><DetailObsah i={i} vse={incidenty()} opravy={opravy()} /></div>
+      <div className="mt-3 sm:mt-4"><DetailObsah i={i} vse={incidenty()} opravy={opravy()} /></div>
       {souvisejici.length > 0 && <div className="mt-10 overflow-x-auto"><GrafSouvislosti stred={i} souvisejici={souvisejici} /></div>}
       <CoDal bez="/udalosti/" />
     </article>

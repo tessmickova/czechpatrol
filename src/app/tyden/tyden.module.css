@@ -1,0 +1,32 @@
+/* Týden na jedné stránce: obrazovka jako list, tisk na jednu A4 (černobíle to řeší .letak v globals.css). */
+.list { padding: 24px; border-radius: 24px; background: var(--color-plocha); color: var(--color-inkoust); }
+.list p, .list li, .pata { max-width: none; }
+.hlava { padding-bottom: 20px; border-bottom: 1px solid var(--color-linka); }
+.znacka { font-size: 14px; font-weight: 700; color: var(--color-akcent); }
+.hlava h1 { margin: 6px 0; font-size: clamp(28px, 6vw, 42px); font-weight: 700; line-height: 1.05; letter-spacing: -0.035em; }
+.hlava p:last-child { color: var(--color-tlum); }
+.cisla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 22px 0; }
+.cisla > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 4px; }
+.cisla dd { font-size: 40px; font-weight: 700; line-height: 1; letter-spacing: -0.04em; }
+.cisla dt { font-size: 14px; line-height: 1.3; color: var(--color-tlum); }
+.list h2 { margin: 12px 0 10px; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+.udalosti > li { display: grid; grid-template-columns: 38px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--color-linka); break-inside: avoid; }
+.udalosti a { font-size: 17px; font-weight: 700; line-height: 1.3; }
+.udalosti a:hover { text-decoration: underline; }
+.udalosti p { margin-top: 4px; font-size: 15px; line-height: 1.45; }
+.stupen { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; font-size: 18px; font-weight: 700; background: var(--color-plocha2); }
+.list .popis { font-size: 14px; color: var(--color-tlum); }
+.dva { display: grid; gap: 8px 32px; margin-top: 12px; }
+.dva li { padding: 7px 0; font-size: 15px; line-height: 1.45; }
+.pata { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--color-linka); font-size: 13px; line-height: 1.5; color: var(--color-tlum); }
+@media (min-width: 640px) { .list { padding: 44px 48px; } .dva { grid-template-columns: 1fr 1fr; } }
+@media print {
+  @page { size: A4; margin: 12mm; }
+  .list { padding: 0; border-radius: 0; break-after: auto; }
+  .hlava { padding-bottom: 8px; } .hlava h1 { font-size: 26px; }
+  .cisla { padding: 10px 0; } .cisla dd { font-size: 26px; } .cisla dt { font-size: 11px; }
+  .list h2 { margin: 8px 0 4px; font-size: 15px; }
+  .udalosti > li { padding: 7px 0; } .udalosti a { font-size: 13px; } .udalosti p, .dva li { font-size: 11.5px; } .list .popis { font-size: 10.5px; }
+  .stupen { width: 28px; height: 28px; font-size: 14px; border: 1px solid #000; }
+  .dva { grid-template-columns: 1fr 1fr; } .pata { margin-top: 10px; padding-top: 8px; font-size: 10px; }
+}

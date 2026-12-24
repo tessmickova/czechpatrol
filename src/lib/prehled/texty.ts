@@ -145,7 +145,7 @@ export function textVystraha(p: ParametryHlavniho) {
     nadpis: p.vystrahy.length === 1
       ? `Platí oficiální výstraha pro ${oblastProKoho(p.lokalita)}: ${v.titulek}`
       : `Pro ${oblastProKoho(p.lokalita)} platí ${p.vystrahy.length} oficiální výstrahy. Nejnovější: ${v.titulek}`,
-    veta: `Vydal: ${v.vydavatel ?? "vydavatel neuveden"}. ${textPlatnosti(v, p.ted)}. Území: ${textUzemi(v)}. Řiďte se zněním u vydavatele.`,
+    veta: `Vydal: ${v.vydavatel ?? "vydavatel neuveden"}. ${textPlatnosti(v, p.ted)}. Území: ${textUzemi(v)}. Platí znění u vydavatele.`,
   };
 }
 
@@ -155,7 +155,7 @@ export function textVystrahaCast(p: ParametryHlavniho) {
   const mista = mistaVKraji(v, p.lokalita);
   return {
     nadpis: `Platí oficiální výstraha pro část ${oblastCeho(p.lokalita)}: ${v.titulek}`,
-    veta: `Vydal: ${v.vydavatel ?? "vydavatel neuveden"}. ${textPlatnosti(v, p.ted)}. Místa podle vydavatele: ${vycet(mista)}. Řiďte se zněním u vydavatele.`,
+    veta: `Vydal: ${v.vydavatel ?? "vydavatel neuveden"}. ${textPlatnosti(v, p.ted)}. Místa podle vydavatele: ${vycet(mista)}. Platí znění u vydavatele.`,
   };
 }
 

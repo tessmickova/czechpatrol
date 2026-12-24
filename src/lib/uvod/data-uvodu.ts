@@ -8,6 +8,7 @@ import { KONFIGURACE_CERSTVOSTI, snimekPrehledu } from "../prehled/data";
 import { frontyUdalosti, vOkneFront, zemeNaMape, type UdalostFronty } from "./fronty";
 import mapaEvropy from "./mapa-evropy.json";
 import type { VstupyPrehledu } from "./klient";
+import { otazkyUdalosti, vCeskuDopadlo } from "../otazky";
 import type { KlicSluzby, SluzbaVstup, SouvislostVstup, VypadekVstup } from "./sluzby-uvodu";
 import type { SkupinaUredni, UredniVstup } from "./uredni";
 
@@ -112,7 +113,8 @@ export function udalostiFront(ted: number): UdalostFronty[] {
       return {
         slug: i.slug, titulek, kodZeme: i.kodZeme, zeme: i.zeme, kdy: kdyZjisteno(i), stalo: i.datumUdalosti, uroven: i.zavaznost,
         fronty: frontyUdalosti({ kategorie: i.kategorie, titulek, sluzby: i.sluzby }),
-        vCesku: i.kodZeme === "CZ" || zasahlo.includes("CZ") || i.dopadNaCr?.stav === "potvrzeny",
+        vCesku: vCeskuDopadlo(i),
+        ...(vCeskuDopadlo(i) ? { otazka: otazkyUdalosti(i)[0] } : {}),
         zasahlo: [...new Set([i.kodZeme, ...zasahlo])],
         ...(i.kodZeme === "RU" && /kaliningrad/i.test(i.zeme) ? { misto: "KGD" } : {}),
         ...(i.kodZeme !== "CZ" && zasahlo.includes("CZ") ? { dopad: i.fakta.find((f) => /^V Česku\b/.test(f)) } : {}),
