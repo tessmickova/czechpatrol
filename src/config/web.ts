@@ -269,7 +269,7 @@ export const POMOCNIK = [
   {
     nazev: "Hasičský záchranný sbor ČR",
     popis: "Ochrana obyvatelstva, varování, co dělat při mimořádné události.",
-    url: "https://www.hzscr.cz/",
+    url: "https://www.hzscr.gov.cz/",
   },
   {
     nazev: "Ministerstvo vnitra",

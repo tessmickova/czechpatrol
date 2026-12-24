@@ -187,7 +187,7 @@ export function DetailObsah({ i, vse, opravy: vsechnyOpravy }: { i: Incident; vs
 
       <Blok ikona="uzivatel" nadpis="Co to znamená pro vás">
         <Otazky otazky={otazkyUdalosti(i)} trida="divide-y divide-linka [&_dd]:max-w-[72ch]! [&>div]:py-5 [&>div:first-child]:pt-0" />
-        <p className="max-w-none border-t border-linka pt-4 text-drobne text-tlum">Naše odpovědi, ne pokyn úřadu. Co vyhlásil stát: <Link href="/#opatreni" className="odkaz">opatření státu</Link></p>
+        <p className="max-w-none border-t border-linka pt-4 text-drobne text-tlum">Odpovídáme my, ne úřad. <Link href="/#opatreni" className="odkaz">Co stát vyhlásil</Link></p>
         {/*
           Odkud záznam pochází, musí být vidět.
 

@@ -72,7 +72,7 @@ export default function Tyden() {
             {probiha.length > 0 && <div><h2>Manipulace, které běží</h2><ul>{probiha.slice(0, 3).map((k) => <li key={k.slug}>{k.nazev}</li>)}</ul></div>}
           </div>
         )}
-        <div className={t.pata}>Nezávislý web, ne úřad ani varovný systém. Závažnost 1–10 je naše hodnocení. {nepotvrzene().length > 0 && "Nepotvrzené zprávy tu nejsou. "}Zdroje ke každé události: {WEB.url.replace("https://", "")}/tyden. Sestaveno {datumCasPraha(new Date(ted).toISOString())}.</div>
+        <div className={t.pata}>Soukromý web, ne úřad ani varovný systém. Závažnost 1–10 je naše hodnocení. {nepotvrzene().length > 0 && "Nepotvrzené zprávy tu nejsou. "}Zdroje ke každé události: {WEB.url.replace("https://", "")}/tyden. Sestaveno {datumCasPraha(new Date(ted).toISOString())}.</div>
       </article>
     </div>
   );

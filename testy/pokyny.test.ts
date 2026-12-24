@@ -6,7 +6,7 @@ import { SCENARE_KRIZE } from "../src/lib/scenare-krize";
   Pokyny nahoře na úvodu (24. 12. 2026). Smí tam být jen to, co říká úřad,
   a musí se to dát přečíst za vteřinu.
 */
-const URADY = /^https:\/\/(www\.72h\.gov\.cz|hzscr\.gov\.cz|policie\.gov\.cz|sujb\.gov\.cz)\//;
+const URADY = /^https:\/\/(www\.72h\.gov\.cz|www\.hzscr\.gov\.cz|policie\.gov\.cz|sujb\.gov\.cz)\//;
 
 describe("pokyny úřadů", () => {
   it("mají jedinečné klíče", () => expect(new Set(POKYNY.map((p) => p.klic)).size).toBe(POKYNY.length));

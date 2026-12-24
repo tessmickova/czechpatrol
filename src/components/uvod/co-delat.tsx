@@ -51,7 +51,7 @@ export function CoDelat({ kraj, onKraj, dalsi }: { kraj: string | null; onKraj: 
   return (
     <section id="co-delat" aria-labelledby="co-delat-nadpis" className="scroll-mt-[92px]">
       <h2 id="co-delat-nadpis" className="text-[clamp(23px,6.7vw,44px)] font-bold leading-[1.02] tracking-[-0.045em] text-inkoust [text-wrap:balance]">Co dělat, když se něco stane</h2>
-      <p className="mt-1.5 max-w-none text-male leading-snug text-tlum">Pokyny úřadů ve zkratce. Nejsme úřad ani varovný systém.</p>
+      <p className="mt-1.5 max-w-none text-male leading-snug text-tlum">Co radí hasiči a policie, zkráceně a se zdrojem.</p>
 
       <div className="mt-4 grid items-start gap-3 sm:mt-5 lg:grid-cols-12">
         <div className="lg:col-span-7">
@@ -95,7 +95,7 @@ export function CoDelat({ kraj, onKraj, dalsi }: { kraj: string | null; onKraj: 
       {/* Otázky, které zůstanou v hlavě i po přečtení kroků. */}
       {OTAZKY_POKYNU[p.klic] && (
         <div className="mt-6 sm:mt-8">
-          <h3 className="text-velke font-bold leading-tight tracking-[-0.02em] text-inkoust">{p.nazev}: co vás teď napadne</h3>
+          <h3 className="text-velke font-bold leading-tight tracking-[-0.02em] text-inkoust">Časté otázky</h3>
           <Otazky otazky={OTAZKY_POKYNU[p.klic]} trida="mt-3 grid gap-3 md:grid-cols-3 [&>div]:rounded-[20px] [&>div]:bg-plocha [&>div]:p-5" />
         </div>
       )}

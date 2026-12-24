@@ -95,7 +95,7 @@ export interface OtazkaDotazniku {
   bezpečnostní rady: každá stojí na doporučení úřadu nebo odborné komory.
 */
 const ZDROJ = {
-  hzsZavazadlo: { nazev: "HZS ČR — evakuační zavazadlo", url: "https://hzscr.gov.cz/clanek/evakuacni-zavazadlo-i.aspx" },
+  hzsZavazadlo: { nazev: "HZS ČR — evakuační zavazadlo", url: "https://www.hzscr.gov.cz/rady-obyvatelstvu/" },
   autolekarnicka: { nazev: "vyhláška 341/2014 Sb. — povinná autolékárnička", url: "https://www.zakonyprolidi.cz/cs/2014-341" },
   lekarnici: { nazev: "Česká lékárnická komora — domácí lékárnička", url: "https://lekarnici.cz/wp-content/uploads/2023/07/TI_Jak-na-domaci-lekarnicku_doporuceni-lekarniku.pdf" },
   lekarniciVraceni: { nazev: "Česká lékárnická komora — prošlé léky do lékárny", url: "https://lekarnici.cz/je-jen-jeden-spravny-zpusob-jak-se-zbavit-nepouzitelnych-leku-odnest-je-do-lekarny/" },

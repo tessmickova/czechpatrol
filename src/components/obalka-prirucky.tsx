@@ -7,7 +7,7 @@ import type { VzorObalky } from "@/lib/letaky";
 */
 const STYL: Record<VzorObalky, { pozadi: string; pruh: string; text: string; velky: string; maly: string }> = {
   hzs: { pozadi: "#b3141c", pruh: "#f6c40e", text: "#fff", velky: "Pro případ ohrožení", maly: "příručka pro obyvatele" },
-  "hzs-letak": { pozadi: "#f6c40e", pruh: "#b3141c", text: "#1a1a1a", velky: "Varování obyvatelstva", maly: "leták A4" },
+  "hzs-letak": { pozadi: "#f6c40e", pruh: "#b3141c", text: "#1a1a1a", velky: "Evakuační zavazadlo", maly: "seznam" },
   "72h": { pozadi: "#13306b", pruh: "#e8484f", text: "#fff", velky: "72 hodin", maly: "připravte se" },
   pl: { pozadi: "#ffffff", pruh: "#dc143c", text: "#1a1a1a", velky: "Poradnik bezpieczeństwa", maly: "polská vláda" },
   se: { pozadi: "#ffd200", pruh: "#006aa7", text: "#111", velky: "In case of crisis or war", maly: "švédská brožura" },

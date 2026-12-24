@@ -145,14 +145,14 @@ export const VETA_STAVU: Record<StavKyber, string> = {
     jen přetížené“. Stav „utok“ ale nastane i u skutečného průniku (vnitro, banka),
     a tam by to bylo uklidňování bez podkladu.
   */
-  utok: "Některé weby úřadů a firem se teď mohou načítat pomalu nebo vůbec. Řiďte se tím, co oznámí jejich provozovatel, a buďte opatrnější u zpráv, které spěchají.",
+  utok: "Některé weby úřadů a firem se teď mohou načítat pomalu nebo vůbec. Co funguje, oznámí jejich provozovatel. Buďte opatrnější u zpráv, které spěchají.",
 };
 
 export const CO_TO_JE: Record<DruhKyber, { slovo: string; vysvetleni: string }> = {
   ddos: { slovo: "Přetížení webu", vysvetleni: "Na web míří záplava falešných návštěv, takže chvíli nejde otevřít. Data neunikají. Zkuste to později." },
   podvod: { slovo: "Podvodné zprávy", vysvetleni: "Zpráva se tváří jako banka, úřad, dopravce nebo známý. Chce peníze, kód nebo kliknutí na odkaz." },
   vypadek: { slovo: "Výpadek služby", vysvetleni: "Služba nefunguje. Nemusí jít o útok — často je to technická porucha." },
-  utok: { slovo: "Kybernetický útok", vysvetleni: "Někdo napadl počítače firmy nebo úřadu. Řiďte se tím, co oznámí sami." },
+  utok: { slovo: "Kybernetický útok", vysvetleni: "Někdo napadl počítače firmy nebo úřadu. Co funguje, oznámí sami." },
 };
 
 export const TIPY_KYBER = [

@@ -33,6 +33,19 @@ export default function OProjektu() {
       />
       <ObsahStranky />
       <div className="mt-16 space-y-12 sm:mt-20">
+        <Odstavec nadpis="Kdo za tím stojí">
+          <p>Soukromý projekt, ne stát. Nic vám nenařizuje. Když radí úřad, najdete u rady zdroj, ať si ji můžete ověřit.</p>
+          <p>
+            {PROVOZOVATEL.nazev
+              ? `Provozovatel: ${PROVOZOVATEL_TEXT}${PROVOZOVATEL.kontakt ? `, kontakt ${PROVOZOVATEL.kontakt}` : ""}.`
+              : "Provozovatel zatím není v nastavení webu vyplněn — do jeho doplnění tu nic nevymýšlíme. Kód i data jsou veřejné."}
+          </p>
+          <p>
+            <Link href="/soukromi/" className="odkaz">Soukromí</Link>
+            {" · "}
+            <Link href="/podminky/" className="odkaz">Podmínky</Link>
+          </p>
+        </Odstavec>
         <Odstavec nadpis="Co web dělá">
           <p>Sbírá veřejné informace o sabotážích, dronech, kybernetických útocích a reakcích států. Každý záznam má zdroj, datum události, datum zjištění, závažnost a jistotu.</p>
           <p>Dnes je zveřejněno {p.pripady} případů, {p.aktualizace} aktualizací, {p.opatreni} opatření a {p.reakce} prohlášení nebo reakcí. Záznamy bez dokladu ({n}) vedeme odděleně.</p>
@@ -60,20 +73,6 @@ export default function OProjektu() {
               {" "}Ostatní sítě (WhatsApp, Signal, Bluesky) spuštěné nejsou, proto se nenabízejí.
             </li>
           </ul>
-        </Odstavec>
-        <Odstavec nadpis="Kdo za tím stojí">
-          <p>
-            {PROVOZOVATEL.nazev
-              ? `Provozovatel: ${PROVOZOVATEL_TEXT}${PROVOZOVATEL.kontakt ? `, kontakt ${PROVOZOVATEL.kontakt}` : ""}.`
-              : "Provozovatel zatím není v nastavení webu vyplněn — do jeho doplnění tu nic nevymýšlíme. Kód i data jsou veřejné."}
-          </p>
-          <p>
-            {" · "}
-            {" · "}
-            <Link href="/soukromi/" className="odkaz">Soukromí</Link>
-            {" · "}
-            <Link href="/podminky/" className="odkaz">Podmínky</Link>
-          </p>
         </Odstavec>
       </div>
     </div>

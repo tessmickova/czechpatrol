@@ -493,6 +493,10 @@ během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka.
 
 - **úplně nahoře je Co dělat, když se něco stane** (24. 12. 2026): kroky jen podle
   úřadů a s odkazem (`src/lib/pokyny.ts`), pod nimi zvlášť tipy, potom mapa,
+- **web nikomu nenařizuje** (24. 12. 2026, provozovatelka: lidé chtějí úřední
+  informace, ale odmítají, co zní jako nařízení). Žádné „řiďte se pokyny“ ani
+  „buďte připraveni“: řekni, co udělat a proč, a dej zdroj. Žádná hesla a věty,
+  které by nikdo neřekl nahlas,
 - na tabuli s mapou stojí nejvážnější doložená událost v Česku za 14 dní s datem a tím, jak
   to je teď; skládá se z krátkého titulku záznamu („Kyberútok na vnitro: doklady
   znovu fungují“), takže se podle toho titulky píšou,

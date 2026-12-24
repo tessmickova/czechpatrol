@@ -75,7 +75,7 @@ export function verdikt({ fronty, pocasi, plati, narusene, stare, malo }: VstupV
   if (stare) return { ...BEZ_MIRY, klic: "stare", kdy: DNES, nadpis: "Přehled není dnešní", proMe: "Obnovte stránku. Dnešní zprávy najdete i na ČT24 a na webu vlády." };
 
   const opatreni = plati.filter((p) => p.klic !== "clanek-4");
-  if (opatreni.length) return { ...BEZ_MIRY, klic: "plati", kdy: DNES, nadpis: `Platí ${vycet(plati.map((p) => kratceOpatreni(p.nazev)))}`, proMe: "Řiďte se pokyny vlády, hasičů a policie.", pasmo: "cervena" };
+  if (opatreni.length) return { ...BEZ_MIRY, klic: "plati", kdy: DNES, nadpis: `Platí ${vycet(plati.map((p) => kratceOpatreni(p.nazev)))}`, proMe: "Koho se to týká a odkdy, je níž v části Co stát vyhlásil.", pasmo: "cervena" };
   if (narusene.length) return { ...BEZ_MIRY, klic: "sluzba", kdy: DNES, nadpis: `Hlášené narušení: ${vycet(narusene)}`, proMe: "Podrobnosti a zdroj jsou níž v části Služby v Česku.", pasmo: "cervena" };
 
   const vystraha = (): Verdikt => ({

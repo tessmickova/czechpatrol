@@ -178,7 +178,7 @@ function texty({ stav, moje, vystrahy, jinde, kraj, cteno, ted }: { stav: StavVy
     if (nejasne) return { odpoved: `${plati ? "Platí" : "Začne platit"} ${kolik === 1 ? "výstraha" : `${kolik} ${kolik < 5 ? "výstrahy" : "výstrah"}`}: ${vycet(jevy)}.`, doplnek: `Jestli i pro ${koho}, ověřte u ČHMÚ.` };
     return {
       odpoved: `Pro ${jenCast ? `část ${oblastCeho(l)}` : koho} ${plati ? "platí" : "začne platit"} ${kolik === 1 ? "výstraha" : `${kolik} ${kolik < 5 ? "výstrahy" : "výstrah"}`}: ${vycet(jevy)}.`,
-      doplnek: "Řiďte se zněním ČHMÚ. Rozklikněte výstrahu a uvidíte celý text i doporučení.",
+      doplnek: "Platí znění ČHMÚ. Rozklikněte výstrahu a uvidíte celý text i doporučení.",
     };
   }
   if (stav === "predbezne") {

@@ -13,8 +13,12 @@ import { NALEZ_KROKY, VYSTRAHA_KROKY, ZDROJE_LETAKU, type Zdroj } from "./letaky
 
   Každý krok má piktogram (piktogram.tsx): tvar se pozná dřív než věta.
 
-  Znění HZS, Policie ČR, SÚJB a 72 hodin bylo 24. 12. 2026 ověřené přes vyhledávač,
-  ne přímým čtením stránek: z vývojového prostředí nejsou dostupné.
+  Ověření 24. 12. 2026: 72 hodin, SÚJB a nové letáky HZS přímým čtením. Útok ze
+  vzduchu a Policie ČR jen přes vyhledávač: původní stránku o ukrytí HZS po
+  kyberútoku nemá a web policie běží v provizorní podobě.
+
+  Tón (24. 12. 2026, provozovatelka): soukromý web nikomu nenařizuje. Místo
+  „řiďte se pokyny“ říká, co udělat a kde se dozvědět víc.
 */
 export interface Krok { co: string; jak?: string; pikto: NazevPiktogramu }
 export interface Pokyn {
@@ -54,9 +58,9 @@ export const POKYNY: readonly Pokyn[] = [
       { pikto: "dovnitr", co: "Jděte do nejbližší budovy", jak: "nebo do metra či tunelu" },
       { pikto: "sklep", co: "Schovejte se ve sklepě", jak: "jinak dole uprostřed budovy" },
       { pikto: "odokna", co: "Držte se dál od oken a dveří" },
-      { pikto: "hlaseni", co: "Řiďte se pokyny úřadů", jak: "z rádia nebo televize" },
+      { pikto: "hlaseni", co: "Poslouchejte rádio nebo televizi", jak: "dozvíte se, co se děje a co dál" },
     ],
-    zdroj: { nazev: "HZS ČR, Ukrytí obyvatelstva", url: "https://hzscr.gov.cz/ukryti-obyvatelstva" }, radio: true,
+    zdroj: { nazev: "HZS ČR, znění k 24. 12. 2026", url: "https://www.hzscr.gov.cz/rady-obyvatelstvu/" }, radio: true,
   },
   {
     klic: "latka", nazev: "Únik látky", pikto: "latka",
@@ -66,7 +70,7 @@ export const POKYNY: readonly Pokyn[] = [
       { pikto: "vetrani", co: "Vypněte větrání a klimatizaci" },
       { pikto: "rouska", co: "Venku si zakryjte nos a ústa", jak: "přeloženou vlhkou látkou" },
     ],
-    zdroj: { nazev: "HZS ČR, Jak se ochránit při úniku látek", url: "https://hzscr.gov.cz/liberecky-kraj/jak-se-ochranit-pri-uniku-nebezpecnych-latek" }, radio: true,
+    zdroj: { nazev: "72 hodin, Ministerstvo vnitra a HZS ČR", url: "https://www.72h.gov.cz/cs/ukryt" }, radio: true,
   },
   {
     klic: "radiace", nazev: "Radiační havárie", pikto: "radiace",
@@ -99,9 +103,9 @@ export const POKYNY: readonly Pokyn[] = [
       { pikto: "ohen", co: "Uhaste oheň, vypněte spotřebiče", jak: "kromě lednice a mrazáku" },
       { pikto: "kohout", co: "Zavřete plyn a vodu" },
       { pikto: "zavazadlo", co: "Vezměte evakuační zavazadlo", jak: "a taky psa a kočku" },
-      { pikto: "dvere", co: "Zamkněte a odejděte", jak: "na dveře lístek EVAKUOVÁNO" },
+      { pikto: "dvere", co: "Zamkněte a odejděte", jak: "na dveřích nechte, kam jdete" },
     ],
-    zdroj: { nazev: "HZS ČR, Zásady opuštění bytu", url: "https://hzscr.gov.cz/clanek/zasady-opusteni-domu-a-bytu-pri-evakuaci-zasady-opusteni-domu-a-bytu-pri-evakuaci.aspx" }, scenar: "evakuace",
+    zdroj: { nazev: "72 hodin, Ministerstvo vnitra a HZS ČR", url: "https://www.72h.gov.cz/cs/evakuace" }, scenar: "evakuace",
   },
   {
     klic: "zpravy", nazev: "Nejistá zpráva", pikto: "zprava",
@@ -136,10 +140,10 @@ export const POKYNY: readonly Pokyn[] = [
     kroky: [
       { pikto: "voda", co: "Nevstupujte do vody", jak: "ani do ní nevjíždějte autem" },
       { pikto: "kohout", co: "Vypněte proud, plyn a vodu", jak: "jen když je to bezpečné" },
-      { pikto: "evakuace", co: "Odejděte, když to úřady nařídí" },
+      { pikto: "evakuace", co: "Odejděte, když se evakuuje" },
       { pikto: "volat", co: "Nemůžete odejít? Volejte 112", jak: "čekejte ve vyšším patře" },
     ],
-    zdroj: { nazev: "HZS ČR, Jak se chovat při povodni", url: "https://hzscr.gov.cz/moravskoslezsky-kraj/jak-se-chovat-pri-povodni" },
+    zdroj: { nazev: "HZS ČR, Přívalové deště a povodně", url: "https://www.hzscr.gov.cz/rady-obyvatelstvu/" },
   },
   {
     klic: "podvody", nazev: "Podvodný hovor", pikto: "hovor",
@@ -157,7 +161,7 @@ export const POKYNY: readonly Pokyn[] = [
 export const KDY_VOLAT = {
   ano: "Volejte, jen když jde o život, zdraví nebo majetek.",
   ne: "Kvůli informacím ne: pusťte rádio nebo televizi.",
-  zdroj: { nazev: "HZS ČR, Kdy volat tísňovou linku", url: "https://hzscr.gov.cz/kdy-volat-tisnovou-linku" } satisfies Zdroj,
+  zdroj: { nazev: "SÚJB, Pokyny obyvatelstvu", url: "https://sujb.gov.cz/mimoradne-udalosti/pokyny-obyvatelstvu-pri-mimoradnych-udalostech" } satisfies Zdroj,
 };
 
 /** Scénáře bez úředního pokynu: patří mezi tipy, ne vedle pokynů hasičů a policie. */

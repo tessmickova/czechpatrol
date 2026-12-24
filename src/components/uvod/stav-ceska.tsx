@@ -138,7 +138,7 @@ export function StavCeska({ d }: { d: PrehledDne }) {
           veta={<>{veta.hlaseni && <span className="text-inkoust">{veta.hlaseni} </span>}{veta.zbytek}</>}
           akce={<p className="mt-1 max-w-[70ch] text-[13px] leading-relaxed text-tlum2">Místní výpadek hlaste dodavateli.{cteno ? ` Zkontrolováno ${pevneDatum(kdyKratce(cteno, d.ted))}.` : ""} <Link href="/zdroje/" data-mereni="Úřední: zdroje" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Které weby kontrolujeme</Link></p>} />
       {/* Kotva `opatreni` je z dřívějška: vedou na ni /cr/, /nato/ i odkazy z kanálů. */}
-        <Skupina id="opatreni" druh="opatreni" d={d} dlazdice={opatreni} nadpis="Opatření státu" veta={vetaOpatreni(dlazdice)} />
+        <Skupina id="opatreni" druh="opatreni" d={d} dlazdice={opatreni} nadpis="Co stát vyhlásil" veta={vetaOpatreni(dlazdice)} />
     </>
   );
 }

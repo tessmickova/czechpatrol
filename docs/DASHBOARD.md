@@ -509,7 +509,7 @@ nahradit neumí; návrh na něj je v části 10.
 | „Hlášení: palivo“ | za jménem hned stojí, jak to je: „Čerpací stanice měly paliva dost“ |
 | deset dílků stupnice vedle „3. stupeň ze 4“ | čtyři díly |
 | tatáž událost s jiným datem v novinkách a v seznamu | jeden tvar řádku, datum události |
-| web vypadal jako státní | „Nezávislý web“ v první větě a v titulku stránky |
+| web vypadal jako státní | „Soukromý web, ne státní. Kdo ho dělá“ v první větě i na telefonu; místo „řiďte se pokyny“ říká, co udělat a proč (24. 12.) |
 | tatáž zpráva ve verdiktu, v dlaždici i v novinkách | dlaždice ji neopakuje, novinky na úvodu od 24. 12. nejsou |
 
 ### Stav úvodu před první přestavbou (změřeno 22. 12. 2026)

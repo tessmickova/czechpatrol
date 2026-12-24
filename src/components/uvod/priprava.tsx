@@ -51,7 +51,7 @@ export function Priprava({ priprava, ted }: { priprava?: PripravitTed; ted: numb
   const prepni = (klic: string) => { const nove = { ...nactiMam(), [klic]: !mam[klic] }; setMam(nove); ulozMam(nove); };
   const hotovo = polozky.filter((p) => mam[p.klic]).length;
   return (
-    <Sekce id="priprava" nadpis="Buďte připraveni" veta="Klepněte na to, co už máte. Tipy vybírá AI podle situace, základ radí hasiči (HZS ČR).">
+    <Sekce id="priprava" nadpis="Co se hodí mít doma" veta="Klepněte na to, co už máte. Seznam vychází z rad hasičů, aktuální tipy vybírá AI.">
       <div className="grid gap-2 sm:gap-3 lg:grid-cols-12">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-3 rounded-[20px] bg-plocha p-4 lg:col-span-4">
           {polozky.length > 0 && <Prstenec mam={hotovo} z={polozky.length} />}

@@ -14,7 +14,7 @@
     "kdyzNastane": [
       "Zboží z vypnuté lednice nebo mrazáku nekupujte.",
       "Nakupujte jako obvykle, ne do zásoby; chybějící zboží si dokupte v jiném obchodě.",
-      "Řiďte se tím, co řetězec oznámí. Zpráva, která „kvůli výpadku“ žádá údaje nebo platbu, je podvod."
+      "Co funguje, oznámí řetězec sám. Zpráva, která „kvůli výpadku“ žádá údaje nebo platbu, je podvod."
     ],
     "odkazy": [
       { "nazev": "Český rozhlas — útoky na chlazení v obchodech v EU (2. 11. 2026)", "url": "https://www.irozhlas.cz/zpravy-svet/az-50-stupnu-v-lednici-obchody-v-belgii-lucembursku-a-svedsku-zasahl-kyberutok_2611021309_lhv" },
@@ -33,7 +33,7 @@
       "Pro každou důležitou službu mějte jiné heslo a dvoufázové ověření, a to i u pacientských portálů."
     ],
     "kdyzNastane": [
-      "Řiďte se tím, co nemocnice oznámí: objednaný termín si potvrďte přímo s ní, ne přes tísňovou linku. Linka 155 je pro ohrožení života.",
+      "Co funguje, oznámí nemocnice sama: objednaný termín si potvrďte přímo s ní, ne přes tísňovou linku. Linka 155 je pro ohrožení života.",
       "Na výzvy k darování krve reagujte jen přes transfuzní oddělení nemocnic; řetězové zprávy nesdílejte, dokud se nepotvrdí.",
       "Zpráva, která žádá heslo, kód nebo platbu, je podvodná. Po oznámeném úniku dat si změňte heslo na všech účtech, kde jste ho používali."
     ],
@@ -61,7 +61,7 @@
     ],
     "odkazy": [
       { "nazev": "Policie ČR: oxid uhelnatý", "url": "https://policie.gov.cz/clanek/priduseni-plynovou-karmou.aspx" },
-      { "nazev": "Hasičský záchranný sbor ČR", "url": "https://www.hzscr.cz/" },
+      { "nazev": "Hasičský záchranný sbor ČR", "url": "https://www.hzscr.gov.cz/" },
       { "nazev": "Kalkulačka odolnosti", "url": "/odolnost/" },
       { "nazev": "Průvodce připraveností", "url": "/pripravenost/" }
     ]
@@ -83,7 +83,7 @@
       "Nevěřte zprávám, které „kvůli výpadku“ chtějí údaje nebo platbu; úřední věci zkuste vyřídit za hodinu nebo jinou cestou."
     ],
     "odkazy": [
-      { "nazev": "Hasičský záchranný sbor ČR", "url": "https://www.hzscr.cz/" },
+      { "nazev": "Hasičský záchranný sbor ČR", "url": "https://www.hzscr.gov.cz/" },
       { "nazev": "NÚKIB", "url": "https://nukib.gov.cz/" }
     ]
   },
@@ -110,7 +110,7 @@
   {
     "klic": "evakuace",
     "nazev": "Evakuace a bombová hrozba",
-    "kratce": "Výhrůžka škole nebo úřadu, podezřelý předmět: řiďte se pokyny, opusťte budovu nebo oblast.",
+    "kratce": "Výhrůžka škole nebo úřadu, podezřelý předmět: opusťte budovu nebo oblast.",
     "typ": "hybridni",
     "predem": [
       "Nachystejte si evakuační zavazadlo a mějte ho v dosahu vchodových dveří. Zabalte do něj doklady a jejich kopie, léky, vodu, baterku a oblečení na 1–2 dny.",
@@ -118,12 +118,12 @@
       "Domluvte se s dětmi a školou, jak se o evakuaci dozvíte a kde se sejdete."
     ],
     "kdyzNastane": [
-      "Evakuaci nepodceňujte, i když výhrůžka vypadá planě; řiďte se pokyny složek na místě.",
+      "Evakuaci nepodceňujte, i když výhrůžka vypadá planě; policie na místě řekne, kudy a kam.",
       "Podezřelého předmětu se nedotýkejte a nepřibližujte se k němu; volejte 158 nebo 112.",
       "Nešiřte fotky z místa ani neověřené zprávy; čekejte na slovo policie nebo školy."
     ],
     "odkazy": [
-      { "nazev": "HZS ČR — evakuační zavazadlo", "url": "https://hzscr.gov.cz/clanek/evakuacni-zavazadlo-i.aspx" },
+      { "nazev": "HZS ČR — evakuační zavazadlo", "url": "https://www.hzscr.gov.cz/rady-obyvatelstvu/" },
       { "nazev": "Základy za minutu: tóny sirén", "url": "/pripravenost/#zaklady" }
     ]
   }
