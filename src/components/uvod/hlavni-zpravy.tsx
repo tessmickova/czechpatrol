@@ -1,3 +1,4 @@
+import { datumPraha } from "@/lib/cas";
 import { jeDulezity, type Radek, type RadkyUdalosti } from "@/lib/uvod/radky-typy";
 import { nazevZeme } from "@/lib/zeme-nazvy";
 import { Vlajka } from "../zeme";
@@ -9,6 +10,12 @@ export function hlavniZpravy(r: RadkyUdalosti, bezKam: string | null, kolik: num
   return [...new Map(vse.map((x) => [x.klic, x])).values()]
     .sort((a, b) => Number(Boolean(b.naliehavost)) - Number(Boolean(a.naliehavost)) || (b.kdy ?? "").localeCompare(a.kdy ?? ""))
     .slice(0, kolik);
+}
+
+/** Nová zpráva o starší události nese obě data, jinak by výbuch z minulého týdne vypadal jako dnešní. */
+export function kdyStalo(r: Pick<Radek, "kdy" | "stalo">, ted: number): string {
+  const stalo = kdyRadku(r.stalo ?? r.kdy, ted);
+  return r.stalo && r.kdy && datumPraha(r.kdy) !== datumPraha(r.stalo) ? `${stalo}, nově ${kdyRadku(r.kdy, ted)}` : stalo;
 }
 
 /*
@@ -26,7 +33,7 @@ export function HlavniZpravy({ zpravy, ted, trida = "" }: { zpravy: Radek[]; ted
           <li key={r.klic}>
             <a href={r.kam} {...(r.ven ? { target: "_blank", rel: "nofollow noopener noreferrer" } : {})} data-mereni="U mapy: důležitá zpráva" className="group block py-2.5">
               <span className="block text-male font-bold leading-snug text-inkoust [text-wrap:pretty] group-hover:underline">{r.titulek}</span>
-              <span className="mt-0.5 block text-[13px] leading-snug text-tlum">{r.kodZeme && <><span className="mr-1.5"><Vlajka kod={r.kodZeme} /></span>{nazevZeme(r.kodZeme)} · </>}{kdyRadku(r.kdy ?? r.stalo ?? null, ted)} · {doklad(r)}</span>
+              <span className="mt-0.5 block text-[13px] leading-snug text-tlum">{r.kodZeme && <><span className="mr-1.5"><Vlajka kod={r.kodZeme} /></span>{nazevZeme(r.kodZeme)} · </>}{kdyStalo(r, ted)} · {doklad(r)}</span>
             </a>
           </li>
         ))}
