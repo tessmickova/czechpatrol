@@ -124,7 +124,7 @@
 .app:hover { --pod: var(--color-plocha2); transform: translate3d(0, -3px, 0); }
 .app:active { transform: scale(0.96); }
 .app[aria-expanded="true"] { box-shadow: inset 0 0 0 2.5px var(--color-inkoust); }
-.velky { flex: none; width: 40px; height: 40px; }
+.velky { flex: none; width: 38px; height: 38px; }
 .stredni { flex: none; width: 44px; height: 44px; }
 .maly { flex: none; width: 36px; height: 36px; }
 /* Na šířku: monitoring a rozcestník, ať na obrazovce zbude místo pro mapu a zprávy (24. 12. 2026). */
@@ -147,12 +147,31 @@
 .hlasi::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 44px; height: 4px; margin-left: -22px; border-radius: 4px 4px 0 0; background: var(--b); }
 .oblast { justify-content: flex-start; }
 .oblast > span > span:last-child > span { justify-content: center; }
+/* ---------- zmenšená mapa a počet nových událostí ---------- */
+.mini { position: relative; display: block; overflow: hidden; width: 58px; aspect-ratio: 1.6; border-radius: 9px; background: #0b0b08; box-shadow: 0 0 0 1px var(--color-linka); }
+:root[data-motiv="svetly"] .mini { background: #fdfcf9; }
+.miniPlatno { position: absolute; inset: 0; --x: var(--x1); --y: var(--y1); --s: var(--s1); --v: var(--v1); }
+.tecka { position: absolute; left: calc((var(--px) - var(--x)) / var(--s) * 100%); top: calc((var(--py) - var(--y)) / var(--v) * 100%); width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--b); }
+.teckaDoma { width: 10px; height: 10px; margin: -5px 0 0 -5px; box-shadow: 0 0 0 2.5px color-mix(in srgb, var(--b) 40%, transparent); }
+.app.sMapou { padding-left: 7px; }
+.pocet { position: absolute; right: -7px; top: -7px; z-index: 2; display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 999px; font-size: 13px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; color: #fff; background: #c1272d; box-shadow: 0 0 0 2.5px var(--pod); }
+/* Odkazové dlaždice: stejný tvar jako situace, o odstín světlejší, protože vedou jinam a plakát nepřepínají. */
+.app.odkazova { --pod: var(--color-plocha2); }
+:root[data-motiv="svetly"] .app.odkazova { --pod: #ece9e0; }
+.odkazova .pocet { right: 8px; top: 8px; }
+.dlazdiceMapa { overflow: hidden; justify-content: flex-end; }
+.dlazdiceMapa > :nth-child(2) { position: relative; z-index: 1; }
+.miniPozadi { position: absolute; left: 50%; top: 50%; width: max(100%, 180px); aspect-ratio: 1.6; transform: translate(-50%, -56%); background: #0b0b08; }
+:root[data-motiv="svetly"] .miniPozadi { background: #fdfcf9; }
+.dlazdiceMapa::before { content: ""; position: absolute; inset: auto 0 0; z-index: 1; height: 62%; background: linear-gradient(transparent, var(--pod) 72%); }
+.dlazdiceMapa .tecka { width: 9px; height: 9px; margin: -4.5px 0 0 -4.5px; }
+.dlazdiceMapa .teckaDoma { width: 15px; height: 15px; margin: -7.5px 0 0 -7.5px; }
 /* Odznak v rohu, jak ho zná každý z telefonu: tady na něco koukněte. */
 .odznak { position: absolute; right: 12px; top: 12px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 15px; font-weight: 800; line-height: 1; color: #14140f; background: var(--b); }
 :root[data-motiv="svetly"] .odznak { color: #fff; }
 .znak { --pod: var(--color-plocha); --pikto: var(--b); display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 13px; color: var(--color-inkoust); background: var(--pod); }
 @media (min-width: 640px) { .app { border-radius: 20px; } .oblast { padding-block: 14px; } }
-@media (min-width: 1024px) { .velky { width: 60px; height: 60px; } .situace { min-height: 153px; gap: 10px; } }
+@media (min-width: 1024px) { .velky { width: 52px; height: 52px; } .situace { min-height: 112px; } }
 .slovo { color: color-mix(in srgb, var(--b) 74%, var(--color-inkoust)); }
 :root[data-motiv="svetly"] .slovo { color: var(--b); }
 

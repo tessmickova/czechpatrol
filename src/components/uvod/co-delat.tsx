@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { TISNOVA } from "@/config/web";
 import { KDY_VOLAT, POKYNY } from "@/lib/pokyny";
 import { Vlna } from "../letaky";
@@ -29,7 +29,7 @@ function TonySiren() {
     <div className="mt-3.5 grid grid-cols-2 gap-2">
       {([["kolisavy", "Kolísavý tón", "výstraha", "text-akcent"], ["rovny", "Rovný tón", "zkouška", "text-tlum2"]] as const).map(([tvar, ton, co, barva]) => (
         <div key={tvar} className="flex items-center gap-3 rounded-[14px] bg-plocha2 px-3 py-2">
-          <Vlna tvar={tvar} trida={`h-5 w-12 shrink-0 ${barva}`} />
+          <Vlna tvar={tvar} trida={`h-5 w-12 shrink-0 max-[359px]:hidden ${barva}`} />
           <p className="text-[13px] leading-tight text-tlum">{ton} <b className="block text-male font-bold text-inkoust">{co}</b></p>
         </div>
       ))}
@@ -37,7 +37,7 @@ function TonySiren() {
   );
 }
 
-export function CoDelat({ kraj, onKraj }: { kraj: string | null; onKraj: (k: string | null) => void }) {
+export function CoDelat({ kraj, onKraj, dalsi }: { kraj: string | null; onKraj: (k: string | null) => void; /** Dlaždice, které vedou na zbytek stránky. */ dalsi?: ReactNode }) {
   const [vybrano, setVybrano] = useState(POKYNY[0].klic);
   const plakat = useRef<HTMLDivElement>(null);
   const p = POKYNY.find((x) => x.klic === vybrano) ?? POKYNY[0];
@@ -52,7 +52,8 @@ export function CoDelat({ kraj, onKraj }: { kraj: string | null; onKraj: (k: str
       <p className="mt-1.5 max-w-none text-male leading-snug text-tlum">Pokyny úřadů ve zkratce. Nejsme úřad ani varovný systém.</p>
 
       <div className="mt-4 grid items-start gap-3 sm:mt-5 lg:grid-cols-12">
-        <ul aria-label="Co se děje" className="bez-stropu grid grid-cols-3 gap-2 min-[360px]:grid-cols-4 sm:grid-cols-6 sm:gap-3 lg:col-span-7 lg:grid-cols-4">
+        <div className="lg:col-span-7">
+        <ul aria-label="Situace" className="bez-stropu grid grid-cols-3 gap-2 min-[360px]:grid-cols-4 sm:grid-cols-6 sm:gap-3 lg:grid-cols-4">
           {POKYNY.map((x) => (
             <li key={x.klic}>
               <button type="button" aria-pressed={x.klic === p.klic} aria-controls="pokyn" onClick={() => vyber(x.klic)} data-mereni={`Pokyn: ${x.nazev}`} className={`${s.app} ${s.situace}`}>
@@ -62,6 +63,8 @@ export function CoDelat({ kraj, onKraj }: { kraj: string | null; onKraj: (k: str
             </li>
           ))}
         </ul>
+        {dalsi}
+        </div>
 
         <div id="pokyn" ref={plakat} aria-live="polite" className={`${s.plakat} lg:col-span-5`}>
           <h3 className="text-[24px] font-bold leading-none tracking-[-0.035em] text-inkoust sm:text-[28px]">{p.nazev}</h3>
