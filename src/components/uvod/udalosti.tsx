@@ -6,6 +6,7 @@ import { datumCasPraha, datumPraha, denPraha, kdyKratce, maCas, pevneDatum } fro
 import { vetaPrekladu } from "@/lib/preklad";
 import { ZEME_HRANIC } from "@/lib/temata";
 import { jeDulezity, jeKPrecteni, poradiRadku, type Radek, type RadkyUdalosti } from "@/lib/uvod/radky-typy";
+import type { VyberNovych } from "@/lib/uvod/nove";
 import { nazevZeme } from "@/lib/zeme-nazvy";
 import { UROVNE } from "@/lib/skala";
 import { FRONTY, jeEvropa } from "@/lib/uvod/fronty";
@@ -170,12 +171,19 @@ export function vyberPrehledu(radky: readonly Radek[], kolik: number, ted: numbe
   return [...dulezite, ...cerstve.slice(0, Math.max(0, DOST - dulezite.length))].slice(0, Math.max(kolik, povinne));
 }
 
-export function BoxUdalosti({ radky, ted, stari }: { radky: RadkyUdalosti; ted: number; stari: { stare: boolean; kdy: string | null } }) {
+export function BoxUdalosti({ radky, ted, stari, novych, nove, onNove }: {
+  radky: RadkyUdalosti; ted: number; stari: { stare: boolean; kdy: string | null };
+  /** Kolik jich je za 24 hodin; bez nových se volba „Nové“ neukáže. */
+  novych: number;
+  /** Zprávy, na jejichž číslo člověk klepl u mapy, v dlaždici nebo u návštěvy. */
+  nove: { nazev: string; radky: Radek[] } | null;
+  onNove: (v: VyberNovych | null) => void;
+}) {
   const [pohled, setPohled] = useState<Pohled>("dulezite");
   const [otevreny, setOtevreny] = useState<string | null>(null);
   const [limit, setLimit] = useState(KROK);
   const [zeme, setZeme] = useState("");
-  const prepni = (k: Pohled) => { setPohled(k); setOtevreny(null); setLimit(KROK); setZeme(""); };
+  const prepni = (k: Pohled) => { onNove(null); setPohled(k); setOtevreny(null); setLimit(KROK); setZeme(""); };
   /* Telefon: z každé skupiny dva řádky, dokud si člověk neřekne o víc. */
   const [vseNaTelefonu, setVseNaTelefonu] = useState(false);
   const radek = (r: Radek, i = 0, strop = false) => (
@@ -198,13 +206,19 @@ export function BoxUdalosti({ radky, ted, stari }: { radky: RadkyUdalosti; ted: 
     <section id="udalosti" aria-labelledby="udalosti-nadpis" className="@container min-w-0 scroll-mt-[92px]">
       <Hlava id="udalosti-nadpis" nadpis="Události" veta="Jen to, co se týká bezpečnosti. Řeči politiků a nedůležité zprávy vynecháváme." akce={<Link href="/udalosti/" data-mereni="Události: všechny" className="odkaz inline-block py-2 text-male">Všechny události</Link>} />
       <div role="group" aria-label="Které události ukázat" className="pas-scroll pas-okraj -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+        {(novych > 0 || nove) && <button type="button" aria-pressed={Boolean(nove)} onClick={() => { setOtevreny(null); onNove("den"); }} data-mereni="Události: Nové" className={sty.filtr}><Ikona nazev="hodiny" velikost={16} tah={2} trida="shrink-0" />Nové</button>}
         {POHLEDY.map((p) => (
-          <button key={p.klic} type="button" aria-pressed={pohled === p.klic} onClick={() => prepni(p.klic)} data-mereni={`Události: ${p.nazev}`} className={sty.filtr}>
+          <button key={p.klic} type="button" aria-pressed={!nove && pohled === p.klic} onClick={() => prepni(p.klic)} data-mereni={`Události: ${p.nazev}`} className={sty.filtr}>
             {p.vlajka ? <span className="leading-none [&_*]:!text-[15px]"><Vlajka kod={p.vlajka} /></span> : p.ikona && <Ikona nazev={p.ikona} velikost={16} tah={2} trida="shrink-0" />}{p.nazev}
           </button>
         ))}
       </div>
-      {pohled === "dulezite" ? (
+      {nove ? (
+        <>
+          <Radky navesti={nove.nazev}>{nove.radky.length ? nove.radky.map((r) => radek(r)) : <li className="py-3 text-male text-tlum">Nic nového tu není.</li>}</Radky>
+          {nove.radky.some((r) => r.stitek !== "doloženo") && <p className="mt-4 text-drobne leading-snug text-tlum2">Neověřené zprávy se do hodnocení nepočítají.</p>}
+        </>
+      ) : pohled === "dulezite" ? (
         <>
           <Radky navesti="V Česku">{cesko.length ? cesko.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v Česku")}</li>}</Radky>
           <Radky navesti="V zahraničí">{okoli.length ? okoli.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v zahraničí")}</li>}</Radky>
@@ -235,7 +249,7 @@ export function BoxUdalosti({ radky, ted, stari }: { radky: RadkyUdalosti; ted: 
           )}
         </>
       )}
-      {radky.dalsich > 0 && pohled !== "dulezite" && (
+      {radky.dalsich > 0 && !nove && pohled !== "dulezite" && (
         <p className="mt-3 text-drobne text-tlum2">Dalších {radky.dalsich} neověřených zpráv z médií je na stránce <Link href="/udalosti/?tab=cekajici" className="odkaz">Události</Link>.</p>
       )}
       <p className="mt-5 sm:hidden"><Link href="/udalosti/" data-mereni="Události: všechny" className={`${TLACITKO_OBRYS} max-sm:w-full`}>Všechny události</Link></p>

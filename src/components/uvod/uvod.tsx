@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { dlazdiceStavu } from "@/lib/uvod/stav-ceska";
 import { DalsiDlazdice, PraveTed } from "./prave-ted";
-import { novychUdalosti } from "@/lib/uvod/nove";
+import { NAZEV_NOVYCH, novychUdalosti, radkyNovych, type VyberNovych } from "@/lib/uvod/nove";
 import { denSlovy, kdyKratce } from "@/lib/cas";
 import type { SouhrnInternetu } from "@/lib/kyber-souhrn";
 import type { PripravitTed } from "@/lib/priprava";
@@ -93,6 +93,8 @@ const velkym = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 export function Uvod(p: PropsUvodu) {
   const d = usePrehledDne(p.prehled);
   const minule = useMinule();
+  /* Klepnutí na počet nových událostí ukáže v seznamu právě je. */
+  const [vyberNovych, setVyberNovych] = useState<VyberNovych | null>(null);
   const { ted } = d;
   const stari = stariPrehledu(p.prehled.snimek.beh.kdy, d.snimek.beh.kdy, ted);
   const tabule = useMemo(
@@ -105,8 +107,8 @@ export function Uvod(p: PropsUvodu) {
   const nove = stari.stare ? 0 : novychUdalosti(p.udalosti, ted);
   const zpravy = hlavniZpravy(p.udalosti, tabule.verdikt.udalost ? `/incident/${tabule.verdikt.udalost.slug}/` : null, 2);
   const mimoradne = Boolean(p.mimoradny && ted <= new Date(p.mimoradny.platiDo).getTime());
-  const pokyny = <CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} dalsi={<DalsiDlazdice ted={ted} nove={nove} dulezite={stari.stare ? 0 : novychUdalosti(p.udalosti, ted, true)} sluzby={hlaseni} mapa={p.mapa} udalosti={p.fronty} />} />;
-  const odMinula = <OdMinula radky={p.udalosti} ted={ted} stare={stari.stare} minule={minule} />;
+  const pokyny = <CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} dalsi={<DalsiDlazdice onNove={setVyberNovych} ted={ted} nove={nove} dulezite={stari.stare ? 0 : novychUdalosti(p.udalosti, ted, true)} sluzby={hlaseni} mapa={p.mapa} udalosti={p.fronty} />} />;
+  const odMinula = <OdMinula radky={p.udalosti} ted={ted} stare={stari.stare} minule={minule} onNove={setVyberNovych} />;
   return (
     <div className="mx-auto max-w-[1280px] px-4 pb-4 pt-2.5 sm:px-6 sm:pt-5">
       <header className="mb-3 grid max-w-none items-center gap-x-6 gap-y-2.5 text-drobne text-tlum sm:mb-5 lg:grid-cols-12">
@@ -127,7 +129,7 @@ export function Uvod(p: PropsUvodu) {
       <div className="space-y-14 sm:space-y-[88px]">
         {/* Na telefonu patří mapa, řádek se zprávou a pokyny k sobě; zprávy a odběr jsou až za nimi. */}
         <div className="max-lg:!mb-5">
-          <Tabule nove={nove} zpravy={zpravy} d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} />
+          <Tabule nove={nove} onNove={setVyberNovych} zpravy={zpravy} d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} />
           {p.souhrn.veta && <p className="mt-6 max-w-[90ch] sm:mt-8 max-lg:hidden text-male leading-relaxed text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
           {/* Kotva vede ze sloupce ostatních stránek; bez výstrahy končí u počasí na tabuli. */}
           {!vystraha && <span id="vystrahy" className="block scroll-mt-[420px]" />}
@@ -140,7 +142,7 @@ export function Uvod(p: PropsUvodu) {
         <div className={`grid gap-6 lg:gap-8 ${API_URL ? "lg:grid-cols-2" : ""}`}><KvizDenni ted={ted} /><JakJeUVas kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
         {/* Další, kvůli čemu web je: očištěné zprávy a vedle nich stav služeb a státu. */}
         <div className="grid items-start gap-14 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-16">
-          <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} /></div>
+          <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} novych={nove} onNove={setVyberNovych} nove={vyberNovych && { nazev: NAZEV_NOVYCH[vyberNovych], radky: radkyNovych(p.udalosti, vyberNovych, ted, minule) }} /></div>
           <div className="min-w-0 space-y-14"><StavCeska d={d} /><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
         </div>
         <Priprava priprava={p.priprava} celkem={p.veciDoma} ted={ted} />

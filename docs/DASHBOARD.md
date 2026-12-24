@@ -177,6 +177,12 @@ Vlajka říká, **kde** se to stalo, dřív než si to člověk přečte. Je to 
   vlajka v úzké dlaždici.
 - Vlajka EU na webu není. Žádná vlajka neznamená „kdo za tím stojí“.
 
+### Čísla
+
+Každé číslo jde rozkliknout a ukáže přesně to, co počítá (provozovatelka, 24. 12.
+2026): „nové události za 24 hodin“ u mapy, kolečko u Důležitých zpráv a počet od
+minulé návštěvy přepnou seznam událostí na „Nové“. Pravidlo je v `src/lib/uvod/nove.ts`.
+
 ### Telefon
 
 Pořadí určila provozovatelka (24. 12. 2026): **mapa, řádek s nejvážnější zprávou,

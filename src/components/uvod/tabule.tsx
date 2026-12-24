@@ -14,7 +14,7 @@ import { Ikona } from "../ikony";
 import { Piktogram, type NazevPiktogramu } from "../piktogram";
 import { usePohyb } from "../pohyb";
 import { sklon, Vlajka } from "../zeme";
-import { slovoNovych } from "@/lib/uvod/nove";
+import { slovoNovych, type VyberNovych } from "@/lib/uvod/nove";
 import type { Radek } from "@/lib/uvod/radky-typy";
 import { HlavniZpravy } from "./hlavni-zpravy";
 import s from "./tabule.module.css";
@@ -295,7 +295,7 @@ export interface PropsTabule {
   stari: { stare: boolean; kdy: string | null };
 }
 
-export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<PropsTabule, "mimoradny"> & { /** Události za 24 hodin, číslo v kolečku na mapě. */ nove: number; zpravy: Radek[] }) {
+export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy }: Omit<PropsTabule, "mimoradny"> & { /** Události za 24 hodin, číslo v kolečku na mapě. */ nove: number; onNove: (v: VyberNovych) => void; zpravy: Radek[] }) {
   const [filtr, setFiltr] = useState<Vybrano>(null);
   const [vybrano, setVybrano] = useState<Vybrano>(null);
   /* Podrobnosti se při zavírání skládají i s obsahem; bez toho by se prázdné zaklaply naráz. */
@@ -365,7 +365,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
           </div>
         </div>
         <div className={`${s.scena} min-w-0 lg:col-span-8 lg:row-start-1`}>
-          {nove > 0 && <p className={s.novych}><span className={s.pocetVRadku}>{nove}</span>{slovoNovych(nove)} za 24 hodin</p>}
+          {nove > 0 && <a href="#udalosti" onClick={() => onNove("den")} data-mereni="Mapa: nové události" className={s.novych}><span className={s.pocetVRadku}>{nove}</span>{slovoNovych(nove)} za 24 hodin<Ikona nazev="dolu" velikost={12} tah={2.4} trida="shrink-0 text-tlum" /></a>}
           <div className={s.mapa}>
             <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} filtr={filtr} onVyber={vyber} fronty={fronty} />
             <p className={`${s.cas} pointer-events-none absolute left-3.5 top-1 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:left-auto sm:right-14 sm:top-auto`}>{aktualizovano}</p>
