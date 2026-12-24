@@ -27,13 +27,14 @@ import { VyberKraje } from "./vyber-kraje";
 */
 const LINKA: Record<string, string> = { "112": "tíseň", "150": "hasiči", "155": "záchranka", "158": "policie" };
 
-function Rozbal({ nazev, mereni, children }: { nazev: string; mereni: string; children: ReactNode }) {
+/** `vyrazne`: červené tlačítko pro to jediné, co má člověk na plakátu udělat hned (24. 12. 2026, provozovatelka: „co naladit může být červené CTA“). */
+function Rozbal({ nazev, mereni, vyrazne = false, children }: { nazev: string; mereni: string; vyrazne?: boolean; children: ReactNode }) {
   return (
-    <details className="group/vic @container !max-w-none border-t border-linka">
-      <summary data-mereni={mereni} className="flex min-h-[48px] !max-w-none cursor-pointer list-none items-center justify-between gap-3 text-male font-semibold text-inkoust hover:text-akcent-svetla">
-        {nazev}<Ikona nazev="dolu" velikost={13} tah={2} trida="shrink-0 text-tlum2 transition-transform group-open/vic:rotate-180" />
+    <details className={`group/vic @container !max-w-none ${vyrazne ? "mb-2.5 mt-1" : "border-t border-linka"}`}>
+      <summary data-mereni={mereni} className={vyrazne ? s.naladit : "flex min-h-[48px] !max-w-none cursor-pointer list-none items-center justify-between gap-3 text-male font-semibold text-inkoust hover:text-akcent-svetla"}>
+        {vyrazne && <Ikona nazev="radio" velikost={19} tah={2} />}{nazev}<Ikona nazev="dolu" velikost={13} tah={2} trida={`shrink-0 transition-transform group-open/vic:rotate-180 ${vyrazne ? "" : "text-tlum2"}`} />
       </summary>
-      <div className="pb-4 pt-1 text-male leading-relaxed text-tlum">{children}</div>
+      <div className={`${vyrazne ? "pb-2 pt-3" : "pb-4 pt-1"} text-male leading-relaxed text-tlum`}>{children}</div>
     </details>
   );
 }
@@ -99,7 +100,7 @@ export function CoDelat({ kraj, onKraj }: { kraj: string | null; onKraj: (k: str
               {p.odkaz && <Link href={p.odkaz.kam} data-mereni={`Pokyn: ${p.odkaz.nazev}`} className="odkaz">{p.odkaz.nazev}</Link>}
             </p>
             {/* Klíč podle situace: rozbalený návod k proudu nesmí zůstat otevřený u evakuace. */}
-            {p.radio && <Rozbal key={`${p.klic}-radio`} nazev="Co naladit" mereni="Co naladit: rozbalit"><div className="max-w-[70ch] space-y-3"><VyberKraje kraj={kraj} onVyber={onKraj} id="kraj-radio" /><Vysilani kraj={kraj} /></div></Rozbal>}
+            {p.radio && <Rozbal key={`${p.klic}-radio`} vyrazne nazev="Co naladit" mereni="Co naladit: rozbalit"><div className="max-w-[70ch] space-y-3"><VyberKraje kraj={kraj} onVyber={onKraj} id="kraj-radio" /><Vysilani kraj={kraj} /></div></Rozbal>}
             {scenar && <Rozbal key={`${p.klic}-navod`} nazev="Podrobněji a co udělat předem" mereni={`Scénář: ${scenar.nazev}`}><Navod x={scenar} /></Rozbal>}
           </div>
         </div>

@@ -67,6 +67,7 @@ a spíše uspořádané jako na tabletu, praktičtější a zajímavější rozl
 - **plakát s kroky je jediná plocha v opačných barvách**; barvu má i vybraná
   dlaždice, aby bylo vidět, co patří k sobě,
 - kde nic není, je piktogram šedý; barvu a odznak `!` má jen to, u čeho něco je,
+- na plakátu je červené tlačítko jen Co naladit: rádio je první krok většiny pokynů,
 - na telefonu klepnutí na situaci posune stránku ke krokům,
 - odškrtnuté zásoby sdílejí úložiště se seznamy na `/odolnost/` (`seznamy-mam.ts`)
   a neopouštějí zařízení. Počítadlo netvrdí, že je domácnost připravená,
