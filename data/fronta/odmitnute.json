@@ -1,5 +1,37 @@
 [
   {
+    "id": "k-7361fdd29f667d8b",
+    "zachyceno": "2026-12-24T04:02:38.009Z",
+    "publikovano": "2026-12-24T04:00:00.000Z",
+    "zdroj": {
+      "nazev": "Helsingin Sanomat (Finsko)",
+      "url": "https://www.hs.fi/popkulttuuri/art-2000012493288.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Televisio | 10 jouluelokuvaa heille, jotka inhoavat jouluelokuvia",
+    "shrnuti": "Sotaa, lesboromantiikkaa, alkoholismia ja italialaista kauhua. Tältä listalta ei löydy perinteistä jouluhömppää.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-02ac2215427cea6c",
+    "zachyceno": "2026-12-24T04:02:38.592Z",
+    "publikovano": "2026-12-24T03:45:50.000Z",
+    "zdroj": {
+      "nazev": "NOS Nieuws (Nizozemsko)",
+      "url": "https://nos.nl/l/2645192",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Delen van de VS getroffen door noodweer vlak voor feestdagen",
+    "shrnuti": "Delen van de Verenigde Staten zijn vlak voor de feestdagen getroffen door noodweer. Door het extreme weer worden miljoenen Amerikanen geraakt, schrijven Amerikaanse media. In de staten Iowa en Minnesota in het noorden van de VS, kwamen automobilisten vast te zitten door de sneeuw. Ook vonden daar ti",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-0f45e040808bf9b6",
     "zachyceno": "2026-12-24T03:32:50.598Z",
     "publikovano": "2026-12-24T03:31:05.000Z",
@@ -11,6 +43,22 @@
     },
     "titulek": "Dozens killed by El Niño-fueled heavy rain in Peru",
     "shrnuti": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the El Niño weather phenomenon. Rescue teams and relatives are searching the debris for survivors.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-c3c3e56104f98cb8",
+    "zachyceno": "2026-12-24T04:02:35.886Z",
+    "publikovano": "2026-12-24T03:02:41.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/126719/6416033",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "LPI-EF: Schmiererei",
+    "shrnuti": "Sömmerda (ots) - In der Nacht von Dienstag auf Mittwoch besprühten Unbekannte am Sportplatz in Werningshausen einen Container und einen Holzanbau mit verfassungsfeindlichen Symbolen.(TG) Rückfragen bitte an: Thüringer Polizei ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -1879,6 +1927,24 @@
     "duvod": "bez-skutku",
     "kategorie": [
       "rusko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5aebe25923d97de3",
+    "zachyceno": "2026-12-24T04:02:39.217Z",
+    "publikovano": "2026-12-23T21:54:28.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/ue/nato-cu-mainile-legate-in-marea-neagra-expert-militar-romania-nu-poate-raspunde-pe-deplin-atacurilor-rusiei-din-cauza-turciei-4091823",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "NATO, cu mâinile legate în Marea Neagră. Expert militar: România nu poate răspunde pe deplin atacurilor Rusiei din cauza Turciei",
+    "shrnuti": "România are dreptul să răspundă militar atacurilor din apele sale teritoriale, însă reacția Bucureștiului este limitată de poziția Turciei, care nu dorește o escaladare a conflictului cu Rusia în Marea Neagră, susține Michael Benhamou, codirector al Institutului European de Studii Militare OPEWI și ",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [
+      "nato"
     ],
     "posouzeni": null
   },
@@ -7451,6 +7517,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-8650c2bfff8670db",
+    "zachyceno": "2026-12-24T04:02:37.475Z",
+    "publikovano": "2026-12-23T17:38:21.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/sport/fussball/fc-basel-trennt-sich-von-trainer-slavisa-jokanovic-ld.10100701",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Der FC Basel trennt sich von Trainer Slavisa Jokanovic",
+    "shrnuti": "Der Verein begründet den Schritt mit den ungenügenden sportlichen Resultaten. Wer auf Jokanovic folgt, ist noch offen.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-5d2ea9d16e4746e7",
     "zachyceno": "2026-12-23T18:32:37.553Z",
     "publikovano": "2026-12-23T17:36:53.000Z",
@@ -8073,88 +8155,6 @@
     },
     "titulek": "Internationaal Strafhof: 'We moeten gaan bankieren bij een centrale bank' door sancties VS",
     "shrnuti": "Het Internationaal Strafhof hoopt te gaan bankieren bij een centrale bank in de EU nu commerciële banken zich terugtrekken vanwege Amerikaanse sancties tegen het Strafhof. Dat zegt Osvaldo Zavala Giler, de griffier van het hof in een interview met de NOS. \"Onze toekomst moet niet afhankelijk zijn va",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-3b25caa6d27a4eee",
-    "zachyceno": "2026-12-23T18:03:03.309Z",
-    "publikovano": "2026-12-23T17:19:35.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/43561/6415998",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-OF: Untersuchungshaft angeordnet: Ermittlungen gegen 34-Jährigen nach mutmaßlichem Autodiebstahl",
-    "shrnuti": "Gelnhausen / Steinau an der Straße (ots) - Gemeinsame Pressemeldung der Staatsanwaltschaft Hanau und des Polizeipräsidiums Südosthessen (lei) Nachdem Polizeibeamte in der Nacht zu Mittwoch einen 34 Jahre alten Tatverdächtigen festgenommen haben, ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e0aad29004b4ced9",
-    "zachyceno": "2026-12-23T17:32:43.129Z",
-    "publikovano": "2026-12-23T17:19:02.000Z",
-    "zdroj": {
-      "nazev": "Telex (Maďarsko)",
-      "url": "https://telex.hu/eletmod/2026/12/23/l-ritok-nora-100-no-legfontosabb-mondatok",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "„Nem vagyok roma, nem tudom, milyen lehet roma identitással élni, és nincs jogom megmondani, hogy hogy kellene nekik”",
-    "shrnuti": "A legfontosabb mondatok az L. Ritók Nórával készült interjúból.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c2881a5e40a20cf8",
-    "zachyceno": "2026-12-23T17:32:41.673Z",
-    "publikovano": "2026-12-23T17:18:46.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/zahranicni-v-rusku-stahuji-z-prodeje-knihu-o-cajkovskem-kvuli-skladatelove-orientaci-40615383",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "V Rusku stahují z prodeje knihu o Čajkovském kvůli skladatelově orientaci",
-    "shrnuti": "V Rusku stahují z prodeje knihu Niny Berberovové s názvem Čajkovskij. Příběh osamělého života. Důvodem ruské zákony hrozící přísným postihem za „propagaci sexuálních menšin LGBT“. Spisovatelka v knize, která byla vydána ještě za sovětských dob, nezamlčuje skladatelovu homosexuální orientaci, píše we",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-cbb45a5450dcf1b8",
-    "zachyceno": "2026-12-23T17:32:44.709Z",
-    "publikovano": "2026-12-23T17:18:37.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/economie/transporturi/primele-5-autobuze-mercedes-articulate-din-cele-30-cumparate-vor-circula-pe-linia-100-spre-aeroport-anuntul-primariei-capitalei-4092937",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Primele 5 autobuze Mercedes articulate din cele 30 cumpărate de STB vor circula pe Linia 100, la Aeroport. Anunțul Primăriei Capitalei",
-    "shrnuti": "Primăria Bucureşti anunţă, miercuri, că a primit primele cinci autobuze noi, din cele 30 Mercedes-Daimler hibrid articulate achiziţionate. Acestea vor circula, din ianuarie, pe Linia 100.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-fbe0bf949f8d823a",
-    "zachyceno": "2026-12-23T17:32:43.131Z",
-    "publikovano": "2026-12-23T17:18:26.000Z",
-    "zdroj": {
-      "nazev": "Telex (Maďarsko)",
-      "url": "https://telex.hu/video/2026/12/23/l-ritok-nora-100-no-igazgyongy-a-rak-megtanitott-lelassulni-es-elengedni-a-munkamaniat",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "L. Ritók Nóra: A rák megtanított lelassulni és elengedni a munkamániát",
-    "shrnuti": "Olyan alázatra van szükség a szegénység elleni küzdelemben, amit sokan el sem tudnak képzelni – mondta L. Ritók Nóra, az Igazgyöngy Alapítvány alapítója a 100 nő legújabb adásában.",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
