@@ -6,9 +6,8 @@ import { verdikt, type Verdikt } from "./verdikt";
 import type { VystrahyUvodu } from "./vystrahy";
 
 /*
-  Všechno, co tabule tvrdí, spočítané jednou (23. 12. 2026). Úvod si z toho
-  bere i to, která událost stojí ve verdiktu: v Co je nového už podruhé být
-  nemá („stejná zpráva jednou“, copywriterka 22. 12. 2026).
+  Všechno, co tabule tvrdí, spočítané na jednom místě (23. 12. 2026): verdikt,
+  dlaždice i mapa vycházejí ze stejných čísel a nemůžou si odporovat.
 */
 export interface StavTabule {
   fronty: StavFronty[];

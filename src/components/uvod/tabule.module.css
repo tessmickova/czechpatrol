@@ -155,28 +155,29 @@
 }
 
 /* ---------- stavy služeb a státu ---------- */
+/*
+  Ikona ve vlastním kolečku a bez karty kolem (24. 12. 2026): dvanáct karet
+  s rámečkem vedle sebe působilo natěsnaně a nic v nich nevynikalo. Ikony i
+  texty začínají na stejné hraně jako nadpis nad nimi. Barvu má jen služba,
+  u které hlášení je.
+*/
 .stav {
-  position: relative;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 7px;
-  min-height: 88px;
-  padding: 12px 4px 10px;
-  border-radius: 16px;
-  border: 1px solid transparent;
-  background: var(--color-plocha);
-  text-align: center;
-  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  align-items: flex-start;
+  gap: 11px;
+  width: 100%;
+  min-height: 44px;
+  text-align: left;
 }
-.stav:hover { background: var(--color-plocha2); transform: translate3d(0, -2px, 0); }
-.stav[aria-expanded="true"] { border-color: var(--b); background: var(--color-plocha2); }
-.svetlo { position: absolute; top: 7px; right: 7px; display: grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: var(--b); color: #14140f; }
-.svetloPrazdne { background: transparent; border: 1.5px dashed var(--color-tlum2); color: var(--color-tlum2); }
-.hlasi { border-color: color-mix(in srgb, var(--b) 60%, transparent); background: color-mix(in srgb, var(--b) 11%, var(--color-plocha)); }
+.kolecko { position: relative; display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; background: var(--color-plocha); transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease; }
+.stav:hover .kolecko { transform: translate3d(0, -3px, 0); background: var(--color-plocha2); }
+.svetlo { position: absolute; right: -3px; bottom: -1px; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--b); color: #14140f; box-shadow: 0 0 0 3px var(--color-papir); }
+.hlasi .kolecko { background: color-mix(in srgb, var(--b) 20%, var(--color-plocha)); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--b) 65%, transparent); }
 /* Opatření, které jsme nenašli: žádná fajfka. „Mobilizace ✓“ se čte jako „mobilizace platí“. */
-.ticha { background: transparent; border-color: var(--color-linka); }
+.ticha .kolecko { background: transparent; box-shadow: inset 0 0 0 1px var(--color-linka); }
+/* Otevřená podrobnost: které ikoně patří, je vidět i vedle barevných. */
+.stav[aria-expanded="true"] .kolecko { box-shadow: inset 0 0 0 2px var(--color-inkoust); }
 
 /* ---------- znak události: ikona fronty v barvě míry ---------- */
 .znak { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; color: var(--b); background: color-mix(in srgb, var(--b) 17%, transparent); }

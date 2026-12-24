@@ -9,7 +9,7 @@ import { jeStaryVypadek } from "../src/lib/vypadky-uradu";
 import { prehledSluzeb, sluzbyKratce, SLUZBY_UVODU, type SluzbaVstup } from "../src/lib/uvod/sluzby-uvodu";
 import { uredniKratce, uredniPrehled, type UredniVstup } from "../src/lib/uvod/uredni";
 import { platnostVystrahy, uzemiVystrahy, vystrahyKratce, vystrahyUvodu } from "../src/lib/uvod/vystrahy";
-import { radkyUdalostiUvodu, tykaSeCeska, vyberNovinek, type Radek, type RadkyUdalosti } from "../src/lib/uvod/radky";
+import { radkyUdalostiUvodu, tykaSeCeska, type Radek } from "../src/lib/uvod/radky";
 import { vyberPrehledu } from "../src/components/uvod/udalosti";
 import { jeCesky } from "../src/lib/jazyk";
 // @ts-expect-error — skript bez typů (stejně jako testy/rozhlas.test.ts)
@@ -215,17 +215,6 @@ describe("co se stalo: výběr na úvod", () => {
     expect(r.evropa[0].pocetZdroju).toBe(2);
   });
   const radek = (x: Partial<Radek>): Radek => ({ klic: x.kam ?? "x", kam: "/incident/x/", ven: false, kodZeme: "CZ", zeme: "Česko", kdy: new Date(TED2 - 3_600_000).toISOString(), titulek: "x", stitek: "doloženo", klice: [], kategorie: [], zdroje: [], pocetZdroju: 1, dulezitost: { skore: 80, uroven: "klicove", duvody: [] }, ...x }) as unknown as Radek;
-  const sada = (x: Partial<RadkyUdalosti>): RadkyUdalosti => ({ cesko: [], evropa: [], hranice: [], more: [], dalsich: 0, ...x });
-  it("Co je nového: naléhavé, potom Česko a dopad na něj, potom zahraničí; událost z verdiktu tam podruhé není", () => {
-    const pred2 = (h: number) => new Date(TED2 - h * 3_600_000).toISOString();
-    const s = sada({
-      cesko: [radek({ kam: "/incident/vnitro/" }), radek({ kam: "/incident/mesta/", kdy: pred2(20) })],
-      evropa: [radek({ kam: "/incident/srbsko/", kodZeme: "RS", kdy: pred2(1) }), radek({ kam: "/incident/orlen/", kodZeme: "PL", dopadCesko: true, kdy: pred2(10) })],
-      hranice: [radek({ kam: "/incident/poplach/", kodZeme: "PL", kdy: pred2(30), naliehavost: { druh: "poplach", stupen: 1, platiDo: pred2(-5) } as never })],
-    });
-    expect(vyberNovinek(s, TED2, "vnitro").map((x) => x.kam)).toEqual(["/incident/poplach/", "/incident/orlen/", "/incident/mesta/", "/incident/srbsko/"]);
-    expect(vyberNovinek(s, TED2).map((x) => x.kam)).toContain("/incident/vnitro/");
-  });
   it("běžné zprávy skupinu jen doplní do tří, výhrůžka starší než půl dne a dění mimo Evropu ani to ne", () => {
     const bezna = (kam: string, x: Partial<Radek> = {}) => radek({ kam, dulezitost: { skore: 10, uroven: "bezne", duvody: [] }, ...x });
     const r = [radek({ kam: "/a/" }), bezna("/b/"), bezna("/c/"), bezna("/d/"), bezna("/bomba/", { dulezitost: { skore: 10, uroven: "bezne", duvody: [], staraVyhruzka: true } })];

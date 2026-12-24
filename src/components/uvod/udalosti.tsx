@@ -5,7 +5,7 @@ import { useId, useState } from "react";
 import { datumCasPraha, datumPraha, denPraha, kdyKratce, maCas, pevneDatum } from "@/lib/cas";
 import { vetaPrekladu } from "@/lib/preklad";
 import { ZEME_HRANIC } from "@/lib/temata";
-import { jeDulezity, jeKPrecteni, poradiRadku, vyberNovinek, type Radek, type RadkyUdalosti } from "@/lib/uvod/radky-typy";
+import { jeDulezity, jeKPrecteni, poradiRadku, type Radek, type RadkyUdalosti } from "@/lib/uvod/radky-typy";
 import { nazevZeme } from "@/lib/zeme-nazvy";
 import { UROVNE } from "@/lib/skala";
 import { FRONTY, jeEvropa } from "@/lib/uvod/fronty";
@@ -15,11 +15,12 @@ import { ZnackaOdchylky } from "../odchylka";
 import { PoznamkaPrekladu } from "../poznamka-prekladu";
 import { RadaKTypu } from "../rada-k-typu";
 import { sklon, Vlajka } from "../zeme";
-import { Aktualizovano, TLACITKO_OBRYS } from "./tabule";
+import { TLACITKO_OBRYS } from "./tabule";
 import sty from "./tabule.module.css";
 
 /*
-  Co se stalo (22. 12. 2026). Jeden box místo tří sloupců vedle sebe.
+  Co se stalo (22. 12. 2026). Jeden box místo tří sloupců vedle sebe a od
+  24. 12. 2026 jediné místo se zprávami na úvodu („stejná zpráva jednou“).
 
   Výchozí pohled ukáže jen důležité události, které si člověk přečte česky:
   nejdřív Česko, pak zahraničí. Všechno ostatní je o jedno klepnutí dál, v pohledu
@@ -123,11 +124,10 @@ function ZnakUdalosti({ r }: { r: Radek }) {
 }
 
 /**
- * Jeden tvar pro novinky i pro seznam (23. 12. 2026): kde a kdy se to stalo,
- * co se stalo, jak je to doložené. Dřív měl seznam jiný řádek a u téže události
- * jiné datum než novinky (den poslední zprávy místo dne, kdy se to stalo).
+ * Řádek odpovídá v pořadí, v jakém se člověk ptá (23. 12. 2026): kde a kdy se
+ * to stalo, co se stalo, jak je to doložené.
  */
-export function RadekUdalosti({ r, ted, otevreno, prepni, trida = "", strucny = false }: { r: Radek; ted: number; otevreno: boolean; prepni: () => void; trida?: string; /** V novinkách bez navazujících zpráv; jsou v rozbalení. */ strucny?: boolean }) {
+export function RadekUdalosti({ r, ted, otevreno, prepni, trida = "" }: { r: Radek; ted: number; otevreno: boolean; prepni: () => void; trida?: string }) {
   const id = useId();
   const stalo = kdyRadku(r.stalo ?? r.kdy, ted);
   /* Nová zpráva o starší události: bez data by výbuch z minulého týdne vypadal jako dnešní. */
@@ -149,13 +149,13 @@ export function RadekUdalosti({ r, ted, otevreno, prepni, trida = "", strucny = 
             {doklad(r)}
             {novejsi && <>{" · "}<span className="whitespace-nowrap tabular-nums">nově {novejsi}</span></>}
             {r.cizojazycne && !r.prelozeno && "\u00A0· v\u00A0cizím jazyce"}
-            {r.odchylka && (!strucny || r.odchylka.uroven === "podezrele") && <>{" · "}<ZnackaOdchylky uroven={r.odchylka.uroven} text={r.odchylka.vlastni && r.odchylka.uroven === "podezrele" ? "podezřelé" : "zdroje se liší"} /></>}
+            {r.odchylka && <>{" · "}<ZnackaOdchylky uroven={r.odchylka.uroven} text={r.odchylka.vlastni && r.odchylka.uroven === "podezrele" ? "podezřelé" : "zdroje se liší"} /></>}
           </span>
         </span>
         <Ikona nazev="dolu" velikost={13} tah={2} trida={`mt-1.5 shrink-0 text-tlum2 transition-transform group-hover/radek:text-akcent ${otevreno ? "rotate-180" : ""}`} />
       </button>
       {/* Samotný počet bez jediné věty („a 4 další zprávy“) nic neříká; stojí jen pod větami. */}
-      {!strucny && r.vnorene?.length ? (
+      {r.vnorene?.length ? (
         <ul aria-label="Navazující zprávy" className="mb-3 ml-[54px] space-y-1.5 border-l border-linka pl-3 text-male leading-snug text-tlum max-sm:hidden">
           {r.vnorene.slice(0, VNORENYCH).map((v) => (
             <li key={v.klic}>
@@ -170,7 +170,7 @@ export function RadekUdalosti({ r, ted, otevreno, prepni, trida = "", strucny = 
           })()}
         </ul>
       ) : null}
-      {otevreno && <Podrobnosti r={r} id={id} vidno={strucny ? 0 : VNORENYCH} />}
+      {otevreno && <Podrobnosti r={r} id={id} vidno={VNORENYCH} />}
     </li>
   );
 }
@@ -185,40 +185,7 @@ export function vyberPrehledu(radky: readonly Radek[], kolik: number, ted: numbe
   return [...dulezite, ...cerstve.slice(0, Math.max(0, DOST - dulezite.length))].slice(0, Math.max(kolik, povinne));
 }
 
-/**
- * Co je nového: nejdůležitější a nejnovější zprávy hned pod tabulí, rozbalí se
- * na místě. V seznamu Další události proto nejsou podruhé.
- *
- * Řádek odpovídá v pořadí, v jakém se člověk ptá: kde a kdy, co se stalo, je to
- * ověřené. Nejdřív naléhavé, potom Česko, potom okolí.
- */
-export function BoxNovinek({ radky, ted, stari, vynech }: { radky: RadkyUdalosti; ted: number; stari: { stare: boolean; kdy: string | null }; /** Událost, která už stojí ve verdiktu o kus výš. */ vynech: string | null }) {
-  const [otevreny, setOtevreny] = useState<string | null>(null);
-  const novinky = vyberNovinek(radky, ted, vynech);
-  /* „Nic jsme nenašli“ by popřelo událost, která stojí o kus výš ve verdiktu. */
-  const prazdno = stari.stare ? "Dnešní zprávy tu ještě nejsou." : vynech ? "Nejdůležitější zpráva je nahoře. Další důležitou jsme za posledních sedm dní nenašli." : "Za posledních sedm dní jsme žádnou důležitou zprávu nenašli.";
-  const dalsi = <>Další události <Ikona nazev="dolu" velikost={12} tah={2.2} trida="text-akcent" /></>;
-  return (
-    <section id="novinky" aria-labelledby="novinky-nadpis" className="@container scroll-mt-[92px]">
-      <div className="flex items-baseline justify-between gap-4">
-        <h2 id="novinky-nadpis" className="text-[19px] font-bold leading-tight tracking-[-0.02em] text-inkoust sm:text-[22px]">Co je nového</h2>
-        <span className="text-[13px] leading-tight text-tlum sm:hidden"><Aktualizovano stari={stari} ted={ted} /></span>
-        <a href="#udalosti" data-mereni="Novinky: další" className="inline-flex min-h-[44px] items-center gap-1.5 text-male font-semibold text-tlum hover:text-inkoust max-sm:hidden">{dalsi}</a>
-      </div>
-      {!novinky.length && <p className="py-3 text-male leading-snug text-tlum">{prazdno}</p>}
-      <ul className="bez-stropu grid gap-x-8 lg:grid-cols-2">
-        {novinky.map((r, i) => (
-          <RadekUdalosti key={r.klic} r={r} ted={ted} otevreno={otevreny === r.klic} prepni={() => setOtevreny(otevreny === r.klic ? null : r.klic)} strucny
-            trida={`border-t border-linka ${i === 0 ? "max-lg:border-t-0" : ""}`} />
-        ))}
-      </ul>
-      {novinky.some((r) => r.stitek !== "doloženo") && <p className="mt-1 flex items-center gap-2 text-drobne leading-snug text-tlum2"><span aria-hidden className="h-3 w-3 shrink-0 rounded-full border-[1.5px] border-dashed border-tlum2" />Neověřené zprávy se do hodnocení nepočítají.</p>}
-      <a href="#udalosti" data-mereni="Novinky: další" className="mt-1 inline-flex min-h-[44px] items-center gap-1.5 text-male font-semibold text-tlum sm:hidden">{dalsi}</a>
-    </section>
-  );
-}
-
-export function BoxUdalosti({ radky, ted, stari, vynech }: { radky: RadkyUdalosti; ted: number; stari: { stare: boolean; kdy: string | null }; vynech: string | null }) {
+export function BoxUdalosti({ radky, ted, stari }: { radky: RadkyUdalosti; ted: number; stari: { stare: boolean; kdy: string | null } }) {
   const [pohled, setPohled] = useState<Pohled>("dulezite");
   const [otevreny, setOtevreny] = useState<string | null>(null);
   const [limit, setLimit] = useState(KROK);
@@ -231,20 +198,12 @@ export function BoxUdalosti({ radky, ted, stari, vynech }: { radky: RadkyUdalost
       trida={strop && !vseNaTelefonu && i >= NA_TELEFONU && !r.naliehavost ? "max-sm:hidden" : ""} />
   );
 
-  /*
-    Co stojí nahoře v Co je nového, tu není podruhé (22. 12. 2026, copywriter:
-    „stejná zpráva jednou, ne v pěti“). Událost z verdiktu tu je: jen tady má
-    místo na navazující zprávy.
-  */
-  const nahore = new Set(vyberNovinek(radky, ted, vynech).map((r) => r.klic));
-  const bez = (x: readonly Radek[]) => x.filter((r) => !nahore.has(r.klic));
-  const cesko = vyberPrehledu(bez(radky.cesko), V_CESKU, ted);
+  const cesko = vyberPrehledu(radky.cesko, V_CESKU, ted);
   /* Okolí: hranice a moře se počítají mezi důležité dění v Evropě, jen když je to opravdu důležité. */
-  const okoli = vyberPrehledu(bez([...radky.evropa, ...radky.hranice.filter(jeDulezity), ...radky.more.filter(jeDulezity)]).sort((a, b) => poradiRadku(a) - poradiRadku(b) || (b.kdy ?? "").localeCompare(a.kdy ?? "")), V_OKOLI, ted, (r) => jeEvropa(r.kodZeme));
+  const okoli = vyberPrehledu([...radky.evropa, ...radky.hranice.filter(jeDulezity), ...radky.more.filter(jeDulezity)].sort((a, b) => poradiRadku(a) - poradiRadku(b) || (b.kdy ?? "").localeCompare(a.kdy ?? "")), V_OKOLI, ted, (r) => jeEvropa(r.kodZeme));
 
   /* „Nic jsme nenašli“ smí říct jen čerstvý přehled; ze starého by to byl falešný klid. */
-  const vysNahore = (x: readonly Radek[]) => x.some((r) => nahore.has(r.klic));
-  const prazdno = (kde: string, presunuto = false) => (presunuto ? `Důležité zprávy ${kde === "v Česku" ? "z Česka" : "ze zahraničí"} jsou nahoře v Co je nového.` : stari.stare ? `Dnešní události neznáme, přehled je ${stari.kdy ? `z ${pevneDatum(kdyKratce(stari.kdy, ted))}` : "starý"}.` : `Za poslední dva dny jsme ${kde} žádnou důležitou bezpečnostní událost nenašli.`);
+  const prazdno = (kde: string) => (stari.stare ? `Dnešní události neznáme, přehled je ${stari.kdy ? `z ${pevneDatum(kdyKratce(stari.kdy, ted))}` : "starý"}.` : `Za poslední dva dny jsme ${kde} žádnou důležitou bezpečnostní událost nenašli.`);
 
   const vse: Radek[] = pohled === "dulezite" ? [] : radky[pohled];
   const zemeHranic = pohled === "hranice" ? ZEME_HRANIC.map((k) => ({ k, n: vse.filter((r) => r.kodZeme === k).length })).filter((x) => x.n > 0) : [];
@@ -252,7 +211,7 @@ export function BoxUdalosti({ radky, ted, stari, vynech }: { radky: RadkyUdalost
 
   return (
     <section id="udalosti" aria-labelledby="udalosti-nadpis" className="@container min-w-0 scroll-mt-[92px]">
-      <h2 id="udalosti-nadpis" className="text-[22px] font-bold leading-tight tracking-[-0.02em] text-inkoust sm:text-[26px]">Další události</h2>
+      <h2 id="udalosti-nadpis" className="text-[22px] font-bold leading-tight tracking-[-0.02em] text-inkoust sm:text-[26px]">Události</h2>
       <div role="group" aria-label="Které události ukázat" className="pas-scroll pas-okraj -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">
         {POHLEDY.map((p) => (
           <button key={p.klic} type="button" aria-pressed={pohled === p.klic} onClick={() => prepni(p.klic)} data-mereni={`Události: ${p.nazev}`}
@@ -264,13 +223,14 @@ export function BoxUdalosti({ radky, ted, stari, vynech }: { radky: RadkyUdalost
 
       {pohled === "dulezite" ? (
         <>
-          <Radky navesti="V Česku">{cesko.length ? cesko.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v Česku", vysNahore(radky.cesko))}</li>}</Radky>
-          <Radky navesti="V zahraničí">{okoli.length ? okoli.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v zahraničí", vysNahore([...radky.evropa, ...radky.hranice, ...radky.more]))}</li>}</Radky>
+          <Radky navesti="V Česku">{cesko.length ? cesko.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v Česku")}</li>}</Radky>
+          <Radky navesti="V zahraničí">{okoli.length ? okoli.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v zahraničí")}</li>}</Radky>
           {!vseNaTelefonu && Math.max(0, cesko.length - NA_TELEFONU) + Math.max(0, okoli.length - NA_TELEFONU) > 0 && (
             <button type="button" onClick={() => setVseNaTelefonu(true)} data-mereni="Události: další důležité (telefon)" className="mt-4 inline-flex min-h-[44px] items-center rounded-full border border-linka px-5 text-male font-semibold text-inkoust transition-colors hover:border-tlum2 sm:hidden">
               Další důležité ({Math.max(0, cesko.length - NA_TELEFONU) + Math.max(0, okoli.length - NA_TELEFONU)})
             </button>
           )}
+          {[...cesko, ...okoli].some((r) => r.stitek !== "doloženo") && <p className="mt-4 flex items-center gap-2 text-drobne leading-snug text-tlum2"><span aria-hidden className="h-3 w-3 shrink-0 rounded-full border-[1.5px] border-dashed border-tlum2" />Neověřené zprávy se do hodnocení nepočítají.</p>}
         </>
       ) : (
         <>
