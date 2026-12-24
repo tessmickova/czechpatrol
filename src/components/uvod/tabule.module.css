@@ -159,6 +159,7 @@
 .app.odkazova { --pod: var(--color-plocha2); }
 :root[data-motiv="svetly"] .app.odkazova { --pod: #ece9e0; }
 .odkazova .pocet { right: 8px; top: 8px; }
+@media (max-width: 639px) { .odkazova .pocet { right: 3px; top: 3px; min-width: 19px; height: 19px; padding: 0 4px; font-size: 11.5px; } }
 .dlazdiceMapa { overflow: hidden; justify-content: flex-end; }
 .dlazdiceMapa > :nth-child(2) { position: relative; z-index: 1; }
 .miniPozadi { position: absolute; left: 50%; top: 50%; width: max(100%, 180px); aspect-ratio: 1.6; transform: translate(-50%, -56%); background: #0b0b08; }

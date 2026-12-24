@@ -79,7 +79,7 @@ a spíše uspořádané jako na tabletu, praktičtější a zajímavější rozl
 - verdikt stojí vedle mapy, ne na ní.
 - **pokyny nesmí zakrýt zbytek webu** (24. 12. 2026, provozovatelka: „zmenši to celkově,
   nesmí zapadnout mapa, monitoring a zprávy, které očišťujeme od politiky“). Mapa začíná
-  na počítači do 900 px a na telefonu do 1400 px od začátku stránky; co by ji odsunulo, jde pod ni,
+  na počítači do 900 px a na telefonu do 1450 px od začátku stránky; co by ji odsunulo, jde pod ni,
 - monitoring a rozcestník mají dlaždice na šířku (`.radek`), aby se vešly vedle událostí,
 - slovo „Mapa“ samo nic neřeklo (provozovatelka, 24. 12. 2026): odkaz na ni je její zmenšenina
   a kolečko s počtem událostí za 24 hodin (`nove.ts`). Není to počet nepřečtených,
