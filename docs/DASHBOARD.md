@@ -44,8 +44,7 @@ nepatří.
 ```
  pruhy (jen když platí)   starý přehled · vyhlášené opatření · mimořádný signál
  PRÁVĚ TEĎ                červené „Něco se děje? Co dělat“ · zprávy · služby · počasí
- VERDIKT, dvě zprávy      | MAPA s počtem nových událostí
- šest dlaždic: závažnost podle oblastí
+ VERDIKT, dvě zprávy      | MAPA s počtem nových událostí a filtrem oblastí na kraji
  ÚŘEDNÍ VÝSTRAHY          | jen když platí
  ------------------------------------------------------------------
  CO DĚLAT, KDYŽ SE NĚCO STANE
@@ -146,7 +145,7 @@ NATO podle článku 4, událost aspoň střední závažnosti, nižší výstrah
 ### Oblasti
 
 Pět oblastí a počasí: **Kyberútoky, Výbuchy a sabotáže, Drony, Vojsko a hranice,
-Energie.** Jmenují se stejně na dlaždici, v podrobnostech i v metodice. V kódu
+Energie.** Jmenují se stejně ve filtru mapy, v podrobnostech i v metodice. V kódu
 jsou to fronty (`src/lib/uvod/fronty.ts`), na webu nikdy. Čtenáři je vysvětluje
 `/metodika/#fronty`.
 
@@ -188,8 +187,12 @@ Vlajka říká, **kde** se to stalo, dřív než si to člověk přečte. Je to 
 - **Žádný paprsek, kruhy ani terč.** Kolem Česka vypadaly jako zaměřovač. Radar
   zůstává jen ve značce. Vojsko má ikonu hranice, ne tanku.
 - Česko je na mapě vždycky, i když se ho vybraná oblast netýká.
-- Klepnutí na značku nebo na dlaždici udělá totéž: rozsvítí země té oblasti
-  a otevře podrobnosti; událost země, na kterou se kleplo, je první. Escape je
+- **Oblasti jsou filtr na kraji mapy, ne dlaždice pod ní** (provozovatelka,
+  24. 12. 2026: „zbytečně se to ukazuje pod mapou“). Na počítači sloupek pěti ikon
+  vlevo, na telefonu pruh ve stejném rámu. Klepnutí ukáže jen země té oblasti,
+  druhé klepnutí vrátí všechny. Jméno a míra vybrané oblasti stojí u filtru.
+  Počasí ve filtru není: má dlaždici nahoře a výstrahy vlastní část.
+- Podrobnosti otevře klepnutí na značku nebo „Podrobnosti“ u filtru; událost země, na kterou se kleplo, je první. Escape je
   zavře a vrátí klávesnici, odkud přišla.
 
 ### Události

@@ -6,14 +6,12 @@ import { KANALY } from "@/config/web";
 import { kdyKratce, pevneDatum } from "@/lib/cas";
 import type { CelkovyStav, Pasmo } from "@/lib/typy";
 import type { MapaUvodu } from "@/lib/uvod/data-uvodu";
-import { denUdalosti, podleVahy, STUPNICE, udalostKratce, udalostVCesku, vOkneFront, zemeNaMape, type KlicFronty, type Mira, type StavFronty, type UdalostFronty } from "@/lib/uvod/fronty";
+import { denUdalosti, podleVahy, STUPNICE, udalostVCesku, vOkneFront, zemeNaMape, type KlicFronty, type Mira, type StavFronty, type UdalostFronty } from "@/lib/uvod/fronty";
 import type { PrehledDne } from "@/lib/uvod/klient";
-import type { PocasiNaTabuli } from "@/lib/uvod/pocasi";
 import type { StavTabule } from "@/lib/uvod/stav-tabule";
 import { ROZLOZENI_SIROKE, ROZLOZENI_TELEFON, vyrezMapy } from "@/lib/uvod/vyrez";
-import { ODKAZ_CHMI, type VystrahyUvodu } from "@/lib/uvod/vystrahy";
-import { nazevZeme, vlajkaMista, VLAJKY_ZEMI } from "@/lib/zeme-nazvy";
-import { Ikona, type NazevIkony } from "../ikony";
+import { nazevZeme } from "@/lib/zeme-nazvy";
+import { Ikona } from "../ikony";
 import { Piktogram, type NazevPiktogramu } from "../piktogram";
 import { usePohyb } from "../pohyb";
 import { sklon, Vlajka } from "../zeme";
@@ -21,7 +19,6 @@ import { slovoNovych } from "@/lib/uvod/nove";
 import type { Radek } from "@/lib/uvod/radky-typy";
 import { HlavniZpravy } from "./hlavni-zpravy";
 import s from "./tabule.module.css";
-import { VyberKraje } from "./vyber-kraje";
 
 /*
   Tabule: co se ve které oblasti děje, jak moc a jestli se to týká Česka
@@ -29,8 +26,9 @@ import { VyberKraje } from "./vyber-kraje";
     verdikt   — nejvážnější věc v Česku, kdy se stala, jak to je teď a jak
                 je závažná,
     mapa      — kde se co děje: na zemi vlajka, jméno a ikona oblasti,
-    oblasti   — šest stejných polí pod mapou, zvlášť pro Česko a pro Evropu;
-                barvu má to, ve kterém se v Česku něco děje.
+    filtr     — pět ikon na kraji mapy: ukáže jen země vybrané oblasti.
+                Dlaždice pod mapou zmizely (24. 12. 2026, provozovatelka:
+                „zbytečně se to ukazuje pod mapou“); počasí má dlaždici nahoře.
   Všechno ostatní je na jedno klepnutí. Pravidla jsou v src/lib/uvod/ a počítají
   jen z doložených událostí za 14 dní.
 
@@ -49,10 +47,10 @@ export function Aktualizovano({ stari, ted }: { stari: { stare: boolean; kdy: st
   return <span className="whitespace-nowrap"><span aria-hidden className={`mr-1.5 inline-block h-2 w-2 rounded-full ${stari.stare ? "bg-pozor" : "bg-klid"}`} />aktualizováno {stari.kdy ? pevneDatum(kdyKratce(stari.kdy, ted)) : "neznámo kdy"}</span>;
 }
 
-type Vybrano = KlicFronty | "pocasi" | null;
+type Vybrano = KlicFronty | null;
 
-/** Piktogram oblasti; stejný je na dlaždici i u události. */
-export const PIKTO_OBLASTI: Record<Exclude<Vybrano, null>, NazevPiktogramu> = { kyber: "pocitac", sabotaz: "vybuch", drony: "dron", vojsko: "hranice", energie: "blesk", pocasi: "mrak" };
+/** Piktogram oblasti; stejný je ve filtru mapy i u události. */
+export const PIKTO_OBLASTI: Record<KlicFronty, NazevPiktogramu> = { kyber: "pocitac", sabotaz: "vybuch", drony: "dron", vojsko: "hranice", energie: "blesk" };
 
 const TLACITKO = "inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-5 text-male font-bold transition-colors";
 export const TLACITKO_PLNE = `${TLACITKO} bg-akcent text-papir hover:bg-akcent-svetla`;
@@ -81,23 +79,6 @@ function Stupnice({ bod, slova = false, popis }: { bod: number; slova?: boolean;
 function Legenda({ trida }: { trida: string }) {
   /* Třída pro šířku stojí na obalu: v modulu má legenda vlastní display a přebila by ji. */
   return <div className={trida}><p className={`${s.legenda} text-[13px] leading-tight text-tlum`}>{STUPNICE.map((z) => <span key={z.pasmo} className={s[z.pasmo]}>{z.slovo}</span>)}</p></div>;
-}
-
-type RadekOblasti = { nazev: string; vlajky: string[]; pasmo: Pasmo | null; slovo: string };
-const VLAJEK = 3;
-
-/**
- * „🇨🇿 Česko: vysoká“ — míra vždycky řekne, komu patří. Vlajky jsou tu kvůli
- * rychlé orientaci: u víc zemí stojí místo jmen, jména přečte čtečka.
- */
-function Oblast({ nazev, vlajky, pasmo, slovo }: RadekOblasti) {
-  return (
-    <span className={`flex items-center gap-1.5 whitespace-nowrap text-drobne leading-tight text-tlum sm:text-male ${pasmo ? s[pasmo] : s.zadna}`}>
-      {vlajky.length > 0 && <span aria-hidden className="flex shrink-0 items-center gap-[3px] [&_*]:!text-[14px]">{vlajky.slice(0, VLAJEK).map((k) => <Vlajka key={k} kod={k} />)}{vlajky.length > VLAJEK && <span className="!text-[13px] tabular-nums">+{vlajky.length - VLAJEK}</span>}</span>}
-      <span className={vlajky.length ? "sr-only" : ""}>{nazev}: </span>
-      <span className={pasmo ? `font-bold ${s.slovo}` : ""}>{slovo}</span>
-    </span>
-  );
 }
 
 /* ---------- podrobnosti ---------- */
@@ -154,28 +135,13 @@ function DetailFronty({ f, udalosti, neovereno }: { f: StavFronty; udalosti: Uda
   );
 }
 
-function DetailPocasi({ v, p, kraj, onKraj }: { v: VystrahyUvodu; p: PocasiNaTabuli; kraj: string | null; onKraj: (k: string | null) => void }) {
-  return (
-    <div className="space-y-4">
-      <VyberKraje kraj={kraj} onVyber={onKraj} id="kraj-pocasi" />
-      <p className="text-zaklad font-semibold leading-snug text-inkoust">{v.odpoved}</p>
-      <p className="text-male leading-snug text-tlum">{v.doplnek}</p>
-      <div className="flex flex-wrap gap-2.5">
-        {p.bod > 0 && <a href="#vystrahy" className={`${TLACITKO_PLNE} max-sm:w-full`}>Celé znění výstrahy</a>}
-        <a href={ODKAZ_CHMI} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Fronta: web ČHMÚ" className={`${p.bod > 0 ? TLACITKO_OBRYS : TLACITKO_PLNE} max-sm:w-full`}>Výstrahy na webu ČHMÚ ↗</a>
-      </div>
-    </div>
-  );
-}
-
 /* ---------- mapa ---------- */
 const bodCss = (b: readonly number[]) => ({ "--px": b[0], "--py": b[1] }) as CSSProperties;
 
-type Vyber = (k: Exclude<Vybrano, null>, kdo: HTMLElement, zeme?: string) => void;
+type Vyber = (k: KlicFronty, kdo: HTMLElement, zeme?: string) => void;
 
-function Mapa({ mapa, udalosti, ted, vybrano, onVyber, fronty }: { mapa: MapaUvodu; udalosti: UdalostFronty[]; ted: number; vybrano: Vybrano; onVyber: Vyber; fronty: StavFronty[] }) {
+function Mapa({ mapa, udalosti, ted, vybrano, filtr: fronta, onVyber, fronty }: { mapa: MapaUvodu; udalosti: UdalostFronty[]; ted: number; vybrano: Vybrano; filtr: Vybrano; onVyber: Vyber; fronty: StavFronty[] }) {
   const vse = useMemo(() => zemeNaMape(udalosti, ted), [udalosti, ted]);
-  const fronta = fronty.some((f) => f.klic === vybrano) ? (vybrano as KlicFronty) : null;
   const videt = useMemo(() => (fronta ? zemeNaMape(udalosti.filter((u) => u.fronty.includes(fronta)), ted) : vse), [udalosti, ted, fronta, vse]);
   const cesko = mapa.zeme.CZ?.znacka ?? [mapa.sirka / 2, mapa.vyska / 2];
   /* Výřez podle všech zasažených zemí, ne podle vybrané fronty: mapa se pod prstem nesmí přeskládat. */
@@ -216,6 +182,34 @@ function Mapa({ mapa, udalosti, ted, vybrano, onVyber, fronty }: { mapa: MapaUvo
           </button>
         );
       })}
+    </div>
+  );
+}
+
+/**
+ * Filtr na kraji mapy: ikony, na telefonu pruh pod ní. Jméno a míra vybrané
+ * oblasti stojí u filtru, takže se nic nečte jen z ikony nebo z barvy.
+ */
+function FiltrMapy({ fronty, filtr, onFiltr, onDetail, prazdno }: { fronty: StavFronty[]; filtr: Vybrano; onFiltr: (k: Vybrano) => void; onDetail: Vyber; prazdno: string }) {
+  const f = fronty.find((x) => x.klic === filtr);
+  return (
+    <div className={s.mapaFiltr}>
+      <div role="group" aria-label="Co ukázat na mapě" className={s.filtrIkony}>
+        {fronty.map((x) => (
+          <button key={x.klic} type="button" aria-pressed={x.klic === filtr} aria-label={x.nazev} onClick={() => onFiltr(x.klic === filtr ? null : x.klic)} data-mereni={`Filtr mapy: ${x.nazev}`} className={x.cesko || x.okoli ? "" : s.filtrPrazdny}>
+            <Piktogram nazev={PIKTO_OBLASTI[x.klic]} trida="h-6 w-6" /><span aria-hidden className={s.filtrJmeno}>{x.nazev}</span>
+          </button>
+        ))}
+      </div>
+      <div aria-live="polite" className={f ? `${s.filtrPopis} max-sm:grid max-sm:grid-cols-[1fr_auto] max-sm:gap-x-3` : `${s.filtrPopis} ${s.filtrNic}`}>
+        {f ? (
+          <>
+            <b className="block text-male font-bold leading-tight text-inkoust">{f.nazev}</b>
+            <span className="mt-0.5 block text-[13px] leading-tight text-tlum"><span className="whitespace-nowrap">Česko: {f.cesko?.slovo ?? prazdno}</span>{f.okoli && <> · <span className="whitespace-nowrap">Evropa: {f.okoli.slovo}</span></>}</span>
+            <button type="button" aria-controls="detail-fronty" onClick={(e) => onDetail(f.klic, e.currentTarget)} data-mereni={`Filtr mapy: podrobnosti ${f.nazev}`} className="relative text-[13px] font-bold max-sm:col-start-2 max-sm:row-span-2 max-sm:row-start-1 sm:mt-1 text-akcent-svetla hover:underline after:absolute after:-inset-x-3 after:-inset-y-3">Podrobnosti</button>
+          </>
+        ) : <span className="text-[13px] leading-tight text-tlum">Klepnutím vyberete, co mapa ukáže</span>}
+      </div>
     </div>
   );
 }
@@ -282,9 +276,10 @@ export interface PropsTabule {
 }
 
 export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<PropsTabule, "mimoradny"> & { /** Události za 24 hodin, číslo v kolečku na mapě. */ nove: number; zpravy: Radek[] }) {
+  const [filtr, setFiltr] = useState<Vybrano>(null);
   const [vybrano, setVybrano] = useState<Vybrano>(null);
   /* Podrobnosti se při zavírání skládají i s obsahem; bez toho by se prázdné zaklaply naráz. */
-  const [posledni, setPosledni] = useState<Exclude<Vybrano, null>>("kyber");
+  const [posledni, setPosledni] = useState<KlicFronty>("kyber");
   const [zeme, setZeme] = useState<string | null>(null);
   const detail = useRef<HTMLDivElement>(null);
   const nadpisDetailu = useRef<HTMLHeadingElement>(null);
@@ -296,7 +291,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
     otevrel.current = kdo;
     setPosledni(k); setZeme(z ?? null); setVybrano(k);
   };
-  /* Na telefonu se podrobnosti otevřou pod dlaždicemi, za spodní lištou. Bez posunu to vypadalo, že se nic nestalo. */
+  /* Na telefonu se podrobnosti otevřou pod mapou, za spodní lištou. Bez posunu to vypadalo, že se nic nestalo. */
   useEffect(() => {
     if (!vybrano) return;
     const t = setTimeout(() => {
@@ -306,37 +301,18 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
     return () => clearTimeout(t);
   }, [vybrano, zeme]);
 
-  const { fronty, pocasi, malo, verdikt: v } = stav;
+  const { fronty, malo, verdikt: v } = stav;
   const { stare } = stari;
   const stupen = v.mira ? STUPNICE.findIndex((z) => v.mira!.bod >= z.od && v.mira!.bod <= z.do) + 1 : 0;
   const aktualizovano = <Aktualizovano stari={stari} ted={d.ted} />;
 
   /* Prázdno je tvrzení: smí zaznít, jen když je přehled čerstvý a ověřených zpráv dost. */
   const prazdno = stare || malo ? "nestanoveno" : "bez události";
-  const kdePocasi = d.kraj ? "Váš kraj" : "Česko";
-  /* Jediná země se jmenuje sama; u víc zemí stojí jejich vlajky a jména přečte čtečka. Jen ty, které uvedenou závažnost mají. */
-  const venku = (x: StavFronty) => ({ nazev: x.zemeMiry.length ? vycet(x.zemeMiry.map(nazevZeme)) : "Evropa", vlajky: x.okoli ? x.zemeMiry.filter((k) => VLAJKY_ZEMI.has(vlajkaMista(k))) : [] });
-  const dlazdice: { klic: Exclude<Vybrano, null>; nazev: string; ikona: NazevIkony; bod: number; oblasti: RadekOblasti[]; co: string }[] = [
-    ...fronty.map((f) => ({
-      klic: f.klic, nazev: f.nazev, ikona: f.ikona as NazevIkony, bod: f.cesko?.bod ?? 0,
-      oblasti: [
-        { nazev: "Česko", vlajky: ["CZ"], pasmo: f.cesko?.pasmo ?? null, slovo: f.cesko?.slovo ?? prazdno },
-        { ...venku(f), pasmo: f.okoli?.pasmo ?? null, slovo: f.okoli?.slovo ?? prazdno },
-      ],
-      /* Událost z verdiktu stojí hned vedle; dlaždice ji neopakuje a řekne, kolik jich je. */
-      co: ((u) => (!u ? "" : u.slug !== v.udalost?.slug ? udalostKratce(u) : f.cesko!.udalosti > 1 ? `${f.cesko!.udalosti} ${sklon(f.cesko!.udalosti, "doložená událost", "doložené události", "doložených událostí")} za 14 dní` : ""))(udalostVCesku(f)),
-    })),
-    {
-      klic: "pocasi", nazev: "Počasí", ikona: "snih", bod: pocasi.bod,
-      oblasti: [{ nazev: kdePocasi, vlajky: ["CZ"], pasmo: pocasi.pasmo, slovo: pocasi.slovo }, ...(pocasi.jinde ? [{ nazev: "Jiné kraje", vlajky: [], ...pocasi.jinde }] : [])],
-      co: pocasi.jinde && pocasi.bod === 0 ? "" : pocasi.doplnek,
-    },
-  ];
   const f = fronty.find((x) => x.klic === posledni);
 
   return (
     <section aria-labelledby="tabule-nadpis" id="dnes" className="scroll-mt-[92px]" onKeyDown={(e) => { if (e.key === "Escape" && vybrano) zavri(); }}>
-      {/* Pořadí v kódu: verdikt, mapa, oblasti, podrobnosti. Na počítači je verdikt vedle mapy, ne na ní. */}
+      {/* Pořadí v kódu: verdikt, mapa s filtrem, podrobnosti. Na počítači je verdikt vedle mapy, ne na ní. */}
       <div className={`relative gap-y-6 lg:gap-y-8 max-lg:grid lg:grid lg:grid-cols-12 lg:gap-x-4`}>
         <div className={`min-w-0 lg:col-span-4 flex flex-col lg:row-start-1 lg:pr-8 ${v.pasmo ? s[v.pasmo] : s.zadna}`}>
           <p aria-hidden className="text-male leading-tight text-tlum">{v.kdy}</p>
@@ -371,44 +347,26 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
         <div className={`${s.scena} min-w-0 max-lg:mt-2 lg:col-span-8 lg:row-start-1`}>
           {nove > 0 && <p className={s.novych}><span className={s.pocetVRadku}>{nove}</span>{slovoNovych(nove)} za 24 hodin</p>}
           <div className={s.mapa}>
-            <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} onVyber={vyber} fronty={fronty} />
-            <p className={`${s.cas} pointer-events-none absolute bottom-2.5 left-3.5 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:left-5 lg:left-auto lg:right-14`}>{aktualizovano}</p>
+            <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} filtr={filtr} onVyber={vyber} fronty={fronty} />
+            <p className={`${s.cas} pointer-events-none absolute left-3.5 top-1 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:left-auto sm:right-14 sm:top-auto`}>{aktualizovano}</p>
             <div className="absolute bottom-0 right-0 z-[4] sm:bottom-1.5 sm:right-1.5"><PauzaPohybu /></div>
           </div>
+          <FiltrMapy fronty={fronty} filtr={filtr} onFiltr={(k) => { setFiltr(k); setVybrano(null); }} onDetail={vyber} prazdno={prazdno} />
         </div>
 
         <HlavniZpravy zpravy={zpravy} ted={d.ted} trida="lg:hidden" />
-        <div className="min-w-0 lg:col-span-12">
-          <h3 className="sr-only">Závažnost podle oblastí</h3>
-          <ul className="bez-stropu grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-6">
-            {dlazdice.map((x) => {
-              const pasmo = x.oblasti[0].pasmo;
-              return (
-                <li key={x.klic}>
-                  <button type="button" aria-expanded={vybrano === x.klic} aria-controls="detail-fronty" onClick={(e) => vyber(x.klic, e.currentTarget)} data-mereni={`Fronta: ${x.nazev}`} className={`${s.app} ${s.oblast} ${pasmo ? `${s[pasmo]} ${s.hlasi}` : `${s.zadna} ${s.klidna}`}`}>
-                    <Piktogram nazev={PIKTO_OBLASTI[x.klic]} trida={s.maly} />
-                    <span className="min-w-0 max-w-full">
-                      <span className="block text-male font-bold leading-tight tracking-[-0.01em] text-inkoust">{x.nazev}</span>
-                      <span className="mt-1 block space-y-0.5">{x.oblasti.map((o) => <Oblast key={o.nazev} {...o} />)}</span>
-                    </span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-          {KANALY.telegram && <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} mt-3 w-full lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>}
-        </div>
+        {KANALY.telegram && <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} w-full lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>}
         <div id="detail-fronty" ref={detail} className={`${s.rozbal} ${s.detail}`} data-otevreno={vybrano ? "" : undefined}>
           <div>
             <div className="rounded-[20px] border border-linka bg-plocha p-4 sm:p-5">
               <div className="mb-3 flex items-start justify-between gap-3">
                 <div className="min-w-0">
-                  <h3 ref={nadpisDetailu} tabIndex={-1} className="nadpis-boxu outline-none">{f?.nazev ?? "Počasí a povodně"}</h3>
+                  <h3 ref={nadpisDetailu} tabIndex={-1} className="nadpis-boxu outline-none">{f?.nazev}</h3>
                   {f && <p className="mt-0.5 text-drobne leading-snug text-tlum">{f.co}</p>}
                 </div>
                 <button type="button" onClick={zavri} aria-label="Zavřít podrobnosti" className="-mr-2 -mt-2 grid h-11 w-11 shrink-0 place-items-center rounded-full text-tlum hover:text-inkoust"><Ikona nazev="krizek" velikost={16} tah={2} /></button>
               </div>
-              {f ? <DetailFronty f={f} udalosti={vyberUdalosti(f, udalosti, zeme, d.ted)} neovereno={stare || malo} /> : <DetailPocasi v={d.vystrahy} p={pocasi} kraj={d.klicKraje} onKraj={d.vyberKraj} />}
+              {f && <DetailFronty f={f} udalosti={vyberUdalosti(f, udalosti, zeme, d.ted)} neovereno={stare || malo} />}
             </div>
           </div>
         </div>

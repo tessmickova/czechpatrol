@@ -145,8 +145,29 @@
 .klidna > svg { opacity: 0.82; }
 .hlasi { --pikto: var(--b); }
 .hlasi::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 44px; height: 4px; margin-left: -22px; border-radius: 4px 4px 0 0; background: var(--b); }
-.oblast { justify-content: flex-start; }
-.oblast > span > span:last-child > span { justify-content: center; }
+/*
+  Filtr mapy (24. 12. 2026): na telefonu pruh pod mapou ve stejném rámu, jinak
+  sloupek ikon na levém kraji a popis vybrané oblasti v levém dolním rohu.
+*/
+.mapaFiltr { padding: 6px 8px 12px; border-top: 1px solid var(--color-linka); }
+.filtrIkony { display: flex; justify-content: space-between; }
+.filtrIkony > button { --pod: #0b0b08; --pikto: currentColor; position: relative; display: grid; place-items: center; width: 52px; height: 44px; border-radius: 12px; color: var(--color-tlum); transition: background-color 0.18s ease, color 0.18s ease; }
+:root[data-motiv="svetly"] .filtrIkony > button { --pod: #fdfcf9; }
+.filtrIkony > button:hover { color: var(--color-inkoust); }
+.filtrIkony > .filtrPrazdny { opacity: 0.5; }
+.filtrIkony > button[aria-pressed="true"], :root[data-motiv="svetly"] .filtrIkony > button[aria-pressed="true"] { --pod: var(--color-inkoust); opacity: 1; color: var(--color-papir); background: var(--color-inkoust); }
+.filtrJmeno { display: none; }
+/* Výška drží i bez výběru, aby se stránka pod prstem neposunula. */
+.filtrPopis { min-height: 40px; margin-top: 8px; padding: 0 8px; }
+@media (min-width: 640px) {
+  .mapaFiltr { display: contents; }
+  .filtrIkony { position: absolute; z-index: 5; left: 12px; top: 50%; flex-direction: column; padding: 4px; border-radius: 16px; background: var(--color-plocha); box-shadow: 0 0 0 1px var(--color-linka); transform: translateY(-50%); }
+  .filtrIkony > button { width: 44px; }
+  .filtrJmeno { position: absolute; left: calc(100% + 10px); top: 50%; padding: 6px 11px; border-radius: 999px; font-size: 13px; font-weight: 600; line-height: 1.2; white-space: nowrap; color: var(--color-papir); background: var(--color-inkoust); transform: translateY(-50%); pointer-events: none; }
+  .filtrIkony > button:is(:hover, :focus-visible):not([aria-pressed="true"]) > .filtrJmeno { display: block; }
+  .filtrPopis { position: absolute; z-index: 4; min-height: 0; margin: 0; left: 12px; bottom: 12px; padding: 10px 14px; border-radius: 16px; background: var(--color-plocha); box-shadow: 0 0 0 1px var(--color-linka); }
+  .filtrNic { display: none; }
+}
 /* ---------- zmenšená mapa a počet nových událostí ---------- */
 .miniPlatno { position: absolute; inset: 0; --x: var(--x1); --y: var(--y1); --s: var(--s1); --v: var(--v1); }
 .tecka { position: absolute; left: calc((var(--px) - var(--x)) / var(--s) * 100%); top: calc((var(--py) - var(--y)) / var(--v) * 100%); width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--b); }
@@ -185,13 +206,13 @@
 .odznak { position: absolute; right: 12px; top: 12px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 15px; font-weight: 800; line-height: 1; color: #14140f; background: var(--b); }
 :root[data-motiv="svetly"] .odznak { color: #fff; }
 .znak { --pod: var(--color-plocha); --pikto: var(--b); display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 13px; color: var(--color-inkoust); background: var(--pod); }
-@media (min-width: 640px) { .app { border-radius: 20px; } .oblast { padding-block: 14px; } }
+@media (min-width: 640px) { .app { border-radius: 20px; } }
 @media (min-width: 1024px) { .velky { width: 52px; height: 52px; } .situace { min-height: 112px; } }
 .slovo { color: color-mix(in srgb, var(--b) 74%, var(--color-inkoust)); }
 :root[data-motiv="svetly"] .slovo { color: var(--b); }
 
 /*
-  Podrobnosti: na telefonu pod dlaždicemi, na počítači přes verdikt
+  Podrobnosti: na telefonu pod mapou, na počítači přes verdikt
   a kraj mapy: prvek
   s absolutní polohou se drží svého políčka mřížky a nezvětší ho.
 */

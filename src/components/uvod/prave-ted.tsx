@@ -6,6 +6,7 @@ import type { MapaUvodu } from "@/lib/uvod/data-uvodu";
 import { zemeNaMape, type UdalostFronty } from "@/lib/uvod/fronty";
 import { slovoNovych } from "@/lib/uvod/nove";
 import type { StavTabule } from "@/lib/uvod/stav-tabule";
+import { ODKAZ_CHMI } from "@/lib/uvod/vystrahy";
 import { ROZLOZENI_TELEFON, vyrezMapy } from "@/lib/uvod/vyrez";
 import { Piktogram, type NazevPiktogramu } from "../piktogram";
 import s from "./tabule.module.css";
@@ -43,16 +44,16 @@ export function PraveTed({ ted, tabule, sluzby, zpravy }: { ted: number; tabule:
     { kam: "#co-delat", pikto: "sirena", nazev: "Něco se děje?", stav: "Co dělat", barva: s.cervena },
     { kam: "#udalosti", pikto: "dulezite", nazev: "Důležité zprávy", stav: zpravy ? kdyKratce(zpravy, ted) : "bez politiky", barva: s.zadna },
     { kam: "#sluzby", pikto: "blesk", nazev: "Služby", stav: sluzby ? `${sluzby} hlášení` : "bez hlášení", barva: sluzby ? s.zluta : s.zadna },
-    { kam: pocasi.bod ? "#vystrahy" : "#dnes", pikto: "mrak", nazev: "Počasí", stav: pocasi.slovo, barva: pocasi.pasmo ? s[pocasi.pasmo] : s.zadna },
+    { kam: pocasi.bod || pocasi.jinde ? "#vystrahy" : ODKAZ_CHMI, pikto: "mrak", nazev: "Počasí", stav: pocasi.slovo, barva: pocasi.pasmo ? s[pocasi.pasmo] : s.zadna },
   ];
   return (
     <nav aria-label="Právě teď" className="lg:col-span-8">
       <ul className="bez-stropu grid grid-cols-2 gap-2 sm:grid-cols-4">
         {cile.map((c) => (
           <li key={c.nazev}>
-            <a href={c.kam} data-mereni={`Právě teď: ${c.nazev}`} className={`${s.app} ${s.radek} ${s.zivy} ${c.barva} ${c.barva === s.zadna ? s.klidna : c.barva === s.cervena ? "" : s.hlasi}`}>
+            <a href={c.kam} {...(c.kam.startsWith("http") ? { target: "_blank", rel: "nofollow noopener noreferrer" } : {})} data-mereni={`Právě teď: ${c.nazev}`} className={`${s.app} ${s.radek} ${s.zivy} ${c.barva} ${c.barva === s.zadna ? s.klidna : c.barva === s.cervena ? "" : s.hlasi}`}>
               <Piktogram nazev={c.pikto} trida="h-7 w-7 shrink-0" />
-              <span className="min-w-0"><span className="block text-male font-bold leading-tight">{c.nazev}</span><span className={`block text-[13px] leading-tight ${c.barva === s.zadna ? "text-tlum" : `font-semibold ${s.slovo}`}`}>{c.stav}</span></span>
+              <span className="min-w-0"><span className="block text-male font-bold leading-tight">{c.nazev}{c.kam.startsWith("http") ? " ↗" : ""}</span><span className={`block text-[13px] leading-tight ${c.barva === s.zadna ? "text-tlum" : `font-semibold ${s.slovo}`}`}>{c.stav}</span></span>
             </a>
           </li>
         ))}
