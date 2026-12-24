@@ -43,8 +43,9 @@ export function BoxVystrah({ v, kraj, ted }: { v: VystrahyUvodu; kraj: KrajWebu 
       ikona="vystraha"
       nadpis="Úřední výstrahy"
       meta={v.cteno ? `zkontrolováno ${kdyKratce(v.cteno, ted)}` : undefined}
-      odpoved={v.odpoved}
-      doplnek={v.doplnek}
+      /* Platnou výstrahu říká řádek pod nadpisem; věta nad ním ji jen opakovala. */
+      odpoved={v.stav === "plati" ? undefined : v.odpoved}
+      doplnek={v.stav === "plati" ? undefined : v.doplnek}
       akce={<AkceBoxu kam={ODKAZ_CHMI} ven mereni="Výstrahy: web ČHMÚ">Výstrahy na webu ČHMÚ</AkceBoxu>}
     >
       {v.moje.length > 0 && (

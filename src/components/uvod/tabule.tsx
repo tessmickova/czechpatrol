@@ -254,6 +254,32 @@ function MimoradnySignal({ m }: { m: NonNullable<CelkovyStav["mimoradny"]> }) {
   );
 }
 
+/**
+ * Pruhy stojí nad celým úvodem, i nad pokyny: vyhlášené opatření nebo starý
+ * přehled musí člověk vidět první, ne až u mapy (24. 12. 2026).
+ */
+export function Pruhy({ d, stari, mimoradny }: Pick<PropsTabule, "d" | "stari" | "mimoradny">) {
+  const { stare } = stari;
+  const kdyBeh = stari.kdy ? pevneDatum(kdyKratce(stari.kdy, d.ted)) : null;
+  /* Článek 4 je porada spojenců: do červeného pruhu nepatří, dokud platí jen on. */
+  const jenPorada = d.uredni.plati.every((p) => p.klic === "clanek-4");
+  return (
+    <>
+      {stare && (
+        <button type="button" onClick={() => location.reload()} className="mb-2.5 flex min-h-[52px] w-full items-center gap-3 rounded-[18px] border border-pozor bg-plocha px-4 py-2.5 text-left">
+          <Ikona nazev="hodiny" velikost={22} tah={2} trida="shrink-0 text-pozor" /><span className="min-w-0 flex-1 text-male leading-snug text-inkoust">{kdyBeh ? `Tohle je stav z ${kdyBeh}, ne dnešní.` : "Nevíme, kdy byl přehled naposledy obnoven."}</span><span className="shrink-0 rounded-full bg-akcent px-4 py-2 text-male font-bold text-papir">Obnovit</span>
+        </button>
+      )}
+      {d.uredni.plati.length > 0 && (
+        <a href="#opatreni" data-mereni="Tabule: platné opatření" className={`mb-2.5 flex min-h-[52px] items-center gap-3 rounded-[18px] px-4 py-2.5 ${jenPorada ? "border border-pozor bg-plocha text-inkoust" : "bg-akcent text-papir"}`}>
+          <Ikona nazev="vystraha" velikost={22} tah={2.1} trida="shrink-0" /><span className="min-w-0 flex-1 text-zaklad font-bold leading-snug">{d.uredni.odpoved}</span><Ikona nazev="dolu" velikost={15} tah={2.2} trida="shrink-0" />
+        </a>
+      )}
+      {mimoradny && d.ted <= new Date(mimoradny.platiDo).getTime() && <MimoradnySignal m={mimoradny} />}
+    </>
+  );
+}
+
 /* ---------- celá tabule ---------- */
 export interface PropsTabule {
   d: PrehledDne;
@@ -268,7 +294,7 @@ export interface PropsTabule {
   pod?: ReactNode;
 }
 
-export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, pod }: PropsTabule) {
+export function Tabule({ d, stav, udalosti, mapa, stari, pod }: Omit<PropsTabule, "mimoradny">) {
   const [vybrano, setVybrano] = useState<Vybrano>(null);
   /* Podrobnosti se při zavírání skládají i s obsahem; bez toho by se prázdné zaklaply naráz. */
   const [posledni, setPosledni] = useState<Exclude<Vybrano, null>>("kyber");
@@ -295,9 +321,6 @@ export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, pod }: Props
 
   const { fronty, pocasi, malo, verdikt: v } = stav;
   const { stare } = stari;
-  const kdyBeh = stari.kdy ? pevneDatum(kdyKratce(stari.kdy, d.ted)) : null;
-  /* Článek 4 je porada spojenců: do červeného pruhu nepatří, dokud platí jen on. */
-  const jenPorada = d.uredni.plati.every((p) => p.klic === "clanek-4");
   const stupen = v.mira ? STUPNICE.findIndex((z) => v.mira!.bod >= z.od && v.mira!.bod <= z.do) + 1 : 0;
   const aktualizovano = <Aktualizovano stari={stari} ted={d.ted} />;
 
@@ -331,17 +354,6 @@ export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, pod }: Props
 
   return (
     <section aria-labelledby="tabule-nadpis" id="dnes" className="scroll-mt-[92px]" onKeyDown={(e) => { if (e.key === "Escape" && vybrano) zavri(); }}>
-      {stare && (
-        <button type="button" onClick={() => location.reload()} className="mb-2.5 flex min-h-[52px] w-full items-center gap-3 rounded-[18px] border border-pozor bg-plocha px-4 py-2.5 text-left">
-          <Ikona nazev="hodiny" velikost={22} tah={2} trida="shrink-0 text-pozor" /><span className="min-w-0 flex-1 text-male leading-snug text-inkoust">{kdyBeh ? `Tohle je stav z ${kdyBeh}, ne dnešní.` : "Nevíme, kdy byl přehled naposledy obnoven."}</span><span className="shrink-0 rounded-full bg-akcent px-4 py-2 text-male font-bold text-papir">Obnovit</span>
-        </button>
-      )}
-      {d.uredni.plati.length > 0 && (
-        <a href="#opatreni" data-mereni="Tabule: platné opatření" className={`mb-2.5 flex min-h-[52px] items-center gap-3 rounded-[18px] px-4 py-2.5 ${jenPorada ? "border border-pozor bg-plocha text-inkoust" : "bg-akcent text-papir"}`}>
-          <Ikona nazev="vystraha" velikost={22} tah={2.1} trida="shrink-0" /><span className="min-w-0 flex-1 text-zaklad font-bold leading-snug">{d.uredni.odpoved}</span><Ikona nazev="dolu" velikost={15} tah={2.2} trida="shrink-0" />
-        </a>
-      )}
-      {mimoradny && d.ted <= new Date(mimoradny.platiDo).getTime() && <MimoradnySignal m={mimoradny} />}
       {/*
         Pořadí v kódu: mapa, tlačítka, oblasti, podrobnosti, služby. Na telefonu
         jdou služby hned pod tlačítka, na počítači pod celou tabuli.
@@ -366,8 +378,8 @@ export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, pod }: Props
               </div>
             )}
             {v.stupen && <p className={`mt-1.5 text-male font-bold leading-tight sm:text-zaklad ${s.slovo}`}>{v.stupen}</p>}
-            {/* Na telefonu mají přednost služby; tatáž rada je níž v Pozor na podvody nebo v podrobnostech oblasti. */}
-            <p className={`mt-2 text-male leading-snug [text-wrap:pretty] sm:mt-3.5 ${v.udalost ? "text-tlum max-sm:hidden" : "text-inkoust sm:text-zaklad"}`}>{v.proMe}</p>
+            {/* Když nahoře stojí událost, co dělat už řekly pokyny nad mapou. */}
+            {!v.udalost && <p className="mt-2 text-male leading-snug text-inkoust [text-wrap:pretty] sm:mt-3.5 sm:text-zaklad">{v.proMe}</p>}
             {/* Bez stupnice potřebuje mapa legendu. Na telefonu stojí nad mapou: na ní by ležela přes značky. */}
             {!v.mira && <Legenda trida="mt-3 sm:hidden" />}
           </div>
@@ -383,8 +395,7 @@ export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, pod }: Props
         </div>
 
         <div className="min-w-0 max-lg:contents lg:col-start-2 lg:row-start-1 lg:flex lg:flex-col lg:gap-2.5">
-          <div className="grid min-w-0 grid-cols-[minmax(0,1fr)_minmax(0,1.3fr)] gap-2 max-lg:order-1 max-[359px]:grid-cols-1 lg:order-last lg:gap-2.5">
-            <a href="#co-delat" data-mereni="Tabule: co mám dělat" className={`${TLACITKO_PLNE} !min-h-[50px] !gap-1.5 !px-2 whitespace-nowrap max-sm:!text-[14.5px]`}><Ikona nazev="seznam" velikost={17} tah={2.1} />Co mám dělat?</a>
+          <div className="grid min-w-0 max-lg:order-1 lg:order-last">
             {KANALY.telegram && (
               <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} !min-h-[50px] !gap-1.5 !px-2 whitespace-nowrap max-sm:!text-[14.5px]`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>
             )}

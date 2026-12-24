@@ -21,8 +21,6 @@ export function BoxPodvodu({ internet, manipulace, ted }: { internet?: SouhrnInt
   return (
     <section id="podvody" aria-labelledby="podvody-nadpis" className="scroll-mt-[92px] rounded-[22px] bg-plocha px-[18px] py-5 sm:p-6">
       <h2 id="podvody-nadpis" className="nadpis-boxu">Pozor na podvody</h2>
-      {/* Znění copywriterky (22. 12. 2026). */}
-      <p className="mt-1.5 text-male leading-snug text-tlum">Falešné e-maily, SMS a hovory útočí na vaše osobní údaje. Nenechte se zneužít.</p>
       <ul className="bez-stropu mt-4 grid gap-3 @3xl:grid-cols-3 @3xl:gap-6">
         {TIPY_KYBER.map((t, i) => (
           <li key={t} className="flex items-center gap-3.5">

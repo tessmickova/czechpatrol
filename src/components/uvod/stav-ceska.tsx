@@ -123,7 +123,7 @@ function Skupina({ druh, d, dlazdice, nadpis, veta, pod, umisteni }: { druh: Dru
           </div>
         </div>
       </div>
-      {pod && <p className={`mt-6 max-w-[112ch] text-drobne leading-relaxed text-tlum ${umisteni.pod ?? ""}`}>{pod}</p>}
+      {pod && <p className={`mt-6 max-w-none text-drobne leading-relaxed text-tlum ${umisteni.pod ?? ""}`}>{pod}</p>}
     </>
   );
 }
@@ -141,7 +141,7 @@ export function StavCeska({ d }: { d: PrehledDne }) {
         <Skupina druh="sluzba" d={d} dlazdice={dlazdice.filter((x) => x.druh === "sluzba")}
           nadpis={<h2 id="stav-nadpis" className={NADPIS}>Služby v Česku</h2>}
           veta={<>{veta.hlaseni && <span className="text-inkoust">{veta.hlaseni} </span>}{veta.zbytek}</>}
-          pod={<>Fajfka znamená, že jsme hlášení nenašli. Nejde vám proud? Místní výpadek tu vidět nemusí být, poruchu hlaste svému dodavateli. Podle úřadů a provozovatelů{cteno ? `, zkontrolováno ${pevneDatum(kdyKratce(cteno, d.ted))}` : ""}. <Link href="/zdroje/" data-mereni="Úřední: zdroje" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Které weby kontrolujeme</Link></>}
+          pod={<>Fajfka = hlášení jsme nenašli. Místní výpadek hlaste dodavateli.{cteno ? ` Zkontrolováno ${pevneDatum(kdyKratce(cteno, d.ted))}.` : ""} <Link href="/zdroje/" data-mereni="Úřední: zdroje" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Které weby kontrolujeme</Link></>}
           umisteni={{ box: "", detail: "lg:col-span-2 lg:row-start-3", mrizka: "grid-cols-4 lg:grid-cols-8", pod: "lg:col-span-2 lg:row-start-5" }} />
         {/* Kotva `opatreni` je z dřívějška: vedou na ni /cr/, /nato/ i odkazy z kanálů. */}
         <Skupina druh="opatreni" d={d} dlazdice={opatreni}

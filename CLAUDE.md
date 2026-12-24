@@ -491,7 +491,9 @@ jsou v `docs/TEXTY.md`; přečti si je, než napíšeš čtenáři první větu.
 během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka. Než
 úvod změníš, přečti si tam části 1, 3 a 4. V kostce:
 
-- nahoře stojí nejvážnější doložená událost v Česku za 14 dní s datem a tím, jak
+- **úplně nahoře je Co dělat, když se něco stane** (24. 12. 2026): kroky jen podle
+  úřadů a s odkazem (`src/lib/pokyny.ts`), pod nimi zvlášť tipy, potom mapa,
+- na tabuli s mapou stojí nejvážnější doložená událost v Česku za 14 dní s datem a tím, jak
   to je teď; skládá se z krátkého titulku záznamu („Kyberútok na vnitro: doklady
   znovu fungují“), takže se podle toho titulky píšou,
 - stav se ukazuje (mapa, vlajka, měřák, světlo, ikona), text ho jen doplňuje;

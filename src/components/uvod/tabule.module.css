@@ -179,6 +179,15 @@
 /* Otevřená podrobnost: které ikoně patří, je vidět i vedle barevných. */
 .stav[aria-expanded="true"] .kolecko { box-shadow: inset 0 0 0 2px var(--color-inkoust); }
 
+/* ---------- situace nad pokyny úřadů ---------- */
+.situace { display: flex; flex-direction: column; align-items: center; gap: 9px; width: 100%; min-height: 44px; text-align: center; color: var(--color-tlum); transition: color 0.2s ease; }
+.situaceIkona { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; color: var(--color-inkoust); background: var(--color-plocha); transition: background-color 0.2s ease, color 0.2s ease; }
+.situace:hover { color: var(--color-inkoust); }
+.situace:hover .situaceIkona { background: var(--color-plocha2); }
+/* Vybraná je světlá, ne červená: plná červená je na obrazovce jen u 112. */
+.situace[aria-pressed="true"] { color: var(--color-inkoust); }
+.situace[aria-pressed="true"] .situaceIkona { color: var(--color-papir); background: var(--color-inkoust); }
+
 /* ---------- znak události: ikona fronty v barvě míry ---------- */
 .znak { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; color: var(--b); background: color-mix(in srgb, var(--b) 17%, transparent); }
 .znak { position: relative; }

@@ -47,8 +47,6 @@ const V_CESKU = 5;
 const V_OKOLI = 5;
 /** Na telefonu z každé skupiny první dva; další za jedním klepnutím. */
 const NA_TELEFONU = 2;
-/** Pod řádkem dvě navazující zprávy; další počtem a v rozbalení. Na telefonu jsou všechny až v rozbalení. */
-const VNORENYCH = 2;
 const DVA_DNY = 2 * 86_400_000;
 /** Tolik řádků stačí, aby skupina nepůsobila prázdně; víc se jich méně důležitými zprávami nedoplňuje. */
 const DOST = 3;
@@ -71,7 +69,7 @@ export function kdyRadku(kdy: string | null, ted: number): string {
   return /^(dnes|včera)/.test(k) ? k : k.replace(/ \d{1,2}:\d{2}$/, "");
 }
 
-function Podrobnosti({ r, id, vidno }: { r: Radek; id: string; /** Kolik navazujících zpráv už stojí pod řádkem (na telefonu žádná). */ vidno: number }) {
+function Podrobnosti({ r, id }: { r: Radek; id: string }) {
   /* Počet redakcí stojí u řádku jako počet zdrojů; v důvodech by vedle něj bylo druhé, jiné číslo. */
   const duvody = r.dulezitost && r.dulezitost.uroven !== "bezne" ? r.dulezitost.duvody.filter((d) => !/^(síto|ověřený záznam|\d+ redakc|úřední zdroj)/.test(d)) : [];
   return (
@@ -90,8 +88,8 @@ function Podrobnosti({ r, id, vidno }: { r: Radek; id: string; /** Kolik navazuj
         </p>
       ))}
       {(r.vnorene?.length ?? 0) > 0 && (
-        <ul className={`space-y-1 ${r.vnorene!.length <= vidno ? "sm:hidden" : ""}`}>
-          {r.vnorene!.map((v, i) => <li key={v.klic} className={i < vidno ? "sm:hidden" : ""}><a href={v.url} target="_blank" rel="nofollow noopener noreferrer" className="odkaz">{v.titulek}</a> <span className="text-drobne text-tlum2">{v.nazev}</span></li>)}
+        <ul aria-label="Navazující zprávy" className="space-y-1">
+          {r.vnorene!.map((v) => <li key={v.klic}><a href={v.url} target="_blank" rel="nofollow noopener noreferrer" className="odkaz">{v.titulek}</a> <span className="text-drobne text-tlum2">{v.nazev}</span></li>)}
         </ul>
       )}
       {r.zdroje.length > 0 && (
@@ -132,6 +130,8 @@ export function RadekUdalosti({ r, ted, otevreno, prepni, trida = "" }: { r: Rad
   const stalo = kdyRadku(r.stalo ?? r.kdy, ted);
   /* Nová zpráva o starší události: bez data by výbuch z minulého týdne vypadal jako dnešní. */
   const novejsi = r.kdy && r.stalo && datumPraha(r.kdy) !== datumPraha(r.stalo) ? kdyRadku(r.kdy, ted) : null;
+  /* Navazující zprávy stojí v rozbalení, u řádku jen jejich počet: pod devíti událostmi z nich byla druhá stránka textu (24. 12. 2026). */
+  const navazuje = (r.vnorene?.length ?? 0) + (r.vnorenychDalsich ?? 0);
   return (
     <li className={trida}>
       <button type="button" aria-expanded={otevreno} aria-controls={id} onClick={prepni} className="group/radek -mx-2 flex min-h-[64px] w-[calc(100%+16px)] items-start gap-3.5 rounded-[14px] px-2 py-3 text-left transition-colors hover:bg-plocha2/70">
@@ -148,29 +148,14 @@ export function RadekUdalosti({ r, ted, otevreno, prepni, trida = "" }: { r: Rad
           <span className="mt-1 block text-drobne leading-snug text-tlum2">
             {doklad(r)}
             {novejsi && <>{" · "}<span className="whitespace-nowrap tabular-nums">nově {novejsi}</span></>}
+            {navazuje > 0 && <>{" · "}<span className="whitespace-nowrap">+{navazuje} {sklon(navazuje, "zpráva", "zprávy", "zpráv")}</span></>}
             {r.cizojazycne && !r.prelozeno && "\u00A0· v\u00A0cizím jazyce"}
             {r.odchylka && <>{" · "}<ZnackaOdchylky uroven={r.odchylka.uroven} text={r.odchylka.vlastni && r.odchylka.uroven === "podezrele" ? "podezřelé" : "zdroje se liší"} /></>}
           </span>
         </span>
         <Ikona nazev="dolu" velikost={13} tah={2} trida={`mt-1.5 shrink-0 text-tlum2 transition-transform group-hover/radek:text-akcent ${otevreno ? "rotate-180" : ""}`} />
       </button>
-      {/* Samotný počet bez jediné věty („a 4 další zprávy“) nic neříká; stojí jen pod větami. */}
-      {r.vnorene?.length ? (
-        <ul aria-label="Navazující zprávy" className="mb-3 ml-[54px] space-y-1.5 border-l border-linka pl-3 text-male leading-snug text-tlum max-sm:hidden">
-          {r.vnorene.slice(0, VNORENYCH).map((v) => (
-            <li key={v.klic}>
-              <a href={v.url} target="_blank" rel="nofollow noopener noreferrer" title={v.nazev} className="hover:text-inkoust">
-                {v.nove && <span className="font-semibold text-inkoust">Nově: </span>}{v.titulek} <span className="whitespace-nowrap text-drobne tabular-nums text-tlum2">{kdyRadku(v.kdy, ted)}</span>
-              </a>
-            </li>
-          ))}
-          {(() => {
-            const zbyva = (r.vnorenychDalsich ?? 0) + Math.max(0, r.vnorene!.length - VNORENYCH);
-            return zbyva > 0 ? <li className="text-drobne text-tlum2">a {zbyva} {sklon(zbyva, "další zpráva", "další zprávy", "dalších zpráv")} k téže události</li> : null;
-          })()}
-        </ul>
-      ) : null}
-      {otevreno && <Podrobnosti r={r} id={id} vidno={VNORENYCH} />}
+      {otevreno && <Podrobnosti r={r} id={id} />}
     </li>
   );
 }

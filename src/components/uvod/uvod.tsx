@@ -17,7 +17,7 @@ import { CoDelat } from "./co-delat";
 import { BoxPodvodu, type ManipulaceVstup } from "./podvody";
 import { Priprava } from "./priprava";
 import { StavCeska } from "./stav-ceska";
-import { Tabule } from "./tabule";
+import { Pruhy, Tabule } from "./tabule";
 import { Znacka } from "../znacka";
 import { BoxUdalosti } from "./udalosti";
 import { BoxVystrah } from "./vystrahy";
@@ -25,10 +25,10 @@ import { BoxVystrah } from "./vystrahy";
 /*
   Úvod jako přehled pro každého v Česku (22. 12. 2026, docs/DASHBOARD.md).
 
-  Pořadí v kódu = pořadí na telefonu: tabule, pod ní služby v Česku, výstraha,
-  události, co mám dělat, příprava, podvody. Odpovídá pořadí otázek: co se
-  děje, funguje to, co se stalo a co s tím. Na počítači jsou události vlevo
-  a příprava vpravo, zbytek jde přes celou šířku.
+  Pořadí od 24. 12. 2026 (provozovatelka): co dělat podle úřadů, další tipy,
+  pod nimi mapa a zbytek. Kdo přijde v nouzi, nesmí návod hledat pod mapou.
+  Nad vším stojí jen pruhy: starý přehled a vyhlášené opatření. Na počítači
+  jsou události vlevo a podvody vpravo, zbytek jde přes celou šířku.
 
   Zprávy mají jediné místo (24. 12. 2026, provozovatelka: „Co je nového“ pod
   tabulí nesedělo, lépe tam byly ikonky služeb). Dvě sekce zpráv v různém
@@ -102,15 +102,17 @@ export function Uvod(p: PropsUvodu) {
         <p className="text-male text-tlum max-sm:hidden">{velkym(denSlovy(ted))}</p>
       </header>
 
-      <Tabule d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} mimoradny={p.mimoradny} stari={stari} pod={<StavCeska d={d} />} />
+      <Pruhy d={d} stari={stari} mimoradny={p.mimoradny} />
+      <div className="mt-5 sm:mt-8"><CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
+      <div className="mb-11 mt-10 sm:mb-16 sm:mt-14"><Priprava priprava={p.priprava} ted={ted} /></div>
+
+      <Tabule d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} pod={<StavCeska d={d} />} />
       {p.souhrn.veta && <p className="mt-4 max-w-[80ch] text-zaklad leading-snug text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
       {/* Kotva vede ze sloupce ostatních stránek; bez výstrahy končí u počasí na tabuli. */}
       {vystraha ? <div className="mt-10 sm:mt-14"><BoxVystrah v={d.vystrahy} kraj={d.kraj} ted={ted} /></div> : <span id="vystrahy" className="block scroll-mt-[420px]" />}
       <div className="mt-14 grid items-start gap-x-12 gap-y-14 sm:mt-20 sm:gap-y-20 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
         <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} /></div>
-        <div className="min-w-0 lg:col-span-2 lg:row-start-2"><CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} radky={p.internet?.cerstve ? p.internet.radky : []} /></div>
-        <div className="@container min-w-0 lg:col-start-2 lg:row-start-1"><Priprava priprava={p.priprava} ted={ted} /></div>
-        <div className="@container min-w-0 lg:col-span-2 lg:row-start-3"><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
+        <div className="@container min-w-0"><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
       </div>
       <KamDal />
       <div className="mt-10 empty:hidden"><PartnerskyProstor umisteni="uvod" ted={ted} obal={false} /></div>
