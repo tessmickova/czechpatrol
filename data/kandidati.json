@@ -1413,6 +1413,41 @@
     }
   },
   {
+    "id": "k-458635fa29ede753",
+    "zachyceno": "2026-12-24T13:33:19.128Z",
+    "publikovano": "2026-12-24T13:30:04.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/finsko-zabranilo-pokusu-o-sabotaz-kabla-v-baltskom-mori?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Fínsko zabránilo pokusu o sabotáž kábla v Baltskom mori",
+    "titulekPuvodni": "Fínsko zabránilo pokusu o sabotáž kábla v Baltskom mori",
+    "shrnuti": "Hrozbu sa podarilo odvrátiť vďaka tipu od informátora a podľa predpokladov malo ísť o plavidlo z ruskej tieňovej flotily.",
+    "kodZeme": "FI",
+    "zeme": "Finsko",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "sabotaz",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-24T13:33:21.678Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-84316e17a3fbaef2",
     "zachyceno": "2026-12-24T13:03:24.219Z",
     "publikovano": "2026-12-24T12:32:00.000Z",
@@ -1443,6 +1478,75 @@
     "vyrez": {
       "text": "Trump věří v dodržování vánočního příměří. Moskva mluví o porušování - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m…",
       "stazeno": "2026-12-24T13:03:27.967Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-312fd0f788be42be",
+    "zachyceno": "2026-12-24T13:33:21.507Z",
+    "publikovano": "2026-12-24T11:37:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069280/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Object shot down by fighter jets the previous day found in Finland",
+    "titulekPuvodni": "Object shot down by fighter jets the previous day found in Finland",
+    "shrnuti": "Finnish police have found an object that was shot down by fighter jets in Pyhäjärvi on 24 December as investigators probe a suspected drone or missile violation.",
+    "kodZeme": "FI",
+    "zeme": "Finsko",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "shot down",
+      "dron",
+      "drone"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Object shot down in airspace violation found in Finland | Ukrainska Pravda\nPhoto: Yle\nAn object that violated Finland's airspace on 23 December and was shot down by fighter jets has been found in the Finnish town of Pyhäjärvi.\nSource: Ukrainska Pravda, citing Finnish public broadcaster Yle\nDetails: Police reported on Thursday 24 December that the object was found at 03:43. It was discovered in the same area where law enforcement officers had been conducting searches the previous day. Police cordoned off the area in cooperation with the Finnish Defence Forces.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe Finnish Border Guard announced on Thursday that the investigation aims to determine the type of object and its origin. The authorities currently suspect that Finland's airspace was violated by a drone or a missile.\nMeanwhile, Finnish Defence Minister Antti Häkkänen said that no party can yet be ruled out in the search for who is responsible. According to the minister, this drone or missile incident is more serious than usual.\nBackground:\nOn Wednesday 23 December at around 11:20, an unidentified object crossed the Finnish border from the south-east. The Finnish Air Force shot down the object, which…",
+      "stazeno": "2026-12-24T13:33:21.765Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-2a6989703e447741",
+    "zachyceno": "2026-12-24T13:33:21.510Z",
+    "publikovano": "2026-12-24T11:36:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069279/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Drone that crashed in Moldova had 90kg warhead",
+    "titulekPuvodni": "Drone that crashed in Moldova had 90kg warhead",
+    "shrnuti": "Moldovan police have found a 90kg thermobaric warhead 200 m from drone wreckage near Țepilova, Soroca district, and prepared a controlled detonation.",
+    "kodZeme": "MD",
+    "zeme": "Moldavsko",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "dron+crashed",
+      "wreckage+dron",
+      "dron",
+      "drone"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Thermobaric 90kg warhead found at drone crash site in Moldova | Ukrainska Pravda\nPhoto: Getty Images\nA drone that crashed in a field in Moldova on 23 December contained a warhead weighing approximately 90 kg.\nSource: Moldovan news outlet NewsMaker , as reported by European Pravda\nDetails: Several pieces of the drone, including its engine, were discovered in a field near the village of Țepilova in Moldova's Soroca district. About 200 metres away from the wreckage, a thermobaric warhead weighing around 90 kg was found.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote from the police: \"As a result of inspections conducted at the scene, several pieces of an unmanned aerial vehicle were discovered in a ploughed field outside the village of Țepilova in the Soroca district. Among them are parts of a wing, the central part of the fuselage and the engine. In addition, at a distance of approximately 200 m from where the object was found, an explosive element with a total mass of about 90 kg and a thermobaric effect was discovered.\"\nDetails: The police added that experts are currently preparing the site for a controlled detonation.\nBackground:\nOn 23 December, Moldovan police received a report that an object…",
+      "stazeno": "2026-12-24T13:33:21.853Z",
       "stav": 200
     }
   },
@@ -1616,6 +1720,74 @@
     "vyrez": {
       "text": "Componentă de luptă cu efect termobaric, de 90 kg, descoperită lângă o dronă prăbușită în Republica Moldova\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Articole » Componentă de luptă cu efect termobaric, de 90 kg, descoperită lângă o dronă prăbușită în Republica Moldova\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nComponentă de luptă cu efect termobaric, de 90 kg, descoperită lângă o dronă prăbușită în Republica Moldova\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n24 dec. 2026 \r\n\r\n\r\n\r\n\r\nȘtefan Munteanu &bull;\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSursa foto: Imagine ilustrativă / Poliția de Frontieră a Republicii Moldova\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nO componentă de luptă cu efect termobaric, cu o masă de aproximativ 90 de kilograme, a fost descoperită de autoritățile din Republica Moldova la circa 200 de metri de fragmentele unei drone prăbușite în apropierea satului Țepilova, din raionul Soroca. Autoritățile pregătesc o explozie controlată pentru neutralizarea obiectului, scrie Mediafax.\nPotrivit Poliției Republicii Moldova, verificările efectuate la fața locului, pe un teren arat, au dus la identificarea…",
       "stazeno": "2026-12-24T10:03:13.789Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-6fb1a0ee5ccd5217",
+    "zachyceno": "2026-12-24T13:33:17.603Z",
+    "publikovano": "2026-12-24T09:41:51.000Z",
+    "zdroj": {
+      "nazev": "ČT24 — hlavní zprávy",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/usa-podle-kyjeva-dohlizeji-na-primeri-zelenskyj-navrhl-jeho-prodlouzeni-380735",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Moskva a Kyjev se obviňují z porušování příměří. Reportují ale větší klid",
+    "titulekPuvodni": "Moskva a Kyjev se obviňují z porušování příměří. Reportují ale větší klid",
+    "shrnuti": "Ukrajina a Rusko se vzájemně obviňují z porušování vánočního příměří, které začalo platit ve středu večer. Zároveň ale konstatují, že situace na frontě se celkově zklidnila. Tvrzení znepřátelených stran nebylo možné nezávisle ověřit. Ukrajinský prezident Volodymyr Zelenskyj i evropští lídři navrhli ",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "obvin+rusk",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Moskva a Kyjev se obviňují z porušování příměří. Reportují ale větší klid — ČT24 — Česká televize\nŽivé vysílání\nTV program\nPočasí\nTeletext\nE-shop\nVše o ČT\nTV poplatky\nKontakty\nSpravovat účet\nOblíbené pořady\nRozkoukaná videa\nPřihlásit se do TV\nOdhlásit se\nMoskva a Kyjev se obviňují z porušování příměří. Reportují ale větší klid\nČTK ,\nČT24\n, kak\n24. 12. 2026 před 26 m minutami | Zdroj: ČTK , X\nObyvatelé Kyjeva opravují škody po ruském útoku (23. prosince 2026)\nZdroj: Danylo Antoniuk/Avalon/Profimedia\nUkrajina a Rusko se vzájemně obviňují z porušování vánočního příměří, které začalo platit ve středu večer. Zároveň ale konstatují, že situace na frontě se celkově zklidnila. Tvrzení znepřátelených stran nebylo možné nezávisle ověřit. Ukrajinský prezident Volodymyr Zelenskyj i evropští lídři navrhli klid zbraní prodloužit. Podle Moskvy to ale nebylo předmětem jednání.\nRuské ministerstvo obrany tvrdí , že zaznamenalo 346 případů porušení současného vánočního příměří ze strany Ukrajiny. Ruské síly podle něj naopak klid zbraní „přísně dodržují“. Ministerstvo současně připustilo, že ruská armáda s vyhlášením příměří registruje pokles intenzity ukrajinské palby a bojových akcí podél celé…",
+      "stazeno": "2026-12-24T13:33:21.892Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-d2bea4275b03625c",
+    "zachyceno": "2026-12-24T13:33:17.828Z",
+    "publikovano": "2026-12-24T09:26:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/rusko-a-ukrajina-se-vini-z-porusovani-primeri-fronta-se-ale-zklidnila-/2919276?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Rusko a Ukrajina se viní z porušování příměří, fronta se ale zklidnila",
+    "titulekPuvodni": "Rusko a Ukrajina se viní z porušování příměří, fronta se ale zklidnila",
+    "shrnuti": "Kyjev/Moskva - Rusko a Ukrajina se dnes vzájemně obvinily z porušování vánočního příměří, které začalo platit ve středu ve 22:01 SEČ. Zároveň ale konstatují, že situace na frontě se celkově zklidnila....",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "obvin+rusk",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Rusko a Ukrajina se viní z porušování příměří, fronta se ale zklidnila | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRusko a Ukrajina se viní z porušování příměří, fronta se ale zklidnila\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n24.12.2026, 10:26 \r\n● aktualizace 24.12., 14:26 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nUkrajinský voják - ilustrační foto. \r\nAP/Andrii Marienko \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKyjev/Moskva - Rusko a Ukrajina se dnes vzájemně obvinily z porušování vánočního příměří, které začalo platit ve středu ve 22:01 SEČ. Zároveň ale konstatují, že situace na frontě se celkově zklidnila. Tvrzení znepřátelených stran nebylo možné nezávisle ověřit.\n\r\n\r\n\r\n\r\n\r\nReklama \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nFotogalerie:…",
+      "stazeno": "2026-12-24T13:33:23.377Z",
       "stav": 200
     }
   },
@@ -10342,181 +10514,6 @@
     "vyrez": {
       "text": "Následky kybernetických útoků pomůže řešit 70 vojáků - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nNásledky kybernetických útoků pomůže řešit 70 vojáků\nMarie Kuželová\n1:17\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 21. 12., 14:51\nVláda schválila nasazení až 70 vojáků na pomoc s odstraňováním následků kybernetického útoku na ministerstvo vnitra, oznámil po jednání kabinetu premiér Andrej Babiš (ANO).\nFoto: Michal Sula, Novinky\nPremiér Andrej Babiš (ANO)\nČlánek\n„Vláda dnes schválila pomoc armádních odborníků při odstraňování následků kybernetického útoku. Civilním expertům bude pomáhat až 70 vojáků,“ uvedl v pondělí premiér Babiš. Vláda počítá s jejich nasazením do 31. března 2027.\nReklama\nVojáci mají podle Babiše poskytnout odbornou technickou podporu při stabilizaci infrastruktury, kterou útok postihl. Pomoci mají s obnovou informačních systémů a zajistit jejich bezpečnost.\n„Zapojí se i do vyšetřování příčin a následků kybernetického útoku,“ dodal Babiš.\nPotrvá týdny až měsíce, než se obnoví vnitřní systémy vnitra, řekl Metnar\nDomácí\nSouvisející témata: Vláda\nAndrej Babiš\nArmáda ČR\nPostranní panel\nReklama\nReklama\nVýběr článků\nNačítám\nPostranní…",
       "stazeno": "2026-12-21T14:33:09.285Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-132d16131c8ec8e2",
-    "zachyceno": "2026-12-21T14:03:10.188Z",
-    "publikovano": "2026-12-21T13:51:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/vlada-schvalila-pomoc-az-70-vojaku-po-kybernetickem-utoku-na-vnitro/2916493?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Vláda schválila pomoc až 70 vojáků po kybernetickém útoku na vnitro",
-    "titulekPuvodni": "Vláda schválila pomoc až 70 vojáků po kybernetickém útoku na vnitro",
-    "shrnuti": "Praha - S odstraňováním následků kybernetického útoku na ministerstvo vnitra bude pomáhat až 70 vojáků. Jejich nasazení schválila vláda, oznámil po jednání kabinetu premiér Andrej Babiš (ANO). Armádní...",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber",
-      "vojsko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kybernetickeho utok",
-      "kybernetickem utok",
-      "vojak+nasazen",
-      "kybernetick",
-      "vojak"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Vláda schválila pomoc až 70 vojáků po kybernetickém útoku na vnitro | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nVláda schválila pomoc až 70 vojáků po kybernetickém útoku na vnitro\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n21.12.2026, 14:51 \r\n● aktualizace 21.12., 15:01 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHackerský útok - ilustrační snímek. \r\nCTK/Jens Büttner \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - S odstraňováním následků kybernetického útoku na ministerstvo vnitra bude pomáhat až 70 vojáků. Jejich nasazení schválila vláda, oznámil po jednání kabinetu premiér Andrej Babiš (ANO). Armádní specialisté budou poskytovat odbornou technickou podporu při stabilizaci informační infrastruktury a zapojí se také do vyšetřování příčin a…",
-      "stazeno": "2026-12-21T14:03:18.110Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-91555e04845df053",
-    "zachyceno": "2026-12-21T14:03:13.742Z",
-    "publikovano": "2026-12-21T13:44:50.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/ue-se-declara-profund-ingrijorata-de-posibila-implicare-a-rusiei-in-explozia-de-la-fabrica-prva-iskra-din-baric-o-echipa-de-experti-europeni-a-ajuns-luni-in-serbia-pentru-a-sprijin.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "UE se declară „profund îngrijorată” de posibila implicare a Rusiei în explozia de la fabrica Prva Iskra din Barič / O echipă de experți europeni a ajuns luni în Serbia pentru a sprijini ancheta în acest caz",
-    "titulekPuvodni": "UE se declară „profund îngrijorată” de posibila implicare a Rusiei în explozia de la fabrica Prva Iskra din Barič / O echipă de experți europeni a ajuns luni în Serbia pentru a sprijini ancheta în acest caz",
-    "shrnuti": "Uniunea Europeană s-a declarat luni că este „profund îngrijorată” de informațiile potrivit cărora serviciile de informații americane consideră că serviciul de spionaj militar al Rusiei s-ar afla în spatele unei explozii devastatoare produse la o fabrică de explozibili din Serbia. „Autoritățile sârbe",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explozi",
-      "explozii",
-      "explozia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "UE se declară „profund îngrijorată” de posibila implicare a Rusiei în explozia de la fabrica Prva Iskra din Barič / O echipă de experți europeni a ajuns luni în Serbia pentru a sprijini ancheta în acest caz\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Articole » UE se declară „profund îngrijorată” de posibila implicare a Rusiei în explozia de la fabrica Prva Iskra din Barič / O echipă de experți europeni a ajuns luni în Serbia pentru a sprijini ancheta în acest caz\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nUE se declară „profund îngrijorată” de posibila implicare a Rusiei în explozia de la fabrica Prva Iskra din Barič / O echipă de experți europeni a ajuns luni în Serbia pentru a sprijini ancheta în acest caz\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n21 dec. 2026 \r\n\r\n\r\n\r\n\r\nTeodora Stroe &bull;\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nCredit line: Ognjen ZORIC / AFP / Profimedia\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nUniunea Europeană s-a declarat luni că este „profund îngrijorată” de informațiile potrivit cărora serviciile de informații americane consideră că serviciul de spionaj militar al Rusiei s-ar afla în…",
-      "stazeno": "2026-12-21T14:03:19.010Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-673a00b76b87e661",
-    "zachyceno": "2026-12-21T14:03:13.343Z",
-    "publikovano": "2026-12-21T13:43:42.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/ue/ue-dupa-ce-nyt-a-relatat-ca-serviciile-secrete-americane-atribuie-rusiei-exploziile-din-serbia-rapoartele-sunt-ingrijoratoare-4089827",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "UE, după ce NYT a relatat că serviciile secrete americane atribuie Rusiei exploziile din Serbia: „Rapoartele sunt îngrijorătoare”",
-    "titulekPuvodni": "UE, după ce NYT a relatat că serviciile secrete americane atribuie Rusiei exploziile din Serbia: „Rapoartele sunt îngrijorătoare”",
-    "shrnuti": "Uniunea Europeană a declarat luni că este „profund îngrijorată” de relatările de presă care susţin că serviciile secrete americane consideră că Rusia este responsabilă pentru explozia masivă care a devastat un depozit de armament din Serbia în noaptea de 11 spre 12 decembrie, relatează AFP.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explozi",
-      "explozii",
-      "exploziile",
-      "explozia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "UE, după ce NYT a relatat că serviciile secrete americane atribuie Rusiei exploziile din Serbia: „Rapoartele sunt îngrijorătoare” | Digi24\nHOME\nȘtiri\nExterne\nEuropa\nUE, după ce NYT a relatat că serviciile secrete americane atribuie Rusiei exploziile din Serbia: „Rapoartele sunt îngrijorătoare”\nUE, după ce NYT a relatat că serviciile secrete americane atribuie Rusiei exploziile din Serbia: „Rapoartele sunt îngrijorătoare”\nData actualizării: 21.12.2026 15:43 Data publicării: 21.12.2026 15:40\nExploziile de la fabrica de explozibili din Serbia. Foto: Profimedia Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nUniunea Europeană a declarat luni că este „profund îngrijorată” de relatările de presă care susţin că serviciile secrete americane consideră că Rusia este responsabilă pentru explozia masivă care a devastat un depozit de armament din Serbia în noaptea de 11 spre 12 decembrie, relatează AFP.\nConform The New York Times (NYT), serviciile de informaţii americane consideră că serviciile secrete ruseşti s-au aflat în spatele dezastrului, care a ucis 16 persoane şi a distrus o localitate întreagă din apropierea Belgradului.\n„Este de datoria autorităţilor…",
-      "stazeno": "2026-12-21T14:03:20.104Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-f23c993e1abe72a5",
-    "zachyceno": "2026-12-21T14:03:13.882Z",
-    "publikovano": "2026-12-21T13:41:07.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/21/russian-journalist-leonid-parfyonov-faces-charges-of-involvement-with-an-undesirable-organization-after-pro-kremlin-activist-complained-about-his-meduza-interview",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian journalist Leonid Parfyonov faces charges of involvement with an ‘undesirable’ organization after pro-Kremlin activist complained about his Meduza interview",
-    "titulekPuvodni": "Russian journalist Leonid Parfyonov faces charges of involvement with an ‘undesirable’ organization after pro-Kremlin activist complained about his Meduza interview",
-    "shrnuti": "A Moscow court has received an administrative case against journalist Leonid Parfyonov, who is charged with participating in the work of an “undesirable” organization, according to the case file.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "charged with+russia",
-      "russia",
-      "kreml",
-      "kremlin"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian journalist Leonid Parfyonov faces charges of involvement with an ‘undesirable’ organization after pro-Kremlin activist complained about his Meduza interview — Meduza\nSkip to main content\nRussian journalist Leonid Parfyonov faces charges of involvement with an ‘undesirable’ organization after pro-Kremlin activist complained about his Meduza interview\nDecember 21, 2026, 1:41 pm\nSource: SotaVision\nA Moscow court has received an administrative case against journalist Leonid Parfyonov, who is charged with participating in the work of an “undesirable” organization, according to the case file .\nIt is unclear what prompted the citation. In October, Parfyonov gave an  interview to the podcast Chto sluchilos “What Happened,” produced by Meduza. The journalist discussed his new book Namedni. Nasha Era. 2021–2025 “The Other Day. Our Era. 2021–2025,” a documentary film about writer Vladimir Nabokov, his life abroad, and Russians’ attitudes toward the war in Ukraine.\nAfter the interview, serial informant Vitaly Borodin demanded that Russian authorities designate Parfyonov a “foreign agent” and file a citation against him for participating in the activities of the “undesirable”…",
-      "stazeno": "2026-12-21T14:03:20.826Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-a123b8970fe5aa7e",
-    "zachyceno": "2026-12-21T14:03:11.556Z",
-    "publikovano": "2026-12-21T13:39:35.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/biznes/ze-swiata/cyberatak-na-najwiekszy-bank-w-kraju-st9399580",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Cyberatak na największy bank w kraju",
-    "titulekPuvodni": "Cyberatak na największy bank w kraju",
-    "shrnuti": "W poniedziałek tysiące mieszkańców Portugalii zostało pozbawionych możliwości przeprowadzania transakcji. Był to wynik ataku hakerskiego na największy bank w kraju - Caixa Geral de Depositos (CGD), który należy w całości do państwa.",
-    "kodZeme": "PT",
-    "zeme": "Portugalsko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "cyberatak",
-      "cyber"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Cyberatak na największy bank w kraju | TVN24 Biznes\nBiznes\nSUBSKRYBUJ Przejdź do\nSzukaj\nZnaleziono 0 materiałów zawierających:\nRedakcja poleca:\nZobacz więcej wyników\nMoje konto\nOglądaj dalej\nObserwowane\nNewslettery\nPreferencje treści\nMoje zakupy i karty\nSklep\nZrealizuj voucher\nPomoc\nZgłoś problem\nEdytuj dane\nWyloguj się\nZaloguj się\nMenu\nZamknij\nOglądaj TVN24\nNajnowsze\nNotowania\nPieniądze\nNieruchomości\nRynki\nDla firm\nWięcej\nPrawo\nZe świata\nTech\nHandel\nMoto\nDla seniora\nTurystyka\nCzytaj\nSłuchaj\nOglądaj\nTomasz Siemoniak: wojna cybernetyczna się toczy, mamy do czynienia z nasileniem się działań\nŹródło wideo: TVN24\nŹródło zdj. gł.: Liliana Marmelo/Shutterstock\nPosłuchaj artykułu Czyta lektor AI\nWykup subskrypcję TVN24+, aby posłuchać artykułu. Masz subskrypcję? Zaloguj się.\nDowiedz się więcej\nUdostępnij Facebook Kopiuj link\nDodaj do preferowanych źródeł w Google Dodaj nas do listy preferowanych źródeł w Google, aby nasze materiały częściej pojawiały się w Twoich wynikach wyszukiwania.\nW poniedziałek tysiące mieszkańców Portugalii zostało pozbawionych możliwości przeprowadzania transakcji. Był to wynik ataku hakerskiego na największy bank w kraju - Caixa Geral de Depositos (CGD), który…",
-      "stazeno": "2026-12-21T14:03:21.058Z",
       "stav": 200
     }
   }
