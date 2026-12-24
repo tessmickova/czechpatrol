@@ -1,6 +1,8 @@
 import Link from "next/link";
+import { Otazky } from "./otazky";
 import { RadaKTypu } from "./rada-k-typu";
 import { aktualizaceK, dolozeno, druh, jistotaZobrazena, pripadK, uredniZdroj } from "@/lib/agregace";
+import { otazkyUdalosti } from "@/lib/otazky";
 import { datumCasPraha, datumPraha } from "@/lib/cas";
 import { datumZdroje } from "@/lib/format";
 import { ATRIBUCE, PUVODCI, STAVY, TYPY_ZDROJU } from "@/lib/kategorie";
@@ -149,8 +151,6 @@ export function DetailObsah({ i, vse, opravy: vsechnyOpravy }: { i: Incident; vs
     ...opravy.map((o) => ({ kdy: o.datum, text: `Oprava: ${o.co} ${o.proc}`, druh: "oprava" as const })),
   ].sort((a, b) => b.kdy.localeCompare(a.kdy));
   const potvrzenPachatel = i.atribuce === "oficialni" || i.atribuce === "domaci";
-  const cr = i.kodZeme === "CZ";
-
   return (
     <div className="space-y-3 sm:space-y-4">
       {/*
@@ -186,13 +186,8 @@ export function DetailObsah({ i, vse, opravy: vsechnyOpravy }: { i: Incident; vs
       )}
 
       <Blok ikona="uzivatel" nadpis="Co to znamená pro vás">
-        <p className="max-w-[72ch]! text-zaklad leading-relaxed text-tlum">
-          {druh(i) === "opatreni" && cr
-            ? "Tohle je úřední opatření. Co přesně platí, najdete v seznamu:"
-            : "Sama tahle událost nic nenařizuje ani nezakazuje. Co v Česku platí:"}
-          {" "}
-          <Link href="/#opatreni" className="odkaz">opatření státu</Link>
-        </p>
+        <Otazky otazky={otazkyUdalosti(i)} trida="divide-y divide-linka [&_dd]:max-w-[72ch]! [&>div]:py-5 [&>div:first-child]:pt-0" />
+        <p className="max-w-none border-t border-linka pt-4 text-drobne text-tlum">Naše odpovědi, ne pokyn úřadu. Co vyhlásil stát: <Link href="/#opatreni" className="odkaz">opatření státu</Link></p>
         {/*
           Odkud záznam pochází, musí být vidět.
 

@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useRef, useState, type ReactNode } from "react";
 import { TISNOVA } from "@/config/web";
 import { KDY_VOLAT, POKYNY } from "@/lib/pokyny";
+import { OTAZKY_POKYNU } from "@/lib/otazky";
+import { Otazky } from "../otazky";
 import { Vlna } from "../letaky";
 import { Piktogram } from "../piktogram";
 import { AkcePokynu } from "./akce-pokynu";
@@ -90,8 +92,16 @@ export function CoDelat({ kraj, onKraj, dalsi }: { kraj: string | null; onKraj: 
         </div>
       </div>
 
+      {/* Otázky, které zůstanou v hlavě i po přečtení kroků. */}
+      {OTAZKY_POKYNU[p.klic] && (
+        <div className="mt-6 sm:mt-8">
+          <h3 className="text-velke font-bold leading-tight tracking-[-0.02em] text-inkoust">{p.nazev}: co vás teď napadne</h3>
+          <Otazky otazky={OTAZKY_POKYNU[p.klic]} trida="mt-3 grid gap-3 md:grid-cols-3 [&>div]:rounded-[20px] [&>div]:bg-plocha [&>div]:p-5" />
+        </div>
+      )}
+
       {/* Čísla až za kroky a bez výzvy: v krizi mají zůstat volná pro ty, komu jde o život (24. 12. 2026). */}
-      <div className="mt-3 flex flex-wrap items-center justify-between gap-x-8 gap-y-1 rounded-[20px] bg-plocha px-4 py-2 sm:px-5">
+      <div className="mt-6 flex flex-wrap items-center justify-between gap-x-8 gap-y-1 rounded-[20px] sm:mt-8 bg-plocha px-4 py-2 sm:px-5">
         <p className="max-w-none text-drobne leading-snug text-tlum max-sm:pt-1"><span className="font-semibold text-inkoust">{KDY_VOLAT.ano}</span> {KDY_VOLAT.ne} <a href={KDY_VOLAT.zdroj.url} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Tíseň: kdy volat" className="odkaz whitespace-nowrap">Kdy volat ↗</a></p>
         <ul aria-label="Tísňová čísla" className="bez-stropu flex gap-x-5 max-sm:w-full max-sm:justify-between sm:gap-x-6">
           {TISNOVA.map((t) => (

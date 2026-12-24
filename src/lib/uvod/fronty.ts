@@ -1,3 +1,4 @@
+import type { Otazka } from "../otazky";
 import { frontyUdalosti, type KlicFronty } from "../../../nastroje/fronty.mjs";
 import { UROVNE, zDeseti } from "../skala";
 import type { Pasmo, Uroven } from "../typy";
@@ -54,6 +55,8 @@ export const FRONTY: readonly PopisFronty[] = [
 
 /** Výtah záznamu pro prohlížeč. */
 export interface UdalostFronty {
+  /** První otázka k události v Česku; stojí u verdiktu. */
+  otazka?: Otazka;
   slug: string;
   titulek: string;
   kodZeme: string;

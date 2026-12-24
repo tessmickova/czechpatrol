@@ -93,6 +93,9 @@ a spíše uspořádané jako na tabletu, praktičtější a zajímavější rozl
 - otázka dne stojí jen na doložených kampaních a vynechaný den nic nemaže,
 - `/tyden/` se skládá sám a musí se vytisknout na jednu A4,
 - fakt záznamu „V Česku: …“ má před dvojtečkou, čeho se týká; detail z toho udělá nadpis bodu,
+- **otázky, které zůstanou v hlavě** (`src/lib/otazky.ts`): odpověď začíná jasným slovem,
+  pak nejvýš dvě věty. Jedna stojí u verdiktu, tři u každé situace a tři v detailu události,
+- mezery jsou tři: 12 px dlaždice, 24/32 px skupiny, 56/88 px mezi částmi (`uvod.tsx`),
 - řádek Právě teď nic nového netvrdí, jen opakuje stav části, na kterou vede.
 
 Zadání provozovatelky z 24. 12. 2026: nahoře, co dělat, když se něco stane

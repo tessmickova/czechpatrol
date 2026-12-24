@@ -6,8 +6,9 @@ import { sklon } from "@/components/zeme";
 import { WEB } from "@/config/web";
 import { datumCasPraha, datumPraha } from "@/lib/cas";
 import { incidenty, kampane, nepotvrzene } from "@/lib/data";
+import { vCeskuDopadlo } from "@/lib/otazky";
 import { UROVNE, zDeseti } from "@/lib/skala";
-import { dopadlo, tydenniPripady } from "@/lib/tyden";
+import { tydenniPripady } from "@/lib/tyden";
 import t from "./tyden.module.css";
 
 export const metadata: Metadata = {
@@ -25,7 +26,7 @@ const NEJVIC = 6;
 export default function Tyden() {
   const ted = Date.now();
   const pripady = tydenniPripady(incidenty(), ted);
-  const cesko = pripady.filter(dopadlo).length;
+  const cesko = pripady.filter(vCeskuDopadlo).length;
   const nevime = pripady.slice(0, NEJVIC).flatMap((i) => (i.neznameho[0] ? [{ slug: i.slug, co: i.kratkyTitulek?.split(": ")[0] || i.zeme, text: i.neznameho[0] }] : [])).slice(0, 3);
   const probiha = kampane().filter((k) => k.probiha);
   return (
@@ -50,7 +51,7 @@ export default function Tyden() {
         {pripady.length ? (
           <ol className={t.udalosti}>
             {pripady.slice(0, NEJVIC).map((i) => {
-              const vCr = dopadlo(i) && i.kodZeme !== "CZ" ? i.fakta.find((f) => /^V Česku\b/.test(f)) : null;
+              const vCr = vCeskuDopadlo(i) && i.kodZeme !== "CZ" ? i.fakta.find((f) => /^V Česku\b/.test(f)) : null;
               return (
                 <li key={i.id}>
                   <span className={t.stupen}>{zDeseti(i.zavaznost)}</span>

@@ -112,12 +112,17 @@ export function Uvod(p: PropsUvodu) {
 
       <Pruhy d={d} stari={stari} mimoradny={p.mimoradny} />
       {/* Běžný den je první dění; když platí mimořádný signál, jdou první pokyny. */}
-      {mimoradne && <div className="mb-8 sm:mb-10">{pokyny}</div>}
-      {/* Všechny části mají stejný rozestup i stejné dlaždice (sekce.tsx). */}
-      <div className="space-y-9 sm:space-y-12">
+      {mimoradne && <div className="mb-14 sm:mb-[88px]">{pokyny}</div>}
+      {/*
+        Tři mezery a žádná jiná (24. 12. 2026, provozovatelka: „větší odsazení,
+        když je sloupec či řádek za celou sekcí, stejně vyvážené“):
+        12 px dlaždice v jedné skupině, 24/32 px skupiny v jedné části, 56/88 px
+        mezi částmi. Sloupec vedle celé části má 32/64 px.
+      */}
+      <div className="space-y-14 sm:space-y-[88px]">
         <div>
           <Tabule nove={nove} zpravy={zpravy} d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} />
-          {p.souhrn.veta && <p className="mt-5 max-w-[90ch] text-male leading-relaxed text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
+          {p.souhrn.veta && <p className="mt-6 max-w-[90ch] sm:mt-8 text-male leading-relaxed text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
           {/* Kotva vede ze sloupce ostatních stránek; bez výstrahy končí u počasí na tabuli. */}
           {!vystraha && <span id="vystrahy" className="block scroll-mt-[420px]" />}
         </div>
@@ -125,16 +130,16 @@ export function Uvod(p: PropsUvodu) {
         {!mimoradne && pokyny}
         <VelkeKarty />
         {/* Důvod vrátit se zítra: jedna otázka denně a hlas z krajů bez psaní. Bez API zůstane kvíz sám. */}
-        <div className={`grid gap-3 ${API_URL ? "lg:grid-cols-2" : ""}`}><KvizDenni ted={ted} /><JakJeUVas kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
+        <div className={`grid gap-6 lg:gap-8 ${API_URL ? "lg:grid-cols-2" : ""}`}><KvizDenni ted={ted} /><JakJeUVas kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
         {/* Další, kvůli čemu web je: očištěné zprávy a vedle nich stav služeb a státu. */}
-        <div className="grid items-start gap-x-4 gap-y-9 lg:grid-cols-12">
-          <div className="min-w-0 lg:col-span-8 lg:pr-8"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} /></div>
-          <div className="min-w-0 space-y-8 lg:col-span-4"><StavCeska d={d} /><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
+        <div className="grid items-start gap-14 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-16">
+          <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} /></div>
+          <div className="min-w-0 space-y-14"><StavCeska d={d} /><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
         </div>
         <Priprava priprava={p.priprava} ted={ted} />
         <KamDal />
       </div>
-      <div className="mt-10 empty:hidden"><PartnerskyProstor umisteni="uvod" ted={ted} obal={false} /></div>
+      <div className="mt-14 sm:mt-[88px] empty:hidden"><PartnerskyProstor umisteni="uvod" ted={ted} obal={false} /></div>
     </div>
   );
 }

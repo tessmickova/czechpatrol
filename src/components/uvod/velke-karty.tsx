@@ -42,7 +42,7 @@ function Karta({ kam, mereni, nadpis, veta, tlacitko, plna, children }: { kam: s
 
 export function VelkeKarty() {
   return (
-    <section aria-label="Vyzkoušejte si připravenost" className="grid grid-cols-2 gap-2 sm:gap-3">
+    <section aria-label="Vyzkoušejte si připravenost" className="grid grid-cols-2 gap-2 sm:gap-6 lg:gap-8">
       <Karta kam="/odolnost/" mereni="Velká karta: odolnost" nadpis="Jak dlouho vydrží vaše domácnost?" veta="Kalkulačka odolnosti: bez proudu, vody a obchodů." tlacitko="Spočítat" plna>
         <Dum />
         <span className={k.sloupce}>

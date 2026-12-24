@@ -337,7 +337,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
   return (
     <section aria-labelledby="tabule-nadpis" id="dnes" className="scroll-mt-[92px]" onKeyDown={(e) => { if (e.key === "Escape" && vybrano) zavri(); }}>
       {/* Pořadí v kódu: verdikt, mapa, oblasti, podrobnosti. Na počítači je verdikt vedle mapy, ne na ní. */}
-      <div className={`relative gap-y-3 max-lg:grid lg:grid lg:grid-cols-12 lg:gap-x-4`}>
+      <div className={`relative gap-y-6 lg:gap-y-8 max-lg:grid lg:grid lg:grid-cols-12 lg:gap-x-4`}>
         <div className={`min-w-0 lg:col-span-4 flex flex-col lg:row-start-1 lg:pr-8 ${v.pasmo ? s[v.pasmo] : s.zadna}`}>
           <p aria-hidden className="text-male leading-tight text-tlum">{v.kdy}</p>
           <h2 id="tabule-nadpis" className={`mt-2 font-bold leading-[1] tracking-[-0.04em] text-inkoust [text-wrap:balance] sm:mt-3 ${v.nadpis.length <= 24 ? "text-[32px] sm:text-[44px]" : "text-[27px] sm:text-[34px]"}`}><span className="sr-only">{v.kdy}: </span>{v.nadpis}</h2>
@@ -347,14 +347,16 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
                 <li className={s.bodVerdiktu}><Ikona nazev="hodiny" velikost={17} tah={2} />Stalo se {v.udalost.den}</li>
                 {v.udalost.body.map((b) => <li key={b} className={s.bodVerdiktu}><Ikona nazev="info" velikost={17} tah={2} />{b}</li>)}
               </ul>
-              <Link href={`/incident/${v.udalost.slug}/`} data-mereni="Tabule: nejvážnější událost" className="mt-3 inline-flex min-h-[44px] items-center gap-2 text-male font-bold text-akcent-svetla hover:underline">Co se stalo a co platí<Ikona nazev="nahoru" velikost={12} tah={2.4} trida="rotate-90" /></Link>
+              {v.udalost.otazka && <p className={s.odpoved}><span>{v.udalost.otazka.otazka}</span><b>{v.udalost.otazka.odpoved}</b>{v.udalost.otazka.proc}</p>}
+              <Link href={`/incident/${v.udalost.slug}/`} data-mereni="Tabule: nejvážnější událost" className="mt-1 inline-flex min-h-[44px] items-center gap-2 text-male font-bold text-akcent-svetla hover:underline">Co se stalo a co platí<Ikona nazev="nahoru" velikost={12} tah={2.4} trida="rotate-90" /></Link>
             </div>
           )}
           {v.stupen && <p className={`mt-2 text-zaklad font-bold leading-tight ${s.slovo}`}>{v.stupen}</p>}
           {/* Když nahoře stojí událost, co dělat řeknou pokyny pod mapou. */}
           {!v.udalost && <p className="mt-3 text-zaklad leading-relaxed text-inkoust [text-wrap:pretty]">{v.proMe}</p>}
-          <HlavniZpravy zpravy={zpravy} ted={d.ted} trida="mt-5 border-t border-linka pt-4 max-lg:hidden" />
-          <div className="mt-5 lg:mt-auto lg:pt-5">
+          {/* S odpovědí nad sebou by druhá zpráva sloupec protáhla pod mapu. */}
+          <HlavniZpravy zpravy={v.udalost?.otazka ? zpravy.slice(0, 1) : zpravy} ted={d.ted} trida="mt-2 border-t border-linka pt-4 max-lg:hidden" />
+          <div className="mt-5 lg:mt-auto lg:pt-3">
             {v.mira ? (
               <>
                 <p className="mb-2 flex max-w-none items-baseline justify-between gap-3 text-drobne leading-tight text-tlum">

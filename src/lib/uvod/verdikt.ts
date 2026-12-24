@@ -1,3 +1,4 @@
+import type { Otazka } from "../otazky";
 import type { Pasmo } from "../typy";
 import { denUdalosti, nejvicVCesku, rozdelTitulek, udalostVCesku, type StavFronty } from "./fronty";
 import type { PocasiNaTabuli } from "./pocasi";
@@ -32,7 +33,7 @@ export interface Verdikt {
   kdy: string;
   nadpis: string;
   /** Kdy se to stalo a jak to je teď; s odkazem na záznam. Jen u doložené události. */
-  udalost: { slug: string; text: string; /** „17. 12.“ */ den: string; /** Jak to je teď, po jednom údaji na řádek. */ body: string[] } | null;
+  udalost: { slug: string; text: string; /** „17. 12.“ */ den: string; /** Jak to je teď, po jednom údaji na řádek. */ body: string[]; /** Otázka, která člověku zůstane v hlavě, s jasnou odpovědí. */ otazka?: Otazka } | null;
   /** Co z toho plyne pro člověka. */
   proMe: string;
   /** Barva a závažnost v Česku; bez nich verdikt není o hrozbě. */
@@ -87,7 +88,7 @@ export function verdikt({ fronty, pocasi, plati, narusene, stare, malo }: VstupV
     const u = udalostVCesku(f);
     const r = u && rozdelTitulek(u);
     const text = !u ? "" : r ? `Stalo se ${denUdalosti(u.stalo)} ${velkym(r.jak)}.` : `${u.titulek}, ${denUdalosti(u.stalo)}`;
-    return { klic: "fronta", kdy: "Nejvážnější v Česku za posledních 14 dní", nadpis: r ? r.co : f!.nazev, udalost: u ? { slug: u.slug, text, den: denUdalosti(u.stalo), body: r ? doBodu(r.jak) : [u.titulek] } : null, proMe: f!.proMe, pasmo: f!.cesko!.pasmo, mira, stupen: null };
+    return { klic: "fronta", kdy: "Nejvážnější v Česku za posledních 14 dní", nadpis: r ? r.co : f!.nazev, udalost: u ? { slug: u.slug, text, den: denUdalosti(u.stalo), body: r ? doBodu(r.jak) : [u.titulek], ...(u.otazka ? { otazka: u.otazka } : {}) } : null, proMe: f!.proMe, pasmo: f!.cesko!.pasmo, mira, stupen: null };
   };
   /* Vážná událost v Česku má přednost před výstrahou na počasí i před poradou NATO. */
   if (f?.cesko && f.cesko.bod >= 9) return zavazna();

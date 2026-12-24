@@ -514,6 +514,10 @@ během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka.
 - událost, která se dotkla služby v Česku, dostane pole `sluzby` a `sluzbyPopis`
   (čeho se omezení týká, lidskými slovy); událost, která doloženě dopadla na další
   země, pole `zasazeneZeme`. Z textu se to nehádá.
+- událost, která se dotkla lidí v Česku, dostane pole `otazky`: nejvýš tři otázky, které
+  po přečtení zůstanou v hlavě („Mám jet natankovat do zásoby?“), odpověď jasným slovem
+  („Ne.“) a nejvýš dvě věty proč, jen z faktů záznamu. Bez pole je doplní `src/lib/otazky.ts`.
+  Odpověď nikdy neposílá lidi do fronty a nic nepředpovídá,
 
 Boxy na ostatních stránkách se skládají z `src/components/box.tsx` (část 5):
 box = jedna otázka, odpověď nahoře, uvnitř řádky s linkou, nadpis běžnou větou.
