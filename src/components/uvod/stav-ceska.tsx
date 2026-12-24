@@ -10,7 +10,8 @@ import type { PrehledDne } from "@/lib/uvod/klient";
 import type { SluzbaUvodu } from "@/lib/uvod/sluzby-uvodu";
 import { dlazdiceStavu, STAT, vetaOpatreni, vetaSluzeb, type DlazdiceStavu, type DruhStavu, type TonStavu } from "@/lib/uvod/stav-ceska";
 import type { UredniPolozka } from "@/lib/uvod/uredni";
-import { Ikona, type NazevIkony } from "../ikony";
+import { Ikona } from "../ikony";
+import { Piktogram, type NazevPiktogramu } from "../piktogram";
 import { Sekce } from "./sekce";
 import { TLACITKO_OBRYS } from "./tabule";
 import s from "./tabule.module.css";
@@ -72,22 +73,28 @@ function DetailStatu({ polozky }: { polozky: UredniPolozka[] }) {
   );
 }
 
-/** Pole jako na odletové tabuli: linka, jméno, stav. Barvu má jen to, u čeho něco je. */
+const PIKTO: Record<string, NazevPiktogramu> = {
+  elektrina: "blesk", plyn: "plamen", palivo: "stojan", banky: "banka", komunikace: "wifi", doprava: "auto", skoly: "skola", urady: "doklad",
+  nouze: "sirena", mobilizace: "osoba", hranice: "hranice", nato: "vlajka", "clanek-4": "vlajka", "clanek-5": "vlajka", vycestovani: "hranice",
+};
+
+/** Dlaždice jako aplikace na tabletu; vykřičník v rohu jako odznak má jen to, u čeho něco je. */
 function Dlazdice({ x, vybrano, onVyber }: { x: DlazdiceStavu; vybrano: boolean; onVyber: () => void }) {
   const hlasi = x.ton === "pozor" || x.ton === "vazne";
   return (
-    <button type="button" aria-expanded={vybrano} aria-controls={`detail-${x.druh}`} onClick={onVyber} data-mereni={`Stav: ${x.nazev}`} className={`${s.pole} ${hlasi ? `${TRIDA[x.ton]} ${s.hlasi}` : s.zadna}`}>
-      <Ikona nazev={x.ikona as NazevIkony} velikost={24} tah={1.7} trida={hlasi ? s.slovo : "text-tlum"} />
-      <span className="min-w-0">
-        <span className="block text-zaklad font-bold leading-tight tracking-[-0.01em] text-inkoust sm:text-vetsi">{x.nazev}</span>
-        <span className={`mt-1 block text-drobne leading-snug sm:text-male ${hlasi ? `font-semibold ${s.slovo}` : "text-tlum"}`}>{x.slovo}</span>
+    <button type="button" aria-expanded={vybrano} aria-controls={`detail-${x.druh}`} onClick={onVyber} data-mereni={`Stav: ${x.nazev}`} className={`${s.app} ${hlasi ? `${TRIDA[x.ton]} ${s.hlasi}` : `${s.zadna} ${s.klidna}`}`}>
+      <Piktogram nazev={PIKTO[x.klic] ?? (x.druh === "sluzba" ? "doklad" : "sirena")} trida={s.stredni} />
+      <span className="min-w-0 max-w-full">
+        <span className="block text-male font-bold leading-tight tracking-[-0.01em] text-inkoust sm:text-zaklad">{x.nazev}</span>
+        <span className={`mt-1 block text-[13px] leading-tight sm:text-drobne ${hlasi ? `font-semibold ${s.slovo}` : "text-tlum"}`}>{x.slovo}</span>
       </span>
+      {hlasi && <span aria-hidden className={s.odznak}>!</span>}
     </button>
   );
 }
 
-/** Jedna skupina: vlevo nadpis a věta, vpravo pole po čtyřech, podrobnosti hned pod nimi. */
-function Skupina({ id, idNadpisu, druh, d, dlazdice, nadpis, veta, akce }: { id: string; idNadpisu?: string; druh: DruhStavu; d: PrehledDne; dlazdice: DlazdiceStavu[]; nadpis: string; veta: React.ReactNode; akce?: React.ReactNode }) {
+/** Jedna skupina: nadpis, dlaždice, podrobnosti hned pod nimi a věta až dole, ať mají obě skupiny dlaždice ve stejné výšce. */
+function Skupina({ id, idNadpisu, druh, d, dlazdice, nadpis, veta, mrizka, akce }: { id: string; idNadpisu?: string; druh: DruhStavu; d: PrehledDne; dlazdice: DlazdiceStavu[]; nadpis: string; veta: React.ReactNode; mrizka: string; akce?: React.ReactNode }) {
   const [vybrano, setVybrano] = useState<string | null>(null);
   const [posledni, setPosledni] = useState<string>(dlazdice[0]?.klic ?? "");
   const vyber = (k: string) => { setPosledni(k); setVybrano(k === vybrano ? null : k); };
@@ -96,8 +103,8 @@ function Skupina({ id, idNadpisu, druh, d, dlazdice, nadpis, veta, akce }: { id:
   const statni = STAT.find((x) => x.klic === posledni);
   if (!dlazdice.length) return null;
   return (
-    <Sekce id={id} idNadpisu={idNadpisu} nadpis={nadpis} veta={veta} akce={akce}>
-      <ul className="bez-stropu grid grid-cols-2 gap-x-4 gap-y-4 sm:grid-cols-4 sm:gap-x-8 sm:gap-y-8">
+    <Sekce id={id} idNadpisu={idNadpisu} nadpis={nadpis}>
+      <ul className={`bez-stropu grid grid-cols-2 gap-2.5 sm:grid-cols-4 sm:gap-3 lg:gap-4 ${mrizka}`}>
         {dlazdice.map((x) => <li key={x.klic}><Dlazdice x={x} vybrano={vybrano === x.klic} onVyber={() => vyber(x.klic)} /></li>)}
       </ul>
       <div id={`detail-${druh}`} className={s.rozbal} data-otevreno={vybrano ? "" : undefined} aria-live="polite">
@@ -114,6 +121,8 @@ function Skupina({ id, idNadpisu, druh, d, dlazdice, nadpis, veta, akce }: { id:
           </div>
         </div>
       </div>
+      <p className="mt-4 max-w-[70ch] text-male leading-snug text-tlum">{veta}</p>
+      {akce}
     </Sekce>
   );
 }
@@ -124,12 +133,16 @@ export function StavCeska({ d }: { d: PrehledDne }) {
   const opatreni = dlazdice.filter((x) => x.druh === "opatreni");
   const cteno = d.uredni.cteno ?? d.sluzby.cteno;
   return (
-    <>
-      <Skupina id="sluzby" idNadpisu="stav-nadpis" druh="sluzba" d={d} dlazdice={dlazdice.filter((x) => x.druh === "sluzba")} nadpis="Služby v Česku"
-        veta={<>{veta.hlaseni && <span className="text-inkoust">{veta.hlaseni} </span>}{veta.zbytek}</>}
-        akce={<p className="max-w-[40ch] text-drobne leading-relaxed text-tlum">Místní výpadek hlaste dodavateli.{cteno ? ` Zkontrolováno ${pevneDatum(kdyKratce(cteno, d.ted))}.` : ""} <Link href="/zdroje/" data-mereni="Úřední: zdroje" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Které weby kontrolujeme</Link></p>} />
+    <div className="grid gap-x-4 gap-y-12 lg:grid-cols-12">
+      <div className="min-w-0 lg:col-span-8">
+        <Skupina id="sluzby" idNadpisu="stav-nadpis" druh="sluzba" d={d} mrizka="" dlazdice={dlazdice.filter((x) => x.druh === "sluzba")} nadpis="Služby v Česku"
+          veta={<>{veta.hlaseni && <span className="text-inkoust">{veta.hlaseni} </span>}{veta.zbytek}</>}
+          akce={<p className="mt-1.5 max-w-[70ch] text-drobne leading-relaxed text-tlum2">Místní výpadek hlaste dodavateli.{cteno ? ` Zkontrolováno ${pevneDatum(kdyKratce(cteno, d.ted))}.` : ""} <Link href="/zdroje/" data-mereni="Úřední: zdroje" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Které weby kontrolujeme</Link></p>} />
+      </div>
       {/* Kotva `opatreni` je z dřívějška: vedou na ni /cr/, /nato/ i odkazy z kanálů. */}
-      <Skupina id="opatreni" druh="opatreni" d={d} dlazdice={opatreni} nadpis="Mimořádná opatření státu" veta={vetaOpatreni(dlazdice)} />
-    </>
+      <div className="min-w-0 lg:col-span-4">
+        <Skupina id="opatreni" druh="opatreni" d={d} mrizka="lg:grid-cols-2" dlazdice={opatreni} nadpis="Opatření státu" veta={vetaOpatreni(dlazdice)} />
+      </div>
+    </div>
   );
 }

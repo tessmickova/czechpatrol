@@ -44,30 +44,31 @@ nepatří.
 ```
  pruhy (jen když platí)   starý přehled · vyhlášené opatření · mimořádný signál
  CO DĚLAT, KDYŽ SE NĚCO STANE          (největší nadpis na webu)
- dvanáct situací          | PLAKÁT: název, 3–4 očíslované kroky, zdroj
- kdy volat                | 112 · 150 · 155 · 158
+ 12 dlaždic s piktogramem | PLAKÁT: název, 3–4 kroky s piktogramem, zdroj
+ kdy volat a kdy ne       | 112 · 150 · 155 · 158
  ------------------------------------------------------------------
- BUĎTE PŘIPRAVENI, akce   | čtyři věty Mám/Vím · aktuální tipy · další situace
+ BUĎTE PŘIPRAVENI         kolik už mám · čtyři zásoby k odškrtnutí · tipy
  VERDIKT, hodnocení       | MAPA
- šest polí: závažnost podle oblastí
+ šest dlaždic: závažnost podle oblastí
  ÚŘEDNÍ VÝSTRAHY          | jen když platí
- SLUŽBY V ČESKU           | osm polí
- OPATŘENÍ STÁTU           | čtyři pole
- UDÁLOSTI, filtry         | seznam
- PODVODY, akce            | tři pravidla, na co si dát pozor
- KAM DÁL                  | čtyři odkazy
+ SLUŽBY V ČESKU, 8 dlaždic              | OPATŘENÍ STÁTU, 4 dlaždice
+ UDÁLOSTI, filtry a seznam              | PODVODY · KAM DÁL
 ```
 
-**Jediná mřížka** (`src/components/uvod/sekce.tsx`, 24. 12. 2026): dvanáct sloupců,
-ve čtyřech vlevo nadpis, věta a akce, v osmi vpravo obsah. Obě svislice drží od
-pokynů po patičku. Provozovatelka předchozí podobě vytkla rozložení, zarovnání
-a amatérský vzhled: každá část měla jiný počet sloupců, pětkrát se opakovala
-kolečka s ikonou a všechny nadpisy byly stejně velké. Proto platí:
+**Domovská obrazovka tabletu** (24. 12. 2026, provozovatelka: „větší piktogramy
+a spíše uspořádané jako na tabletu, praktičtější a zajímavější rozložení“):
 
-- nová část úvodu používá `Sekce`, vlastní mřížku si nezavádí,
-- **plakát s kroky je jediná plocha v opačných barvách**; druhá by ho zrušila,
-- stav se ukazuje polem `.pole` (linka, ikona, jméno, stav), ne kartou ani kolečkem,
-  a barevnou linku má jen pole, ve kterém něco je,
+- vše, na co se klepe kvůli stavu nebo návodu, je dlaždice `.app`: velký piktogram,
+  pod ním jméno, případně stav. Jiný tvar dlaždice se nezavádí,
+- piktogramy jsou vlastní plná sada `src/components/piktogram.tsx`: tělo barvou
+  textu, podstatná část červeně, přeškrtnutí znamená „tohle ne“ nebo „nejde to“.
+  Tenké ikony (`ikony.tsx`) zůstávají pro ovládání a malé velikosti,
+- **plakát s kroky je jediná plocha v opačných barvách**; barvu má i vybraná
+  dlaždice, aby bylo vidět, co patří k sobě,
+- kde nic není, je piktogram šedý; barvu a odznak `!` má jen to, u čeho něco je,
+- na telefonu klepnutí na situaci posune stránku ke krokům,
+- odškrtnuté zásoby sdílejí úložiště se seznamy na `/odolnost/` (`seznamy-mam.ts`)
+  a neopouštějí zařízení. Počítadlo netvrdí, že je domácnost připravená,
 - verdikt stojí vedle mapy, ne na ní.
 
 Zadání provozovatelky z 24. 12. 2026: nahoře, co dělat, když se něco stane

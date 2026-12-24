@@ -88,15 +88,15 @@ export function Uvod(p: PropsUvodu) {
   const vystraha = d.vystrahy.moje.length > 0 || d.vystrahy.jinde.length > 0;
   return (
     <div className="mx-auto max-w-[1280px] px-4 pb-4 pt-2.5 sm:px-6 sm:pt-5">
-      <header className="mb-4 flex max-w-none flex-wrap items-baseline justify-between gap-x-6 gap-y-1 text-male text-tlum sm:mb-10">
+      <header className="mb-4 flex max-w-none flex-wrap items-baseline justify-between gap-x-6 gap-y-1 text-male text-tlum sm:mb-7">
         <div className="flex flex-wrap items-baseline gap-x-2"><h1 className="text-male font-bold text-inkoust">Přehled namísto paniky.</h1><p className="max-w-none max-sm:hidden">Nezávislý web: co se děje v Česku a v Evropě a co s tím.</p></div>
         <p className="max-sm:hidden">{velkym(denSlovy(ted))}</p>
       </header>
 
       <Pruhy d={d} stari={stari} mimoradny={p.mimoradny} />
       <CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} />
-      {/* Všechny části mají stejný rozestup i stejnou mřížku (sekce.tsx). */}
-      <div className="mt-11 space-y-11 sm:mt-20 sm:space-y-20">
+      {/* Všechny části mají stejný rozestup i stejné dlaždice (sekce.tsx). */}
+      <div className="mt-12 space-y-12 sm:mt-16 sm:space-y-16">
         <Priprava priprava={p.priprava} ted={ted} />
         <div>
           <Tabule d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} />
@@ -106,9 +106,10 @@ export function Uvod(p: PropsUvodu) {
         </div>
         {vystraha && <BoxVystrah v={d.vystrahy} kraj={d.kraj} ted={ted} />}
         <StavCeska d={d} />
-        <BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} />
-        <BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} />
-        <KamDal />
+        <div className="grid items-start gap-x-4 gap-y-12 lg:grid-cols-12">
+          <div className="min-w-0 lg:col-span-8 lg:pr-8"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} /></div>
+          <div className="min-w-0 space-y-12 lg:sticky lg:top-[100px] lg:col-span-4"><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /><KamDal /></div>
+        </div>
       </div>
       <div className="mt-10 empty:hidden"><PartnerskyProstor umisteni="uvod" ted={ted} obal={false} /></div>
     </div>

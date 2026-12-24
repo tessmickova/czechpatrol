@@ -108,17 +108,45 @@
 .dilky > .plny { background: var(--b); }
 
 /*
-  Pole: linka, ikona, jméno, stav. Jeden tvar pro oblasti, služby i opatření
-  státu (24. 12. 2026); dřív měla každá část vlastní kartu nebo kolečko.
-  Barvu má jen pole, ve kterém něco je.
+  Dlaždice jako aplikace na tabletu (24. 12. 2026, provozovatelka: „větší
+  piktogramy, uspořádané jako na tabletu“): velký piktogram a pod ním jméno.
+  Jeden tvar pro situace, zásoby, oblasti, služby i opatření státu.
+  --pod je barva pod piktogramem, kreslí se jí výřezy (piktogram.tsx).
 */
-.pole { display: flex; align-items: flex-start; gap: 11px; width: 100%; height: 100%; min-height: 44px; padding-top: 11px; text-align: left; border-top: 3px solid var(--color-linka); transition: border-color 0.2s ease; }
-@media (min-width: 640px) { .pole { flex-direction: column; gap: 12px; padding-top: 14px; } }
-.pole > :first-child { flex: none; transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1); }
-.pole:hover { border-top-color: var(--color-tlum2); }
-.pole:hover > :first-child { transform: translate3d(0, -2px, 0); }
-.hlasi, .hlasi:hover { border-top-color: var(--b); }
-.pole[aria-expanded="true"] { border-top-color: var(--color-inkoust); }
+.app {
+  --pod: var(--color-plocha);
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+  width: 100%; height: 100%; min-height: 44px; padding: 18px 10px 16px; text-align: center; color: var(--color-inkoust);
+  background: var(--pod); border-radius: 24px; box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.07);
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.18s ease;
+}
+:root[data-motiv="svetly"] .app { box-shadow: 0 1px 2px rgb(20 20 15 / 0.08), 0 8px 22px rgb(20 20 15 / 0.05); }
+.app:hover { --pod: var(--color-plocha2); transform: translate3d(0, -3px, 0); }
+.app:active { transform: scale(0.96); }
+.app[aria-expanded="true"] { box-shadow: inset 0 0 0 2.5px var(--color-inkoust); }
+.velky { flex: none; width: 54px; height: 54px; }
+.stredni { flex: none; width: 48px; height: 48px; }
+/* Situace: čtverec, na počítači s velkým piktogramem. Vybraná má barvu plakátu, aby bylo vidět, co patří k sobě. */
+.situace { min-height: 118px; }
+.situace[aria-pressed="true"] { --pod: var(--color-inkoust); --pikto: #c1272d; color: var(--color-papir); }
+:root[data-motiv="svetly"] .situace[aria-pressed="true"] { --pikto: #f0565d; }
+.zasoba { min-height: 168px; padding-top: 34px; }
+.zasoba[aria-pressed="true"] { --pikto: var(--color-klid); box-shadow: inset 0 0 0 2.5px var(--color-klid); }
+.fajfka { position: absolute; right: 12px; top: 12px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--color-linka); color: #fff; }
+.zasoba[aria-pressed="true"] .fajfka { background: var(--color-klid); border-color: transparent; }
+/* Kde nic není, je i červená část piktogramu tichá: barvu má jen to, co se vymyká. */
+.klidna { --pikto: var(--color-tlum2); }
+.klidna > svg { opacity: 0.82; }
+.hlasi { --pikto: var(--b); }
+.hlasi::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 44px; height: 4px; margin-left: -22px; border-radius: 4px 4px 0 0; background: var(--b); }
+.oblast { justify-content: flex-start; }
+.oblast > span > span:last-child > span { justify-content: center; }
+/* Odznak v rohu, jak ho zná každý z telefonu: tady na něco koukněte. */
+.odznak { position: absolute; right: 12px; top: 12px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 15px; font-weight: 800; line-height: 1; color: #14140f; background: var(--b); }
+:root[data-motiv="svetly"] .odznak { color: #fff; }
+.znak { --pod: var(--color-plocha); --pikto: var(--b); display: grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: 16px; color: var(--color-inkoust); background: var(--pod); }
+@media (min-width: 640px) { .velky { width: 72px; height: 72px; } .stredni { width: 56px; height: 56px; } .situace { min-height: 164px; } .app { gap: 14px; border-radius: 28px; } .zasoba { min-height: 214px; } }
+@media (min-width: 1024px) { .velky { width: 84px; height: 84px; } .situace { min-height: 207px; } .stredni { width: 60px; height: 60px; } }
 .slovo { color: color-mix(in srgb, var(--b) 74%, var(--color-inkoust)); }
 :root[data-motiv="svetly"] .slovo { color: var(--b); }
 
@@ -134,7 +162,7 @@
   .detail > div > div { height: 100%; overflow-y: auto; box-shadow: 0 18px 50px rgb(0 0 0 / 0.55); }
 }
 
-/* ---------- pokyny: seznam situací a plakát ---------- */
+/* ---------- plakát s kroky ---------- */
 /*
   Plakát má opačné barvy než web: světlý na tmavém, tmavý na světlém. Stačí
   přehodit tokeny, takže se obrátí i všechno uvnitř. Jiná taková plocha na
@@ -149,31 +177,18 @@
   --color-papir: #14140f; --color-plocha: #14140f; --color-plocha2: #2a2a26; --color-inkoust: #fffefb; --color-tlum: #c9c6bd; --color-tlum2: #a9a69d; --color-linka: rgb(255 255 255 / 0.2);
   --color-akcent: #f0565d; --color-akcent-svetla: #f2848a; --color-klid: #4f9a74; --color-pozor: #c9a352;
 }
-.seznam { display: grid; grid-template-columns: 1fr 1fr; column-gap: 16px; margin-bottom: 20px; }
-.situace { display: flex; align-items: center; gap: 11px; width: 100%; min-height: 48px; text-align: left; font-size: 15px; font-weight: 600; line-height: 1.15; color: var(--color-tlum); border-bottom: 1px solid var(--color-linka); transition: color 0.15s ease, background-color 0.15s ease; }
-.situace:hover { color: var(--color-inkoust); }
-.situace[aria-pressed="true"] { margin-inline: -8px; padding-inline: 8px; width: calc(100% + 16px); color: var(--color-papir); background: var(--color-inkoust); border-radius: 12px; border-color: transparent; }
-.sipka { opacity: 0; transition: opacity 0.15s ease; }
-.situace:hover .sipka { opacity: 0.6; }
-@media (min-width: 640px) { .plakat { padding: 36px 40px 10px; border-radius: 28px; } .seznam { column-gap: 32px; } }
-@media (min-width: 1024px) {
-  /* Pevná výška řádku: rozbalený návod v plakátu nesmí seznam natáhnout. */
-  .seznam { grid-template-columns: 1fr; grid-auto-rows: 48px; align-self: start; margin: 0; }
-  .plakat { position: relative; min-height: 576px; }
-  .situace { height: 100%; font-size: 18px; gap: 16px; letter-spacing: -0.01em; }
-  /* Vybraná situace přechází přes mezeru rovnou do plakátu: je vidět, co k čemu patří. */
-  .situace[aria-pressed="true"] { margin-inline: -16px 0; padding-inline: 16px 80px; width: calc(100% + 16px + 92px); border-radius: 14px 0 0 14px; }
-  .situace[aria-pressed="true"] .sipka { opacity: 1; }
-}
+@media (min-width: 640px) { .plakat { padding: 30px 30px 10px; border-radius: 28px; } }
+@media (min-width: 1024px) { .plakat { min-height: 653px; } }
+.plakat { scroll-margin-top: 92px; }
+/* Krok: piktogram a na něm pořadí jako odznak. */
+.krok { --pod: var(--color-plocha2); position: relative; display: grid; place-items: center; flex: none; width: 68px; height: 68px; border-radius: 20px; color: var(--color-inkoust); background: var(--pod); }
+.cislo { position: absolute; left: -7px; top: -7px; display: grid; place-items: center; width: 27px; height: 27px; border-radius: 50%; font-size: 15px; font-weight: 800; line-height: 1; color: var(--color-papir); background: var(--color-akcent); box-shadow: 0 0 0 3px var(--color-papir); }
+@media (min-width: 640px) { .krok { width: 76px; height: 76px; border-radius: 22px; } }
 
-/* ---------- filtry událostí: na telefonu pilulky, na počítači seznam ---------- */
+/* ---------- filtry událostí ---------- */
 .filtr { display: inline-flex; flex: none; align-items: center; gap: 9px; min-height: 44px; padding-inline: 16px; white-space: nowrap; font-size: 15px; font-weight: 600; color: var(--color-tlum); border: 1px solid var(--color-linka); border-radius: 999px; transition: color 0.15s ease; }
 .filtr:hover { color: var(--color-inkoust); }
 .filtr[aria-pressed="true"] { color: var(--color-papir); background: var(--color-inkoust); border-color: transparent; }
-@media (min-width: 1024px) {
-  .filtr { display: flex; width: 100%; gap: 14px; min-height: 48px; padding-inline: 0; font-size: 17px; border-width: 0 0 1px; border-radius: 0; }
-  .filtr[aria-pressed="true"] { margin-inline: -16px; padding-inline: 16px; width: calc(100% + 32px); border-radius: 12px; }
-}
 
 /* ---------- plynulé rozbalení ---------- */
 .rozbal { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.24s ease; }
@@ -186,6 +201,8 @@
 @media (prefers-reduced-motion: no-preference) {
   :root[data-pohyb="zapnuty"] .znacka::after { animation: vlna 2.8s ease-out infinite; }
   :root[data-pohyb="zapnuty"] .znacka { animation: priletne 0.5s cubic-bezier(0.22, 1.4, 0.36, 1) backwards; }
+  :root[data-pohyb="zapnuty"] .kroky > li { animation: krokem 0.34s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+  @keyframes krokem { from { transform: translate3d(14px, 0, 0); opacity: 0; } }
   :root[data-pohyb="zapnuty"] .dilky > .plny { animation: naplnit 0.5s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
   @keyframes vlna { 0% { transform: scale(1); opacity: 0.8; } 70%, 100% { transform: scale(2.1); opacity: 0; } }
   @keyframes priletne { from { transform: scale(0.4); opacity: 0; } }

@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { jeRadio, TipAsa } from "./tip-asa";
 import { FUNKCE } from "@/lib/odolnost";
 import { NAZVY_HROZEB, seznamy, VERZE_SEZNAMU, type KlicSeznamu } from "@/lib/priprava";
+import { nactiMam, ulozMam } from "@/lib/seznamy-mam";
 import { Ikona } from "./ikony";
 import { Sdeleni } from "./ui";
 
@@ -12,15 +13,9 @@ import { Sdeleni } from "./ui";
   Co je zaškrtnuté, zůstává v tomhle zařízení (localStorage), nikam se
   neposílá. Položka z karty „Připravit teď“ se zvýrazní a přiroluje.
 */
-const KLIC = "czechpatrol:seznamy:v1";
-
-function nacti(): Record<string, boolean> {
-  try { return JSON.parse(localStorage.getItem(KLIC) ?? "{}") as Record<string, boolean>; } catch { return {}; }
-}
-
 export function SeznamyZasob({ seznam, zvyrazni }: { seznam: KlicSeznamu; zvyrazni: string | null }) {
   const [mam, setMam] = useState<Record<string, boolean>>({});
-  useEffect(() => { setMam(nacti()); }, []);
+  useEffect(() => { setMam(nactiMam()); }, []);
   useEffect(() => {
     if (!zvyrazni) return;
     const el = document.getElementById(`polozka-${zvyrazni}`);
@@ -29,7 +24,7 @@ export function SeznamyZasob({ seznam, zvyrazni }: { seznam: KlicSeznamu; zvyraz
   const prepni = (klic: string) => {
     const nove = { ...mam, [klic]: !mam[klic] };
     setMam(nove);
-    try { localStorage.setItem(KLIC, JSON.stringify(nove)); } catch { /* bez úložiště jen pro tuhle stránku */ }
+    ulozMam(nove);
   };
   const s = seznamy().find((x) => x.klic === seznam)!;
   const hotovo = s.polozky.filter((p) => mam[p.klic]).length;

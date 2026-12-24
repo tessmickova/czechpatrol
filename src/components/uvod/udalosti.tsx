@@ -12,11 +12,12 @@ import { FRONTY, jeEvropa } from "@/lib/uvod/fronty";
 import { AkceBoxu, Radky, Stav } from "../box";
 import { Ikona, type NazevIkony } from "../ikony";
 import { ZnackaOdchylky } from "../odchylka";
+import { Piktogram } from "../piktogram";
 import { PoznamkaPrekladu } from "../poznamka-prekladu";
 import { RadaKTypu } from "../rada-k-typu";
 import { sklon, Vlajka } from "../zeme";
-import { MRIZKA, NADPIS, VLEVO, VPRAVO } from "./sekce";
-import { TLACITKO_OBRYS } from "./tabule";
+import { Hlava } from "./sekce";
+import { PIKTO_OBLASTI, TLACITKO_OBRYS } from "./tabule";
 import sty from "./tabule.module.css";
 
 /*
@@ -74,7 +75,7 @@ function Podrobnosti({ r, id }: { r: Radek; id: string }) {
   /* Počet redakcí stojí u řádku jako počet zdrojů; v důvodech by vedle něj bylo druhé, jiné číslo. */
   const duvody = r.dulezitost && r.dulezitost.uroven !== "bezne" ? r.dulezitost.duvody.filter((d) => !/^(síto|ověřený záznam|\d+ redakc|úřední zdroj)/.test(d)) : [];
   return (
-    <div id={id} className="space-y-2.5 pb-4 pt-1 text-male leading-relaxed text-tlum sm:pl-[44px]">
+    <div id={id} className="space-y-2.5 pb-4 pt-1 text-male leading-relaxed text-tlum sm:pl-[70px]">
       {r.prelozeno && <p className="text-drobne text-tlum2">{vetaPrekladu(r.prelozeno.z)} Původně: <span lang={r.prelozeno.z}>„{r.prelozeno.puvodni}“</span></p>}
       {r.cizojazycne && !r.prelozeno && <PoznamkaPrekladu />}
       {r.text && <p>{r.text}</p>}
@@ -116,7 +117,7 @@ function ZnakUdalosti({ r }: { r: Radek }) {
   const f = FRONTY.find((x) => x.klic === r.fronty?.[0]);
   const pasmo = r.uroven && r.stitek === "doloženo" ? UROVNE[r.uroven].pasmo : null;
   return (
-    <Ikona nazev={f?.ikona ?? "info"} velikost={26} tah={1.7} trida={`mt-0.5 shrink-0 ${pasmo ? `${sty[pasmo]} ${sty.slovo}` : "text-tlum2"}`} />
+    <span className={`${sty.znak} ${pasmo ? sty[pasmo] : sty.zadna}`}><Piktogram nazev={f ? PIKTO_OBLASTI[f.klic] : "doklad"} trida="h-8 w-8" /></span>
   );
 }
 
@@ -142,7 +143,7 @@ export function RadekUdalosti({ r, ted, otevreno, prepni, trida = "" }: { r: Rad
             {stalo && <span className="whitespace-nowrap tabular-nums">{r.kodZeme && "· "}{stalo}</span>}
             {r.dopadCesko && <span className="whitespace-nowrap">· s dopadem v Česku</span>}
           </span>
-          <span className="block text-[18px] font-bold leading-[1.25] tracking-[-0.015em] text-inkoust [text-wrap:pretty] sm:text-[21px]">{r.prelozeno && <span className="font-normal text-tlum2">přeloženo: </span>}{r.titulek}</span>
+          <span className="block text-[18px] font-bold leading-[1.25] tracking-[-0.015em] text-inkoust [text-wrap:pretty] sm:text-[20px]">{r.prelozeno && <span className="font-normal text-tlum2">přeloženo: </span>}{r.titulek}</span>
           {/* Tečka patří k údaji před sebou, ať nezačíná řádek sama. */}
           <span className="mt-1 block text-drobne leading-snug text-tlum2">
             {doklad(r)}
@@ -194,20 +195,15 @@ export function BoxUdalosti({ radky, ted, stari }: { radky: RadkyUdalosti; ted: 
   const seznam = zeme ? vse.filter((r) => r.kodZeme === zeme) : vse;
 
   return (
-    <section id="udalosti" aria-labelledby="udalosti-nadpis" className={`scroll-mt-[92px] border-t border-linka pt-7 sm:pt-9 ${MRIZKA}`}>
-      {/* Na počítači filtry vedle seznamu a jedou s ním; na telefonu pás nad ním. */}
-      <div className={`${VLEVO} lg:sticky lg:top-[100px] lg:self-start lg:pr-6`}>
-        <h2 id="udalosti-nadpis" className={NADPIS}>Události</h2>
-        <div role="group" aria-label="Které události ukázat" className="pas-scroll pas-okraj -mx-4 mt-5 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0 lg:mt-6 lg:block lg:overflow-visible! lg:[mask-image:none]!">
-          {POHLEDY.map((p) => (
-            <button key={p.klic} type="button" aria-pressed={pohled === p.klic} onClick={() => prepni(p.klic)} data-mereni={`Události: ${p.nazev}`} className={sty.filtr}>
-              {p.vlajka ? <span className="grid w-[18px] shrink-0 place-items-center leading-none [&_*]:!text-[15px]"><Vlajka kod={p.vlajka} /></span> : p.ikona && <Ikona nazev={p.ikona} velikost={18} tah={1.9} trida="shrink-0" />}{p.nazev}
-            </button>
-          ))}
-        </div>
-        <p className="mt-6 max-lg:hidden"><Link href="/udalosti/" data-mereni="Události: všechny" className={TLACITKO_OBRYS}>Všechny události</Link></p>
+    <section id="udalosti" aria-labelledby="udalosti-nadpis" className="@container min-w-0 scroll-mt-[92px]">
+      <Hlava id="udalosti-nadpis" nadpis="Události" akce={<Link href="/udalosti/" data-mereni="Události: všechny" className="odkaz inline-block py-2 text-male">Všechny události</Link>} />
+      <div role="group" aria-label="Které události ukázat" className="pas-scroll pas-okraj -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+        {POHLEDY.map((p) => (
+          <button key={p.klic} type="button" aria-pressed={pohled === p.klic} onClick={() => prepni(p.klic)} data-mereni={`Události: ${p.nazev}`} className={sty.filtr}>
+            {p.vlajka ? <span className="leading-none [&_*]:!text-[15px]"><Vlajka kod={p.vlajka} /></span> : p.ikona && <Ikona nazev={p.ikona} velikost={16} tah={2} trida="shrink-0" />}{p.nazev}
+          </button>
+        ))}
       </div>
-      <div className={`@container ${VPRAVO} lg:[&>div:first-child]:mt-0`}>
       {pohled === "dulezite" ? (
         <>
           <Radky navesti="V Česku">{cesko.length ? cesko.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v Česku")}</li>}</Radky>
@@ -242,8 +238,7 @@ export function BoxUdalosti({ radky, ted, stari }: { radky: RadkyUdalosti; ted: 
       {radky.dalsich > 0 && pohled !== "dulezite" && (
         <p className="mt-3 text-drobne text-tlum2">Dalších {radky.dalsich} neověřených zpráv z médií je na stránce <Link href="/udalosti/?tab=cekajici" className="odkaz">Události</Link>.</p>
       )}
-        <p className="mt-5 lg:hidden"><Link href="/udalosti/" data-mereni="Události: všechny" className={`${TLACITKO_OBRYS} max-sm:w-full`}>Všechny události</Link></p>
-      </div>
+      <p className="mt-5 sm:hidden"><Link href="/udalosti/" data-mereni="Události: všechny" className={`${TLACITKO_OBRYS} max-sm:w-full`}>Všechny události</Link></p>
     </section>
   );
 }

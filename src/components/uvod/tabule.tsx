@@ -14,9 +14,9 @@ import { ROZLOZENI_SIROKE, ROZLOZENI_TELEFON, vyrezMapy } from "@/lib/uvod/vyrez
 import { ODKAZ_CHMI, type VystrahyUvodu } from "@/lib/uvod/vystrahy";
 import { nazevZeme, vlajkaMista, VLAJKY_ZEMI } from "@/lib/zeme-nazvy";
 import { Ikona, type NazevIkony } from "../ikony";
+import { Piktogram, type NazevPiktogramu } from "../piktogram";
 import { usePohyb } from "../pohyb";
 import { sklon, Vlajka } from "../zeme";
-import { MRIZKA, VLEVO, VPRAVO } from "./sekce";
 import s from "./tabule.module.css";
 import { VyberKraje } from "./vyber-kraje";
 
@@ -47,6 +47,9 @@ export function Aktualizovano({ stari, ted }: { stari: { stare: boolean; kdy: st
 }
 
 type Vybrano = KlicFronty | "pocasi" | null;
+
+/** Piktogram oblasti; stejný je na dlaždici i u události. */
+export const PIKTO_OBLASTI: Record<Exclude<Vybrano, null>, NazevPiktogramu> = { kyber: "pocitac", sabotaz: "vybuch", drony: "dron", vojsko: "hranice", energie: "blesk", pocasi: "mrak" };
 
 const TLACITKO = "inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-5 text-male font-bold transition-colors";
 export const TLACITKO_PLNE = `${TLACITKO} bg-akcent text-papir hover:bg-akcent-svetla`;
@@ -329,10 +332,10 @@ export function Tabule({ d, stav, udalosti, mapa, stari }: Omit<PropsTabule, "mi
   const f = fronty.find((x) => x.klic === posledni);
 
   return (
-    <section aria-labelledby="tabule-nadpis" id="dnes" className="scroll-mt-[92px] border-t border-linka pt-7 sm:pt-9" onKeyDown={(e) => { if (e.key === "Escape" && vybrano) zavri(); }}>
+    <section aria-labelledby="tabule-nadpis" id="dnes" className="scroll-mt-[92px]" onKeyDown={(e) => { if (e.key === "Escape" && vybrano) zavri(); }}>
       {/* Pořadí v kódu: verdikt, mapa, oblasti, podrobnosti. Na počítači je verdikt vedle mapy, ne na ní. */}
-      <div className={`relative gap-y-6 max-lg:grid lg:gap-y-10 ${MRIZKA}`}>
-        <div className={`${VLEVO} flex flex-col lg:row-start-1 lg:pr-6 ${v.pasmo ? s[v.pasmo] : s.zadna}`}>
+      <div className={`relative gap-y-3 max-lg:grid sm:gap-y-4 lg:grid lg:grid-cols-12 lg:gap-x-4`}>
+        <div className={`min-w-0 lg:col-span-4 flex flex-col lg:row-start-1 lg:pr-8 ${v.pasmo ? s[v.pasmo] : s.zadna}`}>
           <p aria-hidden className="text-male leading-tight text-tlum">{v.kdy}</p>
           <h2 id="tabule-nadpis" className={`mt-2 font-bold leading-[1] tracking-[-0.04em] text-inkoust [text-wrap:balance] sm:mt-3 ${v.nadpis.length <= 24 ? "text-[38px] sm:text-[52px]" : "text-[30px] sm:text-[38px]"}`}><span className="sr-only">{v.kdy}: </span>{v.nadpis}</h2>
           {v.udalost && (
@@ -358,7 +361,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari }: Omit<PropsTabule, "mi
             )}
           </div>
         </div>
-        <div className={`${s.scena} ${VPRAVO} lg:row-start-1`}>
+        <div className={`${s.scena} min-w-0 max-lg:mt-2 lg:col-span-8 lg:row-start-1`}>
           <div className={s.mapa}>
             <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} onVyber={vyber} fronty={fronty} />
             <p className={`${s.cas} pointer-events-none absolute bottom-2.5 left-3.5 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:left-5 lg:left-auto lg:right-14`}>{aktualizovano}</p>
@@ -368,18 +371,21 @@ export function Tabule({ d, stav, udalosti, mapa, stari }: Omit<PropsTabule, "mi
 
         <div className="min-w-0 lg:col-span-12">
           <h3 className="sr-only">Závažnost podle oblastí</h3>
-          <ul className="bez-stropu grid grid-cols-2 gap-x-4 gap-y-4 sm:grid-cols-3 sm:gap-x-8 lg:grid-cols-6">
-            {dlazdice.map((x) => (
-              <li key={x.klic}>
-                <button type="button" aria-expanded={vybrano === x.klic} aria-controls="detail-fronty" onClick={(e) => vyber(x.klic, e.currentTarget)} data-mereni={`Fronta: ${x.nazev}`} className={`${s.pole} ${x.oblasti[0].pasmo ? `${s[x.oblasti[0].pasmo]} ${s.hlasi}` : s.zadna}`}>
-                  <Ikona nazev={x.ikona} velikost={24} tah={1.7} trida={x.oblasti[0].pasmo ? s.slovo : "text-tlum"} />
-                  <span className="min-w-0">
-                    <span className="block text-zaklad font-bold leading-tight tracking-[-0.01em] text-inkoust">{x.nazev}</span>
-                    <span className="mt-1.5 block space-y-1 sm:mt-2 sm:space-y-1.5">{x.oblasti.map((o) => <Oblast key={o.nazev} {...o} />)}</span>
-                  </span>
-                </button>
-              </li>
-            ))}
+          <ul className="bez-stropu grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-6 lg:gap-4">
+            {dlazdice.map((x) => {
+              const pasmo = x.oblasti[0].pasmo;
+              return (
+                <li key={x.klic}>
+                  <button type="button" aria-expanded={vybrano === x.klic} aria-controls="detail-fronty" onClick={(e) => vyber(x.klic, e.currentTarget)} data-mereni={`Fronta: ${x.nazev}`} className={`${s.app} ${s.oblast} ${pasmo ? `${s[pasmo]} ${s.hlasi}` : `${s.zadna} ${s.klidna}`}`}>
+                    <Piktogram nazev={PIKTO_OBLASTI[x.klic]} trida={s.stredni} />
+                    <span className="min-w-0 max-w-full">
+                      <span className="block text-male font-bold leading-tight tracking-[-0.01em] text-inkoust sm:text-zaklad">{x.nazev}</span>
+                      <span className="mt-1.5 block space-y-1">{x.oblasti.map((o) => <Oblast key={o.nazev} {...o} />)}</span>
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
           </ul>
           {KANALY.telegram && <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} mt-7 w-full lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>}
         </div>

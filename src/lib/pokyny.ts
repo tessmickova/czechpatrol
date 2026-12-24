@@ -1,4 +1,4 @@
-import type { NazevIkony } from "@/components/ikony";
+import type { NazevPiktogramu } from "@/components/piktogram";
 import { NALEZ_KROKY, VYSTRAHA_KROKY, ZDROJE_LETAKU, type Zdroj } from "./letaky";
 
 /*
@@ -11,15 +11,17 @@ import { NALEZ_KROKY, VYSTRAHA_KROKY, ZDROJE_LETAKU, type Zdroj } from "./letaky
   zvlášť v tipech. Siréna a munice berou znění z letáků, ať web neříká
   totéž dvakrát jinak.
 
+  Každý krok má piktogram (piktogram.tsx): tvar se pozná dřív než věta.
+
   Znění HZS, Policie ČR, SÚJB a 72 hodin bylo 24. 12. 2026 ověřené přes vyhledávač,
   ne přímým čtením stránek: z vývojového prostředí nejsou dostupné.
 */
-export interface Krok { co: string; jak?: string }
+export interface Krok { co: string; jak?: string; pikto: NazevPiktogramu }
 export interface Pokyn {
   klic: string;
   /** Na dlaždici: co se děje, nejvýš tři slova. */
   nazev: string;
-  ikona: NazevIkony;
+  pikto: NazevPiktogramu;
   kroky: readonly Krok[];
   /** Jedna věta pod kroky, když bez ní hrozí omyl. */
   pozor?: string;
@@ -31,7 +33,7 @@ export interface Pokyn {
   odkaz?: { nazev: string; kam: string };
 }
 
-const nadpisy = (k: readonly { nadpis: string }[]): Krok[] => k.map((x) => ({ co: x.nadpis }));
+const nadpisy = (k: readonly { nadpis: string }[], pikto: NazevPiktogramu[]): Krok[] => k.map((x, i) => ({ co: x.nadpis, pikto: pikto[i] }));
 const ELEKTRINA_72H = { nazev: "72 hodin, Ministerstvo vnitra a HZS ČR", url: "https://www.72h.gov.cz/cs/bez-elektriny" };
 
 /**
@@ -42,110 +44,110 @@ const ELEKTRINA_72H = { nazev: "72 hodin, Ministerstvo vnitra a HZS ČR", url: "
  */
 export const POKYNY: readonly Pokyn[] = [
   {
-    klic: "sirena", nazev: "Houká siréna", ikona: "sirena", kroky: nadpisy(VYSTRAHA_KROKY),
+    klic: "sirena", nazev: "Houká siréna", pikto: "sirena", kroky: nadpisy(VYSTRAHA_KROKY, ["dovnitr", "okno", "radio", "hlaseni"]),
     pozor: "Platí pro kolísavý tón. Rovný tón je zkouška.",
     zdroj: ZDROJE_LETAKU.vystraha[0], radio: true, odkaz: { nazev: "Tóny sirén", kam: "/letaky/" },
   },
   {
-    klic: "vzduch", nazev: "Útok ze vzduchu", ikona: "dron",
+    klic: "vzduch", nazev: "Útok ze vzduchu", pikto: "dron",
     kroky: [
-      { co: "Jděte do nejbližší budovy", jak: "nebo do metra či tunelu" },
-      { co: "Schovejte se ve sklepě", jak: "jinak dole uprostřed budovy" },
-      { co: "Držte se dál od oken a dveří" },
-      { co: "Řiďte se pokyny úřadů", jak: "z rádia nebo televize" },
+      { pikto: "dovnitr", co: "Jděte do nejbližší budovy", jak: "nebo do metra či tunelu" },
+      { pikto: "sklep", co: "Schovejte se ve sklepě", jak: "jinak dole uprostřed budovy" },
+      { pikto: "odokna", co: "Držte se dál od oken a dveří" },
+      { pikto: "hlaseni", co: "Řiďte se pokyny úřadů", jak: "z rádia nebo televize" },
     ],
     zdroj: { nazev: "HZS ČR, Ukrytí obyvatelstva", url: "https://hzscr.gov.cz/ukryti-obyvatelstva" }, radio: true,
   },
   {
-    klic: "latka", nazev: "Únik látky", ikona: "latka",
+    klic: "latka", nazev: "Únik látky", pikto: "latka",
     kroky: [
-      { co: "Jděte dovnitř a do patra", jak: "ne do sklepa" },
-      { co: "Utěsněte okna a dveře" },
-      { co: "Vypněte větrání a klimatizaci" },
-      { co: "Venku si zakryjte nos a ústa", jak: "přeloženou vlhkou látkou" },
+      { pikto: "patro", co: "Jděte dovnitř a do patra", jak: "ne do sklepa" },
+      { pikto: "okno", co: "Utěsněte okna a dveře" },
+      { pikto: "vetrani", co: "Vypněte větrání a klimatizaci" },
+      { pikto: "rouska", co: "Venku si zakryjte nos a ústa", jak: "přeloženou vlhkou látkou" },
     ],
     zdroj: { nazev: "HZS ČR, Jak se ochránit při úniku látek", url: "https://hzscr.gov.cz/liberecky-kraj/jak-se-ochranit-pri-uniku-nebezpecnych-latek" }, radio: true,
   },
   {
-    klic: "radiace", nazev: "Radiační havárie", ikona: "radiace",
+    klic: "radiace", nazev: "Radiační havárie", pikto: "radiace",
     kroky: [
-      { co: "Ukryjte se v budově", jak: "nejlépe ve sklepě" },
-      { co: "Utěsněte okna, vypněte větrání" },
-      { co: "Zapněte rádio nebo televizi" },
-      { co: "Jod berte až na výzvu úřadů" },
+      { pikto: "sklep", co: "Ukryjte se v budově", jak: "nejlépe ve sklepě" },
+      { pikto: "okno", co: "Utěsněte okna, vypněte větrání" },
+      { pikto: "radio", co: "Zapněte rádio nebo televizi" },
+      { pikto: "tableta", co: "Jod berte až na výzvu úřadů" },
     ],
     zdroj: { nazev: "SÚJB, Pokyny obyvatelstvu", url: "https://sujb.gov.cz/mimoradne-udalosti/pokyny-obyvatelstvu-pri-mimoradnych-udalostech" }, radio: true,
   },
   {
-    klic: "utocnik", nazev: "Ozbrojený útočník", ikona: "vystraha",
+    klic: "utocnik", nazev: "Ozbrojený útočník", pikto: "utocnik",
     kroky: [
-      { co: "Utečte", jak: "věci nechte na místě" },
-      { co: "Nejde to? Schovejte se", jak: "zamkněte, ztište telefon" },
-      { co: "Volejte 158", jak: "kde jste a co se děje" },
-      { co: "Braňte se, až když jde o život" },
+      { pikto: "bez", co: "Utečte", jak: "věci nechte na místě" },
+      { pikto: "zamek", co: "Nejde to? Schovejte se", jak: "zamkněte, ztište telefon" },
+      { pikto: "volat", co: "Volejte 158", jak: "kde jste a co se děje" },
+      { pikto: "stit", co: "Braňte se, až když jde o život" },
     ],
     zdroj: { nazev: "Policie ČR, Utíkej, schovej se, bojuj", url: "https://policie.gov.cz/clanek/utikej-schovej-se-bojuj.aspx" },
   },
   {
-    klic: "nalez", nazev: "Podezřelý nález", ikona: "vybuch", kroky: nadpisy(NALEZ_KROKY),
+    klic: "nalez", nazev: "Podezřelý nález", pikto: "nalez", kroky: nadpisy(NALEZ_KROKY, ["nesahat", "oznacit", "volat", "zakaz"]),
     pozor: "Munice, trosky, opuštěné zavazadlo.",
     zdroj: ZDROJE_LETAKU.nalez[0],
   },
   {
-    klic: "evakuace", nazev: "Evakuace", ikona: "odchod",
+    klic: "evakuace", nazev: "Evakuace", pikto: "evakuace",
     kroky: [
-      { co: "Uhaste oheň, vypněte spotřebiče", jak: "kromě lednice a mrazáku" },
-      { co: "Zavřete plyn a vodu" },
-      { co: "Vezměte evakuační zavazadlo", jak: "a taky psa a kočku" },
-      { co: "Zamkněte a odejděte", jak: "na dveře lístek EVAKUOVÁNO" },
+      { pikto: "ohen", co: "Uhaste oheň, vypněte spotřebiče", jak: "kromě lednice a mrazáku" },
+      { pikto: "kohout", co: "Zavřete plyn a vodu" },
+      { pikto: "zavazadlo", co: "Vezměte evakuační zavazadlo", jak: "a taky psa a kočku" },
+      { pikto: "dvere", co: "Zamkněte a odejděte", jak: "na dveře lístek EVAKUOVÁNO" },
     ],
     zdroj: { nazev: "HZS ČR, Zásady opuštění bytu", url: "https://hzscr.gov.cz/clanek/zasady-opusteni-domu-a-bytu-pri-evakuaci-zasady-opusteni-domu-a-bytu-pri-evakuaci.aspx" }, scenar: "evakuace",
   },
   {
-    klic: "zpravy", nazev: "Nejistá zpráva", ikona: "bublina",
+    klic: "zpravy", nazev: "Nejistá zpráva", pikto: "zprava",
     kroky: [
-      { co: "Ověřte ji u úřadů", jak: "nebo v ČT a Českém rozhlasu" },
-      { co: "Porovnejte víc zdrojů" },
-      { co: "Neověřenou nesdílejte", jak: "strach a vztek jsou varování" },
+      { pikto: "overit", co: "Ověřte ji u úřadů", jak: "nebo v ČT a Českém rozhlasu" },
+      { pikto: "zdroje", co: "Porovnejte víc zdrojů" },
+      { pikto: "nesdilet", co: "Neověřenou nesdílejte", jak: "strach a vztek jsou varování" },
     ],
     zdroj: { nazev: ELEKTRINA_72H.nazev, url: "https://www.72h.gov.cz/cs/informace-komunikace" },
   },
   {
-    klic: "elektrina", nazev: "Nejde proud", ikona: "elektrina",
+    klic: "elektrina", nazev: "Nejde proud", pikto: "proud",
     kroky: [
-      { co: "Odpojte spotřebiče", jak: "nejrychleji hlavním jističem" },
-      { co: "Zapněte rádio na baterie" },
-      { co: "Volejte, jen když musíte" },
-      { co: "Držte teplo v jedné místnosti", jak: "zavřete dveře, zakryjte okna" },
+      { pikto: "odpojit", co: "Odpojte spotřebiče", jak: "nejrychleji hlavním jističem" },
+      { pikto: "radio", co: "Zapněte rádio na baterie" },
+      { pikto: "nevolat", co: "Volejte, jen když musíte" },
+      { pikto: "teplo", co: "Držte teplo v jedné místnosti", jak: "zavřete dveře, zakryjte okna" },
     ],
     zdroj: ELEKTRINA_72H, scenar: "elektrina", radio: true,
   },
   {
-    klic: "site", nazev: "Nejde síť", ikona: "komunikace",
+    klic: "site", nazev: "Nejde síť", pikto: "sit",
     kroky: [
-      { co: "Volejte, jen když musíte", jak: "síť potřebují záchranáři" },
-      { co: "Zapněte rádio na baterie" },
-      { co: "Šetřete baterii", jak: "omezte data a zprávy" },
+      { pikto: "nevolat", co: "Volejte, jen když musíte", jak: "síť potřebují záchranáři" },
+      { pikto: "radio", co: "Zapněte rádio na baterie" },
+      { pikto: "baterie", co: "Šetřete baterii", jak: "omezte data a zprávy" },
     ],
     zdroj: { nazev: ELEKTRINA_72H.nazev, url: "https://www.72h.gov.cz/cs/informace-komunikace" }, scenar: "site", radio: true,
   },
   {
-    klic: "povoden", nazev: "Povodeň", ikona: "voda",
+    klic: "povoden", nazev: "Povodeň", pikto: "povoden",
     kroky: [
-      { co: "Nevstupujte do vody", jak: "ani do ní nevjíždějte autem" },
-      { co: "Vypněte proud, plyn a vodu", jak: "jen když je to bezpečné" },
-      { co: "Odejděte, když to úřady nařídí" },
-      { co: "Nemůžete odejít? Volejte 112", jak: "čekejte ve vyšším patře" },
+      { pikto: "voda", co: "Nevstupujte do vody", jak: "ani do ní nevjíždějte autem" },
+      { pikto: "kohout", co: "Vypněte proud, plyn a vodu", jak: "jen když je to bezpečné" },
+      { pikto: "evakuace", co: "Odejděte, když to úřady nařídí" },
+      { pikto: "volat", co: "Nemůžete odejít? Volejte 112", jak: "čekejte ve vyšším patře" },
     ],
     zdroj: { nazev: "HZS ČR, Jak se chovat při povodni", url: "https://hzscr.gov.cz/moravskoslezsky-kraj/jak-se-chovat-pri-povodni" },
   },
   {
-    klic: "podvody", nazev: "Podvodný hovor", ikona: "telefon",
+    klic: "podvody", nazev: "Podvodný hovor", pikto: "hovor",
     kroky: [
-      { co: "Zavěste" },
-      { co: "Zavolejte své bance", jak: "číslo si najděte sami" },
-      { co: "Nesdělujte PIN ani kódy" },
-      { co: "Už jste zaplatili?", jak: "hned volejte banku a 158" },
+      { pikto: "zavesit", co: "Zavěste" },
+      { pikto: "banka", co: "Zavolejte své bance", jak: "číslo si najděte sami" },
+      { pikto: "heslo", co: "Nesdělujte PIN ani kódy" },
+      { pikto: "penize", co: "Už jste zaplatili?", jak: "hned volejte banku a 158" },
     ],
     zdroj: { nazev: "Policie ČR, Falešný bankéř", url: "https://policie.gov.cz/clanek/falesny-banker-908927.aspx" }, scenar: "podvody",
   },

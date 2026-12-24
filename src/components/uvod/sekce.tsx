@@ -1,28 +1,32 @@
 import type { ReactNode } from "react";
 
 /*
-  Jediná mřížka úvodu (24. 12. 2026, provozovatelka: „rozložení a zarovnání je
-  málo přehledné, graficky amatérské“). Každá část měla vlastní počet sloupců
-  a stejně velký nadpis; oko nemělo čeho se chytit.
-
-  Dvanáct sloupců: ve čtyřech vlevo nadpis, jedna věta a akce, v osmi vpravo
-  obsah. Obě svislice drží od pokynů až po patičku. Na telefonu jde obojí pod
-  sebe a akce až za obsah.
+  Kostra úvodu od 24. 12. 2026: domovská obrazovka tabletu. Provozovatelka
+  chtěla „větší piktogramy, uspořádané jako na tabletu, praktičtější
+  a zajímavější rozložení“. Obsah stojí v dlaždicích (Dlazdice, styl `.app`),
+  nadpis nad nimi, akce vpravo na jeho lince.
 */
-export const MRIZKA = "lg:grid lg:grid-cols-12 lg:gap-x-8";
-export const VLEVO = "min-w-0 lg:col-span-4";
-export const VPRAVO = "min-w-0 lg:col-span-8";
-export const NADPIS = "text-[30px] font-bold leading-[1.04] tracking-[-0.035em] text-inkoust [text-wrap:balance] sm:text-[38px]";
+export const NADPIS = "text-[28px] font-bold leading-[1.06] tracking-[-0.035em] text-inkoust sm:text-[34px]";
+
+/** Nadpis části: vlevo název a nejvýš jedna věta, vpravo akce. */
+export function Hlava({ id, nadpis, veta, akce }: { id: string; nadpis: ReactNode; veta?: ReactNode; akce?: ReactNode }) {
+  return (
+    <div className="mb-4 flex flex-wrap items-end justify-between gap-x-8 gap-y-3 sm:mb-5">
+      <div className="min-w-0">
+        <h2 id={id} className={NADPIS}>{nadpis}</h2>
+        {veta && <p className="mt-1.5 max-w-[80ch]! text-male leading-snug text-tlum">{veta}</p>}
+      </div>
+      {akce && <div className="max-sm:hidden">{akce}</div>}
+    </div>
+  );
+}
 
 export function Sekce({ id, idNadpisu = `${id}-nadpis`, nadpis, veta, akce, children }: { id: string; idNadpisu?: string; nadpis: ReactNode; veta?: ReactNode; akce?: ReactNode; children: ReactNode }) {
   return (
-    <section id={id} aria-labelledby={idNadpisu} className={`scroll-mt-[92px] border-t border-linka pt-7 sm:pt-9 ${MRIZKA}`}>
-      <div className={`${VLEVO} lg:pr-6`}>
-        <h2 id={idNadpisu} className={NADPIS}>{nadpis}</h2>
-        {veta && <p className="mt-3 max-w-[40ch] text-male leading-relaxed text-tlum [text-wrap:pretty]">{veta}</p>}
-        {akce && <div className="mt-6 max-lg:hidden">{akce}</div>}
-      </div>
-      <div className={`${VPRAVO} max-lg:mt-6`}>{children}{akce && <div className="mt-6 lg:hidden">{akce}</div>}</div>
+    <section id={id} aria-labelledby={idNadpisu} className="min-w-0 scroll-mt-[92px]">
+      <Hlava id={idNadpisu} nadpis={nadpis} veta={veta} akce={akce} />
+      {children}
+      {akce && <div className="mt-4 sm:hidden">{akce}</div>}
     </section>
   );
 }

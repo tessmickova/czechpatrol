@@ -134,6 +134,7 @@ natěsnanost: řada stejných karet, štítek na každém řádku, rámeček v r
 2. **Místo rámečku mezera.** Kartu má jen to, co se otevírá nebo co vyžaduje
    pozornost. Ostatní drží pohromadě prostor a vlasová linka.
 3. **Nejvýš jedna mřížka dlaždic na obrazovku.** Dvě pod sebou splynou v šum.
+   Úvod má od 24. 12. 2026 výjimku: je to domovská obrazovka z dlaždic (DASHBOARD.md, část 2).
 4. **Barvu má jen to, co se vymyká.** Když svítí všechno, nesvítí nic.
 5. **Mezi sekcemi 56 px na telefonu a 80 px na počítači**, uvnitř nejvýš 24.
 6. **Cíl: na obrazovce nejvýš čtyři velikosti písma** a jedna červená plocha.

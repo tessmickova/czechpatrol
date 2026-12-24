@@ -1,52 +1,79 @@
+"use client";
+
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { denPraha } from "@/lib/cas";
 import { tipy } from "@/lib/data-lehka";
 import { SCENARE_V_TIPECH } from "@/lib/pokyny";
 import type { Hrozba, PripravitTed } from "@/lib/priprava";
 import { SCENARE_KRIZE } from "@/lib/scenare-krize";
+import { nactiMam, ulozMam } from "@/lib/seznamy-mam";
 import { RadekRozbal, Radky } from "../box";
-import { Ikona, type NazevIkony } from "../ikony";
+import { Ikona } from "../ikony";
+import { Piktogram, type NazevPiktogramu } from "../piktogram";
 import { Navod } from "./navod";
 import { Sekce } from "./sekce";
 import { TLACITKO_OBRYS } from "./tabule";
+import s from "./tabule.module.css";
 
 /*
   Další tipy, hned pod pokyny úřadů (24. 12. 2026). Voda, dvě věci podle toho,
-  co se děje, a nové riziko: jen ikona a jedna věta. Znění „Mám…/Vím…“ je od
+  co se děje, a nové riziko: piktogram, jedna věta a klepnutím „mám“. Znění „Mám…/Vím…“ je od
   copywriterky (22. 12. 2026).
 
   Stojí zvlášť a řekne, od koho je: výběr dělá pravidlo z doložených událostí
   (src/lib/priprava-ted.ts) a znění seznamů je od AI. Pokyn úřadu to není
   a vedle pokynů by se to tak nesmělo číst.
 */
-const IKONA_HROZBY: Record<Hrozba, NazevIkony> = {
-  elektrina: "elektrina", voda: "voda", teplo: "plamen", komunikace: "komunikace", informace: "radio", doprava: "jidlo",
-  zdravi: "srdce", hotovost: "banky", evakuace: "odchod", pozar: "plamen", satelity: "globus",
+const PIKTO: Record<Hrozba, NazevPiktogramu> = {
+  elektrina: "baterka", voda: "lahev", teplo: "plamen", komunikace: "wifi", informace: "radio", doprava: "konzerva",
+  zdravi: "srdce", hotovost: "penize", evakuace: "zavazadlo", pozar: "plamen", satelity: "druzice",
 };
+
+/** Prstenec s počtem: kolik z dnešních věcí už člověk má. */
+function Prstenec({ mam, z }: { mam: number; z: number }) {
+  const o = 2 * Math.PI * 42;
+  return (
+    <span className="relative grid h-[104px] w-[104px] shrink-0 place-items-center">
+      <svg viewBox="0 0 100 100" aria-hidden className="absolute inset-0 -rotate-90"><circle cx="50" cy="50" r="42" fill="none" stroke="var(--color-linka)" strokeWidth="10" />{mam > 0 && <circle cx="50" cy="50" r="42" fill="none" stroke="var(--color-klid)" strokeWidth="10" strokeLinecap="round" strokeDasharray={`${(o * mam) / z} ${o}`} className="transition-[stroke-dasharray] duration-300" />}</svg>
+      <span className="text-[30px] font-bold leading-none tracking-[-0.04em] text-inkoust">{mam}<span className="text-zaklad font-semibold text-tlum">/{z}</span></span>
+    </span>
+  );
+}
 
 export function Priprava({ priprava, ted }: { priprava?: PripravitTed; ted: number }) {
   const t = tipy(ted).slice(0, 3);
   const dalsi = SCENARE_KRIZE.filter((x) => (SCENARE_V_TIPECH as readonly string[]).includes(x.klic));
+  const polozky = priprava?.polozky ?? [];
+  const [mam, setMam] = useState<Record<string, boolean>>({});
+  useEffect(() => setMam(nactiMam()), []);
+  /* Znovu z úložiště: v jiné kartě mohl člověk mezitím odškrtat celý seznam. */
+  const prepni = (klic: string) => { const nove = { ...nactiMam(), [klic]: !mam[klic] }; setMam(nove); ulozMam(nove); };
+  const hotovo = polozky.filter((p) => mam[p.klic]).length;
   return (
-    <Sekce id="priprava" nadpis="Buďte připraveni" veta="Tipy vybírá AI podle situace. Základ radí hasiči (HZS ČR)."
-      akce={<p className="flex max-w-none flex-wrap items-center gap-x-6 gap-y-1 text-male">
-        <Link href="/pripravenost/" data-mereni="Příprava: průvodce" className={`${TLACITKO_OBRYS} max-sm:w-full lg:mr-16`}>Připravit domácnost</Link>
-        <Link href="/odolnost/" data-mereni="Příprava: kalkulačka" className="odkaz py-2.5 lg:mr-2">Spočítat zásoby</Link>
-        <Link href="/letaky/" data-mereni="Příprava: letáky" className="odkaz py-2.5">Vytisknout letáky</Link>
-      </p>}>
-      {priprava && priprava.polozky.length > 0 && (
-        <ul className="bez-stropu grid sm:grid-cols-2 sm:gap-x-8">
-          {priprava.polozky.map((p, i) => (
-            <li key={p.klic} className="border-b border-linka sm:[&:nth-child(-n+2)_a]:pt-1">
-              <Link href={`/odolnost/?seznam=${p.seznam}&zvyrazni=${p.klic}`} data-mereni={`Příprava: ${i + 1}. bod`} className="group flex min-h-[60px] items-start gap-4 py-4 sm:min-h-[84px] sm:py-5">
-                <Ikona nazev={IKONA_HROZBY[p.hrozba]} velikost={26} tah={1.7} trida="shrink-0 text-akcent" />
-                <span className="min-w-0 text-[18px] font-bold leading-[1.2] tracking-[-0.015em] text-inkoust [text-wrap:balance] group-hover:text-akcent-svetla sm:text-[22px]">{p.ja ?? p.nazev}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      )}
-      <div className="@container grid gap-x-8 sm:grid-cols-2">
+    <Sekce id="priprava" nadpis="Buďte připraveni" veta="Klepněte na to, co už máte. Tipy vybírá AI podle situace, základ radí hasiči (HZS ČR).">
+      <div className="grid gap-2.5 sm:gap-3 lg:grid-cols-12 lg:gap-4">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-4 rounded-[24px] bg-plocha p-5 lg:col-span-4">
+          {polozky.length > 0 && <Prstenec mam={hotovo} z={polozky.length} />}
+          <p className="min-w-[150px] flex-1 text-male leading-snug text-tlum"><b className="block text-[19px] font-bold leading-tight tracking-[-0.02em] text-inkoust">{polozky.length > 0 && hotovo === polozky.length ? "Tohle všechno máte" : "Kolik z toho máte"}</b><span className="mt-1 block">Zůstává jen ve vašem zařízení.</span></p>
+          <Link href="/pripravenost/" data-mereni="Příprava: průvodce" className={`${TLACITKO_OBRYS} w-full`}>Připravit domácnost</Link>
+        </div>
+        {polozky.length > 0 && (
+          <ul className="bez-stropu grid grid-cols-2 gap-2.5 sm:grid-cols-4 sm:gap-3 lg:col-span-8 lg:gap-4">
+            {polozky.map((p, i) => (
+              <li key={p.klic} className="relative">
+                <button type="button" aria-pressed={Boolean(mam[p.klic])} onClick={() => prepni(p.klic)} data-mereni={`Příprava: ${i + 1}. bod odškrtnout`} className={`${s.app} ${s.zasoba}`}>
+                  <Piktogram nazev={PIKTO[p.hrozba]} trida={s.velky} />
+                  <span className="text-male font-bold leading-[1.18] tracking-[-0.01em] [text-wrap:balance] sm:text-zaklad">{p.ja ?? p.nazev}</span>
+                  <span aria-hidden className={s.fajfka}>{mam[p.klic] && <Ikona nazev="fajfka" velikost={14} tah={3} />}</span>
+                </button>
+                <Link href={`/odolnost/?seznam=${p.seznam}&zvyrazni=${p.klic}`} data-mereni={`Příprava: ${i + 1}. bod`} aria-label={`Podrobnosti: ${p.nazev}`} className="absolute left-1 top-1 grid h-11 w-11 place-items-center rounded-full text-tlum2 hover:text-inkoust"><Ikona nazev="info" velikost={18} tah={1.8} /></Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+      <div className="@container mt-3 grid gap-x-4 sm:grid-cols-2">
         {t.length > 0 && (
           <Radky trida="!mt-0 [&>ul]:border-y-0">
             <RadekRozbal nazev="Aktuální tipy" stav={`${t.length}, poslední ${denPraha(t[0].kdy, ted)}`} mereni="Tipy: rozbalit">
@@ -77,6 +104,10 @@ export function Priprava({ priprava, ted }: { priprava?: PripravitTed; ted: numb
           </RadekRozbal>
         </Radky>
       </div>
+      <p className="mt-3 flex max-w-none flex-wrap gap-x-6 text-male">
+        <Link href="/odolnost/" data-mereni="Příprava: kalkulačka" className="odkaz py-2.5">Spočítat zásoby</Link>
+        <Link href="/letaky/" data-mereni="Příprava: letáky" className="odkaz py-2.5">Vytisknout letáky</Link>
+      </p>
     </Sekce>
   );
 }
