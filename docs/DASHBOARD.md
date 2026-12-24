@@ -53,7 +53,7 @@ nepatří.
  KALKULAČKA ODOLNOSTI     | PRŮVODCE PŘIPRAVENOSTÍ: dvě karty s pohyblivým obrázkem
  OTÁZKA DNE               | JAK JE U VÁS: anonymní součty po krajích
  UDÁLOSTI, filtry a seznam              | SLUŽBY · OPATŘENÍ STÁTU · PODVODY
- BUĎTE PŘIPRAVENI         kolik už mám · čtyři zásoby k odškrtnutí · tipy
+ CO SE HODÍ MÍT DOMA      kolik už mám · čtyři zásoby · tlačítka: celý seznam, kalkulačka, průvodce · tipy
  KAM DÁL                  čtyři odkazy
 ```
 
@@ -176,6 +176,14 @@ Vlajka říká, **kde** se to stalo, dřív než si to člověk přečte. Je to 
 - Vždycky se jménem země. Výjimky: víc zemí naráz (jména přečte čtečka) a česká
   vlajka v úzké dlaždici.
 - Vlajka EU na webu není. Žádná vlajka neznamená „kdo za tím stojí“.
+
+### Telefon
+
+Pořadí určila provozovatelka (24. 12. 2026): **mapa, řádek s nejvážnější zprávou,
+co dělat.** Z verdiktu zůstane na telefonu název, datum a jedna otázka s odpovědí;
+celek je v záznamu. Dlaždice „právě teď“ a shrnutí od AI jsou jen na počítači,
+další zprávy a odběr stojí až za pokyny. Platné opatření, starý přehled
+a úřední výstraha mají přednost i tady.
 
 ### Mapa
 

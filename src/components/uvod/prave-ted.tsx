@@ -47,7 +47,7 @@ export function PraveTed({ ted, tabule, sluzby, zpravy }: { ted: number; tabule:
     { kam: pocasi.bod || pocasi.jinde ? "#vystrahy" : ODKAZ_CHMI, pikto: "mrak", nazev: "Počasí", stav: pocasi.slovo, barva: pocasi.pasmo ? s[pocasi.pasmo] : s.zadna },
   ];
   return (
-    <nav aria-label="Právě teď" className="lg:col-span-8">
+    <nav aria-label="Právě teď" className="max-lg:hidden lg:col-span-8">
       <ul className="bez-stropu grid grid-cols-2 gap-2 sm:grid-cols-4">
         {cile.map((c) => (
           <li key={c.nazev}>

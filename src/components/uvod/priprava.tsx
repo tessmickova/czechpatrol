@@ -13,7 +13,7 @@ import { Ikona } from "../ikony";
 import { Piktogram, type NazevPiktogramu } from "../piktogram";
 import { Navod } from "./navod";
 import { Sekce } from "./sekce";
-import { TLACITKO_OBRYS } from "./tabule";
+import { TLACITKO_OBRYS, TLACITKO_PLNE } from "./tabule";
 import s from "./tabule.module.css";
 
 /*
@@ -41,7 +41,7 @@ function Prstenec({ mam, z }: { mam: number; z: number }) {
   );
 }
 
-export function Priprava({ priprava, ted }: { priprava?: PripravitTed; ted: number }) {
+export function Priprava({ priprava, celkem, ted }: { priprava?: PripravitTed; /** Věcí ve všech seznamech zásob. */ celkem: number; ted: number }) {
   const t = tipy(ted).slice(0, 3);
   const dalsi = SCENARE_KRIZE.filter((x) => (SCENARE_V_TIPECH as readonly string[]).includes(x.klic));
   const polozky = priprava?.polozky ?? [];
@@ -56,7 +56,6 @@ export function Priprava({ priprava, ted }: { priprava?: PripravitTed; ted: numb
         <div className="flex flex-wrap items-center gap-x-4 gap-y-3 rounded-[20px] bg-plocha p-4 lg:col-span-4">
           {polozky.length > 0 && <Prstenec mam={hotovo} z={polozky.length} />}
           <p className="min-w-[150px] flex-1 text-male leading-snug text-tlum"><b className="block text-vetsi font-bold leading-tight tracking-[-0.02em] text-inkoust">{polozky.length > 0 && hotovo === polozky.length ? "Tohle všechno máte" : "Kolik z toho máte"}</b><span className="mt-1 block">Zůstává jen ve vašem zařízení.</span></p>
-          <Link href="/pripravenost/" data-mereni="Příprava: průvodce" className={`${TLACITKO_OBRYS} w-full`}>Připravit domácnost</Link>
         </div>
         {polozky.length > 0 && (
           <ul className="bez-stropu grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3 lg:col-span-8">
@@ -73,7 +72,13 @@ export function Priprava({ priprava, ted }: { priprava?: PripravitTed; ted: numb
           </ul>
         )}
       </div>
-      <div className="@container mt-1.5 grid gap-x-4 sm:grid-cols-2">
+      {/* Dlaždice jsou jen výběr na dnešek; celý seznam a výpočty musí být vidět, ne schované v textu (24. 12. 2026). */}
+      <div className="mt-6 flex flex-wrap gap-2 sm:mt-8 sm:gap-3 [&>a]:min-h-[52px] max-sm:[&>a]:w-full">
+        <Link href="/odolnost/?seznam=72h" data-mereni="Příprava: celý seznam" className={TLACITKO_PLNE}><Ikona nazev="seznam" velikost={17} tah={2} />Celé seznamy: {celkem} věcí</Link>
+        <Link href="/odolnost/" data-mereni="Příprava: kalkulačka" className={TLACITKO_OBRYS}><Piktogram nazev="konzerva" trida="h-5 w-5" />Spočítat, na jak dlouho vystačí</Link>
+        <Link href="/pripravenost/" data-mereni="Příprava: průvodce" className={TLACITKO_OBRYS}><Ikona nazev="fajfka" velikost={16} tah={2.4} />Průvodce za pět minut</Link>
+      </div>
+      <div className="@container mt-6 grid gap-x-4 sm:grid-cols-2">
         {t.length > 0 && (
           <Radky trida="!mt-0 [&>ul]:border-y-0">
             <RadekRozbal nazev="Aktuální tipy" stav={`${t.length}, poslední ${denPraha(t[0].kdy, ted)}`} mereni="Tipy: rozbalit">
@@ -105,7 +110,6 @@ export function Priprava({ priprava, ted }: { priprava?: PripravitTed; ted: numb
         </Radky>
       </div>
       <p className="mt-1 flex max-w-none flex-wrap gap-x-6 text-male">
-        <Link href="/odolnost/" data-mereni="Příprava: kalkulačka" className="odkaz py-2.5">Spočítat zásoby</Link>
         <Link href="/letaky/" data-mereni="Příprava: letáky" className="odkaz py-2.5">Vytisknout letáky</Link>
       </p>
     </Sekce>

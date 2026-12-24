@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
-import { KANALY } from "@/config/web";
 import { kdyKratce, pevneDatum } from "@/lib/cas";
 import type { CelkovyStav, Pasmo } from "@/lib/typy";
 import type { MapaUvodu } from "@/lib/uvod/data-uvodu";
@@ -263,6 +262,27 @@ export function Pruhy({ d, stari, mimoradny }: Pick<PropsTabule, "d" | "stari" |
   );
 }
 
+/**
+ * Telefon (24. 12. 2026, provozovatelka: „nejdřív mapa a hned co dělat, jedna
+ * kompaktní urgentní zpráva, méně slov“): z verdiktu zbyde řádek pod mapou.
+ * Datum v něm zůstává, aby starší věc nevypadala jako dnešní.
+ */
+function ZpravaTelefon({ v, oblast }: { v: StavTabule["verdikt"]; oblast?: KlicFronty }) {
+  const u = v.udalost;
+  const obsah = (
+    <>
+      <Piktogram nazev={oblast ? PIKTO_OBLASTI[oblast] : "dulezite"} trida="h-8 w-8 shrink-0" />
+      <span className="min-w-0 flex-1">
+        <span className="flex items-baseline justify-between gap-3"><h2 className="min-w-0 text-[17px] font-bold leading-tight tracking-[-0.02em] text-inkoust">{v.nadpis}</h2>{u && <span className="shrink-0 text-[13px] text-tlum">{u.den}</span>}</span>
+        <span className="mt-0.5 block text-drobne leading-snug text-tlum">{u?.otazka ? <>{u.otazka.otazka} <b className="font-bold text-inkoust">{u.otazka.odpoved}</b></> : u?.body[0] ?? v.stupen ?? v.kdy}</span>
+      </span>
+      {u && <Ikona nazev="nahoru" velikost={13} tah={2.2} trida="shrink-0 rotate-90 text-tlum" />}
+    </>
+  );
+  const trida = `${s.zpravaTelefon} ${v.pasmo ? s[v.pasmo] : s.zadna} lg:hidden`;
+  return u ? <Link href={`/incident/${u.slug}/`} data-mereni="Tabule: nejvážnější událost (telefon)" className={trida}>{obsah}</Link> : <div className={trida}>{obsah}</div>;
+}
+
 /* ---------- celá tabule ---------- */
 export interface PropsTabule {
   d: PrehledDne;
@@ -313,8 +333,8 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
   return (
     <section aria-labelledby="tabule-nadpis" id="dnes" className="scroll-mt-[92px]" onKeyDown={(e) => { if (e.key === "Escape" && vybrano) zavri(); }}>
       {/* Pořadí v kódu: verdikt, mapa s filtrem, podrobnosti. Na počítači je verdikt vedle mapy, ne na ní. */}
-      <div className={`relative gap-y-6 lg:gap-y-8 max-lg:grid lg:grid lg:grid-cols-12 lg:gap-x-4`}>
-        <div className={`min-w-0 lg:col-span-4 flex flex-col lg:row-start-1 lg:pr-8 ${v.pasmo ? s[v.pasmo] : s.zadna}`}>
+      <div className={`relative gap-y-3 lg:gap-y-8 max-lg:grid lg:grid lg:grid-cols-12 lg:gap-x-4`}>
+        <div className={`min-w-0 max-lg:hidden lg:col-span-4 flex flex-col lg:row-start-1 lg:pr-8 ${v.pasmo ? s[v.pasmo] : s.zadna}`}>
           <p aria-hidden className="text-male leading-tight text-tlum">{v.kdy}</p>
           <h2 id="tabule-nadpis" className={`mt-2 font-bold leading-[1] tracking-[-0.04em] text-inkoust [text-wrap:balance] sm:mt-3 ${v.nadpis.length <= 24 ? "text-[32px] sm:text-[44px]" : "text-[27px] sm:text-[34px]"}`}><span className="sr-only">{v.kdy}: </span>{v.nadpis}</h2>
           {v.udalost && (
@@ -344,7 +364,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
             ) : <Legenda trida="" />}
           </div>
         </div>
-        <div className={`${s.scena} min-w-0 max-lg:mt-2 lg:col-span-8 lg:row-start-1`}>
+        <div className={`${s.scena} min-w-0 lg:col-span-8 lg:row-start-1`}>
           {nove > 0 && <p className={s.novych}><span className={s.pocetVRadku}>{nove}</span>{slovoNovych(nove)} za 24 hodin</p>}
           <div className={s.mapa}>
             <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} filtr={filtr} onVyber={vyber} fronty={fronty} />
@@ -354,8 +374,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
           <FiltrMapy fronty={fronty} filtr={filtr} onFiltr={(k) => { setFiltr(k); setVybrano(null); }} onDetail={vyber} prazdno={prazdno} />
         </div>
 
-        <HlavniZpravy zpravy={zpravy} ted={d.ted} trida="lg:hidden" />
-        {KANALY.telegram && <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} w-full lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>}
+        <ZpravaTelefon v={v} oblast={udalosti.find((x) => x.slug === v.udalost?.slug)?.fronty[0]} />
         <div id="detail-fronty" ref={detail} className={`${s.rozbal} ${s.detail}`} data-otevreno={vybrano ? "" : undefined}>
           <div>
             <div className="rounded-[20px] border border-linka bg-plocha p-4 sm:p-5">

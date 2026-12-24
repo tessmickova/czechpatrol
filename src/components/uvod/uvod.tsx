@@ -15,11 +15,11 @@ import { usePrehledDne, type VstupyPrehledu } from "@/lib/uvod/klient";
 import type { UdalostFronty } from "@/lib/uvod/fronty";
 import { stavTabule } from "@/lib/uvod/stav-tabule";
 import { jeDulezity, jeKPrecteni, type RadkyUdalosti } from "@/lib/uvod/radky-typy";
-import { hlavniZpravy } from "./hlavni-zpravy";
+import { HlavniZpravy, hlavniZpravy } from "./hlavni-zpravy";
 import { API_URL } from "@/config/web";
 import { JakJeUVas } from "./jak-je-u-vas";
 import { KvizDenni } from "./kviz-denni";
-import { OdMinula } from "./od-minula";
+import { OdMinula, useMinule } from "./od-minula";
 import { VelkeKarty } from "./velke-karty";
 import { PartnerskyProstor } from "../partnersky-prostor";
 import { KamDal } from "./kam-dal";
@@ -64,6 +64,8 @@ export interface PropsUvodu {
   udalosti: RadkyUdalosti;
   internet?: SouhrnInternetu;
   priprava?: PripravitTed;
+  /** Kolik věcí mají seznamy zásob dohromady; seznamy samy do úvodu netahá. */
+  veciDoma: number;
   souhrn: SouhrnSituace;
   manipulace: ManipulaceVstup | null;
 }
@@ -90,6 +92,7 @@ const velkym = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 
 export function Uvod(p: PropsUvodu) {
   const d = usePrehledDne(p.prehled);
+  const minule = useMinule();
   const { ted } = d;
   const stari = stariPrehledu(p.prehled.snimek.beh.kdy, d.snimek.beh.kdy, ted);
   const tabule = useMemo(
@@ -103,13 +106,14 @@ export function Uvod(p: PropsUvodu) {
   const zpravy = hlavniZpravy(p.udalosti, tabule.verdikt.udalost ? `/incident/${tabule.verdikt.udalost.slug}/` : null, 2);
   const mimoradne = Boolean(p.mimoradny && ted <= new Date(p.mimoradny.platiDo).getTime());
   const pokyny = <CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} dalsi={<DalsiDlazdice ted={ted} nove={nove} dulezite={stari.stare ? 0 : novychUdalosti(p.udalosti, ted, true)} sluzby={hlaseni} mapa={p.mapa} udalosti={p.fronty} />} />;
+  const odMinula = <OdMinula radky={p.udalosti} ted={ted} stare={stari.stare} minule={minule} />;
   return (
     <div className="mx-auto max-w-[1280px] px-4 pb-4 pt-2.5 sm:px-6 sm:pt-5">
-      <header className="mb-4 grid max-w-none items-center gap-x-6 gap-y-2.5 text-drobne text-tlum sm:mb-5 lg:grid-cols-12">
+      <header className="mb-3 grid max-w-none items-center gap-x-6 gap-y-2.5 text-drobne text-tlum sm:mb-5 lg:grid-cols-12">
         <div className="lg:col-span-4"><h1 className="text-male font-bold text-inkoust">Přehled namísto paniky.</h1><p className="max-w-none"><span className="max-sm:hidden">{velkym(denSlovy(ted))}. </span>Soukromý web, ne státní. <Link href="/o-projektu/" data-mereni="Úvod: jak web vzniká" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Jak vzniká</Link></p></div>
         <PraveTed ted={ted} tabule={tabule} sluzby={hlaseni} zpravy={nejnovejsi} />
       </header>
-      <OdMinula radky={p.udalosti} ted={ted} stare={stari.stare} />
+      <div className="max-lg:hidden">{odMinula}</div>
 
       <Pruhy d={d} stari={stari} mimoradny={p.mimoradny} />
       {/* Běžný den je první dění; když platí mimořádný signál, jdou první pokyny. */}
@@ -121,14 +125,16 @@ export function Uvod(p: PropsUvodu) {
         mezi částmi. Sloupec vedle celé části má 32/64 px.
       */}
       <div className="space-y-14 sm:space-y-[88px]">
-        <div>
+        {/* Na telefonu patří mapa, řádek se zprávou a pokyny k sobě; zprávy a odběr jsou až za nimi. */}
+        <div className="max-lg:!mb-5">
           <Tabule nove={nove} zpravy={zpravy} d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} />
-          {p.souhrn.veta && <p className="mt-6 max-w-[90ch] sm:mt-8 text-male leading-relaxed text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
+          {p.souhrn.veta && <p className="mt-6 max-w-[90ch] sm:mt-8 max-lg:hidden text-male leading-relaxed text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
           {/* Kotva vede ze sloupce ostatních stránek; bez výstrahy končí u počasí na tabuli. */}
           {!vystraha && <span id="vystrahy" className="block scroll-mt-[420px]" />}
         </div>
         {vystraha && <BoxVystrah v={d.vystrahy} kraj={d.kraj} ted={ted} />}
         {!mimoradne && pokyny}
+        <div className="space-y-3 lg:hidden"><HlavniZpravy zpravy={zpravy} ted={ted} />{odMinula}</div>
         <VelkeKarty />
         {/* Důvod vrátit se zítra: jedna otázka denně a hlas z krajů bez psaní. Bez API zůstane kvíz sám. */}
         <div className={`grid gap-6 lg:gap-8 ${API_URL ? "lg:grid-cols-2" : ""}`}><KvizDenni ted={ted} /><JakJeUVas kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
@@ -137,7 +143,7 @@ export function Uvod(p: PropsUvodu) {
           <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} /></div>
           <div className="min-w-0 space-y-14"><StavCeska d={d} /><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
         </div>
-        <Priprava priprava={p.priprava} ted={ted} />
+        <Priprava priprava={p.priprava} celkem={p.veciDoma} ted={ted} />
         <KamDal />
       </div>
       <div className="mt-14 sm:mt-[88px] empty:hidden"><PartnerskyProstor umisteni="uvod" ted={ted} obal={false} /></div>
