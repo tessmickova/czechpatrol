@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-24T11:01:05.178Z",
+  "kdy": "2026-12-24T11:31:15.805Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -171,10 +171,11 @@
     },
     {
       "klic": "celni-sprava",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": 503,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "HTTP 503",
+      "vysledek": "chyba"
     },
     {
       "klic": "sujb",
