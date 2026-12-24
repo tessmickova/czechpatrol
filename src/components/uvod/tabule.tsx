@@ -40,7 +40,7 @@ import { VyberKraje } from "./vyber-kraje";
 const JMENO_VLEVO = new Set(["KGD", "DE", "AT", "SI", "HR", "BA", "ME", "XK", "AL", "NO", "SE", "DK", "IT", "GB", "IE", "FR", "ES", "PT"]);
 const vycet = (x: string[]) => (x.length <= 1 ? x.join("") : `${x.slice(0, -1).join(", ")} a ${x[x.length - 1]}`);
 
-/** Ke kdy je přehled. Na počítači stojí na mapě, na telefonu u nadpisu novinek: tam by na mapě ležel přes značku. */
+/** Ke kdy je přehled. Na počítači stojí na mapě, na telefonu u nadpisu oblastí: na mapě by tam ležel přes značku. */
 export function Aktualizovano({ stari, ted }: { stari: { stare: boolean; kdy: string | null }; ted: number }) {
   return <span className="whitespace-nowrap"><span aria-hidden className={`mr-1.5 inline-block h-2 w-2 rounded-full ${stari.stare ? "bg-pozor" : "bg-klid"}`} />aktualizováno {stari.kdy ? pevneDatum(kdyKratce(stari.kdy, ted)) : "neznámo kdy"}</span>;
 }
@@ -264,11 +264,11 @@ export interface PropsTabule {
   mimoradny: CelkovyStav["mimoradny"];
   /** Ke kdy jsou data na tabuli a jestli jsou stará (uvod.tsx, stariPrehledu). */
   stari: { stare: boolean; kdy: string | null };
-  /** Co je nového. Na telefonu hned pod mapou a tlačítky, na počítači pod celou tabulí. */
-  novinky?: ReactNode;
+  /** Služby v Česku. Na telefonu hned pod mapou a tlačítky, na počítači pod celou tabulí. */
+  pod?: ReactNode;
 }
 
-export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, novinky }: PropsTabule) {
+export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, pod }: PropsTabule) {
   const [vybrano, setVybrano] = useState<Vybrano>(null);
   /* Podrobnosti se při zavírání skládají i s obsahem; bez toho by se prázdné zaklaply naráz. */
   const [posledni, setPosledni] = useState<Exclude<Vybrano, null>>("kyber");
@@ -343,8 +343,8 @@ export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, novinky }: P
       )}
       {mimoradny && d.ted <= new Date(mimoradny.platiDo).getTime() && <MimoradnySignal m={mimoradny} />}
       {/*
-        Pořadí v kódu: mapa, tlačítka, oblasti, podrobnosti, novinky. Na telefonu
-        jdou novinky hned pod tlačítka, na počítači pod celou tabuli.
+        Pořadí v kódu: mapa, tlačítka, oblasti, podrobnosti, služby. Na telefonu
+        jdou služby hned pod tlačítka, na počítači pod celou tabuli.
       */}
       <div className="relative grid gap-2 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:gap-4">
         <div className={`${s.scena} lg:col-start-1 lg:row-start-1`}>
@@ -366,7 +366,7 @@ export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, novinky }: P
               </div>
             )}
             {v.stupen && <p className={`mt-1.5 text-male font-bold leading-tight sm:text-zaklad ${s.slovo}`}>{v.stupen}</p>}
-            {/* Na telefonu má přednost první novinka; tatáž rada je níž v Pozor na podvody nebo v podrobnostech oblasti. */}
+            {/* Na telefonu mají přednost služby; tatáž rada je níž v Pozor na podvody nebo v podrobnostech oblasti. */}
             <p className={`mt-2 text-male leading-snug [text-wrap:pretty] sm:mt-3.5 ${v.udalost ? "text-tlum max-sm:hidden" : "text-inkoust sm:text-zaklad"}`}>{v.proMe}</p>
             {/* Bez stupnice potřebuje mapa legendu. Na telefonu stojí nad mapou: na ní by ležela přes značky. */}
             {!v.mira && <Legenda trida="mt-3 sm:hidden" />}
@@ -389,7 +389,10 @@ export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, novinky }: P
               <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} !min-h-[50px] !gap-1.5 !px-2 whitespace-nowrap max-sm:!text-[14.5px]`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>
             )}
           </div>
-          <h3 className="text-[19px] font-bold leading-tight tracking-[-0.02em] text-inkoust max-lg:order-3 max-lg:mb-1 lg:sr-only">Závažnost podle oblastí</h3>
+          <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 max-lg:order-3 max-lg:mb-2">
+            <h3 className="whitespace-nowrap text-[22px] font-bold leading-tight tracking-[-0.02em] text-inkoust lg:sr-only">Závažnost podle oblastí</h3>
+            <span className="text-[13px] leading-tight text-tlum sm:hidden">{aktualizovano}</span>
+          </div>
           {velke.length > 0 && (
             <ul className={`bez-stropu grid min-w-0 gap-2 max-lg:order-3 lg:flex-1 lg:auto-rows-fr lg:grid-cols-1 lg:gap-2.5 ${velke.length % 2 ? "grid-cols-1" : "grid-cols-2 max-[379px]:grid-cols-1"}`}>
               {velke.map((x) => (
@@ -400,7 +403,7 @@ export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, novinky }: P
                       <span className="pr-3 text-zaklad font-bold leading-tight tracking-[-0.01em] text-inkoust sm:text-[18px]">{x.nazev}</span>
                       <span className="mt-2 flex flex-wrap gap-x-4 gap-y-1 max-lg:col-span-2 lg:mt-1">{x.oblasti.map((o, i) => <Oblast key={o.nazev} {...o} silne={i === 0} />)}{tesne && x.klic === "pocasi" && x.co && <span className="self-center text-drobne leading-tight text-tlum max-lg:hidden">{x.co}</span>}</span>
                     </span>
-                    {/* Na telefonu jen míra: událost s datem stojí o kus výš v Co je nového. */}
+                    {/* Na telefonu jen míra: událost s datem stojí o kus níž v Událostech. */}
                     {x.co && <span className={`mt-2 block text-male leading-snug text-inkoust max-sm:hidden lg:pl-[66px] ${tesne ? "lg:hidden" : ""}`}>{x.co}</span>}
                     <Ikona nazev="nahoru" velikost={13} tah={2.2} trida="absolute right-3 top-3 rotate-90 text-tlum2 sm:right-4 sm:top-4" />
                   </button>
@@ -437,7 +440,7 @@ export function Tabule({ d, stav, udalosti, mapa, mimoradny, stari, novinky }: P
             </div>
           </div>
         </div>
-        {novinky && <div className="min-w-0 max-lg:order-2 max-lg:my-2 lg:col-span-2 lg:row-start-2 lg:mt-3">{novinky}</div>}
+        {pod && <div className="min-w-0 max-lg:order-2 max-lg:my-10 lg:col-span-2 lg:row-start-2 lg:mt-10">{pod}</div>}
       </div>
       {/* Pro toho, kdo mapu nevidí: totéž jednou větou. Služby a opatření mají vlastní část hned pod tabulí. */}
       {fronty.some((x) => x.okoli) && <p className="sr-only">Jinde v Evropě máme doložené události v těchto oblastech: {vycet(fronty.filter((x) => x.okoli).map((x) => `${x.nazev.toLowerCase()} (závažnost ${x.okoli!.slovo})`))}.</p>}

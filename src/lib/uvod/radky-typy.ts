@@ -103,34 +103,5 @@ export const tykaSeCeska = (r: Radek): boolean => r.kodZeme === "CZ" || r.klice.
 /** Patří řádek mezi to, co má člověk vidět bez hledání? */
 export const jeDulezity = (r: Radek): boolean => Boolean(r.naliehavost) || r.dulezitost?.uroven === "klicove" || r.dulezitost?.uroven === "dulezite";
 
-const DEN = 86_400_000;
-export const NOVINEK = 4;
-
-/**
- * Novinky na první obrazovku (23. 12. 2026, provozovatelka: „nějaké novinky by
- * měly jít vidět už dříve, ty více důležité a nejnovější“).
- *
- * Body: klíčová 3, důležitá 2, k tomu bod za Česko a bod za čerstvost (den,
- * půl bodu dva dny). Ze čtyř nejvyšších stojí naléhavá vždycky první a po ní
- * to, co se týká Česka. Starší než týden sem nepatří, je v seznamu níž.
- */
-function bodyNovinky(r: Radek, ceska: boolean, ted: number): number {
-  const stari = ted - new Date(r.kdy!).getTime();
-  return (r.naliehavost ? 10 : r.dulezitost?.uroven === "klicove" ? 3 : 2) + (ceska ? 1 : 0) + (stari <= DEN ? 1 : stari <= 2 * DEN ? 0.5 : 0);
-}
-
-/** `vynech` = slug události, která už stojí ve verdiktu nad novinkami. */
-export function vyberNovinek(r: RadkyUdalosti, ted: number, vynech: string | null = null, kolik = NOVINEK): Radek[] {
-  const ceske = new Set(r.cesko.map((x) => x.klic));
-  const vse = [...r.cesko, ...r.evropa, ...r.hranice, ...r.more].filter((x) => (!vynech || x.kam !== `/incident/${vynech}/`) && x.kdy && ted - new Date(x.kdy).getTime() <= 7 * DEN && jeDulezity(x) && jeKPrecteni(x));
-  const b = (x: Radek) => bodyNovinky(x, ceske.has(x.klic), ted);
-  const skupina = (x: Radek) => (x.naliehavost ? 0 : ceske.has(x.klic) || x.dopadCesko ? 1 : 2);
-  return [...new Map(vse.map((x) => [x.klic, x])).values()]
-    .sort((x, y) => b(y) - b(x) || y.kdy!.localeCompare(x.kdy!))
-    .slice(0, kolik)
-    /* Naléhavé, potom co se týká Česka, potom okolí; v každé skupině nejnovější první. */
-    .sort((x, y) => skupina(x) - skupina(y) || y.kdy!.localeCompare(x.kdy!));
-}
-
 /** Čte se bez překladu? Cizojazyčný titulek do výběru na úvodu nepatří, dokud není klíčový. */
 export const jeKPrecteni = (r: Radek): boolean => !r.cizojazycne || Boolean(r.prelozeno) || Boolean(r.naliehavost) || r.dulezitost?.uroven === "klicove";

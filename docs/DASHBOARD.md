@@ -1,8 +1,8 @@
 # Úvod jako tabule stavů
 
 Jak má úvodní stránka vypadat, co na ní musí být vidět za vteřinu, odkud bere
-data a co smí tvrdit. Platí od 23. 12. 2026. Část 5 (box) platí i pro ostatní
-stránky.
+data a co smí tvrdit. Platí od 23. 12. 2026, pořadí částí od 24. 12. Část 5 (box)
+platí i pro ostatní stránky. Co má přijít dál, je v `docs/PREDANI-2026-12-24.md`.
 
 **Zadání provozovatelky (22.–23. 12. 2026), zkráceně:**
 
@@ -31,10 +31,10 @@ Z toho plyne jedno pravidlo: **stav se ukazuje, text ho jen doplňuje.**
 | Jak moc? | **stupnice** o čtyřech dílech: nízká, střední, vysoká, vážná; „Naše hodnocení: 3. stupeň ze 4“ | závažnost té události |
 | Kde dalšího se něco děje? | **mapa**: vlajka a jméno země, ikona oblasti, barva míry | doložené události za 14 dní |
 | Co mám udělat? | **červené tlačítko** Co mám dělat? | návody a tísňová čísla |
-| Co je nového? | **čtyři zprávy** hned pod tlačítky | důležitost, čerstvost, vztah k Česku |
+| Funguje elektřina, palivo, banky? | **ikony služeb** hned pod tabulí | hlášení úřadů a provozovatelů |
 
-Teprve potom závažnost podle oblastí, služby, návody a zbytek. Co na
-žádnou otázku neodpovídá, na úvod nepatří.
+Teprve potom události, návody a zbytek. Co na žádnou otázku neodpovídá, na úvod
+nepatří.
 
 ---
 
@@ -53,32 +53,33 @@ Teprve potom závažnost podle oblastí, služby, návody a zbytek. Co na
  ├─────────────────────────┤       │                             ├───────┴───────┤
  │ [Co mám dělat?] [Odběr] │       │ aktualizováno dnes 9:00     │ [Co dělat?][…]│
  ├─────────────────────────┤       ├─────────────────────────────┴───────────────┤
- │ Co je nového (4 zprávy) │       │ Co je nového (2 × 2 zprávy)                 │
- ├─────────────────────────┤       ├─────────────────────────────────────────────┤
- │ Závažnost podle oblastí │       │ Služby v Česku       │ Mimořádná opatření   │
- │ Služby v Česku          │       ├─────────────────────────────────────────────┤
- │ Mimořádná opatření      │       │ Co mám dělat: 112 · 150 · 155 · 158 · návody│
- │ Co mám dělat, 112       │       ├─────────────────────────────┬───────────────┤
- │ Co mít doma připravené  │       │ Další události              │ Co mít doma   │
- │ Pozor na podvody        │       ├─────────────────────────────┴───────────────┤
- │ Další události          │       │ Pozor na podvody (tři pravidla vedle sebe)  │
+ │ Služby v Česku (ikony)  │       │ Služby v Česku (8 ikon)     │ Opatření státu│
+ │ Mimořádná opatření      │       ├─────────────────────────────┴───────────────┤
+ ├─────────────────────────┤       │ Úřední výstrahy (jen když platí)            │
+ │ Závažnost podle oblastí │       ├─────────────────────────────┬───────────────┤
+ │ Úřední výstrahy         │       │ Události                    │ Co mít doma   │
+ │ Události                │       ├─────────────────────────────┴───────────────┤
+ │ Co mám dělat, 112       │       │ Co mám dělat: 112 · 150 · 155 · 158 · návody│
+ │ Co mít doma připravené  │       ├─────────────────────────────────────────────┤
+ │ Pozor na podvody        │       │ Pozor na podvody (tři pravidla vedle sebe)  │
  │ Kam dál                 │       │ Kam dál                                     │
  └─────────────────────────┘       └─────────────────────────────────────────────┘
 ```
 
-Pořadí odpovídá pořadí otázek: co se děje, týká se mě to, co s tím, a teprve
-potom zbytek zpráv. Nad tabulí se objeví jen tři pruhy: vyhlášené opatření,
-starý přehled a mimořádný signál vyhodnocený redakcí.
+Pořadí odpovídá pořadí otázek: co se děje, funguje to, co se stalo a co s tím.
+Zprávy mají na úvodu **jediné místo**, seznam Události. Dvě sekce zpráv v různém
+zarovnání (do 24. 12. 2026) se četly jako dva weby. Nad tabulí se objeví jen tři
+pruhy: vyhlášené opatření, starý přehled a mimořádný signál vyhodnocený redakcí.
 
-**V kódu** je pořadí mapa, tlačítka, oblasti, podrobnosti, novinky. Na telefonu
-posune novinky nahoru CSS; čtečka i klávesnice jdou všude stejnou cestou.
+**V kódu** je pořadí mapa, tlačítka, oblasti, podrobnosti, služby. Na telefonu
+posune služby nahoru CSS; čtečka i klávesnice jdou všude stejnou cestou.
 
 **První návštěva.** Lišta souhlasu s měřením přijede až po šesti vteřinách.
 V první vteřině má člověk vidět, co se děje, ne otázku na cookies.
 
 ---
 
-## 3. Tabule: verdikt, mapa, oblasti, novinky, světla
+## 3. Tabule: verdikt, mapa, oblasti, události, světla
 
 ### Verdikt
 
@@ -98,8 +99,8 @@ NATO podle článku 4, událost aspoň střední závažnosti, nižší výstrah
    stupeň ohrožení. Má čtyři stejné díly; deset dílků vedle „3. stupeň ze 4“
    vypadalo jako chyba, číslo z deseti je v podrobnostech oblasti.
 5. Datum je den, kdy se to **stalo**, ne kdy se to zjistilo.
-6. Událost z verdiktu se v Co je nového neopakuje. V Dalších událostech je, tam
-   má místo na navazující zprávy.
+6. Událost z verdiktu stojí i v seznamu Události: jen tam má místo na navazující
+   zprávy a zdroje.
 
 ### Oblasti
 
@@ -150,16 +151,15 @@ Vlajka říká, **kde** se to stalo, dřív než si to člověk přečte. Je to 
   a otevře podrobnosti; událost země, na kterou se kleplo, je první. Escape je
   zavře a vrátí klávesnici, odkud přišla.
 
-### Co je nového
+### Události
 
-`vyberNovinek` v `src/lib/uvod/radky-typy.ts`. Čtyři zprávy podle bodů: klíčová 3,
-důležitá 2, k tomu bod za Česko a bod za čerstvost. Naléhavá je vždy první, po ní
-co se týká Česka, potom zahraničí.
+`BoxUdalosti` v `src/components/uvod/udalosti.tsx`. Výchozí pohled Důležité ukáže
+nejdřív Česko, potom zahraničí, v každé skupině podle důležitosti. Naléhavá je
+vždy první.
 
 Řádek odpovídá v pořadí, v jakém se člověk ptá: **kde a kdy** (vlajka, země, den),
 **co se stalo**, **je to ověřené**. Když je událost starší než poslední zpráva
-o ní, stojí u ní datum události i „nově dnes 8:42“. V Dalších událostech je řádek
-stejný, jen pod sebou má navazující zprávy.
+o ní, stojí u ní datum události i „nově dnes 8:42“. Navazující zprávy stojí pod ní.
 
 - **Doložená událost má řádek vždycky**, i když k ní žádná další zpráva nepřišla.
   Tabule nesmí hlásit vysokou závažnost a seznam pod ní „nic jsme nenašli“.
@@ -178,7 +178,14 @@ stejný, jen pod sebou má navazující zprávy.
 
 ### Světla služeb a státu
 
-`src/lib/uvod/stav-ceska.ts`.
+`src/lib/uvod/stav-ceska.ts`. Stojí hned pod tabulí: po „co se děje“ přijde „a funguje
+to?“.
+
+- Ikona je v kolečku, **bez karty a rámečku kolem**. Dvanáct rámečků vedle sebe
+  působilo natěsnaně a nic z nich nevynikalo.
+- Ikony i texty začínají na **stejné hraně jako nadpis**. Na počítači mají obě
+  skupiny společné řádky (subgrid), takže nadpisy, věty i ikony jsou v jedné výšce.
+- Barvu má jen služba, u které hlášení je. Podrobnosti se otevřou hned pod ikonami.
 
 | Co je vidět | Znamená |
 |---|---|
@@ -237,7 +244,7 @@ ověřovatele („odkaz jsem neotevřel“) se z textu pro čtenáře odstraní 
 (`bezPracovnichPoznamek` v `nastroje/zasady-textu.mjs`), v datech zůstanou.
 
 **Komu se útok připisuje** a co na to druhá strana, říká záznam události. V nadpisu,
-v novinkách ani v navazujících zprávách na úvodu připsání nestojí
+v seznamu událostí ani v navazujících zprávách na úvodu připsání nestojí
 (`jePripsaniNeboNalepka`). Platí to pro každý stát stejně.
 
 **Výstrahy ČHMÚ** jsou jediný úplný seznam, který čteme. U nich smíme napsat
@@ -456,7 +463,7 @@ nahradit neumí; návrh na něj je v části 10.
 | deset dílků stupnice vedle „3. stupeň ze 4“ | čtyři díly |
 | tatáž událost s jiným datem v novinkách a v seznamu | jeden tvar řádku, datum události |
 | web vypadal jako státní | „Nezávislý web“ v první větě a v titulku stránky |
-| tatáž zpráva ve verdiktu, v dlaždici i v novinkách | v novinkách už podruhé není |
+| tatáž zpráva ve verdiktu, v dlaždici i v novinkách | dlaždice ji neopakuje, novinky na úvodu od 24. 12. nejsou |
 
 ### Stav úvodu před první přestavbou (změřeno 22. 12. 2026)
 
@@ -498,7 +505,8 @@ Znění ověřeno přes vyhledávač 22. 12. 2026, ne přímým čtením stráne
 | Souhrn situace, Internet v Česku, panel Dnes v Česku | tabule: verdikt, mapa, oblasti |
 | celková závažnost | stránka Vývoj a Metodika; vedle nejvážnější události mátla |
 | Úřední stav v Česku, Dodávky a služby, Výpadky úřadů | světla „Služby v Česku“ a „Mimořádná opatření státu“ |
-| Signály z médií, Na hranicích, Mezinárodní vody (tři sloupce) | Co je nového a Další události s přepínačem (`src/lib/uvod/radky.ts`) |
+| Signály z médií, Na hranicích, Mezinárodní vody (tři sloupce) | Události s přepínačem (`src/lib/uvod/radky.ts`) |
+| Co je nového (jen 23. 12. 2026) | Události; na jeho místě jsou ikony služeb |
 | Co naladit, scénáře | ikony v „Co mám dělat“ |
 | Tipy k přípravě, AI radí | Co mít doma připravené |
 | Zásahy složek | stránka Události |
@@ -519,7 +527,7 @@ Ukazatel „Situace teď“ (`src/components/situace-ted.tsx`) zůstává skryt�
 | `src/components/uvod/tabule.tsx`, `tabule.module.css` | verdikt, mapa, oblasti, podrobnosti |
 | `src/components/uvod/stav-ceska.tsx` | světla služeb a státu s podrobnostmi |
 | `src/components/uvod/co-delat.tsx` | tísňová čísla a návody |
-| `src/components/uvod/udalosti.tsx` | Co je nového a Další události |
+| `src/components/uvod/udalosti.tsx` | seznam Události |
 | `src/components/uvod/priprava.tsx`, `podvody.tsx`, `kam-dal.tsx` | příprava, podvody, rozcestník |
 | `src/lib/uvod/fronty.ts` | oblasti: míra, země na mapě, událost jednou větou |
 | `nastroje/fronty.mjs` | do které oblasti událost patří; sdílí to web a kontrola dat |
@@ -529,9 +537,10 @@ Ukazatel „Situace teď“ (`src/components/situace-ted.tsx`) zůstává skryt�
 | `src/lib/uvod/verdikt.ts`, `stav-tabule.ts` | co stojí nahoře; výpočet pro celý úvod |
 | `src/lib/uvod/stav-ceska.ts`, `pocasi.ts`, `uredni.ts`, `sluzby-uvodu.ts`, `vystrahy.ts` | pravidla a texty, čisté funkce |
 | `src/lib/uvod/udalosti-uvodu.ts`, `radky.ts` | výběr a seskupení událostí při sestavení (server) |
-| `src/lib/uvod/radky-typy.ts` | výběr novinek, důležitost řádku (prohlížeč) |
+| `src/lib/uvod/radky-typy.ts` | tvar a důležitost řádku (prohlížeč) |
 | `src/lib/zeme-nazvy.ts`, `nastroje/vlajky.mjs` | jména zemí, výroba vlajek |
 | `src/lib/uvod/klient.ts` | výpočet přehledu dne v prohlížeči, společný pro úvod i sloupec |
 | `nastroje/mapa-evropy.mjs` | výroba mapy z Natural Earth |
+| `nastroje/mapa-kraju.mjs`, `src/lib/kraje/mapa-kraju.json` | obrysy 14 krajů; podklad je hotový, na webu zatím není |
 | `src/components/box.tsx` | stavebnice boxů |
 | `testy/fronty.test.ts`, `tabule.test.ts`, `signaly.test.ts`, `pocty.test.ts`, `mapa-evropy.test.ts`, `uvod.test.ts`, `zakazane-formulace.test.ts` | co nesmí splést člověka |

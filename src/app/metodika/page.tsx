@@ -186,11 +186,11 @@ export default function Metodika() {
             </ul>
           </Karta>
           <Karta className="p-5 sm:p-6">
-            <h3 className="podnadpis mb-3 text-zaklad">Mapa a novinky</h3>
+            <h3 className="podnadpis mb-3 text-zaklad">Mapa a události</h3>
             <ul className="space-y-2 text-male leading-relaxed text-tlum">
               <li>Vybarvená je země, kde se událost stala, a země, na kterou doloženě dopadla. Barva ukazuje nejvyšší závažnost, ikona oblast a vlajka zemi.</li>
               <li>Ukazujeme celé země, jen ruskou Kaliningradskou oblast zvlášť. Nikdy přesná místa, polohy ani pohyby jednotek.</li>
-              <li>„Co je nového“ vybírá čtyři zprávy podle důležitosti, čerstvosti a vztahu k Česku. Neověřená zpráva má čárkovaný kroužek, na mapě není a do hodnocení se nezapočítává.</li>
+              <li>Události řadíme podle důležitosti, nejdřív Česko a potom zahraničí. Neověřená zpráva má čárkovaný kroužek, na mapě není a do hodnocení se nezapočítává.</li>
               <li>Komu se útok připisuje, kdo to říká a co na to druhá strana, je v záznamu události. Na úvodu to neuvádíme.</li>
               <li>Obrysy zemí jsou z volného díla Natural Earth. Hranice kreslíme podle postoje Česka a OSN, Krym tedy jako součást Ukrajiny.</li>
             </ul>

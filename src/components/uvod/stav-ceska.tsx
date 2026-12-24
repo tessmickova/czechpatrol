@@ -75,18 +75,25 @@ function Dlazdice({ x, vybrano, onVyber }: { x: DlazdiceStavu; vybrano: boolean;
   const hlasi = x.ton === "pozor" || x.ton === "vazne";
   const ticha = !hlasi && (x.druh === "opatreni" || x.ton === "nevime");
   return (
-    <button type="button" aria-expanded={vybrano} aria-controls={`detail-${x.druh}`} onClick={onVyber} data-mereni={`Stav: ${x.nazev}`} className={`${s.stav} ${ticha ? `${s.zadna} ${s.ticha}` : TRIDA[x.ton]} ${hlasi ? s.hlasi : ""} h-full w-full`}>
-      {!ticha && <span aria-hidden className={s.svetlo}><Ikona nazev={x.ton === "ok" ? "fajfka" : "vykricnik"} velikost={11} tah={3} /></span>}
-      <Ikona nazev={x.ikona as NazevIkony} velikost={ticha ? 22 : 26} tah={1.7} trida={ticha ? "text-tlum" : "text-inkoust"} />
+    <button type="button" aria-expanded={vybrano} aria-controls={`detail-${x.druh}`} onClick={onVyber} data-mereni={`Stav: ${x.nazev}`} className={`${s.stav} ${ticha ? `${s.zadna} ${s.ticha}` : TRIDA[x.ton]} ${hlasi ? s.hlasi : ""}`}>
+      <span className={s.kolecko}>
+        <Ikona nazev={x.ikona as NazevIkony} velikost={25} tah={1.7} trida={ticha ? "text-tlum" : "text-inkoust"} />
+        {!ticha && <span aria-hidden className={s.svetlo}><Ikona nazev={x.ton === "ok" ? "fajfka" : "vykricnik"} velikost={11} tah={3} /></span>}
+      </span>
       <span className="min-w-0 max-w-full">
-        <span className={`block text-drobne font-semibold leading-tight ${ticha ? "text-tlum" : "text-inkoust"}`}>{x.nazev}</span>
-        <span className="mt-0.5 block text-[13px] leading-tight text-tlum">{x.slovo}</span>
+        <span className="block text-drobne font-semibold leading-tight text-inkoust">{x.nazev}</span>
+        <span className={`mt-1 block text-[13px] leading-tight ${hlasi ? "font-semibold text-inkoust" : "text-tlum"}`}>{x.slovo}</span>
       </span>
     </button>
   );
 }
 
-function Skupina({ druh, d, dlazdice, nadpis, veta, pod, umisteni }: { druh: DruhStavu; d: PrehledDne; dlazdice: DlazdiceStavu[]; nadpis: React.ReactNode; veta: React.ReactNode; /** Věta hned pod dlaždicemi. */ pod?: string; umisteni: { box: string; detail: string; mrizka: string } }) {
+/*
+  Obě skupiny drží na počítači společné řádky (subgrid): nadpisy, věty i ikony
+  začínají ve stejné výšce, i když je jedna věta delší. Podrobnosti se otevřou
+  hned pod ikonami, ne až pod vysvětlivkou.
+*/
+function Skupina({ druh, d, dlazdice, nadpis, veta, pod, umisteni }: { druh: DruhStavu; d: PrehledDne; dlazdice: DlazdiceStavu[]; nadpis: React.ReactNode; veta: React.ReactNode; /** Vysvětlivka pod ikonami. */ pod?: React.ReactNode; umisteni: { box: string; detail: string; mrizka: string; pod?: string } }) {
   const [vybrano, setVybrano] = useState<string | null>(null);
   const [posledni, setPosledni] = useState<string>(dlazdice[0]?.klic ?? "");
   const vyber = (k: string) => { setPosledni(k); setVybrano(k === vybrano ? null : k); };
@@ -96,16 +103,15 @@ function Skupina({ druh, d, dlazdice, nadpis, veta, pod, umisteni }: { druh: Dru
   if (!dlazdice.length) return null;
   return (
     <>
-      <div className={umisteni.box}>
-        <div className="mb-3">{nadpis}<p className="mt-1 text-male leading-snug text-tlum">{veta}</p></div>
-        <ul className={`bez-stropu grid gap-2 ${umisteni.mrizka}`}>
+      <div className={`lg:row-span-2 lg:row-start-1 lg:grid lg:grid-rows-subgrid ${umisteni.box}`}>
+        <div className="mb-5 sm:mb-6">{nadpis}<p className="mt-1.5 text-male leading-snug text-tlum [text-wrap:pretty]">{veta}</p></div>
+        <ul className={`bez-stropu grid items-start gap-x-2 gap-y-6 ${umisteni.mrizka}`}>
           {dlazdice.map((x) => <li key={x.klic}><Dlazdice x={x} vybrano={vybrano === x.klic} onVyber={() => vyber(x.klic)} /></li>)}
         </ul>
-        {pod && <p className="mt-2.5 max-w-[90ch] text-drobne leading-snug text-tlum">{pod}</p>}
       </div>
       <div id={`detail-${druh}`} className={`${s.rozbal} ${umisteni.detail}`} data-otevreno={vybrano ? "" : undefined} aria-live="polite">
         <div>
-          <div className="mt-2.5 rounded-[20px] border border-linka bg-plocha p-4 sm:p-5">
+          <div className="mt-5 rounded-[20px] border border-linka bg-plocha p-4 sm:p-6">
             <div className="flex items-center justify-between gap-3">
               <h3 className="nadpis-boxu">{(druh === "sluzba" ? sluzba?.nazev : statni?.nazev) ?? stat.find((p) => p.klic === posledni)?.nazev ?? ""}</h3>
               <button type="button" onClick={() => setVybrano(null)} aria-label="Zavřít podrobnosti" className="-mr-2 -mt-1 grid h-11 w-11 place-items-center rounded-full text-tlum hover:text-inkoust"><Ikona nazev="krizek" velikost={16} tah={2} /></button>
@@ -117,9 +123,12 @@ function Skupina({ druh, d, dlazdice, nadpis, veta, pod, umisteni }: { druh: Dru
           </div>
         </div>
       </div>
+      {pod && <p className={`mt-6 max-w-[112ch] text-drobne leading-relaxed text-tlum ${umisteni.pod ?? ""}`}>{pod}</p>}
     </>
   );
 }
+
+const NADPIS = "text-[22px] font-bold leading-tight tracking-[-0.02em] text-inkoust sm:text-[26px]";
 
 export function StavCeska({ d }: { d: PrehledDne }) {
   const dlazdice = dlazdiceStavu(d.sluzby, d.uredni);
@@ -128,22 +137,18 @@ export function StavCeska({ d }: { d: PrehledDne }) {
   const cteno = d.uredni.cteno ?? d.sluzby.cteno;
   return (
     <section aria-labelledby="stav-nadpis" id="sluzby" className="scroll-mt-[92px]">
-      <div className="lg:grid lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-x-8">
+      <div className="lg:grid lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-x-12">
         <Skupina druh="sluzba" d={d} dlazdice={dlazdice.filter((x) => x.druh === "sluzba")}
-          nadpis={<h2 id="stav-nadpis" className="text-[22px] font-bold leading-tight tracking-[-0.02em] text-inkoust sm:text-[26px]">Služby v Česku</h2>}
+          nadpis={<h2 id="stav-nadpis" className={NADPIS}>Služby v Česku</h2>}
           veta={<>{veta.hlaseni && <span className="text-inkoust">{veta.hlaseni} </span>}{veta.zbytek}</>}
-          pod="Fajfka znamená, že jsme hlášení nenašli. Nejde vám proud? Místní výpadek tu vidět nemusí být, poruchu hlaste svému dodavateli."
-          umisteni={{ box: "", detail: "lg:col-span-2 lg:row-start-2", mrizka: "grid-cols-4 lg:grid-cols-8" }} />
+          pod={<>Fajfka znamená, že jsme hlášení nenašli. Nejde vám proud? Místní výpadek tu vidět nemusí být, poruchu hlaste svému dodavateli. Podle úřadů a provozovatelů{cteno ? `, zkontrolováno ${pevneDatum(kdyKratce(cteno, d.ted))}` : ""}. <Link href="/zdroje/" data-mereni="Úřední: zdroje" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Které weby kontrolujeme</Link></>}
+          umisteni={{ box: "", detail: "lg:col-span-2 lg:row-start-3", mrizka: "grid-cols-4 lg:grid-cols-8", pod: "lg:col-span-2 lg:row-start-5" }} />
         {/* Kotva `opatreni` je z dřívějška: vedou na ni /cr/, /nato/ i odkazy z kanálů. */}
         <Skupina druh="opatreni" d={d} dlazdice={opatreni}
-          nadpis={<h3 id="opatreni" className="scroll-mt-[92px] text-[19px] font-bold leading-tight tracking-[-0.02em] text-inkoust lg:pt-[3px] lg:text-[22px]">Mimořádná opatření státu</h3>}
+          nadpis={<h2 id="opatreni" className={`scroll-mt-[92px] ${NADPIS}`}>Mimořádná opatření státu</h2>}
           veta={vetaOpatreni(dlazdice)}
-          umisteni={{ box: "max-lg:mt-6 lg:col-start-2 lg:row-start-1", detail: "lg:col-span-2 lg:row-start-3", mrizka: opatreni.length > 4 ? "grid-cols-3" : "grid-cols-4" }} />
+          umisteni={{ box: "max-lg:mt-12 lg:col-start-2", detail: "lg:col-span-2 lg:row-start-4", mrizka: opatreni.length > 4 ? "grid-cols-3" : "grid-cols-4" }} />
       </div>
-      <p className="mt-3 max-w-[90ch] text-drobne leading-snug text-tlum">
-        Podle úřadů a provozovatelů{cteno ? `, zkontrolováno ${pevneDatum(kdyKratce(cteno, d.ted))}` : ""}.{" "}
-        <Link href="/zdroje/" data-mereni="Úřední: zdroje" className="odkaz inline-block py-1">Které weby kontrolujeme</Link>
-      </p>
     </section>
   );
 }
