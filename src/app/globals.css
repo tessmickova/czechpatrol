@@ -686,7 +686,7 @@ input[type="range"] { accent-color: var(--color-akcent); }
 /* Letáky „Co dělat“ (3. 10. 2026): každý na vlastní stránku, černobíle, bez lišt webu. */
 @media print {
   body:has(.letak) header, body:has(.letak) nav, body:has(.letak) footer, body:has(.letak) [role="status"], body:has(.letak) [role="dialog"], body:has(.letak) .souhlas-lista { display: none !important; }
-  body:has(.letak) .vrstva { display: none !important; }
+  .paralax-vrstva, body:has(.letak) .vrstva { display: none !important; }
   body:has(.letak) { background: #fff !important; }
   .letak { break-after: page; break-inside: avoid; background: #fff !important; border-color: #000 !important; }
   .letak, .letak * { color: #000 !important; }

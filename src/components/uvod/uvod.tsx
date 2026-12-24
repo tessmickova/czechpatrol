@@ -15,6 +15,10 @@ import type { UdalostFronty } from "@/lib/uvod/fronty";
 import { stavTabule } from "@/lib/uvod/stav-tabule";
 import { jeDulezity, jeKPrecteni, type RadkyUdalosti } from "@/lib/uvod/radky-typy";
 import { hlavniZpravy } from "./hlavni-zpravy";
+import { API_URL } from "@/config/web";
+import { JakJeUVas } from "./jak-je-u-vas";
+import { KvizDenni } from "./kviz-denni";
+import { OdMinula } from "./od-minula";
 import { VelkeKarty } from "./velke-karty";
 import { PartnerskyProstor } from "../partnersky-prostor";
 import { KamDal } from "./kam-dal";
@@ -104,6 +108,7 @@ export function Uvod(p: PropsUvodu) {
         <div className="lg:col-span-4"><h1 className="text-male font-bold text-inkoust">Přehled namísto paniky.</h1><p className="max-w-none max-sm:hidden">{velkym(denSlovy(ted))}. Nezávislý web, ne státní.</p></div>
         <PraveTed ted={ted} tabule={tabule} sluzby={hlaseni} zpravy={nejnovejsi} />
       </header>
+      <OdMinula radky={p.udalosti} ted={ted} stare={stari.stare} />
 
       <Pruhy d={d} stari={stari} mimoradny={p.mimoradny} />
       {/* Běžný den je první dění; když platí mimořádný signál, jdou první pokyny. */}
@@ -119,6 +124,8 @@ export function Uvod(p: PropsUvodu) {
         {vystraha && <BoxVystrah v={d.vystrahy} kraj={d.kraj} ted={ted} />}
         {!mimoradne && pokyny}
         <VelkeKarty />
+        {/* Důvod vrátit se zítra: jedna otázka denně a hlas z krajů bez psaní. Bez API zůstane kvíz sám. */}
+        <div className={`grid gap-3 ${API_URL ? "lg:grid-cols-2" : ""}`}><KvizDenni ted={ted} /><JakJeUVas kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
         {/* Další, kvůli čemu web je: očištěné zprávy a vedle nich stav služeb a státu. */}
         <div className="grid items-start gap-x-4 gap-y-9 lg:grid-cols-12">
           <div className="min-w-0 lg:col-span-8 lg:pr-8"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} /></div>

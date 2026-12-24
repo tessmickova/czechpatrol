@@ -52,6 +52,7 @@ nepatří.
  12 situací + 4 odkazy    | PLAKÁT: název, 3–4 kroky s piktogramem, zdroj
  kdy volat a kdy ne       | 112 · 150 · 155 · 158
  KALKULAČKA ODOLNOSTI     | PRŮVODCE PŘIPRAVENOSTÍ: dvě karty s pohyblivým obrázkem
+ OTÁZKA DNE               | JAK JE U VÁS: anonymní součty po krajích
  UDÁLOSTI, filtry a seznam              | SLUŽBY · OPATŘENÍ STÁTU · PODVODY
  BUĎTE PŘIPRAVENI         kolik už mám · čtyři zásoby k odškrtnutí · tipy
  KAM DÁL                  čtyři odkazy
@@ -86,6 +87,12 @@ a spíše uspořádané jako na tabletu, praktičtější a zajímavější rozl
 - poslední řada dlaždic vede na mapu, zprávy, služby a přípravu; má o odstín světlejší plochu,
 - velké karty (`velke-karty.tsx`) vyprávějí obrázkem: zásoby docházejí a okna hasnou, věci se odškrtnou
   a štít se zavře. Výšky sloupců nic neměří, proto u nich nejsou čísla; nic neblikne,
+- **provozovatelka nemoderuje**: nic, co by někdo musel denně schvalovat nebo psát, na web nepatří.
+  Hlas lidí jsou jen hotové odpovědi (`api/src/soucty.ts`); siréna ani útok v nabídce nejsou,
+  kvůli falešnému poplachu. Kraj pod prahem se neukáže a čísla nevstupují do hodnocení,
+- otázka dne stojí jen na doložených kampaních a vynechaný den nic nemaže,
+- `/tyden/` se skládá sám a musí se vytisknout na jednu A4,
+- fakt záznamu „V Česku: …“ má před dvojtečkou, čeho se týká; detail z toho udělá nadpis bodu,
 - řádek Právě teď nic nového netvrdí, jen opakuje stav části, na kterou vede.
 
 Zadání provozovatelky z 24. 12. 2026: nahoře, co dělat, když se něco stane

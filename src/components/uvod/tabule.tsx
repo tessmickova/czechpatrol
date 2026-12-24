@@ -342,9 +342,13 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
           <p aria-hidden className="text-male leading-tight text-tlum">{v.kdy}</p>
           <h2 id="tabule-nadpis" className={`mt-2 font-bold leading-[1] tracking-[-0.04em] text-inkoust [text-wrap:balance] sm:mt-3 ${v.nadpis.length <= 24 ? "text-[32px] sm:text-[44px]" : "text-[27px] sm:text-[34px]"}`}><span className="sr-only">{v.kdy}: </span>{v.nadpis}</h2>
           {v.udalost && (
-            <Link href={`/incident/${v.udalost.slug}/`} data-mereni="Tabule: nejvážnější událost" className="group mt-3 block text-zaklad leading-relaxed text-inkoust [text-wrap:pretty] sm:mt-4 sm:text-vetsi">
-              {v.udalost.text} <span className="whitespace-nowrap font-semibold text-akcent-svetla">Podrobnosti<Ikona nazev="nahoru" velikost={11} tah={2.4} trida="ml-1 inline-block rotate-90 transition-transform group-hover:translate-x-0.5" /></span>
-            </Link>
+            <div className="mt-4 sm:mt-5">
+              <ul className="bez-stropu space-y-2.5">
+                <li className={s.bodVerdiktu}><Ikona nazev="hodiny" velikost={17} tah={2} />Stalo se {v.udalost.den}</li>
+                {v.udalost.body.map((b) => <li key={b} className={s.bodVerdiktu}><Ikona nazev="info" velikost={17} tah={2} />{b}</li>)}
+              </ul>
+              <Link href={`/incident/${v.udalost.slug}/`} data-mereni="Tabule: nejvážnější událost" className="mt-3 inline-flex min-h-[44px] items-center gap-2 text-male font-bold text-akcent-svetla hover:underline">Co se stalo a co platí<Ikona nazev="nahoru" velikost={12} tah={2.4} trida="rotate-90" /></Link>
+            </div>
           )}
           {v.stupen && <p className={`mt-2 text-zaklad font-bold leading-tight ${s.slovo}`}>{v.stupen}</p>}
           {/* Když nahoře stojí událost, co dělat řeknou pokyny pod mapou. */}
@@ -360,9 +364,6 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, zpravy }: Omit<Pr
                 <Stupnice bod={v.mira.bod} slova popis={`Naše hodnocení závažnosti: ${v.mira.slovo}, ${stupen}. stupeň ze ${STUPNICE.length}`} />
               </>
             ) : <Legenda trida="" />}
-            {KANALY.telegram && (
-              <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} mt-4 max-lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>
-            )}
           </div>
         </div>
         <div className={`${s.scena} min-w-0 max-lg:mt-2 lg:col-span-8 lg:row-start-1`}>

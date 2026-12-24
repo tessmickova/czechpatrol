@@ -1,0 +1,22 @@
+/* Kvíz a anonymní součty: dvě klidné karty se stejnou výplní. */
+.karta { position: relative; overflow: hidden; display: flex; flex-direction: column; min-width: 0; height: 100%; padding: 20px; border-radius: 20px; background: var(--color-plocha); box-shadow: inset 0 0 0 1px var(--color-linka); scroll-margin-top: 92px; }
+.tvrzeni { margin: 20px 0 24px; max-width: none; font-size: 22px; font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; color: var(--color-inkoust); text-wrap: balance; }
+/* Místo vedle delší karty krajů vyplní obrázek; jinde by jen odsouval odpovědi. */
+.obrazek { display: none; }
+@media (min-width: 1024px) { .obrazek { --pod: var(--color-plocha); display: block; width: 132px; height: 132px; margin: auto; } }
+.volba, .odpoved { min-height: 48px; padding: 8px 16px; border-radius: 14px; font-weight: 700; color: var(--color-inkoust); background: var(--color-plocha2); transition: box-shadow 0.15s ease, transform 0.15s ease; }
+.volba { min-height: 64px; font-size: 18px; }
+.odpoved { font-size: 15px; text-align: left; line-height: 1.25; }
+.volba:hover, .odpoved:hover:not(:disabled) { box-shadow: inset 0 0 0 2px var(--color-akcent); }
+.volba:active, .odpoved:active:not(:disabled) { transform: scale(0.98); }
+.odpoved:disabled { opacity: 0.55; cursor: not-allowed; }
+.maly { min-height: 44px; padding: 0 18px; border-radius: 999px; font-size: 15px; font-weight: 700; border: 1.5px solid var(--color-akcent); }
+.prepinac { min-height: 44px; padding: 0 16px; border-radius: 999px; font-size: 14px; font-weight: 600; color: var(--color-tlum); background: var(--color-plocha2); }
+.prepinac[aria-pressed="true"] { color: var(--color-papir); background: var(--color-inkoust); }
+.vyber { display: block; width: 100%; min-height: 48px; margin-top: 4px; padding: 0 12px; border-radius: 14px; font-size: 16px; color: var(--color-inkoust); background: var(--color-plocha2); border: 1px solid var(--color-linka); }
+.mapa { width: 100%; height: auto; }
+.mapa path { fill: var(--color-plocha2); stroke: var(--color-plocha); stroke-width: 4; stroke-linejoin: round; cursor: pointer; transition: fill-opacity 0.4s ease; }
+.potiz .sDaty { fill: var(--color-pozor); }
+.dobre .sDaty { fill: var(--color-klid); }
+.mapa .mujKraj { stroke: var(--color-inkoust); stroke-width: 6; paint-order: stroke; }
+@media (min-width: 640px) { .karta { padding: 28px; border-radius: 24px; } .tvrzeni { font-size: 27px; } }

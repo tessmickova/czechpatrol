@@ -32,7 +32,7 @@ export interface Verdikt {
   kdy: string;
   nadpis: string;
   /** Kdy se to stalo a jak to je teď; s odkazem na záznam. Jen u doložené události. */
-  udalost: { slug: string; text: string } | null;
+  udalost: { slug: string; text: string; /** „17. 12.“ */ den: string; /** Jak to je teď, po jednom údaji na řádek. */ body: string[] } | null;
   /** Co z toho plyne pro člověka. */
   proMe: string;
   /** Barva a závažnost v Česku; bez nich verdikt není o hrozbě. */
@@ -59,6 +59,17 @@ const BEZ_MIRY = { udalost: null, pasmo: null, mira: null, stupen: null };
 const velkym = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 const vycet = (x: readonly string[]) => (x.length <= 1 ? x.join("") : `${x.slice(0, -1).join(", ")} a ${x[x.length - 1]}`);
 
+/**
+ * „velkoobchod byl omezený, čerpací stanice měly paliva dost“ jsou dva údaje
+ * a každý patří na vlastní řádek. Dělí se jen celé věty: u vedlejší věty nebo
+ * výčtu zůstane text vcelku.
+ */
+export function doBodu(jak: string): string[] {
+  const casti = jak.split(", ");
+  const cele = casti.every((c) => c.split(" ").length >= 3) && casti.slice(1).every((c) => !/^(kter|že |aby |kde |kdy |protože |a |i |ale |nebo |jak|podle |což )/.test(c));
+  return (cele ? casti : [jak]).map(velkym);
+}
+
 export function verdikt({ fronty, pocasi, plati, narusene, stare, malo }: VstupVerdiktu): Verdikt {
   if (stare) return { ...BEZ_MIRY, klic: "stare", kdy: DNES, nadpis: "Přehled není dnešní", proMe: "Obnovte stránku. Dnešní zprávy najdete i na ČT24 a na webu vlády." };
 
@@ -76,7 +87,7 @@ export function verdikt({ fronty, pocasi, plati, narusene, stare, malo }: VstupV
     const u = udalostVCesku(f);
     const r = u && rozdelTitulek(u);
     const text = !u ? "" : r ? `Stalo se ${denUdalosti(u.stalo)} ${velkym(r.jak)}.` : `${u.titulek}, ${denUdalosti(u.stalo)}`;
-    return { klic: "fronta", kdy: "Nejvážnější v Česku za posledních 14 dní", nadpis: r ? r.co : f!.nazev, udalost: u ? { slug: u.slug, text } : null, proMe: f!.proMe, pasmo: f!.cesko!.pasmo, mira, stupen: null };
+    return { klic: "fronta", kdy: "Nejvážnější v Česku za posledních 14 dní", nadpis: r ? r.co : f!.nazev, udalost: u ? { slug: u.slug, text, den: denUdalosti(u.stalo), body: r ? doBodu(r.jak) : [u.titulek] } : null, proMe: f!.proMe, pasmo: f!.cesko!.pasmo, mira, stupen: null };
   };
   /* Vážná událost v Česku má přednost před výstrahou na počasí i před poradou NATO. */
   if (f?.cesko && f.cesko.bod >= 9) return zavazna();
