@@ -1,8 +1,9 @@
 import { kdyKratce } from "@/lib/cas";
 import type { KrajWebu } from "@/lib/kraje";
 import { NAZEV_STUPNE, ODKAZ_CHMI, platnostVystrahy, uzemiVystrahy, type VystrahaUvodu, type VystrahyUvodu } from "@/lib/uvod/vystrahy";
-import { AkceBoxu, Box, RadekRozbal, Radky } from "../box";
+import { AkceBoxu, RadekRozbal, Radky } from "../box";
 import { Ikona, type NazevIkony } from "../ikony";
+import { Sekce } from "./sekce";
 
 /*
   Úřední výstrahy. Od 26. 9. je web četl a do 22. 12. neukazoval.
@@ -38,16 +39,11 @@ function RadekVystrahy({ v, kraj, ted, otevreny = false }: { v: VystrahaUvodu; k
 
 export function BoxVystrah({ v, kraj, ted }: { v: VystrahyUvodu; kraj: KrajWebu | null; ted: number }) {
   return (
-    <Box
-      id="vystrahy"
-      ikona="vystraha"
-      nadpis="Úřední výstrahy"
-      meta={v.cteno ? `zkontrolováno ${kdyKratce(v.cteno, ted)}` : undefined}
-      /* Platnou výstrahu říká řádek pod nadpisem; věta nad ním ji jen opakovala. */
-      odpoved={v.stav === "plati" ? undefined : v.odpoved}
-      doplnek={v.stav === "plati" ? undefined : v.doplnek}
-      akce={<AkceBoxu kam={ODKAZ_CHMI} ven mereni="Výstrahy: web ČHMÚ">Výstrahy na webu ČHMÚ</AkceBoxu>}
-    >
+    <Sekce id="vystrahy" nadpis="Úřední výstrahy"
+      /* Platnou výstrahu říká řádek vpravo; věta ji jen opakovala. */
+      veta={<>{v.stav !== "plati" && <><span className="text-inkoust">{v.odpoved}</span> {v.doplnek} </>}{v.cteno && `Zkontrolováno ${kdyKratce(v.cteno, ted)}.`}</>}
+      akce={<AkceBoxu kam={ODKAZ_CHMI} ven mereni="Výstrahy: web ČHMÚ">Výstrahy na webu ČHMÚ</AkceBoxu>}>
+      <div className="@container [&>div:first-child]:mt-0">
       {v.moje.length > 0 && (
         <Radky navesti={v.stav === "neoverime" ? "Poslední známé, mohly se změnit" : undefined}>
           {/* Jediná výstraha se rozbalí sama: člověk ji má číst, ne hledat. */}
@@ -55,6 +51,7 @@ export function BoxVystrah({ v, kraj, ted }: { v: VystrahyUvodu; kraj: KrajWebu 
         </Radky>
       )}
       {v.jinde.length > 0 && <Radky navesti="V jiných krajích">{v.jinde.map((x) => <RadekVystrahy key={x.klic} v={x} kraj={null} ted={ted} />)}</Radky>}
-    </Box>
+      </div>
+    </Sekce>
   );
 }

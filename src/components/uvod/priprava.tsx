@@ -7,6 +7,7 @@ import { SCENARE_KRIZE } from "@/lib/scenare-krize";
 import { RadekRozbal, Radky } from "../box";
 import { Ikona, type NazevIkony } from "../ikony";
 import { Navod } from "./navod";
+import { Sekce } from "./sekce";
 import { TLACITKO_OBRYS } from "./tabule";
 
 /*
@@ -27,24 +28,27 @@ export function Priprava({ priprava, ted }: { priprava?: PripravitTed; ted: numb
   const t = tipy(ted).slice(0, 3);
   const dalsi = SCENARE_KRIZE.filter((x) => (SCENARE_V_TIPECH as readonly string[]).includes(x.klic));
   return (
-    <section id="priprava" aria-labelledby="priprava-nadpis" className="scroll-mt-[92px]">
-      <h2 id="priprava-nadpis" className="text-[22px] font-bold leading-tight tracking-[-0.02em] text-inkoust sm:text-[26px]">Další tipy: buďte připraveni</h2>
-      <p className="mt-1 text-drobne leading-snug text-tlum sm:text-male">Vybírá AI podle situace. Základ radí hasiči (HZS ČR).</p>
+    <Sekce id="priprava" nadpis="Buďte připraveni" veta="Tipy vybírá AI podle situace. Základ radí hasiči (HZS ČR)."
+      akce={<p className="flex max-w-none flex-wrap items-center gap-x-6 gap-y-1 text-male">
+        <Link href="/pripravenost/" data-mereni="Příprava: průvodce" className={`${TLACITKO_OBRYS} max-sm:w-full lg:mr-16`}>Připravit domácnost</Link>
+        <Link href="/odolnost/" data-mereni="Příprava: kalkulačka" className="odkaz py-2.5 lg:mr-2">Spočítat zásoby</Link>
+        <Link href="/letaky/" data-mereni="Příprava: letáky" className="odkaz py-2.5">Vytisknout letáky</Link>
+      </p>}>
       {priprava && priprava.polozky.length > 0 && (
-        <ul className="bez-stropu mt-4 grid gap-x-8 gap-y-1 sm:mt-5 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="bez-stropu grid sm:grid-cols-2 sm:gap-x-8">
           {priprava.polozky.map((p, i) => (
-            <li key={p.klic}>
-              <Link href={`/odolnost/?seznam=${p.seznam}&zvyrazni=${p.klic}`} data-mereni={`Příprava: ${i + 1}. bod`} className="group flex min-h-[48px] items-center gap-3.5 py-1 sm:min-h-[60px]">
-                <span aria-hidden className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-akcent/15 text-akcent sm:h-11 sm:w-11"><Ikona nazev={IKONA_HROZBY[p.hrozba]} velikost={20} tah={1.8} /></span>
-                <span className="min-w-0 text-zaklad font-semibold leading-snug text-inkoust [text-wrap:balance] group-hover:text-akcent-svetla">{p.ja ?? p.nazev}</span>
+            <li key={p.klic} className="border-b border-linka sm:[&:nth-child(-n+2)_a]:pt-1">
+              <Link href={`/odolnost/?seznam=${p.seznam}&zvyrazni=${p.klic}`} data-mereni={`Příprava: ${i + 1}. bod`} className="group flex min-h-[60px] items-start gap-4 py-4 sm:min-h-[84px] sm:py-5">
+                <Ikona nazev={IKONA_HROZBY[p.hrozba]} velikost={26} tah={1.7} trida="shrink-0 text-akcent" />
+                <span className="min-w-0 text-[18px] font-bold leading-[1.2] tracking-[-0.015em] text-inkoust [text-wrap:balance] group-hover:text-akcent-svetla sm:text-[22px]">{p.ja ?? p.nazev}</span>
               </Link>
             </li>
           ))}
         </ul>
       )}
-      <div className="@container grid gap-x-12 lg:grid-cols-2">
+      <div className="@container grid gap-x-8 sm:grid-cols-2">
         {t.length > 0 && (
-          <Radky>
+          <Radky trida="!mt-0 [&>ul]:border-y-0">
             <RadekRozbal nazev="Aktuální tipy" stav={`${t.length}, poslední ${denPraha(t[0].kdy, ted)}`} mereni="Tipy: rozbalit">
               {t.map((x) => (
                 <details key={x.klic} className="group/tip border-t border-linka/70 first:border-t-0">
@@ -62,7 +66,7 @@ export function Priprava({ priprava, ted }: { priprava?: PripravitTed; ted: numb
             </RadekRozbal>
           </Radky>
         )}
-        <Radky trida="max-lg:!mt-0 max-lg:[&>ul]:border-t-0">
+        <Radky trida="!mt-0 max-sm:border-t max-sm:border-linka/70 [&>ul]:border-y-0">
           <RadekRozbal nazev="Další situace" stav="nemocnice, obchody" mereni="Tipy: další situace">
             {dalsi.map((x) => (
               <details key={x.klic} className="group/tip border-t border-linka/70 first:border-t-0">
@@ -73,11 +77,6 @@ export function Priprava({ priprava, ted }: { priprava?: PripravitTed; ted: numb
           </RadekRozbal>
         </Radky>
       </div>
-      <p className="mt-4 flex max-w-none flex-wrap items-center gap-x-6 gap-y-1 text-male">
-        <Link href="/pripravenost/" data-mereni="Příprava: průvodce" className={`${TLACITKO_OBRYS} max-sm:w-full`}><Ikona nazev="stit-ok" velikost={17} tah={2} />Připravit domácnost</Link>
-        <Link href="/odolnost/" data-mereni="Příprava: kalkulačka" className="odkaz py-2.5">Spočítat zásoby</Link>
-        <Link href="/letaky/" data-mereni="Příprava: letáky" className="odkaz py-2.5">Vytisknout letáky</Link>
-      </p>
-    </section>
+    </Sekce>
   );
 }

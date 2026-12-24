@@ -18,7 +18,6 @@ import { BoxPodvodu, type ManipulaceVstup } from "./podvody";
 import { Priprava } from "./priprava";
 import { StavCeska } from "./stav-ceska";
 import { Pruhy, Tabule } from "./tabule";
-import { Znacka } from "../znacka";
 import { BoxUdalosti } from "./udalosti";
 import { BoxVystrah } from "./vystrahy";
 
@@ -27,8 +26,7 @@ import { BoxVystrah } from "./vystrahy";
 
   Pořadí od 24. 12. 2026 (provozovatelka): co dělat podle úřadů, další tipy,
   pod nimi mapa a zbytek. Kdo přijde v nouzi, nesmí návod hledat pod mapou.
-  Nad vším stojí jen pruhy: starý přehled a vyhlášené opatření. Na počítači
-  jsou události vlevo a podvody vpravo, zbytek jde přes celou šířku.
+  Nad vším stojí jen pruhy: starý přehled a vyhlášené opatření.
 
   Zprávy mají jediné místo (24. 12. 2026, provozovatelka: „Co je nového“ pod
   tabulí nesedělo, lépe tam byly ikonky služeb). Dvě sekce zpráv v různém
@@ -90,31 +88,28 @@ export function Uvod(p: PropsUvodu) {
   const vystraha = d.vystrahy.moje.length > 0 || d.vystrahy.jinde.length > 0;
   return (
     <div className="mx-auto max-w-[1280px] px-4 pb-4 pt-2.5 sm:px-6 sm:pt-5">
-      <header className="mb-2.5 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 sm:mb-4">
-        <div className="flex items-center gap-2.5 sm:gap-3.5">
-          {/* Na telefonu bez kolečka: totéž stojí o kus výš v hlavičce. */}
-          <span aria-hidden className="shrink-0 max-sm:hidden"><Znacka velikost={44} tmave /></span>
-          <div>
-            <h1 className="text-[20px] font-bold leading-[1.1] tracking-[-0.03em] text-inkoust sm:text-[30px]">Přehled namísto paniky</h1>
-            <p className="mt-0.5 text-drobne leading-snug text-tlum sm:text-male">Nezávislý web: co se děje v Česku a v Evropě<span className="max-sm:hidden"> a co s tím</span></p>
-          </div>
-        </div>
-        <p className="text-male text-tlum max-sm:hidden">{velkym(denSlovy(ted))}</p>
+      <header className="mb-4 flex max-w-none flex-wrap items-baseline justify-between gap-x-6 gap-y-1 text-male text-tlum sm:mb-10">
+        <div className="flex flex-wrap items-baseline gap-x-2"><h1 className="text-male font-bold text-inkoust">Přehled namísto paniky.</h1><p className="max-w-none max-sm:hidden">Nezávislý web: co se děje v Česku a v Evropě a co s tím.</p></div>
+        <p className="max-sm:hidden">{velkym(denSlovy(ted))}</p>
       </header>
 
       <Pruhy d={d} stari={stari} mimoradny={p.mimoradny} />
-      <div className="mt-5 sm:mt-8"><CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
-      <div className="mb-11 mt-10 sm:mb-16 sm:mt-14"><Priprava priprava={p.priprava} ted={ted} /></div>
-
-      <Tabule d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} pod={<StavCeska d={d} />} />
-      {p.souhrn.veta && <p className="mt-4 max-w-[80ch] text-zaklad leading-snug text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
-      {/* Kotva vede ze sloupce ostatních stránek; bez výstrahy končí u počasí na tabuli. */}
-      {vystraha ? <div className="mt-10 sm:mt-14"><BoxVystrah v={d.vystrahy} kraj={d.kraj} ted={ted} /></div> : <span id="vystrahy" className="block scroll-mt-[420px]" />}
-      <div className="mt-14 grid items-start gap-x-12 gap-y-14 sm:mt-20 sm:gap-y-20 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)]">
-        <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} /></div>
-        <div className="@container min-w-0"><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
+      <CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} />
+      {/* Všechny části mají stejný rozestup i stejnou mřížku (sekce.tsx). */}
+      <div className="mt-11 space-y-11 sm:mt-20 sm:space-y-20">
+        <Priprava priprava={p.priprava} ted={ted} />
+        <div>
+          <Tabule d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} />
+          {p.souhrn.veta && <p className="mt-8 max-w-[80ch] text-zaklad leading-relaxed text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
+          {/* Kotva vede ze sloupce ostatních stránek; bez výstrahy končí u počasí na tabuli. */}
+          {!vystraha && <span id="vystrahy" className="block scroll-mt-[420px]" />}
+        </div>
+        {vystraha && <BoxVystrah v={d.vystrahy} kraj={d.kraj} ted={ted} />}
+        <StavCeska d={d} />
+        <BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} />
+        <BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} />
+        <KamDal />
       </div>
-      <KamDal />
       <div className="mt-10 empty:hidden"><PartnerskyProstor umisteni="uvod" ted={ted} obal={false} /></div>
     </div>
   );

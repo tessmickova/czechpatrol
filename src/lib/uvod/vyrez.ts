@@ -11,8 +11,8 @@ export interface Vyrez { x: number; y: number; s: number; v: number }
 export interface Rozlozeni { pomer: number; sirka: number; vyska: number; x: number; y: number }
 /** Telefon: mapa stojí sama pod verdiktem, vpravo zbývá místo na jména zemí. `pomer` musí sedět s aspect-ratio v tabule.module.css, jinak se mapa zdeformuje (hlídá test). */
 export const ROZLOZENI_TELEFON: Rozlozeni = { pomer: 1.6, sirka: 0.6, vyska: 0.74, x: 0.46, y: 0.52 };
-/** Širší obrazovka: verdikt leží na mapě vlevo nahoře, značky mu uhnou doprava. */
-export const ROZLOZENI_SIROKE: Rozlozeni = { pomer: 1.5, sirka: 0.54, vyska: 0.68, x: 0.61, y: 0.53 };
+/** Širší obrazovka: verdikt stojí vedle mapy, značky smějí přes celou plochu. */
+export const ROZLOZENI_SIROKE: Rozlozeni = { pomer: 1.5, sirka: 0.64, vyska: 0.76, x: 0.46, y: 0.5 };
 
 /** Nejmenší šířka výřezu v jednotkách mapy: Německo až západ Ukrajiny. */
 const NEJMENE = 560;

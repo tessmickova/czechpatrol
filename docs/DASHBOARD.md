@@ -43,15 +43,32 @@ nepatří.
 
 ```
  pruhy (jen když platí)   starý přehled · vyhlášené opatření · mimořádný signál
- CO DĚLAT                 dvanáct situací jako ikony, u vybrané 3–4 kroky a zdroj
-                          pod nimi kdy volat a tiše 112 · 150 · 155 · 158
- DALŠÍ TIPY               čtyři věty Mám/Vím · aktuální tipy · další situace
- TABULE                   verdikt a mapa | oblasti (na telefonu pod sebou)
- SLUŽBY | OPATŘENÍ STÁTU  ikony
- ÚŘEDNÍ VÝSTRAHY          jen když platí
- UDÁLOSTI | PODVODY       jeden řádek na událost, navazující zprávy v rozbalení
- KAM DÁL
+ CO DĚLAT, KDYŽ SE NĚCO STANE          (největší nadpis na webu)
+ dvanáct situací          | PLAKÁT: název, 3–4 očíslované kroky, zdroj
+ kdy volat                | 112 · 150 · 155 · 158
+ ------------------------------------------------------------------
+ BUĎTE PŘIPRAVENI, akce   | čtyři věty Mám/Vím · aktuální tipy · další situace
+ VERDIKT, hodnocení       | MAPA
+ šest polí: závažnost podle oblastí
+ ÚŘEDNÍ VÝSTRAHY          | jen když platí
+ SLUŽBY V ČESKU           | osm polí
+ OPATŘENÍ STÁTU           | čtyři pole
+ UDÁLOSTI, filtry         | seznam
+ PODVODY, akce            | tři pravidla, na co si dát pozor
+ KAM DÁL                  | čtyři odkazy
 ```
+
+**Jediná mřížka** (`src/components/uvod/sekce.tsx`, 24. 12. 2026): dvanáct sloupců,
+ve čtyřech vlevo nadpis, věta a akce, v osmi vpravo obsah. Obě svislice drží od
+pokynů po patičku. Provozovatelka předchozí podobě vytkla rozložení, zarovnání
+a amatérský vzhled: každá část měla jiný počet sloupců, pětkrát se opakovala
+kolečka s ikonou a všechny nadpisy byly stejně velké. Proto platí:
+
+- nová část úvodu používá `Sekce`, vlastní mřížku si nezavádí,
+- **plakát s kroky je jediná plocha v opačných barvách**; druhá by ho zrušila,
+- stav se ukazuje polem `.pole` (linka, ikona, jméno, stav), ne kartou ani kolečkem,
+  a barevnou linku má jen pole, ve kterém něco je,
+- verdikt stojí vedle mapy, ne na ní.
 
 Zadání provozovatelky z 24. 12. 2026: nahoře, co dělat, když se něco stane
 (konkrétní pokyny úřadů), potom další tipy, pod tím mapa a zbytek. Body jako na

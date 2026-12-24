@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { KANALY } from "@/config/web";
 import { kdyKratce, pevneDatum } from "@/lib/cas";
 import type { CelkovyStav, Pasmo } from "@/lib/typy";
@@ -16,6 +16,7 @@ import { nazevZeme, vlajkaMista, VLAJKY_ZEMI } from "@/lib/zeme-nazvy";
 import { Ikona, type NazevIkony } from "../ikony";
 import { usePohyb } from "../pohyb";
 import { sklon, Vlajka } from "../zeme";
+import { MRIZKA, VLEVO, VPRAVO } from "./sekce";
 import s from "./tabule.module.css";
 import { VyberKraje } from "./vyber-kraje";
 
@@ -25,8 +26,8 @@ import { VyberKraje } from "./vyber-kraje";
     verdikt   — nejvážnější věc v Česku, kdy se stala, jak to je teď a jak
                 je závažná,
     mapa      — kde se co děje: na zemi vlajka, jméno a ikona oblasti,
-    dlaždice  — každá oblast zvlášť pro Česko a pro Evropu; velká je ta, ve
-                které se v Česku něco děje.
+    oblasti   — šest stejných polí pod mapou, zvlášť pro Česko a pro Evropu;
+                barvu má to, ve kterém se v Česku něco děje.
   Všechno ostatní je na jedno klepnutí. Pravidla jsou v src/lib/uvod/ a počítají
   jen z doložených událostí za 14 dní.
 
@@ -40,7 +41,7 @@ import { VyberKraje } from "./vyber-kraje";
 const JMENO_VLEVO = new Set(["KGD", "DE", "AT", "SI", "HR", "BA", "ME", "XK", "AL", "NO", "SE", "DK", "IT", "GB", "IE", "FR", "ES", "PT"]);
 const vycet = (x: string[]) => (x.length <= 1 ? x.join("") : `${x.slice(0, -1).join(", ")} a ${x[x.length - 1]}`);
 
-/** Ke kdy je přehled. Na počítači stojí na mapě, na telefonu u nadpisu oblastí: na mapě by tam ležel přes značku. */
+/** Ke kdy je přehled. Stojí v rohu mapy. */
 export function Aktualizovano({ stari, ted }: { stari: { stare: boolean; kdy: string | null }; ted: number }) {
   return <span className="whitespace-nowrap"><span aria-hidden className={`mr-1.5 inline-block h-2 w-2 rounded-full ${stari.stare ? "bg-pozor" : "bg-klid"}`} />aktualizováno {stari.kdy ? pevneDatum(kdyKratce(stari.kdy, ted)) : "neznámo kdy"}</span>;
 }
@@ -52,21 +53,6 @@ export const TLACITKO_PLNE = `${TLACITKO} bg-akcent text-papir hover:bg-akcent-s
 export const TLACITKO_OBRYS = `${TLACITKO} border border-akcent text-inkoust hover:bg-akcent/15`;
 
 /* ---------- drobné přístroje ---------- */
-const OBVOD = 2 * Math.PI * 21;
-/** Prstenec 0–10 na 280 stupňů. Ukazuje Česko; prázdný = v Česku nic doloženého. */
-function Prstenec({ bod, ikona }: { bod: number; ikona: NazevIkony }) {
-  const draha = OBVOD * (280 / 360);
-  return (
-    <span className={s.prstenec} aria-hidden>
-      <svg viewBox="0 0 48 48">
-        <circle cx="24" cy="24" r="21" className={s.draha} strokeDasharray={`${draha} ${OBVOD}`} />
-        {bod > 0 && <circle cx="24" cy="24" r="21" className={s.hodnota} strokeDasharray={`${(draha * bod) / 10} ${OBVOD}`} />}
-      </svg>
-      <Ikona nazev={ikona} velikost={22} tah={1.8} />
-    </span>
-  );
-}
-
 /**
  * Stupnice v barvách pásem. Se slovy má čtyři díly a je zároveň legendou
  * k mapě: „vysoká“ samotné neříká, jestli je nad ní ještě něco, a deset dílků
@@ -92,21 +78,18 @@ function Legenda({ trida }: { trida: string }) {
 }
 
 type RadekOblasti = { nazev: string; vlajky: string[]; pasmo: Pasmo | null; slovo: string };
-/** Českou vlajku zná každý: kde je dlaždice úzká, stojí sama a uvolní místo slovu. */
-const jenVlajka = (vlajky: string[], silne: boolean) => (vlajky.length > 1 ? "sr-only" : vlajky[0] === "CZ" && !silne ? "max-sm:sr-only lg:max-xl:sr-only" : "");
 const VLAJEK = 3;
 
 /**
  * „🇨🇿 Česko: vysoká“ — míra vždycky řekne, komu patří. Vlajky jsou tu kvůli
  * rychlé orientaci: u víc zemí stojí místo jmen, jména přečte čtečka.
  */
-function Oblast({ nazev, vlajky, pasmo, slovo, silne = false }: RadekOblasti & { silne?: boolean }) {
+function Oblast({ nazev, vlajky, pasmo, slovo }: RadekOblasti) {
   return (
-    <span className={`flex items-center gap-1.5 whitespace-nowrap leading-tight text-tlum ${silne ? "text-male sm:text-zaklad" : "text-[13px] sm:text-drobne"} ${pasmo ? s[pasmo] : s.zadna}`}>
+    <span className={`flex items-center gap-1.5 whitespace-nowrap text-drobne leading-tight text-tlum sm:text-male ${pasmo ? s[pasmo] : s.zadna}`}>
       {vlajky.length > 0 && <span aria-hidden className="flex shrink-0 items-center gap-[3px] [&_*]:!text-[14px]">{vlajky.slice(0, VLAJEK).map((k) => <Vlajka key={k} kod={k} />)}{vlajky.length > VLAJEK && <span className="!text-[13px] tabular-nums">+{vlajky.length - VLAJEK}</span>}</span>}
-      <span className={jenVlajka(vlajky, silne)}>{nazev}:</span>
-      <span aria-hidden className={`${s.tecka} ${pasmo ? "" : s.teckaPrazdna}`} />
-      <span className={pasmo ? (silne ? `font-bold ${s.slovo}` : "font-semibold text-inkoust") : ""}>{slovo}</span>
+      <span className={vlajky.length ? "sr-only" : ""}>{nazev}: </span>
+      <span className={pasmo ? `font-bold ${s.slovo}` : ""}>{slovo}</span>
     </span>
   );
 }
@@ -117,7 +100,7 @@ function Pruh({ nazev, m, dovetek, prazdno }: { nazev: string; m: Mira | null; d
     <div className={m ? s[m.pasmo] : s.zadna}>
       <div className="mb-1.5 flex items-baseline justify-between gap-3 text-male">
         <span className="font-semibold text-inkoust">{nazev}</span>
-        <span className={m ? `font-bold ${s.slovo}` : "text-tlum"}>{m ? `závažnost ${m.slovo}, ${m.bod} z 10` : prazdno}</span>
+        <span className={m ? `font-bold ${s.slovo}` : "text-tlum"}>{m ? <><span className="lg:sr-only">závažnost </span>{m.slovo}, {m.bod} z 10</> : prazdno}</span>
       </div>
       <Stupnice bod={m?.bod ?? 0} />
       {dovetek && <p className="mt-1.5 text-drobne leading-snug text-tlum">{dovetek}</p>}
@@ -290,11 +273,9 @@ export interface PropsTabule {
   mimoradny: CelkovyStav["mimoradny"];
   /** Ke kdy jsou data na tabuli a jestli jsou stará (uvod.tsx, stariPrehledu). */
   stari: { stare: boolean; kdy: string | null };
-  /** Služby v Česku. Na telefonu hned pod mapou a tlačítky, na počítači pod celou tabulí. */
-  pod?: ReactNode;
 }
 
-export function Tabule({ d, stav, udalosti, mapa, stari, pod }: Omit<PropsTabule, "mimoradny">) {
+export function Tabule({ d, stav, udalosti, mapa, stari }: Omit<PropsTabule, "mimoradny">) {
   const [vybrano, setVybrano] = useState<Vybrano>(null);
   /* Podrobnosti se při zavírání skládají i s obsahem; bez toho by se prázdné zaklaply naráz. */
   const [posledni, setPosledni] = useState<Exclude<Vybrano, null>>("kyber");
@@ -345,99 +326,64 @@ export function Tabule({ d, stav, udalosti, mapa, stari, pod }: Omit<PropsTabule
       co: pocasi.jinde && pocasi.bod === 0 ? "" : pocasi.doplnek,
     },
   ];
-  /* Velká je oblast, ve které je v Česku aspoň střední závažnost. Klidné zabírají řádek, ne půl obrazovky. */
-  const velke = dlazdice.filter((x) => x.bod >= 4).sort((a, b) => b.bod - a.bod);
-  const male = dlazdice.filter((x) => x.bod < 4);
-  /* Od třetí velké by pravý sloupec na počítači přerostl mapu a pod ní by zůstala díra: velké se pak vejdou na dva řádky. */
-  const tesne = velke.length > 2;
   const f = fronty.find((x) => x.klic === posledni);
 
   return (
-    <section aria-labelledby="tabule-nadpis" id="dnes" className="scroll-mt-[92px]" onKeyDown={(e) => { if (e.key === "Escape" && vybrano) zavri(); }}>
-      {/*
-        Pořadí v kódu: mapa, tlačítka, oblasti, podrobnosti, služby. Na telefonu
-        jdou služby hned pod tlačítka, na počítači pod celou tabuli.
-      */}
-      <div className="relative grid gap-2 lg:grid-cols-[minmax(0,1.75fr)_minmax(0,1fr)] lg:gap-4">
-        <div className={`${s.scena} lg:col-start-1 lg:row-start-1`}>
-          <div className={`${s.verdikt} ${v.pasmo ? s[v.pasmo] : s.zadna}`}>
-            <p aria-hidden className="text-drobne font-semibold leading-tight text-tlum sm:text-male">{v.kdy}</p>
-            <h2 id="tabule-nadpis" className={`mt-1 font-bold leading-[1.06] tracking-[-0.03em] text-inkoust [text-wrap:balance] sm:mt-1.5 ${v.nadpis.length <= 24 ? "text-[28px] sm:text-[36px]" : "text-[23px] sm:text-[28px]"}`}><span className="sr-only">{v.kdy}: </span>{v.nadpis}</h2>
-            {v.udalost && (
-              <Link href={`/incident/${v.udalost.slug}/`} data-mereni="Tabule: nejvážnější událost" className="group pointer-events-auto mt-1.5 block text-male leading-snug text-inkoust [text-wrap:pretty] sm:mt-2.5 sm:text-zaklad">
-                {v.udalost.text} <span className="whitespace-nowrap font-semibold text-akcent-svetla">Podrobnosti<Ikona nazev="nahoru" velikost={11} tah={2.4} trida="ml-1 inline-block rotate-90 transition-transform group-hover:translate-x-0.5" /></span>
-              </Link>
-            )}
-            {v.mira && (
-              <div className="mt-2.5 sm:mt-4">
-                <p className="mb-1.5 flex items-baseline justify-between gap-3 text-drobne leading-tight text-tlum">
+    <section aria-labelledby="tabule-nadpis" id="dnes" className="scroll-mt-[92px] border-t border-linka pt-7 sm:pt-9" onKeyDown={(e) => { if (e.key === "Escape" && vybrano) zavri(); }}>
+      {/* Pořadí v kódu: verdikt, mapa, oblasti, podrobnosti. Na počítači je verdikt vedle mapy, ne na ní. */}
+      <div className={`relative gap-y-6 max-lg:grid lg:gap-y-10 ${MRIZKA}`}>
+        <div className={`${VLEVO} flex flex-col lg:row-start-1 lg:pr-6 ${v.pasmo ? s[v.pasmo] : s.zadna}`}>
+          <p aria-hidden className="text-male leading-tight text-tlum">{v.kdy}</p>
+          <h2 id="tabule-nadpis" className={`mt-2 font-bold leading-[1] tracking-[-0.04em] text-inkoust [text-wrap:balance] sm:mt-3 ${v.nadpis.length <= 24 ? "text-[38px] sm:text-[52px]" : "text-[30px] sm:text-[38px]"}`}><span className="sr-only">{v.kdy}: </span>{v.nadpis}</h2>
+          {v.udalost && (
+            <Link href={`/incident/${v.udalost.slug}/`} data-mereni="Tabule: nejvážnější událost" className="group mt-3 block text-zaklad leading-relaxed text-inkoust [text-wrap:pretty] sm:mt-4 sm:text-vetsi">
+              {v.udalost.text} <span className="whitespace-nowrap font-semibold text-akcent-svetla">Podrobnosti<Ikona nazev="nahoru" velikost={11} tah={2.4} trida="ml-1 inline-block rotate-90 transition-transform group-hover:translate-x-0.5" /></span>
+            </Link>
+          )}
+          {v.stupen && <p className={`mt-2 text-zaklad font-bold leading-tight ${s.slovo}`}>{v.stupen}</p>}
+          {/* Když nahoře stojí událost, co dělat už řekly pokyny nad mapou. */}
+          {!v.udalost && <p className="mt-3 text-zaklad leading-relaxed text-inkoust [text-wrap:pretty]">{v.proMe}</p>}
+          <div className="mt-5 lg:mt-auto lg:pt-6">
+            {v.mira ? (
+              <>
+                <p className="mb-2 flex max-w-none items-baseline justify-between gap-3 text-drobne leading-tight text-tlum">
                   <span aria-hidden>Naše hodnocení: <b className="whitespace-nowrap font-bold text-inkoust">{stupen}. stupeň ze {STUPNICE.length}</b></span>
-                  <Link href="/metodika/#fronty" data-mereni="Tabule: jak hodnotíme" className="odkaz pointer-events-auto relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Jak hodnotíme</Link>
+                  <Link href="/metodika/#fronty" data-mereni="Tabule: jak hodnotíme" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Jak hodnotíme</Link>
                 </p>
                 <Stupnice bod={v.mira.bod} slova popis={`Naše hodnocení závažnosti: ${v.mira.slovo}, ${stupen}. stupeň ze ${STUPNICE.length}`} />
-              </div>
+              </>
+            ) : <Legenda trida="" />}
+            {KANALY.telegram && (
+              <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} mt-6 max-lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>
             )}
-            {v.stupen && <p className={`mt-1.5 text-male font-bold leading-tight sm:text-zaklad ${s.slovo}`}>{v.stupen}</p>}
-            {/* Když nahoře stojí událost, co dělat už řekly pokyny nad mapou. */}
-            {!v.udalost && <p className="mt-2 text-male leading-snug text-inkoust [text-wrap:pretty] sm:mt-3.5 sm:text-zaklad">{v.proMe}</p>}
-            {/* Bez stupnice potřebuje mapa legendu. Na telefonu stojí nad mapou: na ní by ležela přes značky. */}
-            {!v.mira && <Legenda trida="mt-3 sm:hidden" />}
           </div>
+        </div>
+        <div className={`${s.scena} ${VPRAVO} lg:row-start-1`}>
           <div className={s.mapa}>
             <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} onVyber={vyber} fronty={fronty} />
-            <div className={s.zavoj} />
-            <div className="pointer-events-none absolute bottom-3 left-4 z-[4] space-y-1.5 text-[13px] leading-tight text-tlum sm:bottom-4 sm:left-6">
-              {!v.mira && <Legenda trida="max-sm:hidden" />}
-              <p className={`${s.cas} max-sm:hidden`}>{aktualizovano}</p>
-            </div>
+            <p className={`${s.cas} pointer-events-none absolute bottom-2.5 left-3.5 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:left-5 lg:left-auto lg:right-14`}>{aktualizovano}</p>
             <div className="absolute bottom-0 right-0 z-[4] sm:bottom-1.5 sm:right-1.5"><PauzaPohybu /></div>
           </div>
         </div>
 
-        <div className="min-w-0 max-lg:contents lg:col-start-2 lg:row-start-1 lg:flex lg:flex-col lg:gap-2.5">
-          <div className="grid min-w-0 max-lg:order-1 lg:order-last">
-            {KANALY.telegram && (
-              <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} !min-h-[50px] !gap-1.5 !px-2 whitespace-nowrap max-sm:!text-[14.5px]`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>
-            )}
-          </div>
-          <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 max-lg:order-3 max-lg:mb-2">
-            <h3 className="whitespace-nowrap text-[22px] font-bold leading-tight tracking-[-0.02em] text-inkoust lg:sr-only">Závažnost podle oblastí</h3>
-            <span className="text-[13px] leading-tight text-tlum sm:hidden">{aktualizovano}</span>
-          </div>
-          {velke.length > 0 && (
-            <ul className={`bez-stropu grid min-w-0 gap-2 max-lg:order-3 lg:flex-1 lg:auto-rows-fr lg:grid-cols-1 lg:gap-2.5 ${velke.length % 2 ? "grid-cols-1" : "grid-cols-2 max-[379px]:grid-cols-1"}`}>
-              {velke.map((x) => (
-                <li key={x.klic}>
-                  <button type="button" aria-expanded={vybrano === x.klic} aria-controls="detail-fronty" onClick={(e) => vyber(x.klic, e.currentTarget)} data-mereni={`Fronta: ${x.nazev}`} className={`${s.velka} ${tesne ? s.tesna : ""} ${x.oblasti[0].pasmo ? s[x.oblasti[0].pasmo] : s.zadna}`}>
-                    <span className="grid grid-cols-[46px_minmax(0,1fr)] items-center gap-x-3 lg:grid-cols-[54px_minmax(0,1fr)]">
-                      <span className="lg:row-span-2"><Prstenec bod={x.bod} ikona={x.ikona} /></span>
-                      <span className="pr-3 text-zaklad font-bold leading-tight tracking-[-0.01em] text-inkoust sm:text-[18px]">{x.nazev}</span>
-                      <span className="mt-2 flex flex-wrap gap-x-4 gap-y-1 max-lg:col-span-2 lg:mt-1">{x.oblasti.map((o, i) => <Oblast key={o.nazev} {...o} silne={i === 0} />)}{tesne && x.klic === "pocasi" && x.co && <span className="self-center text-drobne leading-tight text-tlum max-lg:hidden">{x.co}</span>}</span>
-                    </span>
-                    {/* Na telefonu jen míra: událost s datem stojí o kus níž v Událostech. */}
-                    {x.co && <span className={`mt-2 block text-male leading-snug text-inkoust max-sm:hidden lg:pl-[66px] ${tesne ? "lg:hidden" : ""}`}>{x.co}</span>}
-                    <Ikona nazev="nahoru" velikost={13} tah={2.2} trida="absolute right-3 top-3 rotate-90 text-tlum2 sm:right-4 sm:top-4" />
-                  </button>
-                </li>
-              ))}
-            </ul>
-          )}
-          <ul className="bez-stropu grid min-w-0 grid-cols-2 gap-2 max-lg:order-4 max-[379px]:grid-cols-1 lg:gap-2.5 [&>li:last-child:nth-child(odd)]:col-span-full">
-            {male.map((x) => (
+        <div className="min-w-0 lg:col-span-12">
+          <h3 className="sr-only">Závažnost podle oblastí</h3>
+          <ul className="bez-stropu grid grid-cols-2 gap-x-4 gap-y-4 sm:grid-cols-3 sm:gap-x-8 lg:grid-cols-6">
+            {dlazdice.map((x) => (
               <li key={x.klic}>
-                <button type="button" aria-expanded={vybrano === x.klic} aria-controls="detail-fronty" onClick={(e) => vyber(x.klic, e.currentTarget)} data-mereni={`Fronta: ${x.nazev}`} className={`${s.mala} ${x.oblasti[0].pasmo ? s[x.oblasti[0].pasmo] : s.zadna}`}>
-                  <span className="flex items-center gap-2 pr-3"><Ikona nazev={x.ikona} velikost={20} tah={1.8} trida="shrink-0 text-inkoust" /><span className="text-male font-bold leading-tight text-inkoust">{x.nazev}</span></span>
-                  <span className="mt-2 block space-y-1">
-                    {x.oblasti.map((o) => <Oblast key={o.nazev} {...o} />)}
-                    {x.klic === "pocasi" && x.co && <span className="block pl-[23px] text-[13px] leading-tight text-tlum sm:text-drobne">{x.co}</span>}
+                <button type="button" aria-expanded={vybrano === x.klic} aria-controls="detail-fronty" onClick={(e) => vyber(x.klic, e.currentTarget)} data-mereni={`Fronta: ${x.nazev}`} className={`${s.pole} ${x.oblasti[0].pasmo ? `${s[x.oblasti[0].pasmo]} ${s.hlasi}` : s.zadna}`}>
+                  <Ikona nazev={x.ikona} velikost={24} tah={1.7} trida={x.oblasti[0].pasmo ? s.slovo : "text-tlum"} />
+                  <span className="min-w-0">
+                    <span className="block text-zaklad font-bold leading-tight tracking-[-0.01em] text-inkoust">{x.nazev}</span>
+                    <span className="mt-1.5 block space-y-1 sm:mt-2 sm:space-y-1.5">{x.oblasti.map((o) => <Oblast key={o.nazev} {...o} />)}</span>
                   </span>
-                  <Ikona nazev="nahoru" velikost={12} tah={2.2} trida="absolute right-2.5 top-2.5 rotate-90 text-tlum2" />
                 </button>
               </li>
             ))}
           </ul>
+          {KANALY.telegram && <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} mt-7 w-full lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>}
         </div>
-        <div id="detail-fronty" ref={detail} className={`${s.rozbal} ${s.detail} max-lg:order-5`} data-otevreno={vybrano ? "" : undefined}>
+        <div id="detail-fronty" ref={detail} className={`${s.rozbal} ${s.detail}`} data-otevreno={vybrano ? "" : undefined}>
           <div>
             <div className="rounded-[20px] border border-linka bg-plocha p-4 sm:p-5">
               <div className="mb-3 flex items-start justify-between gap-3">
@@ -451,7 +397,6 @@ export function Tabule({ d, stav, udalosti, mapa, stari, pod }: Omit<PropsTabule
             </div>
           </div>
         </div>
-        {pod && <div className="min-w-0 max-lg:order-2 max-lg:my-10 lg:col-span-2 lg:row-start-2 lg:mt-10">{pod}</div>}
       </div>
       {/* Pro toho, kdo mapu nevidí: totéž jednou větou. Služby a opatření mají vlastní část hned pod tabulí. */}
       {fronty.some((x) => x.okoli) && <p className="sr-only">Jinde v Evropě máme doložené události v těchto oblastech: {vycet(fronty.filter((x) => x.okoli).map((x) => `${x.nazev.toLowerCase()} (závažnost ${x.okoli!.slovo})`))}.</p>}
