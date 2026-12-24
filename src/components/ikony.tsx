@@ -11,7 +11,7 @@ export type NazevIkony =
   | "dron" | "kabel" | "kyber" | "vystraha" | "oko" | "rozvodna" | "terc"
   | "osa" | "graf" | "kniha" | "zebrik" | "hodiny"
   | "nahoru" | "dolu" | "fajfka" | "krizek"
-  | "uzivatel" | "zvonek" | "kava" | "telefon" | "sirena" | "zamek" | "srdce" | "menu" | "instalace" | "odeslat"
+  | "uzivatel" | "zvonek" | "kava" | "telefon" | "sirena" | "radiace" | "latka" | "zamek" | "srdce" | "menu" | "instalace" | "odeslat"
   | "info" | "plus" | "minus" | "vykricnik" | "otaznik" | "mapa" | "lupa" | "rss"
   | "obalka" | "bublina"
   | "voda" | "plamen" | "svetlo" | "jidlo" | "snih" | "pizza"
@@ -62,6 +62,8 @@ const TVARY: Record<NazevIkony, string> = {
   zvonek: "M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z M10 20.5a2 2 0 0 0 4 0",
   kava: "M4.5 8.5h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z M16.5 10h1.5a2.5 2.5 0 0 1 0 5h-1.5 M8 3.5v2 M11 3.5v2 M14 3.5v2",
   telefon: "M8 2.5h8a1.5 1.5 0 0 1 1.5 1.5v16A1.5 1.5 0 0 1 16 21.5H8A1.5 1.5 0 0 1 6.5 20V4A1.5 1.5 0 0 1 8 2.5z M10.5 18.5h3",
+  radiace: "M8.0 12.0 L2.5 12.0 A9.5 9.5 0 0 1 7.3 3.8 L10.0 8.5 A4 4 0 0 0 8.0 12.0z M14.0 8.5 L16.8 3.8 A9.5 9.5 0 0 1 21.5 12.0 L16.0 12.0 A4 4 0 0 0 14.0 8.5z M14.0 15.5 L16.8 20.2 A9.5 9.5 0 0 1 7.3 20.2 L10.0 15.5 A4 4 0 0 0 14.0 15.5z M12 12h.01",
+  latka: "M9 3h6 M10.3 3v6L5 18.4A1.7 1.7 0 0 0 6.5 21h11a1.7 1.7 0 0 0 1.5-2.6L13.7 9V3 M7.6 14.5h8.8",
   sirena: "M6.5 17V11a5.5 5.5 0 0 1 11 0v6 M4 17h16v3.5H4z M12 2.5v2 M4.5 5.5 6 7 M19.5 5.5 18 7",
   zamek: "M6.5 10.5h11v10h-11z M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3 M12 14.5v2.5",
   srdce: "M12 20.5S3.5 15.4 3.5 9.3A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 8.5 2.3c0 6.1-8.5 11.2-8.5 11.2z",

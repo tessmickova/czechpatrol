@@ -184,7 +184,7 @@
 .situaceIkona { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; color: var(--color-inkoust); background: var(--color-plocha); transition: background-color 0.2s ease, color 0.2s ease; }
 .situace:hover { color: var(--color-inkoust); }
 .situace:hover .situaceIkona { background: var(--color-plocha2); }
-/* Vybraná je světlá, ne červená: plná červená je na obrazovce jen u 112. */
+/* Vybraná je světlá, ne červená: červená patří jen opravdové výzvě. */
 .situace[aria-pressed="true"] { color: var(--color-inkoust); }
 .situace[aria-pressed="true"] .situaceIkona { color: var(--color-papir); background: var(--color-inkoust); }
 

@@ -31,7 +31,7 @@ Z toho plyne jedno pravidlo: **stav se ukazuje, text ho jen doplňuje.**
 | Co je v Česku nejvážnější a jak to je teď? | **verdikt**: událost, kdy se stala, současný stav | nejzávažnější doložená událost za 14 dní |
 | Jak moc? | **stupnice** o čtyřech dílech: nízká, střední, vysoká, vážná; „Naše hodnocení: 3. stupeň ze 4“ | závažnost té události |
 | Kde dalšího se něco děje? | **mapa**: vlajka a jméno země, ikona oblasti, barva míry | doložené události za 14 dní |
-| Co mám udělat? | **úplně nahoře**: čtyři tísňová čísla a kroky podle situace | pokyny úřadů (`src/lib/pokyny.ts`) |
+| Co mám udělat? | **úplně nahoře**: kroky podle situace | pokyny úřadů (`src/lib/pokyny.ts`) |
 | Funguje elektřina, palivo, banky? | **ikony služeb** hned pod tabulí | hlášení úřadů a provozovatelů |
 
 Teprve potom události, návody a zbytek. Co na žádnou otázku neodpovídá, na úvod
@@ -43,8 +43,8 @@ nepatří.
 
 ```
  pruhy (jen když platí)   starý přehled · vyhlášené opatření · mimořádný signál
- CO DĚLAT                 112 · 150 · 155 · 158
-                          osm situací jako ikony, u vybrané 3–4 kroky a zdroj
+ CO DĚLAT                 dvanáct situací jako ikony, u vybrané 3–4 kroky a zdroj
+                          pod nimi kdy volat a tiše 112 · 150 · 155 · 158
  DALŠÍ TIPY               čtyři věty Mám/Vím · aktuální tipy · další situace
  TABULE                   verdikt a mapa | oblasti (na telefonu pod sebou)
  SLUŽBY | OPATŘENÍ STÁTU  ikony
@@ -60,6 +60,10 @@ billboardu, žádná zbytečná slova, kompaktně, ale ne natěsnaně.
 **Pokyny a tipy se nemíchají.** V pokynech stojí jen to, co říká úřad, zkráceně
 a s odkazem hned pod kroky; krok má jednu krátkou větu a nejvýš pár slov k tomu.
 Nová situace potřebuje úřední zdroj, jinak patří do tipů. Tipy říkají, že je vybírá AI.
+
+**K volání nevyzýváme.** Tísňové linky mají v krizi zůstat volné: čísla stojí až pod
+kroky, bez červené plochy, a vedle nich, kdy volat a kdy ne. Situace myslí hlavně na
+mimořádné události v bezpečnosti Česka, výpadky jdou až po nich.
 
 Zprávy mají na úvodu **jediné místo**, seznam Události.
 
