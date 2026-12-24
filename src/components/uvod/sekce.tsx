@@ -6,15 +6,15 @@ import type { ReactNode } from "react";
   a zajímavější rozložení“. Obsah stojí v dlaždicích (Dlazdice, styl `.app`),
   nadpis nad nimi, akce vpravo na jeho lince.
 */
-export const NADPIS = "text-[28px] font-bold leading-[1.06] tracking-[-0.035em] text-inkoust sm:text-[34px]";
+export const NADPIS = "text-[23px] font-bold leading-[1.08] tracking-[-0.03em] text-inkoust sm:text-[27px]";
 
 /** Nadpis části: vlevo název a nejvýš jedna věta, vpravo akce. */
 export function Hlava({ id, nadpis, veta, akce }: { id: string; nadpis: ReactNode; veta?: ReactNode; akce?: ReactNode }) {
   return (
-    <div className="mb-4 flex flex-wrap items-end justify-between gap-x-8 gap-y-3 sm:mb-5">
+    <div className="mb-3 flex flex-wrap items-end justify-between gap-x-8 gap-y-2 sm:mb-3.5">
       <div className="min-w-0">
         <h2 id={id} className={NADPIS}>{nadpis}</h2>
-        {veta && <p className="mt-1.5 max-w-[80ch]! text-male leading-snug text-tlum">{veta}</p>}
+        {veta && <p className="mt-1 max-w-[80ch]! text-drobne leading-snug text-tlum">{veta}</p>}
       </div>
       {akce && <div className="max-sm:hidden">{akce}</div>}
     </div>

@@ -18,12 +18,12 @@ const CILE: { kam: string; pikto: NazevPiktogramu; nazev: string; popis: string 
 export function KamDal() {
   return (
     <Sekce id="kam-dal" nadpis="Kam dál">
-      <ul className="bez-stropu grid grid-cols-2 gap-2.5 sm:grid-cols-4 sm:gap-3 lg:grid-cols-2 lg:gap-4">
+      <ul className="bez-stropu grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
         {CILE.map((c) => (
           <li key={c.kam}>
-            <Link href={c.kam} title={c.popis} data-mereni={`Kam dál: ${c.nazev}`} className={s.app}>
-              <Piktogram nazev={c.pikto} trida={s.stredni} />
-              <span className="text-male font-bold leading-[1.18] tracking-[-0.01em] [text-wrap:balance] sm:text-zaklad">{c.nazev}</span>
+            <Link href={c.kam} title={c.popis} data-mereni={`Kam dál: ${c.nazev}`} className={`${s.app} ${s.radek}`}>
+              <Piktogram nazev={c.pikto} trida={s.maly} />
+              <span className="text-male font-bold leading-[1.18] tracking-[-0.01em] [text-wrap:balance]">{c.nazev}</span>
             </Link>
           </li>
         ))}

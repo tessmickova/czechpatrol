@@ -115,22 +115,28 @@
 */
 .app {
   --pod: var(--color-plocha);
-  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
-  width: 100%; height: 100%; min-height: 44px; padding: 18px 10px 16px; text-align: center; color: var(--color-inkoust);
-  background: var(--pod); border-radius: 24px; box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.07);
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; height: 100%; min-height: 44px; padding: 10px 6px; text-align: center; color: var(--color-inkoust);
+  background: var(--pod); border-radius: 18px; box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.07);
   transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.18s ease;
 }
 :root[data-motiv="svetly"] .app { box-shadow: 0 1px 2px rgb(20 20 15 / 0.08), 0 8px 22px rgb(20 20 15 / 0.05); }
 .app:hover { --pod: var(--color-plocha2); transform: translate3d(0, -3px, 0); }
 .app:active { transform: scale(0.96); }
 .app[aria-expanded="true"] { box-shadow: inset 0 0 0 2.5px var(--color-inkoust); }
-.velky { flex: none; width: 54px; height: 54px; }
-.stredni { flex: none; width: 48px; height: 48px; }
+.velky { flex: none; width: 40px; height: 40px; }
+.stredni { flex: none; width: 44px; height: 44px; }
+.maly { flex: none; width: 36px; height: 36px; }
+/* Na šířku: monitoring a rozcestník, ať na obrazovce zbude místo pro mapu a zprávy (24. 12. 2026). */
+.radek { flex-direction: row; justify-content: flex-start; gap: 11px; min-height: 60px; padding: 9px 12px; text-align: left; }
+.radek.hlasi::after { left: 0; bottom: 50%; width: 4px; height: 30px; margin: 0 0 -15px; border-radius: 0 4px 4px 0; }
+.zivy { min-height: 48px; padding-block: 5px; }
+.radek .odznak { position: static; margin-left: auto; flex: none; }
 /* Situace: čtverec, na počítači s velkým piktogramem. Vybraná má barvu plakátu, aby bylo vidět, co patří k sobě. */
-.situace { min-height: 118px; }
+.situace { min-height: 90px; }
 .situace[aria-pressed="true"] { --pod: var(--color-inkoust); --pikto: #c1272d; color: var(--color-papir); }
 :root[data-motiv="svetly"] .situace[aria-pressed="true"] { --pikto: #f0565d; }
-.zasoba { min-height: 168px; padding-top: 34px; }
+.zasoba { min-height: 132px; padding-top: 22px; }
 .zasoba[aria-pressed="true"] { --pikto: var(--color-klid); box-shadow: inset 0 0 0 2.5px var(--color-klid); }
 .fajfka { position: absolute; right: 12px; top: 12px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--color-linka); color: #fff; }
 .zasoba[aria-pressed="true"] .fajfka { background: var(--color-klid); border-color: transparent; }
@@ -144,9 +150,9 @@
 /* Odznak v rohu, jak ho zná každý z telefonu: tady na něco koukněte. */
 .odznak { position: absolute; right: 12px; top: 12px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 15px; font-weight: 800; line-height: 1; color: #14140f; background: var(--b); }
 :root[data-motiv="svetly"] .odznak { color: #fff; }
-.znak { --pod: var(--color-plocha); --pikto: var(--b); display: grid; place-items: center; flex: none; width: 52px; height: 52px; border-radius: 16px; color: var(--color-inkoust); background: var(--pod); }
-@media (min-width: 640px) { .velky { width: 72px; height: 72px; } .stredni { width: 56px; height: 56px; } .situace { min-height: 164px; } .app { gap: 14px; border-radius: 28px; } .zasoba { min-height: 214px; } }
-@media (min-width: 1024px) { .velky { width: 84px; height: 84px; } .situace { min-height: 207px; } .stredni { width: 60px; height: 60px; } }
+.znak { --pod: var(--color-plocha); --pikto: var(--b); display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 13px; color: var(--color-inkoust); background: var(--pod); }
+@media (min-width: 640px) { .app { border-radius: 20px; } .oblast { padding-block: 14px; } }
+@media (min-width: 1024px) { .velky { width: 60px; height: 60px; } .situace { min-height: 145px; gap: 10px; } }
 .slovo { color: color-mix(in srgb, var(--b) 74%, var(--color-inkoust)); }
 :root[data-motiv="svetly"] .slovo { color: var(--b); }
 
@@ -177,13 +183,12 @@
   --color-papir: #14140f; --color-plocha: #14140f; --color-plocha2: #2a2a26; --color-inkoust: #fffefb; --color-tlum: #c9c6bd; --color-tlum2: #a9a69d; --color-linka: rgb(255 255 255 / 0.2);
   --color-akcent: #f0565d; --color-akcent-svetla: #f2848a; --color-klid: #4f9a74; --color-pozor: #c9a352;
 }
-@media (min-width: 640px) { .plakat { padding: 30px 30px 10px; border-radius: 28px; } }
-@media (min-width: 1024px) { .plakat { min-height: 653px; } }
+@media (min-width: 640px) { .plakat { padding: 22px 24px 4px; } }
+@media (min-width: 1024px) { .plakat { min-height: 460px; } }
 .plakat { scroll-margin-top: 92px; }
 /* Krok: piktogram a na něm pořadí jako odznak. */
-.krok { --pod: var(--color-plocha2); position: relative; display: grid; place-items: center; flex: none; width: 68px; height: 68px; border-radius: 20px; color: var(--color-inkoust); background: var(--pod); }
-.cislo { position: absolute; left: -7px; top: -7px; display: grid; place-items: center; width: 27px; height: 27px; border-radius: 50%; font-size: 15px; font-weight: 800; line-height: 1; color: var(--color-papir); background: var(--color-akcent); box-shadow: 0 0 0 3px var(--color-papir); }
-@media (min-width: 640px) { .krok { width: 76px; height: 76px; border-radius: 22px; } }
+.krok { --pod: var(--color-plocha2); position: relative; display: grid; place-items: center; flex: none; width: 50px; height: 50px; border-radius: 15px; color: var(--color-inkoust); background: var(--pod); }
+.cislo { position: absolute; left: -7px; top: -6px; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; font-size: 13px; font-weight: 800; line-height: 1; color: var(--color-papir); background: var(--color-akcent); box-shadow: 0 0 0 3px var(--color-papir); }
 
 /* ---------- filtry událostí ---------- */
 .filtr { display: inline-flex; flex: none; align-items: center; gap: 9px; min-height: 44px; padding-inline: 16px; white-space: nowrap; font-size: 15px; font-weight: 600; color: var(--color-tlum); border: 1px solid var(--color-linka); border-radius: 999px; transition: color 0.15s ease; }

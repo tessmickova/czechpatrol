@@ -43,16 +43,17 @@ nepatří.
 
 ```
  pruhy (jen když platí)   starý přehled · vyhlášené opatření · mimořádný signál
- CO DĚLAT, KDYŽ SE NĚCO STANE          (největší nadpis na webu)
+ PRÁVĚ TEĎ                mapa · zprávy · služby · počasí, každé se svým stavem
+ CO DĚLAT, KDYŽ SE NĚCO STANE
  12 dlaždic s piktogramem | PLAKÁT: název, 3–4 kroky s piktogramem, zdroj
  kdy volat a kdy ne       | 112 · 150 · 155 · 158
  ------------------------------------------------------------------
- BUĎTE PŘIPRAVENI         kolik už mám · čtyři zásoby k odškrtnutí · tipy
  VERDIKT, hodnocení       | MAPA
  šest dlaždic: závažnost podle oblastí
  ÚŘEDNÍ VÝSTRAHY          | jen když platí
- SLUŽBY V ČESKU, 8 dlaždic              | OPATŘENÍ STÁTU, 4 dlaždice
- UDÁLOSTI, filtry a seznam              | PODVODY · KAM DÁL
+ UDÁLOSTI, filtry a seznam              | SLUŽBY · OPATŘENÍ STÁTU · PODVODY
+ BUĎTE PŘIPRAVENI         kolik už mám · čtyři zásoby k odškrtnutí · tipy
+ KAM DÁL                  čtyři odkazy
 ```
 
 **Domovská obrazovka tabletu** (24. 12. 2026, provozovatelka: „větší piktogramy
@@ -70,9 +71,14 @@ a spíše uspořádané jako na tabletu, praktičtější a zajímavější rozl
 - odškrtnuté zásoby sdílejí úložiště se seznamy na `/odolnost/` (`seznamy-mam.ts`)
   a neopouštějí zařízení. Počítadlo netvrdí, že je domácnost připravená,
 - verdikt stojí vedle mapy, ne na ní.
+- **pokyny nesmí zakrýt zbytek webu** (24. 12. 2026, provozovatelka: „zmenši to celkově,
+  nesmí zapadnout mapa, monitoring a zprávy, které očišťujeme od politiky“). Mapa začíná
+  na počítači do 900 px a na telefonu do 1300 px od začátku stránky; co by ji odsunulo, jde pod ni,
+- monitoring a rozcestník mají dlaždice na šířku (`.radek`), aby se vešly vedle událostí,
+- řádek Právě teď nic nového netvrdí, jen opakuje stav části, na kterou vede.
 
 Zadání provozovatelky z 24. 12. 2026: nahoře, co dělat, když se něco stane
-(konkrétní pokyny úřadů), potom další tipy, pod tím mapa a zbytek. Body jako na
+(konkrétní pokyny úřadů), pod tím mapa a zbytek; tipy od téhož dne až pod zprávami. Body jako na
 billboardu, žádná zbytečná slova, kompaktně, ale ne natěsnaně.
 
 **Pokyny a tipy se nemíchají.** V pokynech stojí jen to, co říká úřad, zkráceně

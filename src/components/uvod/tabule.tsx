@@ -334,10 +334,10 @@ export function Tabule({ d, stav, udalosti, mapa, stari }: Omit<PropsTabule, "mi
   return (
     <section aria-labelledby="tabule-nadpis" id="dnes" className="scroll-mt-[92px]" onKeyDown={(e) => { if (e.key === "Escape" && vybrano) zavri(); }}>
       {/* Pořadí v kódu: verdikt, mapa, oblasti, podrobnosti. Na počítači je verdikt vedle mapy, ne na ní. */}
-      <div className={`relative gap-y-3 max-lg:grid sm:gap-y-4 lg:grid lg:grid-cols-12 lg:gap-x-4`}>
+      <div className={`relative gap-y-3 max-lg:grid lg:grid lg:grid-cols-12 lg:gap-x-4`}>
         <div className={`min-w-0 lg:col-span-4 flex flex-col lg:row-start-1 lg:pr-8 ${v.pasmo ? s[v.pasmo] : s.zadna}`}>
           <p aria-hidden className="text-male leading-tight text-tlum">{v.kdy}</p>
-          <h2 id="tabule-nadpis" className={`mt-2 font-bold leading-[1] tracking-[-0.04em] text-inkoust [text-wrap:balance] sm:mt-3 ${v.nadpis.length <= 24 ? "text-[38px] sm:text-[52px]" : "text-[30px] sm:text-[38px]"}`}><span className="sr-only">{v.kdy}: </span>{v.nadpis}</h2>
+          <h2 id="tabule-nadpis" className={`mt-2 font-bold leading-[1] tracking-[-0.04em] text-inkoust [text-wrap:balance] sm:mt-3 ${v.nadpis.length <= 24 ? "text-[32px] sm:text-[44px]" : "text-[27px] sm:text-[34px]"}`}><span className="sr-only">{v.kdy}: </span>{v.nadpis}</h2>
           {v.udalost && (
             <Link href={`/incident/${v.udalost.slug}/`} data-mereni="Tabule: nejvážnější událost" className="group mt-3 block text-zaklad leading-relaxed text-inkoust [text-wrap:pretty] sm:mt-4 sm:text-vetsi">
               {v.udalost.text} <span className="whitespace-nowrap font-semibold text-akcent-svetla">Podrobnosti<Ikona nazev="nahoru" velikost={11} tah={2.4} trida="ml-1 inline-block rotate-90 transition-transform group-hover:translate-x-0.5" /></span>
@@ -371,23 +371,23 @@ export function Tabule({ d, stav, udalosti, mapa, stari }: Omit<PropsTabule, "mi
 
         <div className="min-w-0 lg:col-span-12">
           <h3 className="sr-only">Závažnost podle oblastí</h3>
-          <ul className="bez-stropu grid grid-cols-2 gap-2.5 sm:grid-cols-3 sm:gap-3 lg:grid-cols-6 lg:gap-4">
+          <ul className="bez-stropu grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-6">
             {dlazdice.map((x) => {
               const pasmo = x.oblasti[0].pasmo;
               return (
                 <li key={x.klic}>
                   <button type="button" aria-expanded={vybrano === x.klic} aria-controls="detail-fronty" onClick={(e) => vyber(x.klic, e.currentTarget)} data-mereni={`Fronta: ${x.nazev}`} className={`${s.app} ${s.oblast} ${pasmo ? `${s[pasmo]} ${s.hlasi}` : `${s.zadna} ${s.klidna}`}`}>
-                    <Piktogram nazev={PIKTO_OBLASTI[x.klic]} trida={s.stredni} />
+                    <Piktogram nazev={PIKTO_OBLASTI[x.klic]} trida={s.maly} />
                     <span className="min-w-0 max-w-full">
-                      <span className="block text-male font-bold leading-tight tracking-[-0.01em] text-inkoust sm:text-zaklad">{x.nazev}</span>
-                      <span className="mt-1.5 block space-y-1">{x.oblasti.map((o) => <Oblast key={o.nazev} {...o} />)}</span>
+                      <span className="block text-male font-bold leading-tight tracking-[-0.01em] text-inkoust">{x.nazev}</span>
+                      <span className="mt-1 block space-y-0.5">{x.oblasti.map((o) => <Oblast key={o.nazev} {...o} />)}</span>
                     </span>
                   </button>
                 </li>
               );
             })}
           </ul>
-          {KANALY.telegram && <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} mt-7 w-full lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>}
+          {KANALY.telegram && <a href={KANALY.telegram} target="_blank" rel="nofollow noopener noreferrer" data-mereni="Odebírat na Telegramu (úvod)" data-zapojeni="telegram" className={`${TLACITKO_OBRYS} mt-3 w-full lg:hidden`}><Ikona nazev="zvonek" velikost={16} tah={2.1} />Odebírat na Telegramu</a>}
         </div>
         <div id="detail-fronty" ref={detail} className={`${s.rozbal} ${s.detail}`} data-otevreno={vybrano ? "" : undefined}>
           <div>

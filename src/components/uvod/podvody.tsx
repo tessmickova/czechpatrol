@@ -21,12 +21,12 @@ export function BoxPodvodu({ internet, manipulace, ted }: { internet?: SouhrnInt
   const den = (iso: string) => denPraha(iso, ted);
   return (
     <Sekce id="podvody" nadpis="Pozor na podvody">
-      <div className="@container rounded-[24px] bg-plocha p-5">
-        <ul className="bez-stropu grid gap-4 @2xl:grid-cols-3 @2xl:gap-6">
+      <div className="@container rounded-[20px] bg-plocha p-4">
+        <ul className="bez-stropu grid gap-3 @2xl:grid-cols-3 @2xl:gap-6">
           {TIPY_KYBER.map((t, i) => (
-            <li key={t} className="flex items-center gap-4">
-              <Piktogram nazev={PIKTO[i]} trida="h-12 w-12 shrink-0 text-inkoust" />
-              <span className="min-w-0 text-male font-semibold leading-snug text-inkoust">{t}</span>
+            <li key={t} className="flex items-center gap-3">
+              <Piktogram nazev={PIKTO[i]} trida="h-9 w-9 shrink-0 text-inkoust" />
+              <span className="min-w-0 text-drobne font-semibold leading-snug text-inkoust">{t}</span>
             </li>
           ))}
         </ul>
@@ -36,7 +36,7 @@ export function BoxPodvodu({ internet, manipulace, ted }: { internet?: SouhrnInt
             {manipulace && <Radek kam={`/manipulace/#${manipulace.slug}`} nazev={manipulace.nazev} popis={`rozbor manipulace, odhaleno ${den(manipulace.odhaleno)}`} mereni="Podvody: manipulace" />}
           </Radky>
         )}
-        <Link href="/typy-utoku/#podvod" data-mereni="Podvody: jak poznat" className={`${TLACITKO_OBRYS} mt-5 w-full`}>Jak podvod poznat</Link>
+        <Link href="/typy-utoku/#podvod" data-mereni="Podvody: jak poznat" className={`${TLACITKO_OBRYS} mt-4 w-full`}>Jak podvod poznat</Link>
       </div>
     </Sekce>
   );
