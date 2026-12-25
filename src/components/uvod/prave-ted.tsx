@@ -4,7 +4,7 @@ import { useMemo, type CSSProperties } from "react";
 import { kdyKratce } from "@/lib/cas";
 import type { MapaUvodu } from "@/lib/uvod/data-uvodu";
 import { zemeNaMape, type UdalostFronty } from "@/lib/uvod/fronty";
-import { slovoNovych } from "@/lib/uvod/nove";
+import { slovoNovych, type VyberNovych } from "@/lib/uvod/nove";
 import type { StavTabule } from "@/lib/uvod/stav-tabule";
 import { ODKAZ_CHMI } from "@/lib/uvod/vystrahy";
 import { ROZLOZENI_TELEFON, vyrezMapy } from "@/lib/uvod/vyrez";
@@ -63,7 +63,7 @@ export function PraveTed({ ted, tabule, sluzby, zpravy }: { ted: number; tabule:
 }
 
 /** Poslední řada dlaždic u pokynů: odkazy na zbytek stránky ve stejném tvaru jako situace. */
-export function DalsiDlazdice({ ted, nove, dulezite, sluzby, mapa, udalosti }: { ted: number; nove: number; dulezite: number; sluzby: number; mapa: MapaUvodu; udalosti: UdalostFronty[] }) {
+export function DalsiDlazdice({ ted, nove, dulezite, sluzby, mapa, udalosti, onNove }: { onNove: (v: VyberNovych | null) => void; ted: number; nove: number; dulezite: number; sluzby: number; mapa: MapaUvodu; udalosti: UdalostFronty[] }) {
   const cile: { kam: string; pikto: NazevPiktogramu | null; nazev: string; n: number; popis?: string }[] = [
     { kam: "#dnes", pikto: null, nazev: "Mapa dění", n: nove, popis: `${nove} ${slovoNovych(nove)} za 24 hodin` },
     { kam: "#udalosti", pikto: "dulezite", nazev: "Důležité zprávy", n: dulezite, popis: `${dulezite} ${slovoNovych(dulezite)} za 24 hodin` },
@@ -74,7 +74,7 @@ export function DalsiDlazdice({ ted, nove, dulezite, sluzby, mapa, udalosti }: {
     <ul aria-label="Co se děje a jak se připravit" className="bez-stropu mt-2 grid grid-cols-4 gap-2 sm:mt-3 sm:gap-3">
       {cile.map((c) => (
         <li key={c.kam}>
-          <a href={c.kam} data-mereni={`Dlaždice: ${c.nazev}`} className={`${s.app} ${s.situace} ${s.odkazova} ${c.pikto ? "" : s.dlazdiceMapa}`}>
+          <a href={c.kam} onClick={c.kam === "#udalosti" ? () => onNove(c.n > 0 ? "dulezite" : null) : undefined} data-mereni={`Dlaždice: ${c.nazev}`} className={`${s.app} ${s.situace} ${s.odkazova} ${c.pikto ? "" : s.dlazdiceMapa}`}>
             {c.pikto ? <Piktogram nazev={c.pikto} trida={s.velky} /> : <MiniMapa mapa={mapa} udalosti={udalosti} ted={ted} trida={s.miniPozadi} />}
             <span className="text-[13px] font-bold leading-[1.15] tracking-[-0.015em] lg:text-[15px]">{c.nazev}{c.n > 0 && <span className="sr-only">, {c.popis}</span>}</span>
             <Pocet n={c.n} />

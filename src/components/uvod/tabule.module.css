@@ -184,9 +184,12 @@
 .odpoved > span { display: block; font-weight: 600; color: var(--color-tlum); }
 .odpoved > b { display: block; margin: 3px 0 4px; font-size: 24px; line-height: 1.1; letter-spacing: -0.03em; }
 /* Totéž na velké mapě, tam i se slovy. */
-.novych { position: absolute; left: 12px; top: 12px; z-index: 4; display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px 5px 5px; border-radius: 999px; font-size: 13px; font-weight: 600; line-height: 1.2; color: var(--color-inkoust); background: var(--color-plocha); box-shadow: 0 0 0 1px var(--color-linka); pointer-events: none; }
+.novych { position: absolute; left: 12px; top: 12px; z-index: 4; display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px 5px 5px; border-radius: 999px; font-size: 13px; font-weight: 600; line-height: 1.2; color: var(--color-inkoust); background: var(--color-plocha); box-shadow: 0 0 0 1px var(--color-linka); transition: background-color 0.18s ease; }
+.novych:hover { background: var(--color-plocha2); }
+/* Dotyk 44 px. */
+.novych::after { content: ""; position: absolute; inset: -5px; }
 /* Na malé mapě by štítek zakryl značky zemí, stojí nad ní. */
-@media (max-width: 639px) { .novych { position: static; width: fit-content; margin: 10px; } }
+@media (max-width: 639px) { .novych { position: relative; left: 0; top: 0; width: fit-content; margin: 10px; } }
 .pocetVRadku { display: grid; place-items: center; min-width: 24px; height: 24px; padding: 0 6px; border-radius: 999px; font-size: 14px; font-weight: 800; font-variant-numeric: tabular-nums; color: #fff; background: #c1272d; }
 /* Cesta k pokynům: v nouzi ji nikdo nesmí hledat. */
 .app.cervena { --pod: #c1272d; --pikto: #ffc9c4; color: #fff; background: #c1272d; box-shadow: none; }

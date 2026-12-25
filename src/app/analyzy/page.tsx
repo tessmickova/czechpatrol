@@ -6,6 +6,7 @@ import { CislaKdeKdo, TypyUdalosti } from "@/components/cisla-kde-kdo";
 import { hybridniTlak, incidenty, kampane, tydny } from "@/lib/data";
 import { sklon } from "@/components/zeme";
 import { radkyTabulkyZemi } from "@/components/tabulka-zemi-data";
+import { HlaseniAnalyza } from "@/components/hlaseni-analyza";
 import { CoDal, OdberRadek } from "@/components/co-dal";
 import { proPocty } from "@/lib/odlehci";
 import { prehledTypu } from "@/components/typy-utoku-prehled";
@@ -91,6 +92,7 @@ export default function Analyzy() {
       <div className="mt-12 space-y-14 sm:mt-16 sm:space-y-20">
         <TypyUdalosti tlakEvropa={hybridniTlak()} tabulka={radkyTabulkyZemi()} />
         <CislaKdeKdo vse={incidenty().map(proPocty)} kampane={kampane()} ted={Date.now()} />
+        <HlaseniAnalyza />
       </div>
 
       <div className="mt-14 border-t border-linka pt-12 sm:mt-20 sm:pt-14">

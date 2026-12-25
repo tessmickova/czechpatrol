@@ -177,6 +177,20 @@ Vlajka říká, **kde** se to stalo, dřív než si to člověk přečte. Je to 
   vlajka v úzké dlaždici.
 - Vlajka EU na webu není. Žádná vlajka neznamená „kdo za tím stojí“.
 
+### Čísla
+
+Každé číslo jde rozkliknout a ukáže přesně to, co počítá (provozovatelka, 24. 12.
+2026): „nové události za 24 hodin“ u mapy, kolečko u Důležitých zpráv a počet od
+minulé návštěvy přepnou seznam událostí na „Nové“. Pravidlo je v `src/lib/uvod/nove.ts`.
+
+### Hlášení lidí
+
+Jako ve Waze (provozovatelka, 25. 12. 2026): potíž nahlásí jeden, **potvrdí ji
+ostatní**. Hlásí se okres a jedna ze tří potíží, před odesláním se web zeptá a hlas
+jde vzít zpět. Lidem z téhož kraje se pod mapou ukáže otázka, vždy jen jedna. Na
+mapu krajů a do analýz jde hlášení až se třemi hlasy z různých sítí; dvě „ne“ zavřou
+vtip, po třech hodinách bez hlasu zhasne samo. Pravidla: `api/src/hlaseni.ts`.
+
 ### Telefon
 
 Pořadí určila provozovatelka (24. 12. 2026): **mapa, řádek s nejvážnější zprávou,

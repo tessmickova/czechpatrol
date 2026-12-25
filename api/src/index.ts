@@ -22,6 +22,7 @@ import * as partneri from "./partneri";
 import * as mereni from "./mereni";
 import * as zebricek from "./zebricek";
 import * as push from "./push";
+import * as hlaseni from "./hlaseni";
 import * as soucty from "./soucty";
 import { synchronizuj, uklid } from "./synchronizace";
 import { nastavWebhook, webhook } from "./telegram";
@@ -80,6 +81,12 @@ const CESTY: [string, RegExp, Obsluha][] = [
   }],
 
   // Upozornění do telefonu (Web Push): bez účtu; rozesílá jen rozhlas s podpisem.
+  // Hlášení lidí s potvrzením ostatních; bez účtu, jen z Česka.
+  ["GET", /^\/hlaseni$/, (_r, env) => hlaseni.prehled(env)],
+  ["GET", /^\/hlaseni\/analyza$/, (_r, env) => hlaseni.analyza(env)],
+  ["POST", /^\/hlaseni$/, (req, env) => hlaseni.nahlas(env, req)],
+  ["POST", /^\/hlaseni\/hlas$/, (req, env) => hlaseni.hlasuj(env, req)],
+  ["POST", /^\/hlaseni\/zpet$/, (req, env) => hlaseni.vezmiZpet(env, req)],
   ["GET", /^\/soucty$/, (_r, env) => soucty.prehled(env)],
   ["POST", /^\/soucty$/, (req, env) => soucty.prijmi(env, req)],
   ["GET", /^\/push\/klic$/, (_r, env) => push.verejnyKlic(env)],
