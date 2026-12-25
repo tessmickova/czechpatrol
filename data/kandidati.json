@@ -1410,6 +1410,40 @@
     }
   },
   {
+    "id": "k-f844bd3bd33d32fe",
+    "zachyceno": "2026-12-25T15:33:10.494Z",
+    "publikovano": "2026-12-25T14:55:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069440/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Finnish Air Force chief: Missile was shot down because it was heading towards arms depot",
+    "titulekPuvodni": "Finnish Air Force chief: Missile was shot down because it was heading towards arms depot",
+    "shrnuti": "Finnish Air Force chief Timo Herranen has said a Russian missile was shot down after its flight path showed it was heading directly towards an arms depot in Haapajärvi.",
+    "kodZeme": "FI",
+    "zeme": "Finsko",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "shot down",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Finland shot down Russian missile to protect arms depot, Air Force chief says | Ukrainska Pravda\nTimo Herranen. Photo: Getty Images\nFinnish Air Force Commander Major General Timo Herranen has said that the decision to shoot down the missile that violated the country's airspace was made because it was heading directly towards an arms depot.\nSource: Herranen at a press conference on 25 December, as quoted by Finnish public service media company Yle and reported by European Pravda\nDetails: Herranen said that the missile was obscured by clouds and, in an exceptional move, was shot down without visual identification.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThis was done because it was heading towards an area where it could pose real danger, he explained.\n\"The missile's flight path went directly from the Lake Ladoga area all the way to the arms depot in Haapajärvi,\" the commander noted.\nMeanwhile, the Finnish Border Guard maintains that Russia sent the missile into Finnish territory unintentionally.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced reporters, and translated and edited by…",
+      "stazeno": "2026-12-25T15:33:10.648Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-a697d524f6da7ed0",
     "zachyceno": "2026-12-25T15:03:02.308Z",
     "publikovano": "2026-12-25T14:42:36.000Z",
@@ -10495,40 +10529,6 @@
       "stazeno": "2026-12-22T09:32:50.819Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-f4422241a4f3603c",
-    "zachyceno": "2026-12-22T09:32:50.692Z",
-    "publikovano": "2026-12-22T09:04:28.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/22/european-defense-companies-step-up-security-amid-threats-from-russia",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "European defense companies step up security amid threats from Russia",
-    "titulekPuvodni": "European defense companies step up security amid threats from Russia",
-    "shrnuti": "European defense companies that supply equipment to Ukraine are tightening security after local intelligence services warned of a growing threat of sabotage from Russia, Reuters reported, citing interviews with representatives from more than 20 companies in nine countries.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotage",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "European defense companies step up security amid threats from Russia — Meduza\nSkip to main content\nEuropean defense companies step up security amid threats from Russia\nDecember 22, 2026, 9:04 am\nSource: Reuters\nEuropean defense companies that supply equipment to Ukraine are tightening security after local intelligence services warned of a growing threat of sabotage from Russia, Reuters reported, citing interviews with representatives from more than 20 companies in nine countries.\nStefan Thumann, head of the German defense startup Donaustahl, which supplies strike drones to Ukraine, has spent the past year in hiding over an alleged Russian plot to assassinate him. Security guards accompany him around the clock, he moves frequently from place to place, and he rarely sees his family.\nAt another German company, employees have been advised to vary their driving routes and parking spots and to avoid wearing work clothes in public. The company is even considering replacing the name on employees’ uniforms with a less conspicuous logo.\nExecutives have been advised not to draw attention to themselves on social media and to use burner phones while traveling.\nAnother European company said…",
-      "stazeno": "2026-12-22T09:32:51.069Z",
-      "stav": 200
     }
   }
 ]
