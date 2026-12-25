@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-25T19:01:21.028Z",
+  "kdy": "2026-12-25T19:31:18.613Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -210,7 +210,7 @@
       "ok": false,
       "stav": null,
       "pocetPolozek": 0,
-      "chyba": "The operation was aborted due to timeout",
+      "chyba": "fetch failed",
       "vysledek": "chyba"
     },
     {

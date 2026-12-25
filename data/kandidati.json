@@ -1324,45 +1324,6 @@
     }
   },
   {
-    "id": "k-5b3bd101285bce36",
-    "zachyceno": "2026-12-04T21:03:06.998Z",
-    "publikovano": "2026-12-04T19:30:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-svet/pokud-doslo-k-uvolneni-radioaktivity-monitorovaci-sit-zachytila-rika-expert-o_2612042030_bod",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Pokud by došlo k uvolnění radioaktivity, monitorovací síť by to zachytila, říká expert o nehodě v Rusku",
-    "titulekPuvodni": "Pokud by došlo k uvolnění radioaktivity, monitorovací síť by to zachytila, říká expert o nehodě v Rusku",
-    "shrnuti": "V ruském jaderném středisku ve městě Sarov přišlo ve čtvrtek o život pět lidí. Podle ministerstva pro mimořádné situace vypukl večer požár po náhodném výbuchu střelného prachu. Státní úřad pro jadernou bezpečnost ČR uvedl, že radiační situace v tuzemsku i v zahraničí je v současné době normální. „Po",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "rusk"
-    ],
-    "naliehave": {
-      "druh": "jaderny-incident",
-      "stupen": 2,
-      "proc": "vybuch+jadernem stredisk"
-    },
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-04T21:03:10.450Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
     "id": "k-26db7343e3747580",
     "zachyceno": "2026-12-25T19:03:17.600Z",
     "publikovano": "2026-12-25T18:40:02.000Z",
@@ -10518,6 +10479,42 @@
     "vyrez": {
       "text": "Russian attacks leave six Ukrainian oblasts without power | Ukrainska Pravda\nStock photo: Getty Images\nRussian attacks have left some consumers without power in six oblasts as of the morning of 22 December.\nSource: press service for the Ministry of Energy\nDetails: Some consumers in Dnipropetrovsk, Donetsk, Zaporizhzhia, Sumy, Chernihiv and Kharkiv oblasts remain without electricity due to Russian attacks on energy infrastructure and hostilities.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nArtem Nekrasov, Deputy Minister of Energy, reported that power engineers are working around the clock to deal with the aftermath of the attacks in order to restore power supply to Ukrainian homes as quickly as possible. Meanwhile, repeated attacks and constant air-raid warnings significantly complicate the work of repair crews and prolong the restoration timeline.\nHourly power outage schedules and power limitation schedules for industry are in effect in most oblasts of the country.\nBackground: On the evening of 21 December, several neighbourhoods in Ternopil were left without electricity following a Russian attack.\nYour support on Patreon helps us keep the news free and accessible.\nenergy\nRussia-Ukraine…",
       "stazeno": "2026-12-22T11:03:15.618Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-a8983c1da4500ba2",
+    "zachyceno": "2026-12-25T19:33:23.235Z",
+    "publikovano": "2026-12-22T09:41:42.000Z",
+    "zdroj": {
+      "nazev": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/22/fsb-claims-to-foil-moscow-region-railway-bombing-a812591",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "FSB Claims to Foil Moscow Region Railway Bombing",
+    "titulekPuvodni": "FSB Claims to Foil Moscow Region Railway Bombing",
+    "shrnuti": "The man was allegedly recruited by Ukrainian intelligence services to plant an improvised explosive device on a railway crane in the Moscow region.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "infrastruktura",
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "railway",
+      "fsb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "FSB Claims to Foil Moscow Region Railway Bombing — The Moscow Times Skip to main content\nFSB\nRussia’s FSB security service said Tuesday it had detained a 53-year-old man who tried to plant an improvised explosive device on a railway crane in the Moscow region after being manipulated by scammers posing as security officials.\nThe man, a Russian citizen, was allegedly recruited by Ukrainian intelligence services, according to state-run media that carried the FSB’s statement.\nIt claimed the suspect had been told two months ago that fraudsters hacked his banking apps to send money to Ukraine’s military, and that he agreed to cooperate in exchange for immunity.\n“Despite the absurdity of the task from the ‘FSB’ and the danger to himself and other people, the detainee agreed to carry it out without any suspicions,” the FSB said in a statement.\nFootage shared by the state-run TASS news agency showed FSB agents apprehending the man on the railway tracks and pinning him to the ground.\n“They asked me to,” the man, his face blurred, was heard telling agents when asked why he allegedly planted the explosive.\nA train duty officer said he called security services after finding cut wire near the…",
+      "stazeno": "2026-12-25T19:33:23.286Z",
       "stav": 200
     }
   }
