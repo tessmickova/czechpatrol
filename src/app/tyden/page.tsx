@@ -7,7 +7,7 @@ import { WEB } from "@/config/web";
 import { datumCasPraha, datumPraha } from "@/lib/cas";
 import { incidenty, kampane, nepotvrzene } from "@/lib/data";
 import { vCeskuDopadlo } from "@/lib/otazky";
-import { UROVNE, zDeseti } from "@/lib/skala";
+import { UROVNE, verejnyStupen } from "@/lib/skala";
 import { tydenniPripady } from "@/lib/tyden";
 import t from "./tyden.module.css";
 
@@ -45,7 +45,7 @@ export default function Tyden() {
         <dl className={t.cisla}>
           <div><dt>{sklon(pripady.length, "ověřená událost v Evropě", "ověřené události v Evropě", "ověřených událostí v Evropě")}</dt><dd>{pripady.length}</dd></div>
           <div><dt>s dopadem v Česku</dt><dd>{cesko}</dd></div>
-          <div><dt>nejvyšší závažnost z 10</dt><dd>{pripady[0] ? zDeseti(pripady[0].zavaznost) : "–"}</dd></div>
+          <div><dt>nejvyšší závažnost</dt><dd>{pripady[0] ? UROVNE[pripady[0].zavaznost].nazev : "–"}</dd></div>
         </dl>
         <h2>Co se stalo</h2>
         {pripady.length ? (
@@ -54,7 +54,7 @@ export default function Tyden() {
               const vCr = vCeskuDopadlo(i) && i.kodZeme !== "CZ" ? i.fakta.find((f) => /^V Česku\b/.test(f)) : null;
               return (
                 <li key={i.id}>
-                  <span className={t.stupen}>{zDeseti(i.zavaznost)}</span>
+                  <span className={t.stupen} role="img" aria-label={`${verejnyStupen(i.zavaznost).stupen}. stupeň ze 4`}>{verejnyStupen(i.zavaznost).stupen}/4</span>
                   <div>
                     <Link href={`/incident/${i.slug}/`}>{i.kratkyTitulek || i.titulek}</Link>
                     {vCr && <p><b>V Česku:</b> {rozdelFakt(vCr)?.text ?? vCr.replace(/^V Česku /, "")}</p>}

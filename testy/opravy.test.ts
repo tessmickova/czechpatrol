@@ -14,7 +14,7 @@ describe("opravy", () => {
     for (const o of opravy()) {
       expect(Number.isNaN(new Date(o.datum).getTime()), o.id).toBe(false);
       const ok = slugy.has(o.tykaSe) || nepotvrzeneSlugy.has(o.tykaSe) || neprosle.has(o.tykaSe)
-        || o.tykaSe === "metodika" || o.tykaSe === "historicke-zaznamy";
+        || o.tykaSe === "metodika" || o.tykaSe === "pokyny" || o.tykaSe === "historicke-zaznamy";
       expect(ok, `${o.id} → ${o.tykaSe}`).toBe(true);
       expect(o.co.length, o.id).toBeGreaterThan(20);
       expect(o.proc.length, o.id).toBeGreaterThan(20);

@@ -8,6 +8,7 @@ import { KONFIGURACE_CERSTVOSTI, snimekPrehledu } from "../prehled/data";
 import { frontyUdalosti, vOkneFront, zemeNaMape, type UdalostFronty } from "./fronty";
 import mapaEvropy from "./mapa-evropy.json";
 import type { VstupyPrehledu } from "./klient";
+import { jeVyreseno, trvaVCesku } from "../zivotni-cyklus";
 import { otazkyUdalosti, vCeskuDopadlo } from "../otazky";
 import type { KlicSluzby, SluzbaVstup, SouvislostVstup, VypadekVstup } from "./sluzby-uvodu";
 import type { SkupinaUredni, UredniVstup } from "./uredni";
@@ -93,10 +94,10 @@ export function vypadekVstup(): VypadekVstup | null {
   return u ? { aktualizovano: u.aktualizovano, popis: u.popis, omezene: u.celostatni.filter((c) => c.stav === "omezeno" || c.stav === "nefunguje").map((c) => c.nazev) } : null;
 }
 
-/** Zveřejněné záznamy, které člověk výslovně navázal na službu. */
+/** Zveřejněné záznamy, které člověk výslovně navázal na službu. Vyřešená událost službu neomezuje, i když se dál vyšetřuje. */
 export function souvislostiVstup(): SouvislostVstup[] {
   return incidenty()
-    .filter((i) => i.sluzby?.length && i.stav !== "uzavreno" && i.overeni !== "neovereno")
+    .filter((i) => i.sluzby?.length && i.stav !== "uzavreno" && !jeVyreseno(i.prubehVCesku) && i.overeni !== "neovereno")
     .map((i) => ({ sluzby: i.sluzby as KlicSluzby[], titulek: i.kratkyTitulek || i.titulek, kam: `/incident/${i.slug}/`, kdy: i.aktualizovano ?? i.datumZjisteni ?? i.datumUdalosti, popis: i.sluzbyPopis }));
 }
 
@@ -106,7 +107,8 @@ export function souvislostiVstup(): SouvislostVstup[] {
  */
 export function udalostiFront(ted: number): UdalostFronty[] {
   return incidenty()
-    .filter((i) => vstupujeDoHodnoceni(i) && vOkneFront(kdyZjisteno(i), ted))
+    /* Starší událost jde do prohlížeče jen tehdy, když její dopady v Česku doloženě trvají; míru ani mapu nezvedne. */
+    .filter((i) => vstupujeDoHodnoceni(i) && (vOkneFront(kdyZjisteno(i), ted) || trvaVCesku(i.prubehVCesku, ted)))
     .map((i) => {
       const zasahlo = i.zasazeneZeme ?? [];
       const titulek = i.kratkyTitulek || i.titulek;
@@ -115,6 +117,7 @@ export function udalostiFront(ted: number): UdalostFronty[] {
         fronty: frontyUdalosti({ kategorie: i.kategorie, titulek, sluzby: i.sluzby }),
         vCesku: vCeskuDopadlo(i),
         ...(vCeskuDopadlo(i) ? { otazka: otazkyUdalosti(i)[0] } : {}),
+        ...(i.prubehVCesku ? { prubeh: i.prubehVCesku } : {}),
         zasahlo: [...new Set([i.kodZeme, ...zasahlo])],
         ...(i.kodZeme === "RU" && /kaliningrad/i.test(i.zeme) ? { misto: "KGD" } : {}),
         ...(i.kodZeme !== "CZ" && zasahlo.includes("CZ") ? { dopad: i.fakta.find((f) => /^V Česku\b/.test(f)) } : {}),

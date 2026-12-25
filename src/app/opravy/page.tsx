@@ -3,11 +3,10 @@ import { HlavickaStranky } from "@/components/nadpisy";
 import Link from "next/link";
 import { datumPraha } from "@/lib/cas";
 import { incident, opravy } from "@/lib/data";
-import { KOMUNITA } from "@/config/web";
 
 export const metadata: Metadata = {
-  title: "Opravy a historie",
-  description: "Seznam oprav (jen pro správce): co bylo špatně, proč a od kdy platí nová verze. Nic se neopravuje potichu.",
+  title: "Opravy",
+  description: "Co jsme napsali špatně, proč a co platí teď. Nic se neopravuje potichu.",
 };
 
 const DRUHY: Record<string, string> = {
@@ -31,6 +30,7 @@ export default function Opravy() {
         <li>Chybu ověříme proti zdroji. Podnět od čtenáře sám o sobě opravou není.</li>
         <li>Opravený záznam dostane novou položku v historii, původní znění zůstává dohledatelné v repozitáři.</li>
         <li>Oprava, která mění počty nebo hodnocení, se zapíše i sem, s datem zveřejnění.</li>
+        <li>Když chybná zpráva odešla na Telegram nebo do telefonů, oprava jde stejnou cestou.</li>
         <li>Změna metodiky je verzovaná. Starší hodnocení se nepřepisují zpětně; mění se jen názvy, pokud to metodika říká.</li>
       </ol>
       <h2 className="titul-mensi mt-14">Seznam oprav</h2>
@@ -46,6 +46,7 @@ export default function Opravy() {
                   <span className="font-semibold uppercase tracking-[0.05em]">{DRUHY[o.druh] ?? o.druh}</span>
                   {i && <><span aria-hidden>·</span><Link href={`/incident/${i.slug}/`} className="odkaz">{i.kratkyTitulek || i.titulek}</Link></>}
                   {!i && o.tykaSe === "metodika" && <><span aria-hidden>·</span><Link href="/metodika/" className="odkaz">metodika</Link></>}
+                  {!i && o.tykaSe === "pokyny" && <><span aria-hidden>·</span><Link href="/#co-delat" className="odkaz">Co dělat</Link></>}
                 </div>
                 <p className="mt-1.5 text-zaklad font-semibold text-inkoust">{o.co}</p>
                 <p className="mt-1 text-zaklad leading-relaxed text-tlum">{o.proc}</p>
@@ -55,7 +56,7 @@ export default function Opravy() {
         </ol>
       ) : <p className="mt-3 text-zaklad text-tlum">Zatím žádná zveřejněná oprava.</p>}
       <p className="mt-8 text-male text-tlum">
-        Našli jste chybu? Napište ji formulářem „Chybí tu nějaká událost?“ v <Link href="/udalosti/" className="odkaz">Událostech</Link>.
+        Našli jste chybu? <Link href="/zapojit-se/#napsat" className="odkaz">Napište nám ji</Link>. Stačí odkaz a jedna věta, jméno ani e-mail nechceme.
       </p>
     </div>
   );

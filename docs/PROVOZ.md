@@ -890,9 +890,9 @@ Co má udělat provozovatel:
 
 ### Podoba zprávy
 
-První řádek zprávy je **barevný puntík a závažnost číslem**: `🟠 Závažnost: 7 z 10 · vysoká`. Číslo dává `zDeseti()` v `src/lib/skala.ts` — je to táž úroveň jako na webu, jen jinak zapsaná, ne pravděpodobnost; stupnice má třináct stupňů a deset čísel, takže sousední stupně se stejným názvem sdílí číslo. Tabulka v `nastroje/rozhlas.mjs` je kopie kvůli tomu, že skript je prostý `.mjs`; test hlídá, že se obě nerozejdou. Záznamy bez závažnosti mají místo čísla slovo, čím jsou (`📋 Oficiální opatření`, `💬 Prohlášení nebo reakce`, `🔁 Aktualizace případu`). Totéž číslo je na webu v hlavičce detailu a v tabulce stupnice v metodice.
+První řádek zprávy je **barevný puntík a závažnost slovem**, stejným jako na webu: nízká, střední, vysoká, vážná (od 25. 12. 2026; předtím číslo z deseti). Slovo dává `verejnyStupen()` v `src/lib/skala.ts`; není to pravděpodobnost. Tabulka v `nastroje/rozhlas.mjs` je kopie kvůli tomu, že skript je prostý `.mjs`; test hlídá, že se obě nerozejdou. Záznamy bez závažnosti mají místo něj slovo, čím jsou (`📋 Oficiální opatření`, `💬 Prohlášení nebo reakce`, `🔁 Aktualizace případu`). Totéž slovo je na webu v hlavičce detailu a v tabulce stupnice v metodice.
 
-Souhrn místo toho začíná **pruhem puntíků** — tolik puntíků, kolik je čeho uvnitř. Řadí se od nejzávažnějšího: 🔴 vážné · 🟠 vysoká závažnost · 🟡 střední · 🟢 nízká · 📋 opatření · 🔁 aktualizace · 💬 reakce. Když je jednoho druhu víc než šest, napíše se místo řady počet (`🟡×9`). Pod nadpisem je počet záznamů, nejvyšší závažnost číslem a legenda k barvám.
+Souhrn místo toho začíná **pruhem puntíků** — tolik puntíků, kolik je čeho uvnitř. Řadí se od nejzávažnějšího: 🔴 vážné · 🟠 vysoká závažnost · 🟡 střední · 🟢 nízká · 📋 opatření · 🔁 aktualizace · 💬 reakce. Když je jednoho druhu víc než šest, napíše se místo řady počet (`🟡×9`). Pod nadpisem je počet záznamů, nejvyšší závažnost slovem a legenda k barvám.
 
 Hned pod záhlavím stojí **tučně jedna věta** — to nejpodstatnější pro čtenáře v Česku: jestli z toho něco oficiálně plyne, nebo ne. Skládá ji `klicovaVeta()` jen z toho, co v záznamu je (druh, země, vztah k ČR). **Nic se nedomýšlí a nikomu se neradí, jestli někam jet nebo nejet** — na to data nestačí a projekt to nedělá ani na webu. U souhrnu je tučná věta jedna za celou zprávu: platí-li dnes v Česku něco nového, řekne co; jinak řekne, že nic.
 
@@ -1172,3 +1172,16 @@ Co naladit / Tipy k přípravě / AI radí, partneři, zásahy složek a změny.
 Tečky mají jen boxy Souhrn situace a Internet v Česku. Věta „Nezávislý AI
 projekt, ne úřední zdroj. V nouzi volejte 112.“ je v patičce na každé
 stránce. Tlačítka obchodů s aplikacemi se přidají, až aplikace bude.
+
+## Hlavní vypínač a oprava v kanálu (25. 12. 2026)
+
+**Zastavit všechno:** GitHub → Actions → ZASTAVIT automatiku → Run workflow. Jde to i
+z telefonu. Záznamy se přestanou samy zveřejňovat a nic neodejde na Telegram ani do
+telefonů. Sběr a stav služeb běží dál. Důvod je veřejný, nepište do něj nic citlivého.
+Zastaví se až další krok; co právě odchází, už vrátit nejde. Zpátky stejnou cestou,
+volba `obnovit`.
+
+**Opravit odeslanou zprávu:** do `data/fronta/opravy-kanalu.json` přidat
+`{ "id": "o-…", "slug": "…", "bylo": "co jsme napsali", "plati": "co platí" }`.
+Kanál to pošle jako odpověď na původní zprávu, každou opravu jednou. Když původní
+zpráva neodešla, neodejde ani oprava. Vedle toho patří zápis do `data/opravy.json`.

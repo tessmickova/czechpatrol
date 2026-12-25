@@ -102,7 +102,7 @@ function zeSnimku(snimky: Snimek[]): Radek[] {
     s.zmeny
       .filter((z) => !/^zveřejněné události/u.test(z) && !/^začátek archivu/u.test(z))
       .map((z) => lidskaZmena(z))
-      .filter((z) => !z.includes("bez ověřeného zdroje") && !z.includes("neověřeno"))
+      .filter((z) => z && !z.includes("bez ověřeného zdroje") && !z.includes("neověřeno"))
       .map((z, i): Radek => ({
         klic: `stav-${s.kdy}-${i}`,
         kdy: s.kdy,

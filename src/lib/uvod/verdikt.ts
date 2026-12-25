@@ -1,6 +1,8 @@
 import type { Otazka } from "../otazky";
 import type { Pasmo } from "../typy";
-import { denUdalosti, nejvicVCesku, rozdelTitulek, udalostVCesku, type StavFronty } from "./fronty";
+import { STAVY_CYKLU } from "../zivotni-cyklus";
+import { denUdalosti, nejvicVCesku, pasmoTabule, rozdelTitulek, SLOVO_PASMA, udalostKratce, type StavFronty, type UdalostFronty } from "./fronty";
+import { UROVNE, zDeseti } from "../skala";
 import type { PocasiNaTabuli } from "./pocasi";
 import { kratceOpatreni, type UredniPolozka } from "./uredni";
 
@@ -25,10 +27,12 @@ import { kratceOpatreni, type UredniPolozka } from "./uredni";
   - tvrdit klid z prázdna. Když je ověřených zpráv málo nebo je přehled starý,
     řekne to (sber/hodnoceni.ts, 4. 11. 2026: „ticho vypadalo jako klid“).
     A i v klidu mluví jen o tom, co je doložené, ne o tom, že se nic nestalo.
+  - postavit do čela věc, která skončila (25. 12. 2026). Vyřešená událost se
+    připomene jednou větou, hlavní zpráva to není.
   - zamlčet část. Platí-li víc opatření, vypíše všechna.
 */
 export interface Verdikt {
-  klic: "stare" | "plati" | "sluzba" | "pocasi" | "nato" | "fronta" | "malo" | "nic";
+  klic: "stare" | "plati" | "sluzba" | "pocasi" | "nato" | "fronta" | "trva" | "vyreseno" | "malo" | "nic";
   /** Nad nadpisem: ke kdy a kam se vztahuje. */
   kdy: string;
   nadpis: string;
@@ -51,6 +55,10 @@ export interface VstupVerdiktu {
   /** Služby, u kterých zdroj hlásí narušení. */
   narusene: readonly string[];
   stare: boolean;
+  /** Starší událost, jejíž dopady v Česku doloženě trvají (fronty.ts, pretrvavajici). */
+  trvajici?: UdalostFronty | null;
+  /** Poslední událost v Česku, která už skončila. */
+  vyresena?: UdalostFronty | null;
   /** Celková úroveň se nestanovila, nebo v okně není jediná ověřená událost. */
   malo: boolean;
 }
@@ -71,7 +79,7 @@ export function doBodu(jak: string): string[] {
   return (cele ? casti : [jak]).map(velkym);
 }
 
-export function verdikt({ fronty, pocasi, plati, narusene, stare, malo }: VstupVerdiktu): Verdikt {
+export function verdikt({ fronty, pocasi, plati, narusene, stare, malo, trvajici = null, vyresena = null }: VstupVerdiktu): Verdikt {
   if (stare) return { ...BEZ_MIRY, klic: "stare", kdy: DNES, nadpis: "Přehled není dnešní", proMe: "Obnovte stránku. Dnešní zprávy najdete i na ČT24 a na webu vlády." };
 
   const opatreni = plati.filter((p) => p.klic !== "clanek-4");
@@ -83,22 +91,34 @@ export function verdikt({ fronty, pocasi, plati, narusene, stare, malo }: VstupV
     proMe: `${pocasi.dosah} Celé znění a doporučení ČHMÚ je níž.`.trim(), pasmo: pocasi.pasmo, stupen: pocasi.barva ? `${pocasi.barva} stupeň ČHMÚ` : null,
   });
   const f = nejvicVCesku(fronty);
-  const mira = f?.cesko ? { slovo: f.cesko.slovo, bod: f.cesko.bod } : null;
-  const zavazna = (): Verdikt => {
-    const u = udalostVCesku(f);
-    const r = u && rozdelTitulek(u);
-    const text = !u ? "" : r ? `Stalo se ${denUdalosti(u.stalo)} ${velkym(r.jak)}.` : `${u.titulek}, ${denUdalosti(u.stalo)}`;
-    return { klic: "fronta", kdy: "Nejvážnější v Česku za posledních 14 dní", nadpis: r ? r.co : f!.nazev, udalost: u ? { slug: u.slug, text, den: denUdalosti(u.stalo), body: r ? doBodu(r.jak) : [u.titulek], ...(u.otazka ? { otazka: u.otazka } : {}) } : null, proMe: f!.proMe, pasmo: f!.cesko!.pasmo, mira, stupen: null };
+  const hlavni = f?.nevyresena ?? null;
+  const bod = hlavni ? zDeseti(hlavni.uroven) : 0;
+  const pasmo = hlavni ? pasmoTabule(UROVNE[hlavni.uroven].pasmo) : null;
+  const mira = pasmo ? { slovo: SLOVO_PASMA[pasmo], bod } : null;
+  /* Superlativ smí stát jen u věci, která je opravdu nejzávažnější, i když se srovná s těmi, co už skončily. */
+  const nejvaznejsi = !fronty.some((x) => (x.cesko?.bod ?? 0) > bod);
+  const popis = (u: UdalostFronty, proMe: string, nazev: string) => {
+    const r = rozdelTitulek(u);
+    const text = r ? `Stalo se ${denUdalosti(u.stalo)} ${velkym(r.jak)}.` : `${u.titulek}, ${denUdalosti(u.stalo)}`;
+    const p = u.prubeh && u.prubeh.stav !== "vyreseno" ? [`${STAVY_CYKLU[u.prubeh.stav].nazev}, ověřeno ${denUdalosti(u.prubeh.overeno)}`] : [];
+    return { nadpis: r ? r.co : nazev, proMe, udalost: { slug: u.slug, text, den: denUdalosti(u.stalo), body: [...p, ...(p.length ? [u.prubeh!.veta] : r ? doBodu(r.jak) : [u.titulek])], ...(u.otazka ? { otazka: u.otazka } : {}) } };
   };
+  const zavazna = (): Verdikt => ({ klic: "fronta", kdy: nejvaznejsi ? "Nejvážnější v Česku za posledních 14 dní" : OKNO, ...popis(hlavni!, f!.proMe, f!.nazev), pasmo, mira, stupen: null });
   /* Vážná událost v Česku má přednost před výstrahou na počasí i před poradou NATO. */
-  if (f?.cesko && f.cesko.bod >= 9) return zavazna();
+  if (bod >= 9) return zavazna();
   if (pocasi.bod >= 7) return vystraha();
   if (plati.length) return { ...BEZ_MIRY, klic: "nato", kdy: DNES, nadpis: "NATO jedná podle článku 4", proMe: "Je to nástroj společné porady, ne obrany.", pasmo: "zluta" };
 
   /* Nízká závažnost na první místo nepatří: planá výhrůžka v obchodě není situace země. */
-  if (f?.cesko && f.cesko.bod >= 4) return zavazna();
+  if (bod >= 4) return zavazna();
+  /* Starší věc bez měřáku: závažnost patří dni, kdy se stala, dnešní stav říká věta o dopadech. */
+  if (trvajici) return { ...BEZ_MIRY, klic: "trva", kdy: "V Česku ještě trvá", ...popis(trvajici, "", trvajici.titulek) };
   if (pocasi.bod >= 4) return vystraha();
 
+  if (vyresena && !hlavni) return {
+    ...BEZ_MIRY, klic: "vyreseno", kdy: OKNO, nadpis: "O trvajícím omezení nevíme",
+    proMe: `Naposledy ${udalostKratce(vyresena).replace(/^./, (z) => z.toLowerCase())}. ${vyresena.prubeh!.veta} Neznamená to, že se nic neděje: ukazujeme jen to, co máme doložené.`,
+  };
   if (malo) return { ...BEZ_MIRY, klic: "malo", kdy: OKNO, nadpis: "Úroveň nestanovujeme", proMe: "Za 14 dní nejsou alespoň dva ověřené případy. Neznamená to klid ani ohrožení." };
-  return { klic: "nic", kdy: OKNO, nadpis: "Vážnou událost nemáme doloženou", udalost: null, proMe: "Neznamená to, že se nic nestalo. Neověřené zprávy jsou níž.", pasmo: f?.cesko?.pasmo ?? null, mira, stupen: null };
+  return { klic: "nic", kdy: OKNO, nadpis: "Vážnou událost nemáme doloženou", udalost: null, proMe: "Neznamená to, že se nic nestalo. Neověřené zprávy jsou níž.", pasmo, mira, stupen: null };
 }

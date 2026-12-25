@@ -42,8 +42,8 @@ export const HEROHERO_URL = "";
 */
 export const SBER_JAK_CASTO = "zhruba jednou za hodinu";
 
-export const METODIKA_VERZE = "2";
-export const METODIKA_REVIDOVANA = "2026-12-23";
+export const METODIKA_VERZE = "3";
+export const METODIKA_REVIDOVANA = "2026-12-25";
 
 /**
  * Odběrové kanály.
@@ -85,9 +85,9 @@ export const DORUCOVANI = {
       správci (rozhlas.mjs, komu: "spravce"), ne do kanálu. Veřejně jdou jen
       vážné neověřené návrhy se dvěma nezávislými zdroji, označené.
     */
-    rozsah: "Průběžně jen to podstatné: mimořádná výstraha, vážné případy, opatření platná v Česku, článek 4/5 NATO a změny úředních stavů. Menší signály krátce, nejvýš jednou za 4 hodiny. Vážnou neověřenou zprávu pošleme jen se dvěma nezávislými zdroji a vždy označenou jako neověřenou. Ostatní ověřené jako krátký přehled titulků večer v 19:30, ráno v 7:30 jen se závažností 7 z 10 a víc. Co už přišlo, se neopakuje; bez novinek přehled nepřijde. Doručení zaručit neumíme: kanál závisí na běhu našeho sběru i na Telegramu.",
+    rozsah: "Průběžně jen to podstatné: mimořádná výstraha, vážné případy, opatření platná v Česku, článek 4/5 NATO a změny úředních stavů. Menší signály krátce, nejvýš jednou za 4 hodiny. Vážnou neověřenou zprávu pošleme jen se dvěma nezávislými zdroji a vždy označenou jako neověřenou. Ostatní ověřené jako krátký přehled titulků večer v 19:30, ráno v 7:30 jen s vysokou nebo vážnou závažností. Co už přišlo, se neopakuje; bez novinek přehled nepřijde. Doručení zaručit neumíme: kanál závisí na běhu našeho sběru i na Telegramu.",
     /** Podle .github/workflows/rozhlas.yml. Změna workflow = změna téhle věty. */
-    kadence: "průběžně jen naléhavé, přehled titulků v 19:30 (ráno v 7:30 jen se závažností 7+)",
+    kadence: "průběžně jen naléhavé, přehled titulků v 19:30 (ráno v 7:30 jen s vysokou nebo vážnou závažností)",
   },
   rss: {
     bezi: true,
@@ -377,4 +377,12 @@ export const PARTNERI: { nazev: string; url: string; popis: string }[] = [];
 */
 export const CLARITY_ID = "ynyq48l9eb";
 export const POSTHOG_KEY = process.env.NEXT_PUBLIC_POSTHOG_KEY ?? "";
+/*
+  Souhlas platí jen tehdy, když člověk ví, komu ho dává (čl. 4 bod 11 a čl. 13
+  GDPR). Web správce údajů neuvádí, takže se na analytiku třetích stran od
+  25. 12. 2026 neptá a nespouští ji. Je to totéž pravidlo jako u e-mailů
+  (KONTAKTY_PRIJIMAME): vyplněný PROVOZOVATEL lištu zase zapne. Vlastní
+  počítání bez identifikace běží dál.
+*/
+export const ANALYTIKA_SMI = PROVOZOVATEL.nazev !== "" && (Boolean(CLARITY_ID) || POSTHOG_KEY !== "");
 export const POSTHOG_HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://eu.i.posthog.com";

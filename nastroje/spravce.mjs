@@ -35,6 +35,9 @@ import { maUredniZdroj } from "./uredni-zdroj.mjs";
 import { dostRedakci, jeFalesnaRedakce, nezavisleRedakce as nezavisleRedakciPodleSeznamu, potrebnychRedakci } from "./napadane-redakce.mjs";
 import { podobnaUdalost } from "./podobna-udalost.mjs";
 import { privilegovanePokyny, textyZaznamu } from "./privilegovane-pokyny.mjs";
+import { podvrzenePokyny } from "./podvrzene-pokyny.mjs";
+import { nedolozenaCisla } from "./dolozena-cisla.mjs";
+import { stop } from "./stop.mjs";
 
 const koren = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cti = (f, zaloha) => {
@@ -555,6 +558,14 @@ function stahniZaznam(slug, jsonText) {
   nečetl. Web dlouho sliboval, že všechno na něm prošlo člověkem; jakmile to
   přestane platit, musí to být u každého záznamu vidět.
 */
+/** Číslo, které v žádném ze zdrojů není: nejčastější výmysl modelu. Návrh počká na člověka. */
+function maNedolozenaCisla(n) {
+  const cisla = nedolozenaCisla(n, cti("data/kandidati.json", []));
+  if (!cisla?.length) return false;
+  console.log(`  ? ${n.slug} čeká na člověka: číslo ${cisla.join(", ")} není ve zdrojích`);
+  return true;
+}
+
 function dobreDolozeny(n) {
   const zdroje = n.zdroje ?? [];
   return (
@@ -574,7 +585,9 @@ function dobreDolozeny(n) {
       se nikdy nezveřejní automaticky — ani s úředním zdrojem: text napsal
       model a úřední web mohl být napaden. Čeká na člověka (29. 9. 2026).
     */
-    privilegovanePokyny(textyZaznamu(n)).length === 0
+    privilegovanePokyny(textyZaznamu(n)).length === 0 &&
+    /* Text, který mluví na jazykový model, čeká na člověka (25. 12. 2026). */
+    podvrzenePokyny(textyZaznamu(n)).length === 0
   );
 }
 
@@ -600,7 +613,7 @@ function zverejniAutomaticky() {
   const jiz = new Set(inc.map((x) => x.id));
 
   const slugy = new Set(inc.map((x) => x.slug));
-  const { ven: kZverejneni, odlozene } = bezDuplicit(navrhy.filter((n) => dobreDolozeny(n) && !jiz.has(n.id) && (n.druh !== "aktualizace" || slugy.has(n.navazujeNa))), inc);
+  const { ven: kZverejneni, odlozene } = bezDuplicit(navrhy.filter((n) => dobreDolozeny(n) && !jiz.has(n.id) && (n.druh !== "aktualizace" || slugy.has(n.navazujeNa)) && !maNedolozenaCisla(n)), inc);
   if (!kZverejneni.length) {
     if (odlozene.length) fs.writeFileSync(path.join(koren, "data/navrhy.json"), `${JSON.stringify(navrhy, null, 2)}\n`);
     console.log(`Nic dobře doloženého k zveřejnění. Ve frontě zůstává ${navrhy.length}.`);
@@ -682,8 +695,8 @@ function zverejniNeoverene() {
   const { ven: kZverejneni, odlozene } = bezDuplicit(navrhy.filter((n) =>
     (n.kam ?? "zaznam") === "zaznam" && !jiz.has(n.id) && (n.fakta ?? []).length > 0 &&
     dostRedakci(n.zdroje) && !(n.zdroje ?? []).some((z) => jeFalesnaRedakce(z)) && !maUredniZdroj(n.zdroje ?? []) && valecneRelevantni(n) &&
-    privilegovanePokyny(textyZaznamu(n)).length === 0 &&
-    (n.druh !== "aktualizace" || slugy.has(n.navazujeNa))), inc);
+    privilegovanePokyny(textyZaznamu(n)).length === 0 && podvrzenePokyny(textyZaznamu(n)).length === 0 &&
+    (n.druh !== "aktualizace" || slugy.has(n.navazujeNa)) && !maNedolozenaCisla(n)), inc);
   if (!kZverejneni.length) {
     if (odlozene.length) fs.writeFileSync(path.join(koren, "data/navrhy.json"), `${JSON.stringify(navrhy, null, 2)}\n`);
     console.log("Nic válečně relevantního k zveřejnění jako neověřené.");
@@ -726,7 +739,11 @@ else if (prikaz === "znovu") znovu(arg[0], arg.slice(1).join(" "));
 else if (prikaz === "uprav") uprav(arg[0], arg.slice(1).join(" "));
 else if (prikaz === "uprav-zaznam") upravZaznam(arg[0], arg.slice(1).join(" "));
 else if (prikaz === "stahni") stahniZaznam(arg[0], arg.slice(1).join(" "));
-else if (prikaz === "zverejni") { zverejniAutomaticky(); zverejniNeoverene(); }
+else if (prikaz === "zverejni") {
+  const s = stop();
+  if (s) console.log(`AUTOMATIKA ZASTAVENA od ${s.od ?? "?"} (${s.duvod ?? "bez důvodu"}). Nic se nezveřejňuje, návrhy čekají ve frontě.`);
+  else { zverejniAutomaticky(); zverejniNeoverene(); }
+}
 else if (prikaz === "tip") tip(arg[0]);
 else if (prikaz === "prijmi") {
   /* Delegace na stávající nástroj: kostru záznamu už umí a umí ji dobře. */

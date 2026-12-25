@@ -1,0 +1,11 @@
+# Bezpečnostní opravy knihoven a akcí. Jeden souhrnný návrh měsíčně, ať to jde stíhat.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directories: ["/", "/api"]
+    schedule: { interval: monthly }
+    groups: { knihovny: { patterns: ["*"] } }
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule: { interval: monthly }
+    groups: { akce: { patterns: ["*"] } }

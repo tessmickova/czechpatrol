@@ -38,7 +38,7 @@ export function KvizZaklady() {
       {vse && <Konfety klic="kviz" />}
       <div className="mb-3 flex items-center justify-between gap-3">
         <span className="stitek">Vím to? Tři otázky</span>
-        <span aria-label={`${odpovedi.filter((o, i) => o === KVIZ[i].spravne).length} ze ${KVIZ.length} správně`} className="flex gap-1">
+        <span role="img" aria-label={`${odpovedi.filter((o, i) => o === KVIZ[i].spravne).length} ze ${KVIZ.length} správně`} className="flex gap-1">
           {KVIZ.map((q, i) => <span key={q.otazka} className={`h-2.5 w-6 rounded-full transition-colors ${odpovedi[i] === q.spravne ? "bg-klid" : "bg-plocha2"}`} />)}
         </span>
       </div>

@@ -1,7 +1,8 @@
 import type { Otazka } from "../otazky";
 import { frontyUdalosti, type KlicFronty } from "../../../nastroje/fronty.mjs";
 import { UROVNE, zDeseti } from "../skala";
-import type { Pasmo, Uroven } from "../typy";
+import type { Pasmo, PrubehVCesku, Uroven } from "../typy";
+import { jeVyreseno, trvaVCesku } from "../zivotni-cyklus";
 
 export { frontyUdalosti, type KlicFronty };
 
@@ -73,6 +74,8 @@ export interface UdalostFronty {
   zasahlo: string[];
   /** Místo na mapě, když se neshoduje se zemí (Kaliningrad). Nikdy ne souřadnice. */
   misto?: string;
+  /** Jestli se Česka ještě dotýká (zivotni-cyklus.ts). Bez zápisu nevíme a neodhadujeme. */
+  prubeh?: PrubehVCesku;
   /** Doložený fakt o Česku u události odjinud („V Česku Orlen Unipetrol dočasně omezil…“). */
   dopad?: string;
 }
@@ -80,9 +83,8 @@ export interface UdalostFronty {
 export interface Mira { uroven: Uroven; bod: number; slovo: string; pasmo: Pasmo; udalosti: number }
 
 /**
- * Tabule má čtyři stupně, protože čtyři stupně má legenda. Šest názvů
- * z metodiky („mírně zvýšená“, „zvýšená“) čtenáři ve zkoušce 22. 12. 2026
- * nedokázali zařadit; přesné číslo z deseti je v podrobnostech.
+ * Tabule má čtyři stupně, protože čtyři stupně má legenda. Od
+ * metodiky v3 (25. 12. 2026) je to jediná veřejná stupnice na celém webu.
  */
 export const SLOVO_PASMA: Record<Pasmo, string> = { zelena: "nízká", zluta: "střední", prechod: "střední", oranzova: "vysoká", cervena: "vážná" };
 /** „Přechod“ je na tabuli žlutá: barva a slovo musí říkat totéž. */
@@ -112,6 +114,10 @@ export interface StavFronty extends PopisFronty {
   /** Nejzávažnější událost s dopadem v Česku, když není hlavní. */
   vCesku: UdalostFronty | null;
   pocet: number;
+  /** Nejzávažnější událost v Česku, o které nemáme zapsáno, že skončila. */
+  nevyresena: UdalostFronty | null;
+  /** V Česku tu událost byla, ale všechny už skončily. */
+  vseVyreseno: boolean;
 }
 
 export interface ZemeNaMape { kod: string; bod: number; pasmo: Pasmo; fronty: KlicFronty[]; udalosti: number }
@@ -151,6 +157,8 @@ export function stavFront(udalosti: readonly UdalostFronty[], ted: number): Stav
       hlavni,
       vCesku: doma[0] && doma[0].slug !== hlavni?.slug ? doma[0] : null,
       pocet: moje.length,
+      nevyresena: doma.find((u) => !jeVyreseno(u.prubeh)) ?? null,
+      vseVyreseno: doma.length > 0 && doma.every((u) => jeVyreseno(u.prubeh)),
     };
   });
 }
@@ -221,7 +229,24 @@ export function udalostKratce(u: Pick<UdalostFronty, "titulek" | "zeme" | "stalo
 /** Událost, podle které má oblast v Česku svou závažnost. */
 export const udalostVCesku = (f: Pick<StavFronty, "hlavni" | "vCesku"> | null): UdalostFronty | null => (f?.hlavni?.vCesku ? f.hlavni : f?.vCesku) ?? null;
 
-/** Fronta, na které se v Česku děje nejvíc; bez události v Česku žádná. */
+/**
+ * Oblast s nejzávažnější událostí v Česku, která podle nás ještě neskončila.
+ * Vyřešená se nepočítá: na úvodu stála jako hlavní zpráva i týden po obnovení.
+ */
 export function nejvicVCesku(f: readonly StavFronty[]): StavFronty | null {
-  return [...f].filter((x) => x.cesko).sort((a, b) => b.cesko!.bod - a.cesko!.bod || b.cesko!.udalosti - a.cesko!.udalosti)[0] ?? null;
+  return [...f].filter((x) => x.nevyresena).sort((a, b) => zDeseti(b.nevyresena!.uroven) - zDeseti(a.nevyresena!.uroven) || b.cesko!.udalosti - a.cesko!.udalosti)[0] ?? null;
+}
+
+/**
+ * Starší události, jejichž dopady v Česku doloženě trvají. Do míry ani na mapu
+ * nevstupují (ta měří 14 dní), ale zamlčet je by bylo stejně špatně jako
+ * ukazovat vyřešené.
+ */
+export function pretrvavajici(udalosti: readonly UdalostFronty[], ted: number): UdalostFronty | null {
+  return udalosti.filter((u) => u.vCesku && trvaVCesku(u.prubeh, ted)).sort(podleVahy)[0] ?? null;
+}
+
+/** Poslední doložená událost v Česku, která už skončila. */
+export function posledniVyresena(udalosti: readonly UdalostFronty[], ted: number): UdalostFronty | null {
+  return udalosti.filter((u) => u.vCesku && jeVyreseno(u.prubeh) && vOkneFront(u.kdy, ted)).sort((a, b) => b.stalo.localeCompare(a.stalo))[0] ?? null;
 }

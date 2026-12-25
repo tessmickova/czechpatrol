@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRef, useState, type ReactNode } from "react";
 import { TISNOVA } from "@/config/web";
-import { KDY_VOLAT, POKYNY } from "@/lib/pokyny";
+import { KDY_VOLAT, overenoSlovy, POKYNY } from "@/lib/pokyny";
 import { OTAZKY_POKYNU } from "@/lib/otazky";
 import { Otazky } from "../otazky";
 import { Vlna } from "../letaky";
@@ -81,10 +81,13 @@ export function CoDelat({ kraj, onKraj, dalsi }: { kraj: string | null; onKraj: 
               </li>
             ))}
           </ol>
-          {p.klic === "sirena" ? <TonySiren /> : p.pozor && <p className="mt-3 max-w-none text-drobne font-semibold text-inkoust">{p.pozor}</p>}
+          {p.klic === "sirena" ? <TonySiren /> : null}
+          {p.pozor && <p className="mt-3 max-w-none text-drobne font-semibold text-inkoust">{p.pozor}</p>}
           <div className="mt-auto pt-2">
             <p className="flex max-w-none flex-wrap items-center gap-x-5 pb-1 text-drobne text-tlum [&>a]:py-1.5">
               <a href={p.zdroj.url} target="_blank" rel="nofollow noopener noreferrer" data-mereni={`Pokyn: zdroj ${p.klic}`} className="odkaz">{p.zdroj.nazev} ↗</a>
+              {p.dalsiZdroj && <a href={p.dalsiZdroj.url} target="_blank" rel="nofollow noopener noreferrer" data-mereni={`Pokyn: další zdroj ${p.klic}`} className="odkaz">{p.dalsiZdroj.nazev} ↗</a>}
+              <span className="py-1.5">{overenoSlovy(p)}</span>
               {p.odkaz && <Link href={p.odkaz.kam} data-mereni={`Pokyn: ${p.odkaz.nazev}`} className="odkaz">{p.odkaz.nazev}</Link>}
             </p>
             <AkcePokynu key={p.klic} p={p} kraj={kraj} onKraj={onKraj} />
@@ -97,6 +100,7 @@ export function CoDelat({ kraj, onKraj, dalsi }: { kraj: string | null; onKraj: 
         <div className="mt-6 sm:mt-8">
           <h3 className="text-velke font-bold leading-tight tracking-[-0.02em] text-inkoust">Časté otázky</h3>
           <Otazky otazky={OTAZKY_POKYNU[p.klic]} trida="mt-3 grid gap-3 md:grid-cols-3 [&>div]:rounded-[20px] [&>div]:bg-plocha [&>div]:p-5" />
+          <p className="mt-3 max-w-none text-drobne text-tlum">Odpověď bez odkazu je naše shrnutí, ne pokyn úřadu. Na místě má vždy přednost to, co říkají záchranáři. <Link href="/offline/" data-mereni="Pokyny bez internetu" className="odkaz">Pokyny pro chvíli bez internetu</Link></p>
         </div>
       )}
 

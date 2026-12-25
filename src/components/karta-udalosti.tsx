@@ -30,7 +30,7 @@ export function KartaUdalosti({
 }: { incident: SUkazkou<Incident>; rozbalitelna?: boolean; vychoziOtevrena?: boolean }) {
   const t = tokeny(incident.zavaznost);
   const d = UROVNE[incident.zavaznost];
-  const teple = d.pasmo === "oranzova" || d.pasmo === "cervena" || d.pasmo === "prechod";
+  const teple = d.pasmo === "oranzova" || d.pasmo === "cervena";
 
   return (
     <article

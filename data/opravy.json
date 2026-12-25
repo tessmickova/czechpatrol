@@ -1,5 +1,29 @@
 [
   {
+    "id": "o-2026-12-25-metodika-3",
+    "datum": "2026-12-25",
+    "tykaSe": "metodika",
+    "druh": "metodika",
+    "co": "Závažnost má jednu stupnici o čtyřech stupních: nízká, střední, vysoká, vážná. Stejná slova používá úvod, záznamy i Telegram. U události v Česku je nově i průběh, tedy jestli její dopady ještě trvají.",
+    "proc": "Tatáž událost byla na úvodu „střední“, v záznamu „zvýšená“ a v Telegramu „6 z 10“. A událost, která už skončila, mohla být dál hlavní zprávou. Vnitřní výpočet se nemění, mění se jen to, jak ho ukazujeme."
+  },
+  {
+    "id": "o-2026-12-25-pokyn-utok-ze-vzduchu",
+    "datum": "2026-12-25",
+    "tykaSe": "pokyny",
+    "druh": "doplneni-zdroju",
+    "co": "Pokyny „Útok ze vzduchu“, „Únik látky“ a „Povodeň“ mají nové znění podle úředních stránek a u každého pokynu stojí, kdy jsme ho ověřili.",
+    "proc": "Odkaz u útoku ze vzduchu vedl na stránku hasičů, která takový pokyn neobsahuje. Samostatný úřední návod jsme nenašli, a píšeme to u něj. U povodně a úniku látky nebyly některé kroky v uvedeném zdroji."
+  },
+  {
+    "id": "o-2026-12-25-orlen-odpovedi",
+    "datum": "2026-12-25",
+    "tykaSe": "polsko-orlen-kyberutok-cerpaci-stanice-unipetrol-2026",
+    "druh": "oprava-textu",
+    "co": "Odpovědi u události už netvrdí „paliva je dost“ ani „poznáte to tady“. Říkají, kdy omezení skončilo a čeho se týkalo.",
+    "proc": "Záznam dokládá stav z 18. prosince, ne dnešní zásoby. A slíbit, že web změnu ukáže včas, nemůžeme."
+  },
+  {
     "id": "o-2026-12-23-uvod-nejvaznejsi-misto-celkove-urovne",
     "datum": "2026-12-23",
     "tykaSe": "metodika",

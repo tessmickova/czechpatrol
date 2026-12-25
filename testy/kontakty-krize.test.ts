@@ -1,5 +1,6 @@
+import fs from "node:fs";
 import { describe, expect, it } from "vitest";
-import { KONTAKTY_KRIZE, kontaktyPro, NAKUP } from "../src/lib/kontakty-krize";
+import { KONTAKTY_KRIZE, kontaktyPro } from "../src/lib/kontakty-krize";
 import { POKYNY } from "../src/lib/pokyny";
 
 const SITUACE = new Set(POKYNY.map((p) => p.klic));
@@ -16,12 +17,10 @@ describe("kontakty v krizi", () => {
   it("u výpadku proudu jsou první distributoři", () => expect(kontaktyPro("elektrina").slice(0, 3).map((k) => k.klic)).toEqual(["cez", "egd", "pre"]));
 });
 
-describe("nákup", () => {
-  it("není tam, kde nejde proud nebo síť, ani při evakuaci a útoku", () => {
-    for (const s of Object.keys(NAKUP)) expect(SITUACE.has(s)).toBe(true);
-    for (const s of ["elektrina", "site", "evakuace", "utocnik", "nalez"]) expect(NAKUP[s]).toBeUndefined();
-  });
-  it("výrazný není, když úřady říkají zůstat uvnitř nebo odejít", () => {
-    for (const s of ["sirena", "vzduch", "latka", "radiace", "povoden"]) expect(NAKUP[s]).toBe("potom");
+/* 25. 12. 2026: mezi pokyny pro chvíli ohrožení nesmí být odkaz na obchod ani partnera. */
+describe("krizové pokyny bez obchodu", () => {
+  it("neodkazují na obchody", () => {
+    const soubory = ["src/components/uvod/akce-pokynu.tsx", "src/components/uvod/co-delat.tsx", "src/lib/pokyny.ts", "src/lib/otazky.ts", "src/lib/kontakty-krize.ts", "src/app/offline/page.tsx"];
+    for (const f of soubory) expect(fs.readFileSync(f, "utf8"), f).not.toMatch(/https?:\/\/[^"]*(rohlik|kosik|alza|mall|tesco|albert|billa|lidl|heureka)/i);
   });
 });

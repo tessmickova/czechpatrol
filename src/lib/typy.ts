@@ -82,6 +82,20 @@ export interface ZaznamAktualizace {
   novySignal: boolean;
 }
 
+/**
+ * Jak je na tom událost v Česku teď (src/lib/zivotni-cyklus.ts). Něco jiného
+ * než `stav`, který popisuje vyšetřování. Vyplňuje se jen z faktů záznamu.
+ */
+export interface PrubehVCesku {
+  stav: "probiha" | "dopady" | "stabilni" | "vyreseno";
+  /** Odkdy tenhle stav platí; null, když to zdroje neuvádějí. */
+  kdy: string | null;
+  /** Kdy to bylo naposledy ověřené u zdroje. */
+  overeno: string;
+  /** Jedna věta pro čtenáře, krytá fakty záznamu. */
+  veta: string;
+}
+
 export interface Incident {
   id: string;
   slug: string;
@@ -101,6 +115,8 @@ export interface Incident {
   zavaznost: Uroven;
   jistota: Jistota;
   stav: StavVysetrovani;
+  /** Jestli se událost Česka ještě dotýká. Viz PrubehVCesku. */
+  prubehVCesku?: PrubehVCesku | null;
   atribuce: Atribuce;
   /**
    * Kdo za činem stojí podle dostupných zjištění. Jen u fyzických incidentů;

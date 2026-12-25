@@ -34,6 +34,12 @@ export interface Radek {
   naliehaveCeka?: { ma: number; potreba: 2 | 3 } | null;
   /* Titulek v cizím jazyce — čtenář má vědět, proč je ve sloupci anglicky. */
   cizojazycne?: boolean;
+  /*
+    Česky, čeho se zpráva týká, když jsou všechny titulky v cizím jazyce
+    (25. 12. 2026). Není to překlad titulku: je to název druhu události, podle
+    kterého ji síto zařadilo. Původní titulek stojí v rozbalení.
+  */
+  popisCesky?: string | null;
   /* Strojově přeloženo (20. 11. 2026): kód jazyka originálu a původní titulek. Řádek začíná „přeloženo:“. */
   prelozeno?: { z: string; puvodni: string } | null;
   pruh: string;

@@ -57,7 +57,7 @@ export function Navigace() {
         390 px stejně nevejde.
       */}
       <div className="sklo-hlavicka flex min-h-[56px] flex-nowrap items-center gap-x-2 rounded-full px-3 py-2 sm:gap-x-4 sm:px-4">
-        <Odkaz href="/" className="mr-auto flex min-w-0 shrink items-center" aria-label={`${WEB.nazev} — přehled`}>
+        <Odkaz href="/" className="mr-auto flex min-w-0 shrink items-center" aria-label={`${WEB.nazev} beta, přehled`}>
           <span className="sm:hidden"><Logo velikost={26} pismo={15} tmave /></span>
           <span className="hidden sm:block"><Logo velikost={34} pismo={19} tmave /></span>
         </Odkaz>

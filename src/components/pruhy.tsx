@@ -2,7 +2,7 @@ import Link from "next/link";
 import { JE_UKAZKA } from "@/config/web";
 import { Napoveda } from "./zaklad";
 
-/** Beta / AI-assisted proužek. Je vidět na každé stránce, hned pod navigací. */
+/** Proužek zkušebního provozu. Je vidět na každé stránce, hned pod navigací. */
 export function BetaPruh() {
   return (
     <div className="neni-tisk border-b border-linka bg-plocha">
@@ -17,7 +17,7 @@ export function BetaPruh() {
         >
           <span className="stitek-tmavy inline-flex items-center gap-1.5 rounded-full border border-linka px-2.5 py-1 text-tlum">
             <span aria-hidden className="h-[5px] w-[5px] rounded-full bg-tlum2" />
-            Beta · AI-assisted
+            Zkušební provoz
           </span>
         </Napoveda>
         <Link href="/metodika/" className="stitek transition-colors hover:text-inkoust">

@@ -7,14 +7,14 @@
 .hlava p:last-child { color: var(--color-tlum); }
 .cisla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding: 22px 0; }
 .cisla > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 4px; }
-.cisla dd { font-size: 40px; font-weight: 700; line-height: 1; letter-spacing: -0.04em; }
+.cisla dd { font-size: clamp(24px, 6.4vw, 40px); font-weight: 700; line-height: 1; letter-spacing: -0.04em; }
 .cisla dt { font-size: 14px; line-height: 1.3; color: var(--color-tlum); }
 .list h2 { margin: 12px 0 10px; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
 .udalosti > li { display: grid; grid-template-columns: 38px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--color-linka); break-inside: avoid; }
 .udalosti a { font-size: 17px; font-weight: 700; line-height: 1.3; }
 .udalosti a:hover { text-decoration: underline; }
 .udalosti p { margin-top: 4px; font-size: 15px; line-height: 1.45; }
-.stupen { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; font-size: 18px; font-weight: 700; background: var(--color-plocha2); }
+.stupen { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 11px; font-size: 16px; font-weight: 700; background: var(--color-plocha2); }
 .list .popis { font-size: 14px; color: var(--color-tlum); }
 .dva { display: grid; gap: 8px 32px; margin-top: 12px; }
 .dva li { padding: 7px 0; font-size: 15px; line-height: 1.45; }

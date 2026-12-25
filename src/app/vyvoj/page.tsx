@@ -39,7 +39,7 @@ export default function Vyvoj() {
   // Počty zveřejněných událostí a přechody „bez zdroje ↔ běžný“ jsou provozní šum.
   const vyznamna = (z: string) => /^(celková úroveň|právní stav|NATO|začátek)/.test(z) || (z.startsWith("provoz") && !/bez-zdroje/.test(z));
   const zmenyArchivu = [...archiv().snimky].reverse()
-    .map((s) => ({ ...s, zmeny: s.zmeny.filter(vyznamna).map(lidskaZmena) }))
+    .map((s) => ({ ...s, zmeny: s.zmeny.filter(vyznamna).map(lidskaZmena).filter(Boolean) }))
     .filter((s) => s.zmeny.length).slice(0, 12);
   const poRoce = new Map<string, number>();
   for (const m of rada) if (m.pripady) poRoce.set(m.mesic.slice(0, 4), (poRoce.get(m.mesic.slice(0, 4)) ?? 0) + m.pripady);
