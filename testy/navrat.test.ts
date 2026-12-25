@@ -26,13 +26,12 @@ describe("anonymní součty", () => {
   it("web a API nabízejí totéž", () => {
     /* Jako text: typy workeru (D1) do kontroly webu nepatří. */
     const api = readFileSync("api/src/soucty.ts", "utf8");
-    for (const d of ["stav", "priprava"] as const) expect(api).toContain(`${d}: [${OTAZKY_SOUCTU[d].moznosti.map((m) => `"${m.klic}"`).join(", ")}]`);
+    for (const d of ["priprava"] as const) expect(api).toContain(`${d}: [${OTAZKY_SOUCTU[d].moznosti.map((m) => `"${m.klic}"`).join(", ")}]`);
     expect(api).toContain(`KRAJE = [${KRAJE_WEBU.map((k) => `"${k.klic}"`).join(", ")}]`);
   });
-  it("podíl potíží a připravených", () => {
-    expect(podilKraje("stav", { klid: 15, proud: 5 })).toEqual({ procent: 25, celkem: 20 });
-    expect(podilKraje("priprava", { ano: 5, ne: 15 })).toEqual({ procent: 25, celkem: 20 });
-    expect(podilKraje("stav", undefined)).toBeNull();
+  it("podíl připravených", () => {
+    expect(podilKraje({ ano: 5, ne: 15 })).toEqual({ procent: 25, celkem: 20 });
+    expect(podilKraje(undefined)).toBeNull();
   });
 });
 it("návštěva: obnovení stránky se nepočítá, další den ano", () => {

@@ -19,6 +19,7 @@ import { HlavniZpravy, hlavniZpravy } from "./hlavni-zpravy";
 import { API_URL } from "@/config/web";
 import { JakJeUVas } from "./jak-je-u-vas";
 import { KvizDenni } from "./kviz-denni";
+import { OtazkaZOkoli, useHlaseni } from "./hlaseni-lidi";
 import { OdMinula, useMinule } from "./od-minula";
 import { VelkeKarty } from "./velke-karty";
 import { PartnerskyProstor } from "../partnersky-prostor";
@@ -93,6 +94,7 @@ const velkym = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
 export function Uvod(p: PropsUvodu) {
   const d = usePrehledDne(p.prehled);
   const minule = useMinule();
+  const zOkoli = useHlaseni();
   /* Klepnutí na počet nových událostí ukáže v seznamu právě je. */
   const [vyberNovych, setVyberNovych] = useState<VyberNovych | null>(null);
   const { ted } = d;
@@ -134,12 +136,13 @@ export function Uvod(p: PropsUvodu) {
           {/* Kotva vede ze sloupce ostatních stránek; bez výstrahy končí u počasí na tabuli. */}
           {!vystraha && <span id="vystrahy" className="block scroll-mt-[420px]" />}
         </div>
+        <OtazkaZOkoli h={zOkoli} kraj={d.klicKraje} />
         {vystraha && <BoxVystrah v={d.vystrahy} kraj={d.kraj} ted={ted} />}
         {!mimoradne && pokyny}
         <div className="space-y-3 lg:hidden"><HlavniZpravy zpravy={zpravy} ted={ted} />{odMinula}</div>
         <VelkeKarty />
         {/* Důvod vrátit se zítra: jedna otázka denně a hlas z krajů bez psaní. Bez API zůstane kvíz sám. */}
-        <div className={`grid gap-6 lg:gap-8 ${API_URL ? "lg:grid-cols-2" : ""}`}><KvizDenni ted={ted} /><JakJeUVas kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
+        <div className={`grid gap-6 lg:gap-8 ${API_URL ? "lg:grid-cols-2" : ""}`}><KvizDenni ted={ted} /><JakJeUVas h={zOkoli} kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
         {/* Další, kvůli čemu web je: očištěné zprávy a vedle nich stav služeb a státu. */}
         <div className="grid items-start gap-14 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-16">
           <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} novych={nove} onNove={setVyberNovych} nove={vyberNovych && { nazev: NAZEV_NOVYCH[vyberNovych], radky: radkyNovych(p.udalosti, vyberNovych, ted, minule) }} /></div>

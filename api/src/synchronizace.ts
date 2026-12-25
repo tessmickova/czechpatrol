@@ -45,6 +45,9 @@ export async function uklid(env: Env): Promise<void> {
     env.DB.prepare("DELETE FROM limity WHERE okno_do < ?").bind(pred(1)),
     /* Anonymní součty: stav po týdnu, příprava po 13 měsících. */
     env.DB.prepare("DELETE FROM soucty WHERE (druh = 'stav' AND obdobi < ?) OR (druh = 'priprava' AND obdobi < ?)").bind(pred(7).slice(0, 13), pred(400).slice(0, 7)),
+    /* Hlášení lidí: otisky hlasů po dni, samotná hlášení po 13 měsících. */
+    env.DB.prepare("DELETE FROM hlaseni_hlasy WHERE kdy < ?").bind(pred(1)),
+    env.DB.prepare("DELETE FROM hlaseni WHERE vzniklo < ?").bind(pred(400)),
     env.DB.prepare("DELETE FROM relace WHERE expirace < ?").bind(nyni.toISOString()),
     env.DB.prepare("DELETE FROM fronta WHERE odeslano IS NOT NULL AND odeslano < ?").bind(pred(30)),
     env.DB.prepare("DELETE FROM zpravy WHERE vytvoreno < ? AND id NOT IN (SELECT zprava_id FROM fronta)").bind(pred(90)),
