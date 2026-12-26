@@ -1,44 +1,55 @@
 {
-  "nacteno": "2026-12-26T09:01:10.037Z",
-  "odeslano": "2026-12-23T09:02:52.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261223090252.XOCZ50_OKPR_000449",
+  "nacteno": "2026-12-26T09:31:16.473Z",
+  "odeslano": "2026-12-26T09:10:45.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261226091045.XOCZ50_OKPR_000450",
   "vystrahy": [
     {
-      "id": "chmi:Silný vítr:2026-12-24T02:00:00.000Z:2026-12-24T11:00:00.000Z:cast:Ústecký",
+      "id": "chmi:Výhled jevů:2026-12-28T04:00:00.000Z:2026-12-28T13:00:00.000Z:cast:Liberecký,Královéhradecký",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "cast",
-        "popis": "Ústecký kraj (Chomutov, Kadaň, Podbořany)",
+        "popis": "Liberecký kraj (Jablonec nad Nisou, Jilemnice, Semily, Tanvald, Železný Brod), Královéhradecký kraj (Trutnov, Vrchlabí)",
         "kraje": [
-          "Ústecký"
+          "Liberecký",
+          "Královéhradecký"
         ],
         "mista": [
           {
-            "kraj": "Ústecký",
+            "kraj": "Liberecký",
             "mista": [
-              "Chomutov",
-              "Kadaň",
-              "Podbořany"
+              "Jablonec nad Nisou",
+              "Jilemnice",
+              "Semily",
+              "Tanvald",
+              "Železný Brod"
+            ]
+          },
+          {
+            "kraj": "Královéhradecký",
+            "mista": [
+              "Trutnov",
+              "Vrchlabí"
             ]
           }
         ]
       },
-      "titulek": "Silný vítr",
-      "text": "Ve čtvrtek (24.12.) ráno a dopoledne bude vát silný jihozápadní vítr s nárazy kolem 20 m/s (70 km/h).\n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
+      "titulek": "Výhled jevů",
+      "text": "Zejména ráno a dopoledne v polohách nad 400 m možnost 5 - 15 cm nového mokrého sněhu, nad 800 m ojediněle až 20 cm. Přechodně i intenzivnější sněžení.\n\nPředběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
       "textJe": "zneni-vydavatele",
-      "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
-      "vydavatel": "ČHMÚ, Pavel Borovička",
+      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "vydavatel": "ČHMÚ, Martin Tomáš",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-23T09:02:52.000Z",
-      "platiOd": "2026-12-24T02:00:00.000Z",
-      "platiDo": "2026-12-24T11:00:00.000Z",
+      "vydano": "2026-12-26T09:10:45.000Z",
+      "platiOd": "2026-12-28T04:00:00.000Z",
+      "platiDo": "2026-12-28T13:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
-      "jistota": "Likely",
+      "jistota": "Unknown",
       "puvod": "ČHMÚ, výstražná služba (CAP)",
       "detail": null,
-      "stupen": "nizky"
+      "stupen": "nizky",
+      "predbezne": true
     }
   ]
 }
