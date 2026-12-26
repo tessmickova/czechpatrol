@@ -1482,6 +1482,41 @@
     }
   },
   {
+    "id": "k-a68acda3b4d12aaf",
+    "zachyceno": "2026-12-26T16:02:41.321Z",
+    "publikovano": "2026-12-26T14:53:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069532/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Polish Air Force intercepts Russian reconnaissance aircraft over international waters",
+    "titulekPuvodni": "Polish Air Force intercepts Russian reconnaissance aircraft over international waters",
+    "shrnuti": "Polish fighter jets intercepted a Russian Il-20 reconnaissance aircraft over the Baltic Sea on 26 December, with no violation of Polish airspace.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "violat+airspace",
+      "airspace",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Polish jets intercept Russian Il-20 plane over Baltic Sea | Ukrainska Pravda\nPhoto: Władysław Kosiniak-Kamysz\nPolish Defence Minister Władysław Kosiniak-Kamysz has reported that Polish air defence intercepted a Russian reconnaissance aircraft over international waters.\nSource: European Pravda, citing Kosiniak-Kamysz on X (Twitter)\nDetails: The Polish Air Force intercepted the Russian Il-20 reconnaissance aircraft at around 12:00 on 26 December, the defence minister noted.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nQuote: \"The Russians are once again provoking our air defence. Before noon, a Russian Il-20 reconnaissance aircraft was intercepted 140 km north of Łeba over international waters in the Baltic Sea.\"\nDetails: No violation of Polish airspace was recorded.\nQuote: \"The aircraft was flying with its transponder switched off and without a flight plan. The operation was carried out by our fighter jets based in Malbork. No violation of Polish airspace occurred.\"\nBackground:\nThe object that violated Finnish airspace on Wednesday 23 December and was shot down by Finnish fighter jets was probably a Russian Kh-101 cruise missile carrying an explosive warhead.\nFinnish President Alexander Stubb said…",
+      "stazeno": "2026-12-26T16:02:41.456Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-8024479b4cf003a7",
     "zachyceno": "2026-12-26T14:50:36.412Z",
     "publikovano": "2026-12-26T14:37:52.000Z",
@@ -10487,43 +10522,6 @@
     "vyrez": {
       "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
       "stazeno": "2026-12-22T22:32:43.642Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0dd178c33b261bca",
-    "zachyceno": "2026-12-22T19:32:46.123Z",
-    "publikovano": "2026-12-22T19:19:17.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4198019-drone-debris-sparks-fire-at-business-center-in-kyivs-pecherskyi-district.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Drone debris sparks fire at business center in Kyiv’s Pecherskyi district",
-    "titulekPuvodni": "Drone debris sparks fire at business center in Kyiv’s Pecherskyi district",
-    "shrnuti": "A fire broke out at a seven-story business center in Kyiv’s Pecherskyi district after debris from a Russian drone fell onto the building.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "dron+fell",
-      "debris+dron",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Drone debris sparks fire at business center in Kyiv’s Pecherskyi district\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 22 December 2026, 21:32\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nA fire broke out at a seven-story business center in Kyiv&rsquo;s Pecherskyi district after debris from a Russian drone fell onto the building.\nAccording to Ukrinform, Kyiv Mayor Vitali Klitschko reported the incident in a Telegram post.\n\r\n\r\n&ldquo;Drone debris has sparked a fire at a seven-story business center in the Pecherskyi district,&rdquo; the statement said.\n\r\n\r\nEmergency services are en route to the scene.\n\r\n\r\nRead also: Drone debris falls on grounds of student dormitory in Kyiv \r\n\r\nAs Ukrinform reported earlier, a Russian attack on…",
-      "stazeno": "2026-12-22T19:32:46.335Z",
       "stav": 200
     }
   }
