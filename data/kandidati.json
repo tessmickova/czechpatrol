@@ -1,5 +1,41 @@
 [
   {
+    "id": "k-bdb805d303d3cb01",
+    "zachyceno": "2026-12-26T18:32:58.725Z",
+    "publikovano": "2026-12-26T18:28:15.000Z",
+    "zdroj": {
+      "nazev": "Rzeczpospolita (Polsko)",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45684271-alert-rcb-dla-wojewodztwa-lubelskiego-zagrozenie-atakiem-z-powietrza",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Alert RCB dla województwa lubelskiego. Zagrożenie atakiem z powietrza",
+    "titulekPuvodni": "Alert RCB dla województwa lubelskiego. Zagrożenie atakiem z powietrza",
+    "shrnuti": "Osoby znajdujące się na terenie województwa lubelskiego otrzymały w sobotę wieczorem alert RCB informujący o zagrożeniu atakiem z powietrza.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "atakiem z powietrza"
+    ],
+    "naliehave": {
+      "druh": "letecky-poplach-nato",
+      "stupen": 2,
+      "proc": "alert+atakiem z powietrza"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Alert RCB dla województwa lubelskiego. Zagrożenie atakiem z powietrza - rp.pl\n\r\nReklama\nWydarzenia\nŚwiat\nKonflikty zbrojne\nAlert RCB dla województwa lubelskiego. Zagrożenie atakiem z powietrza\nOsoby znajdujące się na terenie województwa lubelskiego otrzymały w sobotę wieczorem alert RCB informujący o zagrożeniu atakiem z powietrza.\nAktualizacja:\n26.12.2026 19:31\nPublikacja:\n26.12.2026 19:28\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nFoto: rp.pl\nReklama\nReklama\nReklama\nArtur Bartkiewicz\n„UWAGA! UWAGA! UWAGA! Zagrożenie atakiem z powietrza. Znajdź bezpieczne miejsce. Stosuj się do poleceń służb. Oczekuj dalszych komunikatów” - komunikat o takiej treści otrzymały na swoje telefony komórkowe osoby, które znajdują się na terenie powiatów: włodawskiego, łęczyńskiego, świdnickiego, chełmskiego, krasnostawskiego, hrubieszowskiego, zamojskiego, tomaszowskiego, biłgorajskiego oraz mieszkańcy Chełma i Zamościa.\nReklama\nReklama\nWięcej informacji wkrótce\n© Licencja na publikację\n© ℗ Wszystkie prawa zastrzeżone\nŹródło: rp.pl\nReklama\nPowiązane\nPolecane\nNajnowsze\nTagi\nUkraina: ZSRR upadł tego dnia. Imperialne ambicje Rosji muszą spotkać ten sam los\nNad Rijadem strącono…",
+      "stazeno": "2026-12-26T18:33:00.442Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-c3d0c3f3edb96165",
     "zachyceno": "2026-12-26T15:03:16.753Z",
     "publikovano": "2026-12-26T14:58:32.000Z",
@@ -1478,6 +1514,77 @@
     "vyrez": {
       "text": "Alert RCB dla Lubelszczyzny w związku z nalotami na Ukrainę, wojsko uruchomiło obronę powietrzną - rp.pl\nReklama\nWydarzenia\nKraj\nSpołeczeństwo\n„Znajdź bezpieczne miejsce”. Alert RCB dla Lubelszczyzny\nW związku z kolejnymi rosyjskimi atakami powietrznymi na terenie zachodniej Ukrainy RCB w sobotę wieczorem wydało alert o zagrożeniu atakiem z powietrza dla części powiatów w woj. lubelskim. Dowództwo Operacyjne poinformowało o uruchomieniu niezbędnych sił obrony powietrznej i zapewniło, że na bieżąco monitoruje sytuację.\nAktualizacja:\n05.12.2026 22:49\nPublikacja:\n05.12.2026 21:28\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nAlert RCB to system SMS-owego powiadamiania ludności o zagrożeniach i sytuacjach nadzwyczajnych.\nFoto: shutterstock.com\nReklama\nReklama\nReklama\nPAP, oprac.\ndgk\nAlert Rządowego Centrum Bezpieczeństwa dla powiatów włodawskiego, łęczyńskiego, świdnickiego, chełmskiego, krasnostawskiego, hrubieszowskiego, zamojskiego, tomaszowskiego, biłgorajskiego oraz miast Chełm i Zamość wydany został w sobotę po godz. 21. RCB przekazało, że podniesiono gotowość systemu obrony powietrznej kraju, a sytuacja jest monitorowana.\nReklama\nReklama\nO uruchomieniu…",
       "stazeno": "2026-12-05T22:02:32.044Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-3188545beb33226b",
+    "zachyceno": "2026-12-26T18:33:00.279Z",
+    "publikovano": "2026-12-26T18:09:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4199188-russian-air-attack-damages-store-and-power-lines-injures-one-in-rivne-region.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian air attack damages store and power lines, injures one in Rivne region",
+    "titulekPuvodni": "Russian air attack damages store and power lines, injures one in Rivne region",
+    "shrnuti": "One person was injured, and a residential building, a store, and power lines were damaged in a Russian air attack on the Rivne region on December 26.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian air attack damages store and power lines, injures one in Rivne region\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nSaturday, 26 December 2026, 20:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nOne person was injured, and a residential building, a store, and power lines were damaged in a Russian air attack on the Rivne region on December 26.\nUkrinform reports the attacks, citing a Telegram post by Oleksandr Koval, Rivne Regional Military Administration Head.\n\r\n\r\n&ldquo;Rivne region came under another massive attack. Damage to a residential building, a store, and power lines has been reported so far,&rdquo; Koval said.\n\r\n\r\nThe road surface was also damaged.\n\r\n\r\nIn a follow-up post , Koval added that one person had been injured in…",
+      "stazeno": "2026-12-26T18:33:00.786Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-ff8927a041832efb",
+    "zachyceno": "2026-12-26T18:33:00.312Z",
+    "publikovano": "2026-12-26T17:44:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069547/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russian drone debris falls on building in Kyiv, causing fire",
+    "titulekPuvodni": "Russian drone debris falls on building in Kyiv, causing fire",
+    "shrnuti": "Debris from a Russian drone fell on a non-residential building in Kyiv's Solomianskyi district on 26 December, causing a fire, Mayor Vitali Klitschko said.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "dron+fell",
+      "debris+dron",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Fire breaks out in Kyiv after Russian drone debris falls | Ukrainska Pravda\nStock photo: State Emergency Service of Ukraine\nDebris from a Russian drone has fallen on a non-residential building in Kyiv's Solomianskyi district, causing a fire.\nSource: Kyiv Mayor Vitali Klitschko ; Kyiv City Military Administration\nQuote from Klitschko: \"Debris has fallen on a non-residential building in the Solomianskyi district. A fire broke out.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nEmergency services are heading to the scene.\"\nDetails: Prior to this, an air-raid warning had been issued in Kyiv due to a drone threat.\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nKyiv\ndrones\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKyiv\nDrone debris falls in three Kyiv districts and into water near Pivdennyi Bridge, woman injured\nOne killed and 13 injured in Russian strikes on Kyiv\nRussian attack on Kyiv injures 11, leaves left bank without water\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
+      "stazeno": "2026-12-26T18:33:01.721Z",
       "stav": 200
     }
   },
@@ -10414,117 +10521,6 @@
     "vyrez": {
       "text": "Wojska Putina zaatakowały Zaporoże i Kijów. Rosja wysłała kolejne bombowce - TVN24\nSUBSKRYBUJ Przejdź do\nSzukaj\nZnaleziono 0 materiałów zawierających:\nRedakcja poleca:\nZobacz więcej wyników\nMoje konto\nPobrane materiały\nOglądaj dalej\nObserwowane\nNewslettery\nPreferencje treści\nMoje zakupy i karty\nSklep\nZrealizuj voucher\nPomoc\nZgłoś problem\nEdytuj dane\nWyloguj się\nZaloguj się\nMenu\nZamknij\nOglądaj TVN24\nNajnowsze\nFakty\nŚwiat\nPolska\nRegionalne\nWarszawa\nŁódź\nKatowice\nKraków\nPoznań\nTrójmiasto\nWrocław\nKielce\nKujawsko-pomorskie\nLublin\nLubuskie\nOlsztyn\nOpole\nRzeszów\nSzczecin\nBiałystok\nWięcej\nBiznes\nMeteo\nSport\nZdrowie\nTechnologia\nKultura i styl\nKonkret24\nKontakt24\nCiekawostki\nNewslettery\nQuizy\nTematy\nChińska ekspansja\nMęskie zdrowie\nWybory w USA\nCzytaj\nSłuchaj\nOglądaj\nJan Sobiło o życiu w Zaporożu: to będą najtrudniejsze święta od początku wojny\nŹródło wideo: TVN24 BiS\nŹródło zdj. gł.: PAP/EPA\nPosłuchaj artykułu Czyta lektor AI\nWykup subskrypcję TVN24+, aby posłuchać artykułu. Masz subskrypcję? Zaloguj się.\nDowiedz się więcej\nUdostępnij Facebook Kopiuj link\nDodaj do preferowanych źródeł w Google Dodaj nas do listy preferowanych źródeł w Google, aby nasze materiały częściej pojawiały się w…",
       "stazeno": "2026-12-22T22:02:48.744Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c511a092aed534bd",
-    "zachyceno": "2026-12-22T22:02:46.058Z",
-    "publikovano": "2026-12-22T21:33:45.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-    "titulekPuvodni": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
-    "shrnuti": "South-eastern city comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack. A child was among",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit | Ukraine | The Guardian\nSkip to main content Skip to navigation\nFirefighters at work in Zaporizhzhia on 22 December after another Russian strike. Photograph: Pierre Crom/Getty Images\nView image in fullscreen\nFirefighters at work in Zaporizhzhia on 22 December after another Russian strike. Photograph: Pierre Crom/Getty Images\nAt least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit\nSouth-eastern city comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges\nA three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack.\nA child was among the injured in the south-eastern city of Zaporizhzhia, which has come under intensified attacks from Moscow this month. It had a prewar population of 700,000 and lies on the Dnipro river close to the frontline.\nRussian ⁠forces also attacked ⁠Kyiv ⁠with ballistic ​missiles on ⁠Tuesday evening, said the mayor, Vitali Klitschko. He ⁠said ​an ‌infrastructure ‌target had been ‌struck on the east side of the Dnipro…",
-      "stazeno": "2026-12-22T22:02:49.342Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-77b4773c26894267",
-    "zachyceno": "2026-12-22T21:21:54.442Z",
-    "publikovano": "2026-12-22T21:10:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-svet/online-ukrajina-podle-zelenskeho-zasahla-rusky-vojensky-cil-vlastni-balistickou_2612222210_zfr",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "ONLINE: Ukrajina podle Zelenského zasáhla ruský vojenský cíl vlastní balistickou raketou",
-    "titulekPuvodni": "ONLINE: Ukrajina podle Zelenského zasáhla ruský vojenský cíl vlastní balistickou raketou",
-    "shrnuti": "Ukrajinská armáda v úterý provedla první plně úspěšný úder vlastní balistickou raketou na ruský vojenský cíl. Na síti X o tom informoval ukrajinský prezident Volodymyr Zelenskyj. Raketa zasáhla velitelské stanoviště ruské dronové jednotky, tvrdí výrobce rakety, ukrajinská zbrojovka Fire Point. Očeká",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "sabotaz",
-      "vojsko",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "dron+zasahl",
-      "fire+zbrojovk",
-      "dron",
-      "armada",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-22T21:21:57.161Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-8af0593b49fad9d8",
-    "zachyceno": "2026-12-22T21:03:02.535Z",
-    "publikovano": "2026-12-22T20:46:47.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/nyt-explozia-de-la-fabrica-din-serbia-ar-fi-fost-provocata-de-un-atac-cu-drone-la-ordinul-rusiei.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "NYT: Explozia de la fabrica din Serbia ar fi fost provocată de un atac cu drone la ordinul Rusiei",
-    "titulekPuvodni": "NYT: Explozia de la fabrica din Serbia ar fi fost provocată de un atac cu drone la ordinul Rusiei",
-    "shrnuti": "Drone înarmate ar fi vizat, la ordinul Rusiei, o fabrică de muniție din Serbia, provocând explozii care au ucis cel puțin 20 de persoane și au afectat grav localitățile din apropiere, relatează The New York Times, care citează oficiali occidentali familiarizați cu investigația. Serviciile de informa",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz",
-      "drony"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explozi",
-      "explozii",
-      "explozia",
-      "dron",
-      "drone"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Explozia de la fabrica din Serbia, provocată de un atac cu drone la ordinul Rusiei\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Analize » NYT: Explozia de la fabrica din Serbia ar fi fost provocată de un atac cu drone la ordinul Rusiei\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nNYT: Explozia de la fabrica din Serbia ar fi fost provocată de un atac cu drone la ordinul Rusiei\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n22 dec. 2026 \r\n\r\n\r\n\r\n\r\nȘtefan Munteanu &bull;\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSursa foto: Andrej ISAKOVIC / AFP / Profimedia\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nDrone înarmate ar fi vizat, la ordinul Rusiei, o fabrică de muniție din Serbia, provocând explozii care au ucis cel puțin 20 de persoane și au afectat grav localitățile din apropiere, relatează The New York Times , care citează oficiali occidentali familiarizați cu investigația.\nServiciile de informații din SUA și din statele aliate suspectează că atacul a fost organizat de serviciul rus de informații militare, cunoscut sub acronimul GRU. Potrivit oficialilor citați de publicația americană, dovezile disponibile sunt încă preliminare,…",
-      "stazeno": "2026-12-22T21:03:02.770Z",
       "stav": 200
     }
   }
