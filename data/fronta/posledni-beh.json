@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-26T16:01:12.489Z",
+  "kdy": "2026-12-26T16:31:09.020Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -133,10 +133,11 @@
     },
     {
       "klic": "dopravni-info",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "obsah"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "policie",
