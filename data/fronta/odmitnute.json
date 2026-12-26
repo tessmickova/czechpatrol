@@ -1,5 +1,21 @@
 [
   {
+    "id": "k-eb542cab2aa9987a",
+    "zachyceno": "2026-12-26T01:03:46.674Z",
+    "publikovano": "2026-12-26T00:35:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-crime/4198841-operation-carthage-anticorruption-agencies-announce-new-suspicions.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Operation Carthage: Anti-corruption agencies announce new suspicions",
+    "shrnuti": "The National Anti-Corruption Bureau of Ukraine (NABU) and the Specialized Anti-Corruption Prosecutor’s Office (SAPO) have notified the organizer of a structural unit and a subordinate of the head of a criminal organization exposed as part of Operation Carthage of new suspicions.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-3d1ca91171d63417",
     "zachyceno": "2026-12-26T00:33:59.167Z",
     "publikovano": "2026-12-26T00:19:12.000Z",
@@ -11,6 +27,22 @@
     },
     "titulek": "Gisslandrama på rättspsyk i Nederländerna",
     "shrnuti": "Ett gisslandrama pågår på en rättspsykiatrisk klinik i nederländska Nijmegen, bekräftar polisen för nationella medier.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-54cfa016d5d1f86e",
+    "zachyceno": "2026-12-26T01:03:46.347Z",
+    "publikovano": "2026-12-26T00:15:44.000Z",
+    "zdroj": {
+      "nazev": "El Mundo (Španělsko)",
+      "url": "https://www.elmundo.es/la-lectura/2026/12/24/6b251b99e4d4d8b4448b457a.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Alaa al Aswani y el sueño imposible de Egipto: \"Una revolución no cambia el sistema político en unas horas, cambia la mentalidad de la gente\"",
+    "shrnuti": "Desde 1919 Egipto ha vivido tres revoluciones que no han conseguido dejar atrás la dictadura. El gran novelista cairota, expulsado desde 2018 por el régimen de al Sisi, ha narrado en su obra esta lucha secular por la democracia. \"En una dictadura nunca se está a salvo\" Leer",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -8082,40 +8114,6 @@
     "duvod": "bez-skutku",
     "kategorie": [
       "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7febb70058aa8e0e",
-    "zachyceno": "2026-12-25T15:03:04.069Z",
-    "publikovano": "2026-12-25T14:40:17.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/bilal-versiert-vernielde-kapel-in-neder-over-heembeek-met-lichtj.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Brusselaar Bilal knapt door vandalen vernielde kapel op voor Kerstmis: \"Solidariteit tonen met mijn katholieke buren\"",
-    "shrnuti": "Een week nadat vandalen de Sint-Charles-de-Foucauldkapel in Neder-Over-Heembeek deels vernield hebben, is de plek net op tijd voor Kerstmis opgeknapt en feestelijk verlicht. Met zijn initiatief wil de Brusselse moslim Bilal Halawet solidariteit betuigen met zijn katholieke stadsgenoten.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-805bea334159c6bc",
-    "zachyceno": "2026-12-25T15:03:04.441Z",
-    "publikovano": "2026-12-25T14:40:14.000Z",
-    "zdroj": {
-      "nazev": "la Repubblica (Itálie)",
-      "url": "https://www.repubblica.it/economia/2026/12/25/news/nexi_attacco_informatico_rubati_dati_carte_codici_sicurezza-425825621/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Nexi, attacco informatico: rubati dati delle carte e codici di sicurezza",
-    "shrnuti": "L'intrusione scoperta il 10 dicembre, l'annuncio undici giorni dopo. Il gruppo rassicura: coinvolto un numero “millesimale” di carte. Informato il Garante. Il precedente spagnolo",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
     ],
     "posouzeni": null
   }
