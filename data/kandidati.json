@@ -1213,6 +1213,38 @@
     }
   },
   {
+    "id": "k-278fe18001f5dbce",
+    "zachyceno": "2026-12-26T03:03:06.996Z",
+    "publikovano": "2026-12-26T02:50:56.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+    "titulekPuvodni": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+    "shrnuti": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben | tagesschau.de\nHauptnavigation\nNebennavigation\nInhalt\nFußzeile\nKrieg gegen die Ukraine\nNach der Waffenruhe fallen wieder Bomben auf Kiew\nStand: 26.12.2026 • 03:50 Uhr\nDie kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.\nDie ukrainische Hauptstadt Kiew ist ukrainischen Angaben zufolge unmittelbar nach dem Auslaufen der 48-stündigen Weihnachtswaffenruhe um Mitternacht mit Raketen angegriffen worden. Die Einwohner sollten in den Schutzräumen bleiben, erklärte Bürgermeister Witali Klitschko. Auch im gesamten Nordosten des Landes wird vor Raketeneinschlägen gewarnt, in anderen Landesteilen vor Angriffen mit Drohnen.\n23.12.2026\nÜber Ostgrenze eingedrungen\nFinnische Luftwaffe schießt Flugobjekt ab\nFinnland hat ein unbekanntes Flugobjekt mit Kampfflugzeugen verfolgt und abgewehrt. Vieles ist noch unklar.\nmehr\nRuhe im Hinterland, Tote in Frontnähe\nDie Feuerpause im russischen Angriffskrieg war um 22 Uhr unserer Zeit abgelaufen. Während sie dem Hinterland der Ukraine…",
+      "stazeno": "2026-12-26T03:03:09.793Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-865a3e53317f946a",
     "zachyceno": "2026-12-25T23:33:25.883Z",
     "publikovano": "2026-12-25T23:28:41.000Z",
@@ -10470,42 +10502,6 @@
     "vyrez": {
       "text": "Misiunea pompierilor români în Serbia s-a încheiat. Specialiștii au evaluat riscurile contaminării chimice de după explozii | Digi24\nHOME\nȘtiri\nActualitate\nEvenimente\nMisiunea pompierilor români în Serbia s-a încheiat. Specialiștii au evaluat riscurile contaminării chimice de după explozii\nVideo&Foto Misiunea pompierilor români în Serbia s-a încheiat. Specialiștii au evaluat riscurile contaminării chimice de după explozii\nData publicării: 22.12.2026 14:40\nMisiunea pompierilor români în Serbia s-a încheiat. Foto: IGSU Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nMisiunea pompierilor români trimişi în Serbia pentru evaluarea riscurilor de contaminare chimică, după explozia produsă pe 12 decembrie, s-a încheiat după şase zile, perioadă în care specialiştii au desfăşurat peste 16 intervenţii şi au analizat mai mult de 45 de probe.\n„ Pe parcursul misiunii, membrii modulului RO CBRNDET-01 au prelevat probe de aer, apă, sol şi vegetaţie şi au efectuat peste 60 de verificări pentru depistarea eventualelor contaminări”, informează informează Biroul de presă al Inspectoratului General pentru Situaţii de Urgenţă (IGSU).\nSetarile tale privind cookie-urile nu…",
       "stazeno": "2026-12-22T13:03:07.189Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-a8983c1da4500ba2",
-    "zachyceno": "2026-12-26T00:03:37.379Z",
-    "publikovano": "2026-12-22T09:41:42.000Z",
-    "zdroj": {
-      "nazev": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/22/fsb-claims-to-foil-moscow-region-railway-bombing-a812591",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "FSB Claims to Foil Moscow Region Railway Bombing",
-    "titulekPuvodni": "FSB Claims to Foil Moscow Region Railway Bombing",
-    "shrnuti": "The man was allegedly recruited by Ukrainian intelligence services to plant an improvised explosive device on a railway crane in the Moscow region.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "infrastruktura",
-      "zpravodajske"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "railway",
-      "fsb"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "FSB Claims to Foil Moscow Region Railway Bombing — The Moscow Times Skip to main content\nFSB\nRussia’s FSB security service said Tuesday it had detained a 53-year-old man who tried to plant an improvised explosive device on a railway crane in the Moscow region after being manipulated by scammers posing as security officials.\nThe man, a Russian citizen, was allegedly recruited by Ukrainian intelligence services, according to state-run media that carried the FSB’s statement.\nIt claimed the suspect had been told two months ago that fraudsters hacked his banking apps to send money to Ukraine’s military, and that he agreed to cooperate in exchange for immunity.\n“Despite the absurdity of the task from the ‘FSB’ and the danger to himself and other people, the detainee agreed to carry it out without any suspicions,” the FSB said in a statement.\nFootage shared by the state-run TASS news agency showed FSB agents apprehending the man on the railway tracks and pinning him to the ground.\n“They asked me to,” the man, his face blurred, was heard telling agents when asked why he allegedly planted the explosive.\nA train duty officer said he called security services after finding cut wire near the…",
-      "stazeno": "2026-12-26T00:03:37.418Z",
       "stav": 200
     }
   }
