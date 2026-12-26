@@ -1554,6 +1554,43 @@
     }
   },
   {
+    "id": "k-77ff0671b65bfab4",
+    "zachyceno": "2026-12-26T19:33:09.856Z",
+    "publikovano": "2026-12-26T19:23:42.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4199202-three-trucks-catch-fire-house-damaged-in-russian-attack-on-kyiv-region.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Three trucks catch fire, house damaged in Russian attack on Kyiv region",
+    "titulekPuvodni": "Three trucks catch fire, house damaged in Russian attack on Kyiv region",
+    "shrnuti": "A Russian drone attack on Kyiv region’s Bucha district sparked fires in three trucks.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Three trucks catch fire, house damaged in Russian attack on Kyiv region\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nSaturday, 26 December 2026, 21:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nA Russian drone attack on Kyiv region&rsquo;s Bucha district sparked fires in three trucks.\nThe Kyiv Regional Military Administration reported the attack in a Telegram post, Ukrinform reports.\n\r\n\r\n&ldquo;The fire has already been contained. Fortunately, there were no fatalities or injuries,&rdquo; the regional administration said.\n\r\n\r\nDamage from the Russian attack was also reported in the Vyshhorod district, where the windows of a private house were shattered.\n\r\n\r\nThe regional administration added that the full extent of the damage was still…",
+      "stazeno": "2026-12-26T19:33:10.030Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-b5cc98f2190d512a",
     "zachyceno": "2026-12-26T19:03:06.412Z",
     "publikovano": "2026-12-26T18:36:00.000Z",
@@ -10489,43 +10526,6 @@
       "text": "Russian military intelligence suspected of launching explosive drones at Serbian TNT plant – NYT | Ukrainska Pravda\nDestroyed Prva Iskra plant. Photo: Djordje Kostic / AFP via Getty Images\nThe strike on an explosives factory in Serbia on 12 December may have been carried out by drones launched by Russian agents.\nSource: The New York Times , citing sources\nDetails: The NYT reports that Western officials familiar with the investigation said the Serbian munitions factory may have been attacked by explosive-laden drones launched by Russian agents.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe explosions killed at least 20 people and destroyed a large part of the town where the factory is located.\nWestern officials familiar with the intelligence concerning the drones said the evidence is preliminary but strongly pointed to the involvement of Russia's military intelligence agency, known as the GRU. The officials stressed that much remained unknown, including whom the GRU had recruited to apparently launch the drones at warehouses filled with TNT.\nQuote from the NYT: \"The Russian operation, if confirmed, would represent a major escalation in the Kremlin's long-running sabotage campaign in Europe, showing…",
       "stazeno": "2026-12-23T07:32:38.736Z",
       "stav": 200
-    }
-  },
-  {
-    "id": "k-3eec89f2d7a932be",
-    "zachyceno": "2026-12-22T22:32:41.109Z",
-    "publikovano": "2026-12-22T22:07:36.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/vybuchy-v-srbskej-tovarni-zrejme-sposobili-drony-na-prikaz-ruska-pise-the-new-york-times?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Výbuchy v srbskej továrni zrejme spôsobili drony na príkaz Ruska, píše The New York Times",
-    "titulekPuvodni": "Výbuchy v srbskej továrni zrejme spôsobili drony na príkaz Ruska, píše The New York Times",
-    "shrnuti": "Americkí a spojeneckí spravodajskí predstavitelia sa domnievajú, že za útokom stála ruská vojenská rozviedka.",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "dron",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-22T22:32:43.612Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
     }
   }
 ]
