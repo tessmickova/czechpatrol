@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-26T21:31:38.255Z",
+  "kdy": "2026-12-26T22:01:18.830Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -91,9 +91,9 @@
     {
       "klic": "sshr",
       "ok": false,
-      "stav": null,
+      "stav": 403,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
+      "chyba": "HTTP 403",
       "vysledek": "chyba"
     },
     {
@@ -171,11 +171,10 @@
     },
     {
       "klic": "celni-sprava",
-      "ok": false,
-      "stav": 503,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "HTTP 503",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "sujb",
@@ -200,10 +199,11 @@
     },
     {
       "klic": "bundespolizei",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "bmi-de",
@@ -229,11 +229,10 @@
     },
     {
       "klic": "minv-sk",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "chmi-cap",
