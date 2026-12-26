@@ -1,5 +1,406 @@
 [
   {
+    "id": "k-0957e835de45f69e",
+    "zachyceno": "2026-12-26T21:03:08.104Z",
+    "publikovano": "2026-12-26T21:00:34.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Erneut Proteste gegen Regierung in Israel",
+    "shrnuti": "Am dritten Samstag in Folge sind in Israel Regierungsgegner auf den Straßen, wieder gibt es Ausschreitungen und Auseinandersetzungen mit der Polizei. Ex-Premier Netanjahu hatte zuvor erneut zu den Protesten aufgerufen.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-c35ebcd4563e2d32",
+    "zachyceno": "2026-12-26T21:03:09.920Z",
+    "publikovano": "2026-12-26T20:55:51.000Z",
+    "zdroj": {
+      "nazev": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Polish Army Says Airspace Breached by Russian Drone",
+    "shrnuti": "The army said that a search team had been sent out to look for the object, which they believed had fallen around 12 km south of Hrubieszow in southeastern Poland.",
+    "duvod": "jen-projev",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ae03c91d7319f093",
+    "zachyceno": "2026-12-26T21:03:08.365Z",
+    "publikovano": "2026-12-26T20:55:24.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/izrael-zasiahol-v-strednom-libanone-vojenskeho-predstavitela-hizballahu?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Izrael zasiahol v strednom Libanone vojenského predstaviteľa Hizballáhu",
+    "shrnuti": "Informácie o počte obetí neboli bezprostredne k dispozícii.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-7aec6b77ac990f4e",
+    "zachyceno": "2026-12-26T21:03:08.221Z",
+    "publikovano": "2026-12-26T20:54:50.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000355953/eine-tonne-pyrotechnik-von-supermarkt-in-sachsen-anhalt-gestohlen?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Eine Tonne Pyrotechnik von Supermarkt in Sachsen-Anhalt gestohlen",
+    "shrnuti": "Zeugen beobachteten den verdächtigen Transporter am ersten Weihnachtstag und verfolgten ihn, bis die Polizei drei Männer festnehmen konnte",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-fdc9ab884886976d",
+    "zachyceno": "2026-12-26T21:03:08.345Z",
+    "publikovano": "2026-12-26T20:53:54.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-finnland-meldet-mutmassliche-neue-luftraumverletzung-durch-russisches-flugzeug-angriff-auf-kiew-nach-ende-der-waffenruhe-ld.10021245",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "LIVE-TICKER - Krieg in der Ukraine: Russische Drohne gerät in polnischen Luftraum",
+    "shrnuti": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-365c487c57c947e4",
+    "zachyceno": "2026-12-26T21:03:08.174Z",
+    "publikovano": "2026-12-26T20:51:14.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3452104/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Mit Österreich: Bericht über Einigung auf OSZE-Vorsitz",
+    "shrnuti": "",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-201b56906c83dd5d",
+    "zachyceno": "2026-12-26T21:03:08.219Z",
+    "publikovano": "2026-12-26T20:48:54.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000355952/auseinandersetzungen-bei-protesten-gegen-regierung-in-israel?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Auseinandersetzungen bei Protesten gegen Regierung in Israel",
+    "shrnuti": "Randalierer durchbrachen Absperrungen und drangen auf die Ayalon-Stadtautobahn vor; es kam zu Auseinandersetzungen mit der Polizei",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-eba9273f0d390196",
+    "zachyceno": "2026-12-26T21:03:07.485Z",
+    "publikovano": "2026-12-26T20:48:45.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-protesty-nekonci-tisice-lidi-v-izraeli-znovu-vysly-do-ulic-kvuli-nove-vlade-323754",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Protesty nekončí. Tisíce lidí v Izraeli znovu vyšly do ulic kvůli nové vládě",
+    "shrnuti": "Demonstranti zablokovali hlavní dálnici v Tel Avivu. Policie nasadila dva tisíce příslušníků a nejméně dva lidi zadržela kvůli vyhrožování zvoleným politikům.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "vojsko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-70a832e09d4b9e7d",
+    "zachyceno": "2026-12-26T21:03:09.594Z",
+    "publikovano": "2026-12-26T20:47:37.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/ue/o-noua-drona-ruseasca-a-intrat-in-spatiul-aerian-al-poloniei-unde-s-ar-fi-prabusit-4095791",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "O nouă dronă rusească a intrat în spațiul aerian al Poloniei. Unde s-ar fi prăbușit",
+    "shrnuti": "Spaţiul aerian al Poloniei a fost încălcat sâmbătă de o dronă rusească, a anunţat armata poloneză într-o postare pe platforma X, conform Reuters.",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "drony"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-76c721ee85316e60",
+    "zachyceno": "2026-12-26T21:03:09.176Z",
+    "publikovano": "2026-12-26T20:45:04.000Z",
+    "zdroj": {
+      "nazev": "VRT NWS (Belgie)",
+      "url": "https://www.vrt.be/vrtnws/nl/2026/12/26/opnieuw-duizenden-mensen-op-straat-in-tel-aviv-tegen-regering-ei.rss.xml",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Opnieuw massaal protest tegen Israëlische regering: betogers doorbreken dranghekken en blokkeren snelweg",
+    "shrnuti": "In Tel Aviv zijn vanavond opnieuw duizenden mensen op straat gekomen na een oproep van de voormalige Israëlische premier Benjamin Netanyahu om te protesteren tegen de regering van Gadi Eisenkot. Vorige week ontaardde een gelijkaardig protest nog in zware rellen.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e3bf8f8054bb5e68",
+    "zachyceno": "2026-12-26T21:03:08.347Z",
+    "publikovano": "2026-12-26T20:45:00.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/wirtschaft/stadler-patron-peter-spuhler-fordert-abwehrmassnahmen-es-ist-eine-sauerei-wie-chinesische-unternehmen-mit-subventionierten-preisen-in-europa-einbrechen-ld.10077296",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "INTERVIEW - Stadler-Patron Peter Spuhler fordert Abwehrmassnahmen: «Es ist eine Sauerei, wie chinesische Unternehmen mit subventionierten Preisen in Europa einbrechen»",
+    "shrnuti": "Der Industrielle und frühere SVP-Nationalrat Peter Spuhler spricht im Interview über unfaire Konkurrenz aus China, die Krise bei Rieter und erklärt, warum er Thomas Aeschi im Bundesrat bevorzugt hätte.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-fe9a24281e3f2686",
+    "zachyceno": "2026-12-26T21:03:08.553Z",
+    "publikovano": "2026-12-26T20:44:36.000Z",
+    "zdroj": {
+      "nazev": "HVG (Maďarsko)",
+      "url": "https://hvg.hu/vilag/20261226_orosz-dron-repult-be-a-lengyel-legterbe",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Orosz drón repült be a lengyel légtérbe",
+    "shrnuti": "Orosz drón repült be a lengyel légtérbe szombaton, nagy valószínűséggel az ukrán elektronikai hadviselés műveleteinek következtében - közölte a lengyel hadsereg az X-en.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "drony"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8955afa74dd89b79",
+    "zachyceno": "2026-12-26T21:03:09.143Z",
+    "publikovano": "2026-12-26T20:43:12.000Z",
+    "zdroj": {
+      "nazev": "NOS Nieuws (Nizozemsko)",
+      "url": "https://nos.nl/l/2645444",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Israël bombardeert Gaza en Libanon, meldt aanval op Hezbollah-kopstuk",
+    "shrnuti": "Het Israëlische leger heeft vandaag zowel aanvallen op de Gazastrook uitgevoerd als iets ten zuiden van de Libanese hoofdstad Beiroet. In Gaza werden tien doden gemeld en in Libanon zou een kopstuk van de militaire tak van Hezbollah zijn geraakt. Het leger weet nog niet zeker dat hij bij de aanval i",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-04137ff428766dc7",
+    "zachyceno": "2026-12-26T21:03:08.205Z",
+    "publikovano": "2026-12-26T20:41:47.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000355951/us-armee-verlegt-fast-20-tankflugzeuge-nach-florida-nahe-kuba?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "US-Armee verlegt fast 20 Tankflugzeuge nach Florida nahe Kuba",
+    "shrnuti": "Trump will laut eigener Aussage in den nächsten Wochen über einen möglichen Militäreinsatz gegen Kuba entscheiden",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f4c0fac00a20c696",
+    "zachyceno": "2026-12-26T21:03:07.544Z",
+    "publikovano": "2026-12-26T20:41:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/v-tel-avivu-se-opet-protestovalo-proti-vlade-premier-varoval-pred-nasilim/2919869?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "V Tel Avivu se opět protestovalo proti vládě, premiér varoval před násilím",
+    "shrnuti": "Tel Aviv - Tisíce lidí se dnes večer v izraelském Tel Avivu shromáždily na dalších protestech proti vládě nového premiéra Gadiho Eisenkota, které svolal jeho předchůdce v úřadu Benjamin Netanjahu. Eisenkot...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-065ee63de689907d",
+    "zachyceno": "2026-12-26T21:03:07.393Z",
+    "publikovano": "2026-12-26T20:39:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-domov/expertka-cesky-system-skolniho-stravovani-je-svetove-unikatni-po-zruseni_2612262139_jho",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Expertka: Český systém školního stravování je světově unikátní. Po zrušení vyhlášky hrozí jeho destrukce",
+    "shrnuti": "Novelu stravovací vyhlášky pro školní jídelny připravovali odborníci pět let, místo ní vláda schválila takzvané závazné minimum, které nahrazuje podrobný spotřební koš s přesnou gramáží a četností jednotlivých potravin. „Nově vymyšlená a rychle připravená vyhláška říká, co jídelny používat nesmí, al",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-41b25dc9ed06ce9a",
+    "zachyceno": "2026-12-26T21:03:08.879Z",
+    "publikovano": "2026-12-26T20:38:31.000Z",
+    "zdroj": {
+      "nazev": "SVT Nyheter (Švédsko)",
+      "url": "https://www.svt.se/nyheter/utrikes/israel-attack-mot-hizbollah-ledare-i-libanon",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Israel: Attack mot Hizbollah-ledare i Libanon",
+    "shrnuti": "Israel har slagit till mot en av de högst uppsatta Hizbollah-ledarna, uppger den israeliska militären på annandagens kväll.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-a72b3c93d74c4a6f",
+    "zachyceno": "2026-12-26T21:03:07.420Z",
+    "publikovano": "2026-12-26T20:38:30.000Z",
+    "zdroj": {
+      "nazev": "ČT24 — hlavní zprávy",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/chybela-sebereflexe-mini-zastupci-opozice-o-babisove-vanocnim-projevu-380768",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Chyběla sebereflexe, míní zástupci opozice o Babišově vánočním projevu",
+    "shrnuti": "Opoziční politici postrádali v sobotním vánočním projevu premiéra Andreje Babiše (ANO) sebereflexi, vystoupení se podle nich nelišilo od běžných tiskových konferencí vlády. Vyplynulo to z vyjádření předsedů opozičních stran na dotaz ČTK a jejich prohlášení na sociálních sítích. Šéf ODS Martin Kupka ",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f6e67f73a95b9ea5",
+    "zachyceno": "2026-12-26T21:03:08.480Z",
+    "publikovano": "2026-12-26T20:36:00.000Z",
+    "zdroj": {
+      "nazev": "Rzeczpospolita (Polsko)",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45684391-nieoficjalnie-dowodca-hezbollahu-zginal-w-izraelskim-nalocie-na-liban",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nieoficjalnie: Dowódca Hezbollahu zginął w izraelskim nalocie na Liban",
+    "shrnuti": "W ataku powietrznym na cel znajdujący się na południe od stolicy Libanu, Bejrutu, zginąć miał szef sztabu Hezbollahu Bilal Abu Issa - informuje „Jerusalem Post”.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-6c8ecae4990ce7a1",
+    "zachyceno": "2026-12-26T21:03:08.175Z",
+    "publikovano": "2026-12-26T20:35:35.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3452103/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "USA verlegen offenbar Flugzeuge in die Nähe Kubas",
+    "shrnuti": "",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-9774ccfc7d0db618",
+    "zachyceno": "2026-12-26T21:03:08.497Z",
+    "publikovano": "2026-12-26T20:35:27.000Z",
+    "zdroj": {
+      "nazev": "Telex (Maďarsko)",
+      "url": "https://telex.hu/kulfold/2026/12/26/orosz-dron-lengyel-legter-lezuhant-orosz-ukran-haboru",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Orosz drón hatolt be a lengyel légtérbe, majd lezuhant",
+    "shrnuti": "Hrubieszów településtől nem messze esett le az orosz eszköz, előtte riadóztatták a lakosságot is.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "drony"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-aa2541a2cdd7d7a6",
+    "zachyceno": "2026-12-26T21:03:07.394Z",
+    "publikovano": "2026-12-26T20:35:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-domov/zbytecny-jako-volby-v-rusku-opozicni-politici-reaguji-na-vanocni-projev-premiera_2612262135_jho",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "‚Zbytečný jako volby v Rusku.‘ Opoziční politici reagují na vánoční projev premiéra Babiše",
+    "shrnuti": "Předseda vlády Andrej Babiš (ANO) v sobotu večer před národem přednesl tradiční vánoční poselství. Mimo jiné v něm uvedl, že „Česko má obrovský potenciál“ a jeho vláda pracuje na tom, aby bylo „nejlepším místem pro život na planetě“. Reakce opozičních politiků na sebe nenechaly dlouho čekat. V premi",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [
+      "rusko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5f193a156a5c740f",
+    "zachyceno": "2026-12-26T21:03:08.261Z",
+    "publikovano": "2026-12-26T20:34:58.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000355950/israel-hochrangiges-hisbollah-mitglied-im-libanon-get246tet?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Israel: Hochrangiges Hisbollah-Mitglied im Libanon getötet",
+    "shrnuti": "Medienberichten zufolge handelt es sich um den Generalstabschef der Miliz",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-142b0c392e62e13b",
+    "zachyceno": "2026-12-26T21:03:09.576Z",
+    "publikovano": "2026-12-26T20:31:24.000Z",
+    "zdroj": {
+      "nazev": "El Mundo (Španělsko)",
+      "url": "https://www.elmundo.es/internacional/2026/12/26/6b30224dfdddffff2a8b4574.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Israel lanza un ataque contra un \"destacado\" miembro de Hizbulá al sur de Beirut",
+    "shrnuti": "Por el momento, no ha trascendido si hay víctimas mortales tras el bombardeo Leer",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "posouzeni": null
+  },
+  {
     "id": "k-7042a8e5c6700b54",
     "zachyceno": "2026-12-26T20:33:19.470Z",
     "publikovano": "2026-12-26T20:29:48.000Z",
@@ -82,6 +483,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-f70964ae8ed0ecd5",
+    "zachyceno": "2026-12-26T21:03:08.412Z",
+    "publikovano": "2026-12-26T20:21:19.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://eurosport.tvn24.pl/pilka-nozna/premier-league/2026-2027/brighton-and-hove-albion-pokonal-fulham-i-awansowal-na-drugie-miejsce-w-tabeli-premier-league.-liverpool-tylko-zremisowal_sto23367729/story.shtml",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Rewelacja Premier League nie przestaje zadziwiać. Jest już na podium",
+    "shrnuti": "Zmiana na pozycjach w czołówce piłkarskiej Premier League podczas 17. kolejki rozgrywek. Rewelacja angielskiej ekstraklasy Brighton and Hove Albion pokonała na wyjeździe aż 4:0 Fulham i awansowała na drugie miejsce w tabeli. Stało się tak, bo punkty w starciu z Hull City zgubili piłkarze Liverpoolu,",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-1b965d3424101343",
     "zachyceno": "2026-12-26T20:33:20.663Z",
     "publikovano": "2026-12-26T20:20:09.000Z",
@@ -93,6 +510,22 @@
     },
     "titulek": "Österreich neben drei weiteren Ländern für OSZE-Vorsitz nominiert",
     "shrnuti": "Ein monatelanger Streit wurde beigelegt: Norwegen, Aserbaidschan, Österreich und Armenien sollen sich den Vorsitz von 2027 bis 2030 teilen. Die formelle Zustimmung steht noch aus",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-4d4a7bc7d2c23eb2",
+    "zachyceno": "2026-12-26T21:03:07.545Z",
+    "publikovano": "2026-12-26T20:17:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/opozici-v-babisove-projevu-chybela-sebereflexe-sliby-podle-ni-nesouzni-s-ciny/2919867?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Opozici v Babišově projevu chyběla sebereflexe, sliby podle ní nesouzní s činy",
+    "shrnuti": "Praha - Opoziční politici postrádali v dnešním vánočním projevu premiéra Andreje Babiše (ANO) sebereflexi, vystoupení se podle nich nelišilo od běžných tiskových konferencí vlády. Vyplynulo to z vyjádření...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -195,6 +628,22 @@
     },
     "titulek": "Kong Haakon om kronprinsesse Ingrid Alexandra: – Stolt av henne",
     "shrnuti": "Kong Haakon er imponert over måten datteren har håndtert sin nye kongelige rolle på.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d48992d1d85b2ab8",
+    "zachyceno": "2026-12-26T21:03:07.282Z",
+    "publikovano": "2026-12-26T20:06:17.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/57621/6416444",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-HI: Verkehrsunfall - B1 kurzzeitig gesperrt",
+    "shrnuti": "Hildesheim (ots) - Giesen/Emmerke/B1 - (jb) Am 26.12.2026, gegen 18:23 Uhr, ereignete sich ein Verkehrsunfall auf der B1 in Höhe Emmerke. Eine 30-jährige Hildesheimerin befuhr mit ihrem Skoda den Einfädelungsstreifen der B1, kommend aus Richtung ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -745,6 +1194,24 @@
     "shrnuti": "In Envionnaz, in het Zwitserse kanton Wallis, is een toerskiër van 33 om het leven gekomen bij een lawine. Dat meldt de politie van Wallis. Zijn 18-jarige metgezel raakte gewond.",
     "duvod": "bez-skutku",
     "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5d01e67d8c073424",
+    "zachyceno": "2026-12-26T21:03:08.013Z",
+    "publikovano": "2026-12-26T19:35:39.000Z",
+    "zdroj": {
+      "nazev": "France 24 (anglicky)",
+      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+    "shrnuti": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese aut",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "zpravodajske"
+    ],
     "posouzeni": null
   },
   {
@@ -7728,465 +8195,6 @@
     },
     "titulek": "FOTO 49 de cete și alaiuri de urători la Festivalul Obiceiurilor de Iarnă „După datina străbună” din Suceava / Jocul caprei, al ursului, al cerbului, jocul căiuților, malanca și irozii vor încânta publicul",
     "shrnuti": "Consiliul Județean Suceava, prin Centrul Cultural „Bucovina”, organizează, duminică, 27 decembrie, în municipiul Suceava, Festivalul Obiceiurilor de Iarnă „După datina străbună”, manifestare de referință a proiectului cultural „Crăciun în Bucovina”, ediția 2026. Ediția din acest an, cu participare i",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-86d21a3052d98bd9",
-    "zachyceno": "2026-12-26T14:03:14.583Z",
-    "publikovano": "2026-12-26T13:54:20.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/lumanarile-pot-polua-locuinta-iata-cum-le-poti-folosi-in-siguranta.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Lumânările pot polua locuința. Iată cum le poți folosi în siguranță",
-    "shrnuti": "Emisiile provenite de la lumânări ne pot afecta sănătatea, inclusiv capacitatea de a interpreta emoțiile celorlalți. Câteva măsuri simple pot contribui la reducerea riscurilor, potrivit BBC. Lumânările reprezintă o sursă majoră de poluare a aerului din interior. Acestea pot genera chiar mai multe em",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f5180c8eced6c9ac",
-    "zachyceno": "2026-12-26T14:03:12.361Z",
-    "publikovano": "2026-12-26T13:53:43.000Z",
-    "zdroj": {
-      "nazev": "Der Standard (Rakousko)",
-      "url": "https://www.derstandard.at/story/3000000355929/schwere-schneefaelle-in-japan-hunderte-fluege-gestrichen?ref=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Schwere Schneefälle in Japan: Hunderte Flüge gestrichen",
-    "shrnuti": "Heftige Schneefälle haben am Samstag Hunderte Flüge ausfallen lassen. Mitten in der Ferienzeit sitzen viele Reisende fest, vor allem Hokkaido kämpft mit den Schneemassen",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8a8061765eeb7d7f",
-    "zachyceno": "2026-12-26T14:03:13.002Z",
-    "publikovano": "2026-12-26T13:53:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/suomi/art-2000012503146.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Alueloukkaus | Venäjä pelaa ohjuksilla venäläistä rulettia, sanoo tutkija",
-    "shrnuti": "Tutkija Hanna Smithin mukaan Venäjä katsoo, saako se nostettua pelkokertoimia Suomessa.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-d5b2b98d99750f55",
-    "zachyceno": "2026-12-26T14:03:14.263Z",
-    "publikovano": "2026-12-26T13:52:15.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/ue-si-nato-alaturi-de-finlanda-dupa-ce-a-doborat-o-racheta-ruseasca-intrata-in-spatiul-sau-aerian-reactia-liderilor-europeni-4095539",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "UE și NATO, alături de Finlanda după ce a doborât o rachetă rusească intrată în spațiul său aerian. Reacția liderilor europeni",
-    "shrnuti": "UE și NATO își exprimă solidaritatea cu Finlanda după ce aceasta a doborât o rachetă de croazieră rusească intrată în spațiul său aerian. Liderii europeni au condamnat incidentul și au cerut consolidarea apărării flancului estic al Europei, notează Politico. Helsinki a anunțat că a început discuțiil",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "nato"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c0bf793917a0763f",
-    "zachyceno": "2026-12-26T14:03:12.572Z",
-    "publikovano": "2026-12-26T13:52:10.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://sport.rp.pl/skoki-narciarskie/art45683761-zloty-orzel-i-rekordowe-premie-w-poniedzialek-rusza-75-turniej-czterech-skoczni",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Złoty Orzeł i rekordowe premie. W poniedziałek rusza 75. Turniej Czterech Skoczni",
-    "shrnuti": "Najlepsi skoczkowie świata nawet w święta Bożego Narodzenia muszą pilnować formy. Już w poniedziałek zaczyna się prestiżowy Turniej Czterech Skoczni.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c2bdff86c503597d",
-    "zachyceno": "2026-12-26T14:03:12.024Z",
-    "publikovano": "2026-12-26T13:51:30.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/12/26/500-celtic-iron-bars-found-in-the-danube-hint-at-2200-year-old-shipwreck",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "500 Celtic iron bars found in the Danube hint at 2,200-year-old shipwreck",
-    "shrnuti": "Over a tonne of iron, at least 500 ingots and the mystery of a lost cargo: an extraordinary find in Upper Austria sheds new light on the Celtic economy. The trail may lead to Manching in Bavaria.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-cf9f2d94e8eede77",
-    "zachyceno": "2026-12-26T14:03:11.135Z",
-    "publikovano": "2026-12-26T13:51:23.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/domaci-kuryr-nedodal-zasilku-vcas-a-firma-prisla-o-zakazku-budete-platit-rekl-ustavni-soud-40615222",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Kurýr nedodal zásilku včas a firma přišla o zakázku. Budete platit, řekl Ústavní soud",
-    "shrnuti": "Obzvláště před Vánoci si lidé přesný čas slibovaného doručení balíčků přepravními firmami hlídají. Jsou ale i jiné situace, kdy rozhoduje přesné dodání, jako třeba výběrové řízení na velkou zakázku. Brněnská firma se tak spolehla na tvrzení dopravce DHL, že dodá zásilku do Polska druhý den do 12 hod",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-4ca9ec382e8e3256",
-    "zachyceno": "2026-12-26T14:03:14.260Z",
-    "publikovano": "2026-12-26T13:51:06.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/moldova/cadouri-pentru-maia-sandu-ce-obiecte-de-lux-arta-si-simboluri-culturale-a-primit-presedinta-republicii-moldova-in-2026-4095537",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Cadouri pentru Maia Sandu: ce obiecte de lux, artă și simboluri culturale a primit președinta Republicii Moldova în 2026",
-    "shrnuti": "Președinta Republicii Moldova, Maia Sandu, a primit 13 cadouri protocolare în perioada iulie-septembrie 2026, în valoare totală de 23.620 de lei. Printre obiectele oferite șefei statului se regăsesc o beretă din blană naturală, un șal din cașmir, obiecte din porțelan, tablouri și o statuetă cu chipu",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-445e7d8f9f9dbd1e",
-    "zachyceno": "2026-12-26T14:03:12.681Z",
-    "publikovano": "2026-12-26T13:48:46.000Z",
-    "zdroj": {
-      "nazev": "HVG (Maďarsko)",
-      "url": "https://hvg.hu/360/20261226_guardian-pofonba-szaladt-netanjahu-orban-es-trump-2026-vegul-az-elszamoltatas-eve-lett",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Guardian: pofonba szaladt Netanjahu, Orbán és Trump - 2026 végül az elszámoltatás éve lett",
-    "shrnuti": "Előterör a szélsőjobb és a szélsőbal is Európában, a kubai helyzetre pedig nem kínálkozik megoldás. Nemzetközi lapszemle.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-d9b3167e908fd667",
-    "zachyceno": "2026-12-26T14:03:11.972Z",
-    "publikovano": "2026-12-26T13:48:39.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Police investigate nine new allegations against rapist and murderer Simon Levy",
-    "shrnuti": "Allegations of sexual assaults and exposure said to have taken place on London’s public transport Police investigating prolific sexual predator and murderer Simon Levy have launched probes into nine incidents alleged to have taken place on London’s public transport. Levy, 41, was given a rare whole-",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b8d77e73d2865aa7",
-    "zachyceno": "2026-12-26T14:32:54.558Z",
-    "publikovano": "2026-12-26T13:48:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/zbytky-berlinske-zdi-mohly-stat-pamatkou-ndr-nemecko-unesco.A261226_143421_zahranicni_sahu#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Symbol rozdělení a smrti na seznamu UNESCO? Němci řeší zápis Berlínské zdi",
-    "shrnuti": "Zbytky berlínské zdi by se mohly dostat na seznam světového dědictví UNESCO. Navrhuje to Německá kulturní rada, která sdružuje kulturní a mediální instituce. Německo už několik let usiluje o zápis takzvaného zeleného pásu, přírodního koridoru, který vznikl v místech někdejšího hraničního pásu smrti ",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-06d08ddd5c176d71",
-    "zachyceno": "2026-12-26T14:32:57.301Z",
-    "publikovano": "2026-12-26T13:46:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/26/8069522/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian drone partially destroys high-rise building in Ternopil, injuring woman – photo",
-    "shrnuti": "A Russian drone partially destroyed an apartment building in Ternopil on the morning of 26 December, injuring a woman and sparking a roof fire.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-5c2216527da258ca",
-    "zachyceno": "2026-12-26T14:03:12.595Z",
-    "publikovano": "2026-12-26T13:45:09.000Z",
-    "zdroj": {
-      "nazev": "Telex (Maďarsko)",
-      "url": "https://telex.hu/sport/2026/12/26/aston-villa-leeds-ongol",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Bizarr öngóllal ajándékozta meg az Aston Villát a Leeds középpályása karácsony alkalmából",
-    "shrnuti": "Ilia Gruev hazaadta volna a labdát, csak James Trafford kapus közben kihúzódott a kapujából, és nem is ért vissza.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-a410bef5aaf36a59",
-    "zachyceno": "2026-12-26T20:33:22.871Z",
-    "publikovano": "2026-12-26T13:43:07.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/rusia/opt-ani-de-inchisoare-pentru-doi-euro-o-rusoaica-merge-dupa-gratii-pentru-ca-a-sponsorizat-terorismul-4095507",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Opt ani de închisoare pentru doi euro. O rusoaică merge după gratii pentru că „a sponsorizat terorismul”",
-    "shrnuti": "Anna Medvedeva, o locuitoare din regiunea Riazan, a fost găsită vinovată de finanțarea terorismului (art. 205.1, alin. 1.1 din Codul Penal al Federației Ruse) și condamnată la 8 ani de închisoare pentru postările sale plătite pe Telegram.",
-    "duvod": "vylouceno-tematem",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-32e3410d84d5651f",
-    "zachyceno": "2026-12-26T14:32:54.560Z",
-    "publikovano": "2026-12-26T13:43:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/turecko-bursa-manzelka-rozvod-lakomy-manzel-soud.A261208_100311_zahranicni_kha#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Lakomý manžel ani v zimě nezapínal topení. Důvod k rozvodu, potvrdil soud",
-    "shrnuti": "Je nadměrná lakota důvodem k rozvodu? Nejvyšší soud v turecké Ankaře má za to, že ano. Podpořil proto ženu, které soudci nižších instancí odpírali možnost rozejít se s manželem. Muž svou choť trápil třeba tím, že i v zimních mrazech odmítal zapnout topení a veškeré peníze, jež jí dal, považoval za p",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-53263127e5415f3d",
-    "zachyceno": "2026-12-26T14:50:36.435Z",
-    "publikovano": "2026-12-26T13:42:04.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://eurosport.tvn24.pl/zeglarstwo/81.-edycja-sydney-hobart-rozpoczeta.-polska-zaloga-gusto-wsrod-91-jachtow_sto23367647/story.shtml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Najsłynniejsze regaty świata rozpoczęte. Polska załoga na trasie",
-    "shrnuti": "Tysiące kibiców obserwowało start 81. edycji najsłynniejszych regat świata Sydney-Hobart. Na trasę wyruszyło 91 jachtów, a wśród nich jest polska załoga na łodzi \"Gusto\".",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0cf7864a2d67b331",
-    "zachyceno": "2026-12-26T14:03:11.170Z",
-    "publikovano": "2026-12-26T13:41:56.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-zimy-s-dlouhotrvajicim-silnym-mrazem-jsou-nenavratne-pryc-varuje-meteorolog-323742",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zimy s dlouhotrvajícím silným mrazem jsou nenávratně pryč, varuje meteorolog",
-    "shrnuti": "Stále častěji se budou střídat teplejší a studenější dny, odhaduje meteorolog z Akademie věd. Místo sněhu se bude kvůli globálnímu oteplování tvořit náledí. Když už sníh napadne, vyšší teploty způsobí, že bude na povrchu přimrzat.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-95ea7b98370c0865",
-    "zachyceno": "2026-12-26T14:03:12.508Z",
-    "publikovano": "2026-12-26T13:40:18.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/netanjahu-vyzval-stupencov-na-protivladne-protesty?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Netanjahu vyzval stúpencov na protivládne protesty",
-    "shrnuti": "Bývalý izraelský premiér už niekoľko týždňov kritizuje novú vládnu koalíciu.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e4daae3e5287fefa",
-    "zachyceno": "2026-12-26T14:03:11.032Z",
-    "publikovano": "2026-12-26T13:40:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-svet/zima-v-byte-bez-oken-a-topeni-hodiny-bez-proudu-pomaha-zene-v-dnipru-ulehcit_2612261440_ntu",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zima v bytě bez oken a topení. Hodiny bez proudu pomáhá ženě v Dnipru ulehčit akumulátor z Brna",
-    "shrnuti": "Ukrajinské energetické podniky každý den obnovují tabulky stabilizačních odstávek elektřiny. A počet hodin bez proudu v nich roste. Většina ukrajinských elektráren a tepláren totiž po ruských útocích funguje už jen na dobré slovo. Ukrajinci tuší, že je v zimě čeká tma, nevytápěné byty a voda s otazn",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0c3dcd473422ea58",
-    "zachyceno": "2026-12-26T14:03:14.640Z",
-    "publikovano": "2026-12-26T13:40:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4199138-russia-attacks-ukraine-with-11-ballistic-missiles-preparing-massive-strike-in-final-days-of-year-zelensky.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russia attacks Ukraine with 11 ballistic missiles, preparing massive strike in final days of year – Zelensky",
-    "shrnuti": "Russia has attacked Ukraine with 11 ballistic missiles since yesterday and is preparing another massive strike in the final days of this year.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-63a649a72235c500",
-    "zachyceno": "2026-12-26T14:03:13.005Z",
-    "publikovano": "2026-12-26T13:39:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/suomi/art-2000012496227.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Nettikirpparit | Miia Nevalainen ei enää uskalla käyttää Vintediä, koska ostajat eivät hae pakettejaan",
-    "shrnuti": "Vintedissä ostaja voi tehdä myyjälle oharit niin, ettei hän menetä rahaa tai saa huonoa arvostelua. Myyjällä samoja oikeuksia ei ole.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-30ca15fe59ad513e",
-    "zachyceno": "2026-12-26T14:03:13.597Z",
-    "publikovano": "2026-12-26T13:38:17.000Z",
-    "zdroj": {
-      "nazev": "NOS Nieuws (Nizozemsko)",
-      "url": "https://nos.nl/l/2645406",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Weer enkele intercity's tussen Den Haag en Leiden na brand in stroomstation",
-    "shrnuti": "Op het traject tussen Den Haag Centraal en Leiden Centraal rijden weer enkele intercity's. Eerder was de verwachting dat er vandaag nog geen intercity's zouden rijden rondom Den Haag. Nadat gisterochtend brand was uitgebroken in een transformatorhuisje bij de verkeersleiding van ProRail kwam het spo",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-126a1af38ab7e56c",
-    "zachyceno": "2026-12-26T14:03:11.137Z",
-    "publikovano": "2026-12-26T13:37:08.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/koktejl-komunisticky-pamatnik-v-adamove-pripomina-hospodynky-ktere-kdysi-ve-frontach-bojovaly-o-banany-40615451",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Komunistický památník v Adamově připomíná hospodyňky, které kdysi ve frontách bojovaly o banány",
-    "shrnuti": "Vystála fronty v obchodech a v rámci předvánočních nákupů ukořistila vše, aby byly Vánoce opět krásné. A krásné budou, protože si pyšně odnáší v síťovce domů banány, pomeranče, lahev vína a také toaletní papír. Pomník ženám, které se za časů socialismu snažily připravit svým blízkým štědré Vánoce, p",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-97f8d2a71fb92707",
-    "zachyceno": "2026-12-26T14:03:12.166Z",
-    "publikovano": "2026-12-26T13:36:39.000Z",
-    "zdroj": {
-      "nazev": "Tagesschau (Německo)",
-      "url": "https://www.tagesschau.de/tagesschau/ts-82778.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "tagesschau",
-    "shrnuti": "tagesschau",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-3aa1b9047ac3c889",
-    "zachyceno": "2026-12-26T14:03:14.585Z",
-    "publikovano": "2026-12-26T13:36:22.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/epidemie-de-gripa-in-bulgaria-orasul-varna-cel-mai-afectat-ruse-burgas-pernik-si-plovdiv-inregistreaza-cresteri-majore-ale-infectiilor-respiratorii.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Epidemie de gripă în Bulgaria / Orașul Varna, cel mai afectat / Ruse, Burgas, Pernik și Plovdiv înregistrează creșteri majore ale infecțiilor respiratorii",
-    "shrnuti": "Cazurile de gripă din Bulgaria sunt în creștere bruscă, scrie how2sofia.com. Varna a declarat stare de epidemie de gripă până pe 27 decembrie, iar Pernik se numără printre regiunile cu niveluri ridicate. Orașele Ruse, Burgas, Pernik și Plovdiv au niveluri pre-epidemice. În Ruse, 217 persoane la 10.0",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-fc08ccc34da45bfe",
-    "zachyceno": "2026-12-26T14:50:36.436Z",
-    "publikovano": "2026-12-26T13:36:13.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/tvnwarszawa/okolice/ostroleka-gaczyska-wypadek-zderzenie-trzy-osoby-poszkodowane-st9406331",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "\"Chciał ominąć dziki\", doszło do czołowego zderzenia. Trzy osoby w szpitalu",
-    "shrnuti": "W wypadku pod Ostrołęką.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-04ab9548b91d708c",
-    "zachyceno": "2026-12-26T14:32:54.589Z",
-    "publikovano": "2026-12-26T13:36:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/zabystran-zajel-osmy-cas-v-prvnim-treninku-na-sjezd-sp-v-bormiu/2919770?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Zabystřan zajel osmý čas v prvním tréninku na sjezd SP v Bormiu",
-    "shrnuti": "Bormio (Itálie) - Český lyžař Jan Zabystřan dnes obsadil osmé místo v úvodním tréninku na pondělní sjezd Světového poháru v Bormiu. Nejrychlejší čas zajel Švýcar Franjo von Allmen, který na zdejší sjezdovce...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-ecbd9bce30015d19",
-    "zachyceno": "2026-12-26T14:03:12.222Z",
-    "publikovano": "2026-12-26T13:35:05.000Z",
-    "zdroj": {
-      "nazev": "ORF News (Rakousko)",
-      "url": "https://orf.at/stories/3452076/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Südkorea startet Bau von Atom-U-Booten",
-    "shrnuti": "",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
