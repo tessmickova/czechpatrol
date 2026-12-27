@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-27T20:55:09.633Z",
+  "kdy": "2026-12-27T21:01:10.210Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -199,10 +199,11 @@
     },
     {
       "klic": "bundespolizei",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "The operation was aborted due to timeout",
+      "vysledek": "chyba"
     },
     {
       "klic": "bmi-de",
