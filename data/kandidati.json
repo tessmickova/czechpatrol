@@ -1800,6 +1800,42 @@
     }
   },
   {
+    "id": "k-2987c8472c0d58a5",
+    "zachyceno": "2026-12-27T08:33:08.662Z",
+    "publikovano": "2026-12-27T08:32:03.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/alerta-la-granita-romaniei-trei-drone-au-patruns-in-spatiul-aerian-al-republicii-moldova-fragmente-au-fost-gasite-pe-un-camp-4095975",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Alertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp",
+    "titulekPuvodni": "Alertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp",
+    "shrnuti": "Trei drone au pătruns în spațiul aerian al Republicii Moldova, în contextul atacurilor masive ale Rusei asupra Ucrainei, anunță autoritățile de peste Prut. Fragmentele uneia dintre ele, care a intrat azi noapte în țara vecină, au fost găsite pe un câmp din nordul țării.",
+    "kodZeme": "RO",
+    "zeme": "Rumunsko",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "patrun+spatiul aerian",
+      "dron+gasit",
+      "fragment+dron",
+      "dron",
+      "drone"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Alertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp | Digi24\nHOME\nȘtiri\nExterne\nAlertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp\nAlertă la granița României. Trei drone au pătruns în spațiul aerian al Republicii Moldova. Fragmente au fost găsite pe un câmp\nData publicării: 27.12.2026 10:32\nUrmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nTrei drone au pătruns în spațiul aerian al Republicii Moldova, în contextul atacurilor masive ale Rusei asupra Ucrainei, anunță autoritățile de peste Prut. Fragmentele uneia dintre ele, care a intrat azi noapte în țara vecină, au fost găsite pe un câmp din nordul țării.\nÎn jurul orei 2:00, o dronă a explodat și a produs un crater de cinci metri în diametru și un metru adâncime, la doar circa 250 de metri de cea mai apropiată gospodărie. După resturi, se vede că este o dronă rusescă de tip Geran cu reacție.  \nCâteva ore mai târziu, Ministerul Apărării de la Chișinău a anunțat încă două cazuri de pătrundere a unor drone în spațiul moldovean, în jurul orei 7:30 și la ora…",
+      "stazeno": "2026-12-27T08:33:09.070Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-b48ff8260a3c44d1",
     "zachyceno": "2026-12-27T08:03:13.179Z",
     "publikovano": "2026-12-27T08:01:16.000Z",
@@ -1828,6 +1864,43 @@
     "vyrez": {
       "text": "Explozie într-un bloc de locuințe din Suceava. Mai multe persoane au fost duse la spital după ce au suferit arsuri | Digi24\nHOME\nȘtiri\nExplozie într-un bloc de locuințe din Suceava. Mai multe persoane au fost duse la spital după ce au suferit arsuri\nExplozie într-un bloc de locuințe din Suceava. Mai multe persoane au fost duse la spital după ce au suferit arsuri\nData publicării: 27.12.2026 10:01\nFoto: Shutterstock Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nO explozie a avut loc, duminică, într-un bloc din municipiul Suceava, deflagraţia nefiind urmată de incendiu. Trei persoane au arsuri, iar o alta primeşte îngrijiri medicale după ce a suferit un atac de panică.\nReprezentanţii ISU Suceava au anunţat că o explozie s-a produs la un bloc de locuinţe de pe Aleea Dumbrăvii din municipiul Suceava, nefiind urmată de un incendiu. Acolo intervin pompierii militari cu o autospecială de stingere şi o ambulanţă SMURD, cu sprijinul a trei echipaje ale Serviciului de Ambulanţă Judeţean. „În urma exploziei, trei persoane au suferit arsuri, iar o altă persoană a suferit un atac de panică. Toate cele patru victime au fost preluate de către echipajele medicale…",
       "stazeno": "2026-12-27T08:03:13.762Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-c99ea210abb8accf",
+    "zachyceno": "2026-12-27T08:33:08.947Z",
+    "publikovano": "2026-12-27T07:28:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069582/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russian forces attack Kryvyi Rih with two waves of drones, causing large-scale blackout",
+    "titulekPuvodni": "Russian forces attack Kryvyi Rih with two waves of drones, causing large-scale blackout",
+    "shrnuti": "Russian forces have attacked an energy facility in Kryvyi Rih, leaving much of the city without electricity and damaging cars, buses and seven houses.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "infrastruktura",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "blackout",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian drone attack causes large-scale power outage in Kryvyi Rih | Ukrainska Pravda\nA firefighter. Stock photo: State Emergency Service of Ukraine\nRussian forces attacked an energy infrastructure facility in Kryvyi Rih with two waves of jet-powered drones on the night of 26-27 December, leaving a large part of the city without electricity.\nSource: Oleksandr Vilkul , Head of Kryvyi Rih Defence Council\nDetails: Fires broke out as a result of the attack. Several boiler houses and pumping stations were switched to generator power. Water pressure may be reduced on the upper floors of some buildings.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nTrolleybus and high-speed tram services are still running. However, tram services on routes No. 1 and No. 2 have been temporarily suspended up to the turning loop.\nQuote from Vilkul: \"Efforts to deal with the aftermath of the attack are underway, all the appropriate services have been deployed, but the situation is difficult.\"\nDetails: The Russians also damaged seven houses, along with a number of cars and several buses. No one was injured.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska…",
+      "stazeno": "2026-12-27T08:33:09.358Z",
       "stav": 200
     }
   },
@@ -2176,6 +2249,38 @@
     "vyrez": {
       "text": "Scăparea din „strânsa îmbrățișare a Moscovei”. Serbia, Armenia și R. Moldova simt tot mai mult prețul distanțării de Kremlin | Digi24\nHOME\nȘtiri\nExterne\nEuropa\nScăparea din „strânsa îmbrățișare a Moscovei”. Serbia, Armenia și R. Moldova simt tot mai mult prețul distanțării de Kremlin\nAnaliză Scăparea din „strânsa îmbrățișare a Moscovei”. Serbia, Armenia și R. Moldova simt tot mai mult prețul distanțării de Kremlin\nData publicării: 27.12.2026 07:00\nExploziile de la fabrica de explozibili din Serbia. Foto: Profimedia Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nTrei națiuni mici de la periferia Europei, aliniate istoric cu Kremlinul și aflate în afara granițelor NATO și ale Uniunii Europene, se confruntă cu posibilele consecințe ale încercării de a se sustrage strânsului control al Moscovei, scrie The New York Times . Pericolele potențiale pentru Serbia, Armenia și Moldova se intensifică pe măsură ce Rusia se apropie tot mai mult de pragul unui conflict deschis cu Europa pe fondul războiului din Ucraina. Într-o anumită măsură, Rusia exercită presiuni asupra acestor țări pentru a le determina să aleagă între a se alătura Moscovei sau a-i înfrunta…",
       "stazeno": "2026-12-27T05:03:20.390Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-b85b00ba48b236a5",
+    "zachyceno": "2026-12-27T08:33:08.951Z",
+    "publikovano": "2026-12-27T03:25:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069569/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "\"Unless you engage directly with Putin, this war is not going to end\": Finnish president explains why he called Putin in autumn",
+    "titulekPuvodni": "\"Unless you engage directly with Putin, this war is not going to end\": Finnish president explains why he called Putin in autumn",
+    "shrnuti": "Finnish President Alexander Stubb has explained his autumn call to Putin, saying direct engagement is needed to advance peace talks and protect Finland.",
+    "kodZeme": "FI",
+    "zeme": "Finsko",
+    "kategorie": [
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "putin+finland+war"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Stubb says direct talks with Putin are necessary to end war in Ukraine | Ukrainska Pravda\nAlexander Stubb. Photo: GINTS IVUSKANS / AFP via Getty Images\nFinnish President Alexander Stubb has said that ending the war in Ukraine will be impossible without direct communication with Russian ruler Vladimir Putin. He said this was why he called the Kremlin leader in autumn. He also stressed the need to maintain communication with Russia, given Finland's shared border with the country and the threat it poses to northern Europe.\nSource: Stubb in an interview with The Telegraph\nQuote: \" I say this as a Finn with 1,340 km of border with Russia and a long history, including about 30 wars and skirmishes with Russia since the 1300s. In Russia, there's only one person that decides. It has been historically either the tsar or the head of the communist party or now the president of Russia. So unless you engage directly with Putin, this war is not going to end.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe realist in me says that we will not be able to end this war without a conversation with President Putin. So I see it very much as my duty and my task to, on one hand, help Ukraine politically, militarily and…",
+      "stazeno": "2026-12-27T08:33:09.516Z",
       "stav": 200
     }
   },
@@ -10460,110 +10565,6 @@
     "vyrez": {
       "text": "Russian region 6,000 kilometers from Ukraine warns of possible internet outages over New Year holidays, citing security concerns — Meduza\nSkip to main content\nRussian region 6,000 kilometers from Ukraine warns of possible internet outages over New Year holidays, citing security concerns\nDecember 23, 2026, 8:27 am\nSource: Khabarovsk Krai Digital Development Ministry\nResidents of Khabarovsk Krai could face “restrictions” on mobile service during the New Year holidays, the Khabarovsk Krai Digital Development Ministry said.\nThe ministry said “difficulties loading internet content and transmitting data” are possible with all carriers. “These measures are related to security requirements, including preventing threats from the use of unmanned aerial vehicles,” the statement said.\nIt added that services and websites on the “white list” will work.\nRussians across the country regularly face mobile internet shutdowns under the pretext of security. Authorities began restricting communications as early as 2025, first in the regions and then in Moscow and St. Petersburg. Russia also introduced a “white list” of resources meant to remain accessible during the shutdowns. Neither Telegram nor…",
       "stazeno": "2026-12-23T08:33:00.989Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-3b5bb258f8c8ae2e",
-    "zachyceno": "2026-12-23T09:02:45.790Z",
-    "publikovano": "2026-12-23T08:25:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069046/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russia launches nearly 30 ballistic missiles ahead of so-called Christmas ceasefire; attack continues",
-    "titulekPuvodni": "Russia launches nearly 30 ballistic missiles ahead of so-called Christmas ceasefire; attack continues",
-    "shrnuti": "Zelenskyy says Russia's ongoing large-scale attack on Ukraine is targeting energy and logistics infrastructure and killing civilians ahead of the agreed Christmas ceasefire.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russia launches nearly 30 ballistic missiles and over 140 drones in attack on Ukraine ahead of Christmas | Ukrainska Pravda\nPhoto: State Emergency Service of Ukraine\nRussia's large-scale combined attack on Ukrainian cities continues.\nSource: President Volodymyr Zelenskyy on X (Twitter)\nQuote: \"Unfortunately, a massive attack on Ukraine is still ongoing – an attack in multiple waves that began effectively last evening.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nKyiv and the region, as well as Zaporizhzhia, are under attack. Cities in the Dnipro, Poltava, Cherkasy, and other regions of Ukraine are also being targeted. Unfortunately, people have been killed.\nAs of now, nearly 30 missiles flying along ballistic trajectories have been launched since yesterday. The missile threat remains – the Russians have launched more cruise missiles. They have also already used more than 140 drones of various types, as well as aerial bombs.\"\nDetails: Zelenskyy noted that Russia is targeting energy and logistics infrastructure, as well as regular civilian facilities in Ukrainian cities and villages. The president stressed that ahead of the agreed Christmas ceasefire, Russia is demonstrating its utterly senseless evil…",
-      "stazeno": "2026-12-23T09:02:46.585Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-4c29b5d08a570fff",
-    "zachyceno": "2026-12-23T09:02:45.793Z",
-    "publikovano": "2026-12-23T08:22:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069044/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian drone strikes petrol station in Zaporizhzhia, killing one person and injuring two others",
-    "titulekPuvodni": "Russian drone strikes petrol station in Zaporizhzhia, killing one person and injuring two others",
-    "shrnuti": "A man has been killed and two other people injured in a Russian FPV drone attack on a petrol station in Zaporizhzhia on the morning of 23 December.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian drone strikes petrol station in Zaporizhzhia, killing one person and injuring two others | Ukrainska Pravda\nThe aftermath of the Russian attack on Zaporizhzhia. Photo: State Emergency Service of Ukraine\nA man has been killed and two other people injured in a Russian FPV drone attack on a petrol station in Zaporizhzhia on the morning of 23 December.\nSource: Mykhailo Semikin , acting Head of Zaporizhzhia Oblast Military Administration\nDetails: Semikin said a 61-year-old man had been killed. An 84-year-old man and a 53-year-old woman were injured.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nThe Russian drone also damaged a fuel storage tank at the petrol station, but no fire broke out.\nBackground: Russian strikes on Zaporizhzhia on the evening of 22 December killed seven people and injured nine others, including a child.\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nZaporizhzhia\nRussia-Ukraine war\ndrones\ncivilian casualties\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nZaporizhzhia\nDeath toll from Russian strikes on Zaporizhzhia rises – video\nRussians continue attacking Zaporizhzhia: three killed and 10 injured\nMobile communications fully restored in Zaporizhzhia\nLatest…",
-      "stazeno": "2026-12-23T09:02:46.739Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-9a9f964a49e4dfbf",
-    "zachyceno": "2026-12-23T08:32:57.891Z",
-    "publikovano": "2026-12-23T08:16:35.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/SzfRsiL/slovensko-poskytne-po-vybuchoch-v-municnom-sklade-humanitarnu-pomoc-srbsku-vycleneny-balik-poputuje-aj-do-pasma-gazy/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Slovensko poskytne po výbuchoch v muničnom sklade humanitárnu pomoc Srbsku. Vyčlenený balík poputuje aj do Pásma Gazy",
-    "titulekPuvodni": "Slovensko poskytne po výbuchoch v muničnom sklade humanitárnu pomoc Srbsku. Vyčlenený balík poputuje aj do Pásma Gazy",
-    "shrnuti": "Slovensko rozdeľuje 95 tisíc eur na konkrétne projekty od opravy domov po výbuchoch v Srbsku až po pomoc deťom v Pásme Gazy a utečencom v Alžírsku.",
-    "kodZeme": "SK",
-    "zeme": "Slovensko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "vybuch+munic"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Slovensko poskytne po výbuchoch v muničnom sklade humanitárnu pomoc Srbsku. Vyčlenený balík poputuje aj do Pásma Gazy | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n6 °C -\nBratislava\nstreda 23. 12.\n23. 12.\nNadežda\nSprávy dnes 23. Dec 2026 o 09:16\n1 min. čítania\nPridať do Google\nSlovensko poskytne po výbuchoch v muničnom sklade humanitárnu pomoc Srbsku. Vyčlenený balík poputuje aj do Pásma Gazy\n1 fotka v galérii\nDôsledky výbuchov v továrni na výbušniny v Srbsku, REUTERS/Zorana Jevtic Zdroj: reuters\nTASR\nAktuality.sk\nUložiť článok\nSlovensko rozdeľuje 95 tisíc eur na konkrétne projekty od opravy domov po výbuchoch v Srbsku až po pomoc deťom v Pásme Gazy a utečencom v Alžírsku.\nSlovenská republika pomôže Srbsku po nedávnych výbuchoch a podporí humanitárne projekty vo svete. Poskytne finančné príspevky vo výške 95.000 eur na humanitárnu pomoc v Alžírsku, Pásme Gazy a Srbsku a na rozvojový projekt v Moldavskej republike. Urobí tak pod značkou SlovakAid prostredníctvom Slovenskej agentúry pre medzinárodnú rozvojovú spoluprácu. Poskytnutie príspevkov schválil minister zahraničných vecí Juraj Blanár (Smer-SD). TASR o tom informovali z komunikačného odboru…",
-      "stazeno": "2026-12-23T08:33:01.201Z",
       "stav": 200
     }
   }
