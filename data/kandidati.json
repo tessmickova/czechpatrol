@@ -1836,6 +1836,40 @@
     }
   },
   {
+    "id": "k-aa3a6adb25ca84dc",
+    "zachyceno": "2026-12-27T09:03:06.006Z",
+    "publikovano": "2026-12-27T08:14:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069585/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Man killed in morning Russian attack on Ivano-Frankivsk Oblast",
+    "titulekPuvodni": "Man killed in morning Russian attack on Ivano-Frankivsk Oblast",
+    "shrnuti": "A 65-year-old man has been killed in a Russian attack on Ivano-Frankivsk Oblast; emergency services are continuing to work at the strike site.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attack on Ivano-Frankivsk Oblast kills 65-year-old man | Ukrainska Pravda\nFirefighters. Stock photo: State Emergency Service of Ukraine\nA man was killed in a Russian attack on Ivano-Frankivsk Oblast on the morning of 27 December.\nSource: Svitlana Onyshchuk, Head of Ivano-Frankivsk Oblast Military Administration, on Telegram\nQuote: \"Sadly, this morning's enemy attack has claimed a life.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nA 65-year-old man was killed.\nMedics tried to resuscitate him after he was injured, but they were unable to save his life.\"\nDetails: Emergency services are continuing to work at the site of the Russian strike.\nBackground: On the night of 26-27 December, Russian forces attacked Ukraine with 229 drones , 192 of which were successfully shot down or jammed by Ukrainian air defence. Hits were recorded at 24 locations.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
+      "stazeno": "2026-12-27T09:03:06.126Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-b48ff8260a3c44d1",
     "zachyceno": "2026-12-27T08:03:13.179Z",
     "publikovano": "2026-12-27T08:01:16.000Z",
@@ -10532,40 +10566,6 @@
       "stazeno": "2026-12-23T08:33:00.756Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-8b7af68732cfda80",
-    "zachyceno": "2026-12-23T08:32:59.851Z",
-    "publikovano": "2026-12-23T08:27:32.000Z",
-    "zdroj": {
-      "nazev": "Meduza (anglicky)",
-      "url": "https://meduza.io/en/news/2026/12/23/russian-region-6-000-kilometers-from-ukraine-warns-of-possible-internet-outages-over-new-year-holidays-citing-security-concerns",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian region 6,000 kilometers from Ukraine warns of possible internet outages over New Year holidays, citing security concerns",
-    "titulekPuvodni": "Russian region 6,000 kilometers from Ukraine warns of possible internet outages over New Year holidays, citing security concerns",
-    "shrnuti": "Residents of Khabarovsk Krai could face “restrictions” on mobile service during the New Year holidays, the Khabarovsk Krai Digital Development Ministry said.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "infrastruktura",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "internet outage",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian region 6,000 kilometers from Ukraine warns of possible internet outages over New Year holidays, citing security concerns — Meduza\nSkip to main content\nRussian region 6,000 kilometers from Ukraine warns of possible internet outages over New Year holidays, citing security concerns\nDecember 23, 2026, 8:27 am\nSource: Khabarovsk Krai Digital Development Ministry\nResidents of Khabarovsk Krai could face “restrictions” on mobile service during the New Year holidays, the Khabarovsk Krai Digital Development Ministry said.\nThe ministry said “difficulties loading internet content and transmitting data” are possible with all carriers. “These measures are related to security requirements, including preventing threats from the use of unmanned aerial vehicles,” the statement said.\nIt added that services and websites on the “white list” will work.\nRussians across the country regularly face mobile internet shutdowns under the pretext of security. Authorities began restricting communications as early as 2025, first in the regions and then in Moscow and St. Petersburg. Russia also introduced a “white list” of resources meant to remain accessible during the shutdowns. Neither Telegram nor…",
-      "stazeno": "2026-12-23T08:33:00.989Z",
-      "stav": 200
     }
   }
 ]
