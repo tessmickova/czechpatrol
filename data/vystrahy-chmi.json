@@ -1,14 +1,49 @@
 {
-  "nacteno": "2026-12-27T08:31:08.382Z",
-  "odeslano": "2026-12-26T09:10:45.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261226091045.XOCZ50_OKPR_000450",
+  "nacteno": "2026-12-27T16:30:09.702Z",
+  "odeslano": "2026-12-27T09:02:53.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261227090253.XOCZ50_OKPR_000451",
   "vystrahy": [
     {
-      "id": "chmi:Výhled jevů:2026-12-28T04:00:00.000Z:2026-12-28T13:00:00.000Z:cast:Liberecký,Královéhradecký",
+      "id": "chmi:Rizikové sněhové jevy:2026-12-28T04:00:00.000Z:2026-12-28T12:00:00.000Z:cast:Liberecký",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "cast",
-        "popis": "Liberecký kraj (Jablonec nad Nisou, Jilemnice, Semily, Tanvald, Železný Brod), Královéhradecký kraj (Trutnov, Vrchlabí)",
+        "popis": "Liberecký kraj (Jablonec nad Nisou)",
+        "kraje": [
+          "Liberecký"
+        ],
+        "mista": [
+          {
+            "kraj": "Liberecký",
+            "mista": [
+              "Jablonec nad Nisou"
+            ]
+          }
+        ]
+      },
+      "titulek": "Rizikové sněhové jevy",
+      "text": "Většinou 5 - 15 cm nového, kromě nejvyšších poloh mokrého sněhu. Přechodně i intenzivnější sněžení.\n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, Martin Tomáš",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-27T09:02:53.000Z",
+      "platiOd": "2026-12-28T04:00:00.000Z",
+      "platiDo": "2026-12-28T12:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null,
+      "stupen": "nizky"
+    },
+    {
+      "id": "chmi:Rizikové sněhové jevy:2026-12-28T04:00:00.000Z:2026-12-28T12:00:00.000Z:cast:Liberecký,Královéhradecký",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "cast",
+        "popis": "Liberecký kraj (Jilemnice, Tanvald), Královéhradecký kraj (Trutnov, Vrchlabí)",
         "kraje": [
           "Liberecký",
           "Královéhradecký"
@@ -17,11 +52,8 @@
           {
             "kraj": "Liberecký",
             "mista": [
-              "Jablonec nad Nisou",
               "Jilemnice",
-              "Semily",
-              "Tanvald",
-              "Železný Brod"
+              "Tanvald"
             ]
           },
           {
@@ -33,23 +65,101 @@
           }
         ]
       },
-      "titulek": "Výhled jevů",
-      "text": "Zejména ráno a dopoledne v polohách nad 400 m možnost 5 - 15 cm nového mokrého sněhu, nad 800 m ojediněle až 20 cm. Přechodně i intenzivnější sněžení.\n\nPředběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
+      "titulek": "Rizikové sněhové jevy",
+      "text": "Většinou 5 - 15  cm nového, kromě nejvyšších poloh mokrého sněhu. Přechodně i intenzivnější sněžení.\n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
       "textJe": "zneni-vydavatele",
-      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, Martin Tomáš",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-26T09:10:45.000Z",
+      "vydano": "2026-12-27T09:02:53.000Z",
       "platiOd": "2026-12-28T04:00:00.000Z",
-      "platiDo": "2026-12-28T13:00:00.000Z",
+      "platiDo": "2026-12-28T12:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
-      "jistota": "Unknown",
+      "jistota": "Likely",
       "puvod": "ČHMÚ, výstražná služba (CAP)",
       "detail": null,
-      "stupen": "nizky",
-      "predbezne": true
+      "stupen": "nizky"
+    },
+    {
+      "id": "chmi:Rizikové sněhové jevy:2026-12-28T12:00:00.000Z:2026-12-28T23:00:00.000Z:cast:Liberecký,Královéhradecký",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "cast",
+        "popis": "Liberecký kraj (Jilemnice, Tanvald), Královéhradecký kraj (Trutnov, Vrchlabí)",
+        "kraje": [
+          "Liberecký",
+          "Královéhradecký"
+        ],
+        "mista": [
+          {
+            "kraj": "Liberecký",
+            "mista": [
+              "Jilemnice",
+              "Tanvald"
+            ]
+          },
+          {
+            "kraj": "Královéhradecký",
+            "mista": [
+              "Trutnov",
+              "Vrchlabí"
+            ]
+          }
+        ]
+      },
+      "titulek": "Rizikové sněhové jevy",
+      "text": "Na hřebenech Krkonoš včetně předchozího sněžení celkově až 25 cm nového sněhu, možnost tvorby sněhových jazyků nebo i závějí.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, Martin Tomáš",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-27T09:02:53.000Z",
+      "platiOd": "2026-12-28T12:00:00.000Z",
+      "platiDo": "2026-12-28T23:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null,
+      "stupen": "nizky"
+    },
+    {
+      "id": "chmi:Rizikové sněhové jevy:2026-12-28T04:00:00.000Z:2026-12-28T12:00:00.000Z:cast:Liberecký#2",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "cast",
+        "popis": "Liberecký kraj (Semily)",
+        "kraje": [
+          "Liberecký"
+        ],
+        "mista": [
+          {
+            "kraj": "Liberecký",
+            "mista": [
+              "Semily"
+            ]
+          }
+        ]
+      },
+      "titulek": "Rizikové sněhové jevy",
+      "text": "V severní části 4 - 10  cm nového mokrého sněhu. Přechodně i intenzivnější sněžení.\n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, Martin Tomáš",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-27T09:02:53.000Z",
+      "platiOd": "2026-12-28T04:00:00.000Z",
+      "platiDo": "2026-12-28T12:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null,
+      "stupen": "nizky"
     }
   ]
 }
