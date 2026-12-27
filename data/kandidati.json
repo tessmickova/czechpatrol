@@ -1800,6 +1800,39 @@
     }
   },
   {
+    "id": "k-70fa3965c4d8e114",
+    "zachyceno": "2026-12-27T11:03:07.253Z",
+    "publikovano": "2026-12-27T10:39:35.000Z",
+    "zdroj": {
+      "nazev": "Rzeczpospolita (Polsko)",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45684941-upadek-drona-na-lubelszczyznie-prokuratura-moglo-dojsc-do-eksplozji",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Upadek drona na Lubelszczyźnie. Prokuratura: mogło dojść do eksplozji",
+    "titulekPuvodni": "Upadek drona na Lubelszczyźnie. Prokuratura: mogło dojść do eksplozji",
+    "shrnuti": "W miejscu, gdzie spadł dron pod Hrubieszowem mogło dojść do eksplozji materiału wybuchowego – przekazała Prokuratura Okręgowa w Lublinie. Szczegóły będą znane po zakończeniu oględzin i po badaniach laboratoryjnych.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "dron+spadł",
+      "dron"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Dron nie tylko spadł, ale mógł eksplodować. Nowe ustalenia ws. incydentu pod Hrubieszowem - rp.pl\n\r\nReklama\nWydarzenia\nŚwiat\nKonflikty zbrojne\nUpadek drona na Lubelszczyźnie. Prokuratura: mogło dojść do eksplozji\nW miejscu, gdzie spadł dron pod Hrubieszowem mogło dojść do eksplozji materiału wybuchowego – przekazała Prokuratura Okręgowa w Lublinie. Szczegóły będą znane po zakończeniu oględzin i po badaniach laboratoryjnych.\nAktualizacja:\n27.12.2026 12:01\nPublikacja:\n27.12.2026 11:39\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nSłużby w miejscu upadku drona\nFoto: PAP/Wojtek Jargiło\nReklama\nReklama\nReklama\nPAP, oprac.\nAdam Zygiel\nRzecznik Prokuratury Okręgowej w Lublinie Marcin Kozak poinformował, że ze wstępnych ustaleń wynika, że obiekt poruszał się po torze lotu ze wschodu na zachód.\nReklama\nReklama\n- Ujawniono ślady wskazujące na to, że mogło dojść do eksplozji materiału wybuchowego - co do jego rodzaju i dokładnych właściwości będziemy mogli wypowiedzieć się dopiero po zakończeniu oględzin oraz przeprowadzeniu stosownych badań laboratoryjnych - zaznaczył rzecznik.\nSłużby przeczesują okolice, gdzie rozbił się dron\nŚledczy prowadzą w niedzielę oględziny…",
+      "stazeno": "2026-12-27T11:03:09.534Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-01264d19d88a5936",
     "zachyceno": "2026-12-27T10:33:08.244Z",
     "publikovano": "2026-12-27T09:52:58.000Z",
@@ -1894,6 +1927,43 @@
     "vyrez": {
       "text": "SBU foils 153 sabotage and terrorist plots this year\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nSunday, 27 December 2026, 12:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nSince the start of Russia&rsquo;s full-scale invasion, the Security Service of Ukraine (SBU) has foiled more than 400 acts of sabotage and terrorist attacks, including 153 this year alone.\nActing SBU Head Major General Oleksandr Poklad made the announcement in a statement marking the 35th anniversary of the SBU Counterintelligence Department, Ukrinform reports, citing the agency&rsquo;s press service on Facebook .&rdquo;\n\r\n\r\n&ldquo;Since the start of the full-scale invasion, the SBU has foiled more than 400 acts of sabotage and terrorist attacks, including 153 this…",
       "stazeno": "2026-12-27T10:03:42.390Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-a895051158a7fa76",
+    "zachyceno": "2026-12-27T11:03:09.359Z",
+    "publikovano": "2026-12-27T09:30:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069590/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Poland reveals initial findings from investigation at site where Russian drone crashed",
+    "titulekPuvodni": "Poland reveals initial findings from investigation at site where Russian drone crashed",
+    "shrnuti": "Polish prosecutors have found no chemical, radiological or pyrotechnic hazards at the site where a Russian drone crashed near Hrubieszów.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "drone crash",
+      "dron+crashed",
+      "dron",
+      "drone",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Poland reports initial findings from investigation into Russian drone crash | Ukrainska Pravda\nStock Photo: Getty Images\nNo chemical, radiological or pyrotechnic hazards have been detected at the site where a Russian drone crashed in Poland's Lublin Voivodeship.\nSource: Lublin District Prosecutor's Office on X (Twitter) , as reported by European Pravda\nDetails: According to the prosecutors, the object that crashed near Hrubieszów was a drone. The possibility that it was a Russian Kh-101 cruise missile has now been ruled out.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\"It is most likely a Geran-5-type unmanned aerial vehicle,\" said Lieutenant Colonel Jacek Goryszewski, spokesperson for the Polish Armed Forces Operational Command, on Saturday.\nThe crash site in the village of Miętkie-Kolonia was checked for chemical, radiological and pyrotechnic hazards, but none were detected.\nThe investigative team has been authorised to enter the site and will begin the formal examination in daylight. The inspection area covers a square measuring approximately 100 m × 100 m, the prosecutors said.\nBackground:\nOn the evening of 26 December, during Russian attacks on Ukraine, a Russian drone crashed in Poland's…",
+      "stazeno": "2026-12-27T11:03:09.755Z",
       "stav": 200
     }
   },
@@ -10497,73 +10567,6 @@
     "vyrez": {
       "text": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire - BBC News\nImage source, Pierre Crom / Getty Images\nImage caption, Emergency services arrived at the scene of a second overnight Russian drone strike that set a vehicle ablaze between residential buildings in Zaporizhzhia, following an earlier strike that killed two people outside a nearby supermarket\nBy Helen Davidson\nPublished\n23 December 2026, 03:54 GMT\nUpdated 9 minutes ago\nAt least 10 people have been killed and two dozen injured in Russian air attacks on Kyiv, Zaporizhzhia and Dnipro, according to Ukrainian authorities, ahead of the first of three 48-hour ceasefires set to begin on Wednesday night.\nThe barrage, one of the most sustained attacks on Kyiv in recent weeks, began with a wave of jet-powered drones, before at least a dozen ballistic missiles hit the city.\nThe attack disrupted electricity, heating, and water supplies, cutting power to 360,000 families, officials said.\n\"It is important that the world not remain silent about yet another Russian war crime – killings and destruction ahead of Christmas,\" Ukrainian President Volodymyr Zelensky said.\nWriting on X, he accused Russia of \"displaying its…",
       "stazeno": "2026-12-23T09:33:01.844Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-310cb9246d1840f8",
-    "zachyceno": "2026-12-23T09:32:59.372Z",
-    "publikovano": "2026-12-23T09:08:59.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45677711-iranskie-drony-atakowaly-bazy-usa-w-ich-wnetrzu-znaleziono-chipy-nvidii",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Irańskie drony atakowały bazy USA. W ich wnętrzu znaleziono chipy Nvidii",
-    "titulekPuvodni": "Irańskie drony atakowały bazy USA. W ich wnętrzu znaleziono chipy Nvidii",
-    "shrnuti": "Służby wywiadowcze Stanów Zjednoczonych odkryły, że w dronach, którymi Iran atakował bazy USA na Bliskim Wschodzie, znajdowały się zaawansowane układy scalone wyprodukowane przez amerykański koncern Nvidia - przekazał w środę dziennik „New York Times”, powołując się na źródła we władzach kraju.",
-    "kodZeme": "US",
-    "zeme": "USA",
-    "kategorie": [
-      "drony"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "dron+znalezion",
-      "dron"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Chipy Nvidii w irańskich dronach użytych do ataków na bazy USA. Ustalenia „NYT” - rp.pl\n\r\nReklama\nWydarzenia\nŚwiat\nKonflikty zbrojne\nIrańskie drony atakowały bazy USA. W ich wnętrzu znaleziono chipy Nvidii\nSłużby wywiadowcze Stanów Zjednoczonych odkryły, że w dronach, którymi Iran atakował bazy USA na Bliskim Wschodzie, znajdowały się zaawansowane układy scalone wyprodukowane przez amerykański koncern Nvidia - przekazał w środę dziennik „New York Times”, powołując się na źródła we władzach kraju.\nAktualizacja:\n23.12.2026 10:16\nPublikacja:\n23.12.2026 10:08\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nNvidia - zdjęcie ilustracyjne\nFoto: Adobe Stock\nReklama\nReklama\nReklama\nPAP, oprac.\nadm\nJak ustaliły władze USA, pośrednicy z Azji Południowo-Wschodniej oraz Chin przemycili te podzespoły do Iranu. Pentagon, zapytany o te doniesienia, oświadczył, że „ze względów bezpieczeństwa politycznego i operacyjnego” nie będzie wypowiadał się na temat własnych „systemów ani platform”.\nReklama\nReklama\nWokół firmy Nvidia – kluczowego producenta wyspecjalizowanych układów scalonych dla sztucznej inteligencji – od tygodni toczy się dyskusja w związku z przemytem jej…",
-      "stazeno": "2026-12-23T09:33:01.942Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-91630225f37de918",
-    "zachyceno": "2026-12-23T09:33:01.634Z",
-    "publikovano": "2026-12-23T08:58:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4198099-kyiv-under-ballistic-missile-attack-as-russians-target-northern-bridge-mayor-says.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Kyiv under ballistic missile attack as Russians target Northern Bridge, mayor says",
-    "titulekPuvodni": "Kyiv under ballistic missile attack as Russians target Northern Bridge, mayor says",
-    "shrnuti": "Russian forces are once again attacking Kyiv with ballistic missiles. Explosions have been heard in the city.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explosion",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Kyiv under ballistic missile attack as Russians target Northern Bridge, mayor says\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nWednesday, 23 December 2026, 11:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nRussian forces are once again attacking Kyiv with ballistic missiles. Explosions have been heard in the city.\nThe mayor, Vitali Klitschko, reported this on Telegram , according to Ukrinform.\n\r\n\r\n\r\n\r\n\r\n\r\n&ldquo;Explosions in the capital. Kyiv is under ballistic missile attack.\n\r\n\r\n\r\n\r\n\r\n\r\nStay in shelters,&rdquo; he said.\n\r\n\r\n\r\n\r\n\r\n\r\nIn a subsequent post , the mayor added that, according to preliminary reports, the invaders were targeting the Northern Bridge.\n\r\n\r\n\r\n\r\n\r\n\r\nRead also: Russian missile attack on Kyiv kills two and injures…",
-      "stazeno": "2026-12-23T09:33:02.354Z",
       "stav": 200
     }
   }
