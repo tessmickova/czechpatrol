@@ -1,12 +1,48 @@
 {
-  "aktualizovano": "2026-12-27T17:01:16.050Z",
-  "nacteno": "2026-12-27T17:01:16.050Z",
-  "stav": "klid",
+  "aktualizovano": "2026-12-27T17:31:09.712Z",
+  "nacteno": "2026-12-27T17:31:09.712Z",
+  "stav": "pozor",
   "zpravy": [
     {
-      "id": "j-t-bance-nefunguje-web-penta-bank-zase-internetove-bankovni",
-      "druh": "vypadek",
-      "titulek": "J&T Bance nefunguje web, Penta Bank zase internetové bankovnictví",
+      "id": "j-t-banka-celi-kyberutokum-omezila-internetove-a-mobilni-ban",
+      "druh": "utok",
+      "titulek": "J&T Banka čelí kyberútokům, omezila internetové a mobilní bankovnictví",
+      "vydavatel": "iDNES.cz",
+      "odkaz": "https://www.idnes.cz/ekonomika/domaci/j-t-banka-celi-kyberutokum-omezila-internetove-a-mobilni-bankovnictvi.A261227_180851_ekonomika_remy#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "kdy": "2026-12-27T17:11:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "j-t-banka-celi-kyberutokum-omezila-internetove-i-mobilni-ban",
+      "druh": "utok",
+      "titulek": "J&T Banka čelí kyberútokům, omezila internetové i mobilní bankovnictví",
+      "vydavatel": "ČT24",
+      "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/jt-banka-celi-kyberutokum-omezila-internetove-i-mobilni-bankovnictvi-380780",
+      "kdy": "2026-12-27T17:09:24.000Z",
+      "uredni": false
+    },
+    {
+      "id": "j-t-banka-kvuli-kyberutokum-omezila-sluzby-pro-120-tisic-kli",
+      "druh": "utok",
+      "titulek": "J&T Banka kvůli kyberútokům omezila služby pro 120 tisíc klientů",
+      "vydavatel": "Seznam Zprávy",
+      "odkaz": "https://www.seznamzpravy.cz/clanek/ekonomika-jt-banka-utok-omezeni-323782",
+      "kdy": "2026-12-27T17:05:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "j-t-banka-celi-kyberutokum-omezila-internetove-bankovnictvi",
+      "druh": "utok",
+      "titulek": "J&T Banka čelí kyberútokům, omezila internetové bankovnictví",
+      "vydavatel": "ČTK",
+      "odkaz": "https://www.ceskenoviny.cz/zpravy/jt-banka-celi-kyberutokum-omezila-internetove-bankovnictvi/2920030?utm_source=rss&utm_medium=feed",
+      "kdy": "2026-12-27T17:01:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "j-t-banka-celi-kyberutokum",
+      "druh": "utok",
+      "titulek": "J&T Banka čelí kyberútokům",
       "vydavatel": "Novinky.cz",
       "odkaz": "https://www.novinky.cz/clanek/ekonomika-j-t-bance-nefunguje-web-penta-bank-zase-internetove-bankovnictvi-40615549",
       "kdy": "2026-12-27T15:34:55.000Z",
