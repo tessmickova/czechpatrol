@@ -1,5 +1,48 @@
 [
   {
+    "id": "k-aff3aff9f5ec3b24",
+    "zachyceno": "2026-12-27T16:32:17.301Z",
+    "publikovano": "2026-12-27T16:08:57.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-dron-ktery-se-zritil-v-polsku-nesl-naloz-pri-dopadu-explodoval-40615553",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Dron, který se zřítil v Polsku, nesl nálož. Při dopadu explodoval",
+    "titulekPuvodni": "Dron, který se zřítil v Polsku, nesl nálož. Při dopadu explodoval",
+    "shrnuti": "Dron, který v sobotu večer narušil polský vzdušný prostor a následně havaroval v Lublinském vojvodství, nesl výbušnou hlavici a při dopadu explodoval. Podle vyšetřovatelů se pravděpodobně jednalo o ruský Geraň-5.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "sabotaz",
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "naloz",
+      "narusil+vzdusny prostor",
+      "dron+zritil",
+      "dron",
+      "vzdusny prostor",
+      "rusk"
+    ],
+    "naliehave": {
+      "druh": "vzdusny-prostor-nato",
+      "stupen": 2,
+      "proc": "narusil+vzdusny prostor"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Dron, který se zřítil v Polsku, nesl nálož. Při dopadu explodoval - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nDron, který se zřítil v Polsku, nesl nálož. Při dopadu explodoval\nŠimon Potměšil\n2:19\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 27. 12., 17:08 Lublin\nDron, který v sobotu večer narušil polský vzdušný prostor a následně havaroval v Lublinském vojvodství, nesl výbušnou hlavici a při dopadu explodoval. Podle vyšetřovatelů se pravděpodobně jednalo o ruský Geraň-5.\nFoto: Wirtualna Polska\nMísto nálezu trosek dronu v Lublinském vojvodství\nČlánek\n„Díly, které jsme získali, jak pohon a hlavice, tak i povrchové úpravy a konstrukční komponenty, naznačují, že máme co dočinění s dronem Geraň-5,“ řekl podle agentury Wirtualna Polska mluvčí lublinského státního zastupitelství Marcin Kozak.\nReklama\nPolská armáda uvedla, že dron do polského vzdušného prostoru vletěl v sobotu v 19:24 a po několika minutách se zřítil.\nPo lokalizaci trosek byla oblast zajištěna a provedena chemická, radiologická i pyrotechnická prohlídka. V neděli ráno místo dopadu převzal tým vyšetřovatelů.\nPolský vzdušný prostor narušil ruský dron\nZahraniční\nPodle prokuratury se na troskách dronu…",
+      "stazeno": "2026-12-27T16:32:20.858Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-91b5cad1094c773a",
     "zachyceno": "2026-12-27T16:03:01.831Z",
     "publikovano": "2026-12-27T15:44:00.000Z",
@@ -1683,6 +1726,40 @@
     "vyrez": {
       "text": "Estonia deports Russian citizen for first time since border closure | News | ERR\n{{noticeUi.heading[langCode]}}\n{{infoLink[langCode].label}}\n{{noticeUi.allowAllLabel[langCode]}}\n{{rewokeLabels[langCode]}}\nX !\nNews\nERR\n{{1796713800000 | amCalendar}}\nshare Facebook X (Twitter) e-mail\nScreenshot from a deportation video circulating on social media. Source: Social media screenshot\nNews\nThe Police and Border Guard Board (PPA) deported a Russian citizen to Russia last Friday after he completed a prison sentence in Estonia.\n\"On December 4, a Russian citizen was expelled to the Russian Federation immediately after being released from Viru Prison, where he had served the sentence imposed on him. His long-term residence permit had already been revoked in 2023,\" a PPA spokesperson told ERR.\n\"Since the man had no legal basis for remaining in Estonia, he was issued an order upon release from prison to leave Estonia and the Schengen area immediately. He was then taken to a border crossing point to cross the state border, from where he departed to Russia,\" the spokesperson added.\nAccording to the PPA, he is the first and so far the only person to have been deported to Russia in this manner since…",
       "stazeno": "2026-12-08T07:33:34.246Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-93155c9cd9377128",
+    "zachyceno": "2026-12-27T16:32:20.657Z",
+    "publikovano": "2026-12-27T16:01:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4199381-russian-attack-on-mykolaiv-kills-pregnant-woman-damages-tram-and-homes.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian attack on Mykolaiv kills pregnant woman, damages tram and homes",
+    "titulekPuvodni": "Russian attack on Mykolaiv kills pregnant woman, damages tram and homes",
+    "shrnuti": "Russian forces attacked a residential building and a tram in Mykolaiv, killing a pregnant woman and injuring several people.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian attack on Mykolaiv kills pregnant woman, damages tram and homes\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nSunday, 27 December 2026, 18:32\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nRussian forces attacked a residential building and a tram in Mykolaiv, killing a pregnant woman and injuring several people.\nMykolaiv Mayor Oleksandr Sienkevych reported this on Telegram , according to Ukrinform.\n\r\n\r\n&ldquo;Two districts of Mykolaiv came under attack today. In one district, a drone strike sparked a fire in an apartment in a multi-storey residential building and caused damage. In another, a Russian strike damaged a tram carrying passengers, as well as a residential building. One of the consequences of this attack was the death of a…",
+      "stazeno": "2026-12-27T16:32:21.667Z",
       "stav": 200
     }
   },
@@ -10475,6 +10552,40 @@
     "vyrez": {
       "text": "Změněným hlasem hlásila bombu na ostravském soudu, aby pomohla vězněnému příteli. Hrozí jí pět let - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nZměněným hlasem hlásila bombu na ostravském soudu, aby pomohla vězněnému příteli. Hrozí jí pět let\nDenisa Doležalová\n2:12\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 23. 12., 13:32 Ostrava/Frýdek-Místek\nZ trestného činu šíření poplašné zprávy obvinila ostravská policie 23letou ženu z Frýdku-Místku, která podle nich v úterý ráno anonymně nahlásila na tísňovou linku 112 umístění bomby v budově ostravského okresního soudu. Ženě, která se hájí tím, že chtěla pomoci svému vězněnému příteli, hrozí až pět let za mřížemi.\nFoto: Policie ČR\nEvakuace okresního soudu v Ostravě-Porubě kvůli nahlášené bombě proběhla v úterý.\nČlánek\n„Údajně si měla myslet, že když budou zrušena soudní líčení, mohl by se mu ve vězení zkrátit trest. Ženě za takové jednání hrozí až pětiletý pobyt za mřížemi,“ uvedla ostravská policejní mluvčí Eva Michalíková.\nReklama\nNa tísňovou linku 112 žena volala v úterý ráno v 6.30 hodin. Podle policejní mluvčí byl hlas oznamovatele neurčitý a bylo poznat, že ho volající mění.\n„Nicméně situaci jsme nepodcenili…",
       "stazeno": "2026-12-23T13:03:06.094Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-626f835e17200197",
+    "zachyceno": "2026-12-27T16:32:20.750Z",
+    "publikovano": "2026-12-23T12:13:49.000Z",
+    "zdroj": {
+      "nazev": "Meduza (anglicky)",
+      "url": "https://meduza.io/en/feature/2026/12/23/a-week-before-new-year-s-the-ski-slopes-in-russia-s-sochi-are-nearly-empty-tour-operators-report-a-30-drop-in-demand-and-visitors-post-videos-of-deserted-ski-runs",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.",
+    "titulekPuvodni": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.",
+    "shrnuti": "The ski season at the Rosa Khutor resort in Sochi opened on December 18 this year. However, a week before New Year’s, the slopes and runs are practically empty. According to tour operators, demand this year is down 25–30% from last year. They consider the main reason for this to be periodic airport ",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "air raid alert",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "A week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs. — Meduza\nSkip to main content\nnews\nA week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.\nDecember 23, 2026, 12:13 pm\nSource: Meduza\nnews\nA week before New Year’s, the ski slopes in Russia’s Sochi are nearly empty. Tour operators report a 30% drop in demand, and visitors post videos of deserted ski runs.\nDecember 23, 2026, 12:13 pm\nSource: Meduza\nThe Olympia cable car at the Rosa Khutor resort in Sochi, 2026\nMaxim Konstantinov / SOPA Images / LightRocket / Getty Images\nThe ski season at the Rosa Khutor resort in Sochi opened on December 18 this year. However, a week before New Year’s, the slopes and runs are practically empty. According to  tour operators , demand this year is down 25–30% from last year. They consider the main reason for this to be periodic airport closures due to air raid alerts. Valery Sychev, general director of Rosyugkurort, cites high prices, which have persisted for two seasons now,…",
+      "stazeno": "2026-12-27T16:32:22.854Z",
       "stav": 200
     }
   }
