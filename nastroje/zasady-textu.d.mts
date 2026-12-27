@@ -9,3 +9,4 @@ export function jePracovniPoznamka(text: string | null | undefined): boolean;
 export function bezPracovnichPoznamek(neznameho: readonly string[] | null | undefined): string[];
 export function jePredpoved(titulek: string | null | undefined): boolean;
 export function jePripsaniNeboNalepka(titulek: string | null | undefined): boolean;
+export function neniDnesniUdalost(k: { titulek?: string | null; titulekPuvodni?: string | null; shrnuti?: string | null; publikovano?: string | null; zachyceno?: string | null; zdroj?: { url?: string | null } | null; vyrez?: { text?: string | null } | null }): "minulost" | "souhrn-dne" | null;

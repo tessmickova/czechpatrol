@@ -30,7 +30,7 @@ import ostreOverujeme from "../../data/overujeme.json";
 import ostreOdmitnute from "../../data/fronta/odmitnute.json";
 import ostreNavrhy from "../../data/navrhy.json";
 import ostraOpatreni from "../../data/opatreni-zemi.json";
-import { bezPracovnichPoznamek, jePracovniPoznamka } from "../../nastroje/zasady-textu.mjs";
+import { bezPracovnichPoznamek, jePracovniPoznamka, neniDnesniUdalost } from "../../nastroje/zasady-textu.mjs";
 
 import ukazkoveIncidenty from "../../data/ukazka/incidenty.json";
 import ukazkovyStav from "../../data/ukazka/stav.json";
@@ -515,7 +515,7 @@ let kandidatiCache: Kandidat[] | undefined;
 
 function kandidatiSVyrezem() {
   return jako<(Kandidat & { vyrez?: { text?: string | null } | null })[]>(ostriKandidati)
-    .filter((k) => k.stav !== "vyrizen")
+    .filter((k) => k.stav !== "vyrizen" && !neniDnesniUdalost(k))
     .slice()
     .sort((a, b) => (b.publikovano ?? b.zachyceno).localeCompare(a.publikovano ?? a.zachyceno));
 }
