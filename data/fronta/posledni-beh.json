@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-28T17:31:31.575Z",
+  "kdy": "2026-12-28T18:01:24.710Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -202,7 +202,7 @@
       "ok": false,
       "stav": null,
       "pocetPolozek": 0,
-      "chyba": "The operation was aborted due to timeout",
+      "chyba": "fetch failed",
       "vysledek": "chyba"
     },
     {
@@ -245,7 +245,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 5,
+      "pocetPolozek": 6,
       "chyba": "policie-rss: robots.txt nedostupný (RFC 9309: nestahovat); mvcr: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
