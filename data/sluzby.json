@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-28T20:03:50.558Z",
+  "aktualizovano": "2026-12-28T20:33:45.965Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -23,16 +23,25 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-28T20:03:50.558Z",
+      "zkontrolovano": "2026-12-28T20:33:45.965Z",
       "chyba": null
     },
     {
       "klic": "zoom",
-      "stav": "provoz",
-      "popis": "All Systems Operational",
-      "incidenty": [],
-      "postizene": [],
-      "zkontrolovano": "2026-12-28T20:03:50.558Z",
+      "stav": "omezeni",
+      "popis": "Partially Degraded Service",
+      "incidenty": [
+        {
+          "nazev": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
+          "odkaz": "https://stspg.io/b8fpb3z71xrv",
+          "aktualizovano": "2026-12-28T12:15:39.130-08:00"
+        }
+      ],
+      "postizene": [
+        "Download Center & Clients",
+        "Zoom Website"
+      ],
+      "zkontrolovano": "2026-12-28T20:33:45.965Z",
       "chyba": null
     },
     {
@@ -41,7 +50,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-28T20:03:50.558Z",
+      "zkontrolovano": "2026-12-28T20:33:45.965Z",
       "chyba": null
     }
   ]
