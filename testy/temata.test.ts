@@ -60,3 +60,8 @@ describe("témata: hranice NATO a mezinárodní vody", () => {
     expect(temaZpravy(z("GB", "Royal Navy sailor charged with spying for Russia", ["zpravodajske"]))).toBeNull();
   });
 });
+
+it("aerolinka Virgin Atlantic není moře", () => {
+  expect(temaZpravy({ kodZeme: "GB", kategorie: ["infrastruktura"], titulek: "Falešný signál GPS zachytila letadla British Airways a Virgin Atlantic" })).toBeNull();
+  expect(temaZpravy({ kodZeme: "GB", kategorie: ["infrastruktura"], titulek: "Russian warship shadowed in the North Atlantic" })).toBe("vody");
+});
