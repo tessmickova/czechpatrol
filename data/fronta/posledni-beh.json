@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-29T01:31:34.000Z",
+  "kdy": "2026-12-29T02:01:28.309Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -48,10 +48,11 @@
     },
     {
       "klic": "mzv",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": 503,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "HTTP 503",
+      "vysledek": "chyba"
     },
     {
       "klic": "nato",
