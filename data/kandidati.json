@@ -2005,6 +2005,39 @@
     }
   },
   {
+    "id": "k-8f2739e7999d147e",
+    "zachyceno": "2026-12-29T21:33:33.773Z",
+    "publikovano": "2026-12-29T21:25:08.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
+    "titulekPuvodni": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
+    "shrnuti": "It comes amid a wave of cyber incidents affecting companies and public institutions around the world in recent months.",
+    "kodZeme": "ES",
+    "zeme": "Španělsko",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "data breach",
+      "cyber"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Spanish Tax Agency suffers new data breach, exposing taxpayer data | Euronews\nAdvertisement\nBy&nbsp Lucia Blasco\nPublished on 29 December 2026 - 22:25 GMT+1 , Updated\n22:28\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nIt comes amid a wave of cyber incidents affecting companies and public institutions around the world in recent months.\nThe Spanish Tax Agency (AEAT) has warned of a new security breach that has exposed taxpayers' personal data, just two weeks after reporting a similar incident involving its online services.\nADVERTISEMENT\nADVERTISEMENT\nIn a statement published on Tuesday, the agency said it had detected further unauthorised access on 26 December.\nOn this occasion, in addition to first and last names, the information accessed may have included tax addresses and dates of birth.\nThe agency said it had blocked the affected forms and strengthened its monitoring measures. It has so far not specified the number of taxpayers affected.\nThe incident comes after the Tax Agency reported on 17 December that large-scale unauthorised searches had taken place between 4 and 9 December, allowing hackers to obtain names linked to…",
+      "stazeno": "2026-12-29T21:33:35.672Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-ff80e29f386c20ac",
     "zachyceno": "2026-12-29T21:03:35.411Z",
     "publikovano": "2026-12-29T20:55:41.000Z",
@@ -10392,43 +10425,6 @@
     "vyrez": {
       "text": "Finland's President Says Object Shot Down in Finland Was Russian Cruise Missile — The Moscow Times Skip to main content\nAn unmanned flying object shot down in Finnish airspace two days ago is believed to have been a Russian cruise missile launched from an aircraft, Finland's President Alexander Stubb said on Friday.\nIf confirmed, it would be the first downing of a Russian cruise missile in the Nordic-Baltic region during the Ukraine war , though there have been drone incursions.\n\"There are currently no grounds to assume that this was a deliberate act against Finland,\" Stubb told a press conference in Helsinki.\nFinland's air force said on Wednesday that one of its fighter jets shot down over a forest an object that crossed the NATO alliance member's border from Russia.\nThere were no injuries.\nMilitary drones have repeatedly strayed into the airspace of countries on NATO's eastern flank during Russia's war in Ukraine, and last month several Russian missiles landed in Poland, which Warsaw denounced as a provocation by Moscow.\n\"Finland is not facing a direct military threat. Nevertheless, the incident was very serious and exceptional. I have been in contact with our allies and NATO…",
       "stazeno": "2026-12-29T21:03:38.754Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-b7fb8a809bc99f36",
-    "zachyceno": "2026-12-29T21:03:33.539Z",
-    "publikovano": "2026-12-25T11:29:43.000Z",
-    "zdroj": {
-      "nazev": "Evropská komise — presscorner",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
-      "typ": "primary",
-      "primarni": true
-    },
-    "titulek": "Statement by President von der Leyen on the violation of the Finnish airspace",
-    "titulekPuvodni": "Statement by President von der Leyen on the violation of the Finnish airspace",
-    "shrnuti": "European Commission Statement Brussels, 25 Dec 2026 On Christmas Day, we receive worrying confirmation of yet another violation of European airspace. This time, by a missile charged with explosives, very likely from Russia, flying over Finnish territory.",
-    "kodZeme": "FI",
-    "zeme": "Finsko",
-    "kategorie": [
-      "zpravodajske",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "charged with+russia",
-      "violat+airspace",
-      "airspace",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Press corner | European Commission",
-      "stazeno": "2026-12-29T21:03:38.924Z",
       "stav": 200
     }
   }
