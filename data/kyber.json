@@ -1,15 +1,24 @@
 {
-  "aktualizovano": "2026-12-29T03:01:22.278Z",
-  "nacteno": "2026-12-29T03:01:22.278Z",
+  "aktualizovano": "2026-12-29T12:31:26.958Z",
+  "nacteno": "2026-12-29T12:31:26.958Z",
   "stav": "pozor",
   "zpravy": [
     {
-      "id": "platforma-goout-hlasi-kyberneticky-utok-utocnik-mohl-ziskat-",
+      "id": "kyberutoku-pribyva-ukradene-udaje-mohou-pote-poslouzit-pri-p",
+      "druh": "podvod",
+      "titulek": "Kyberútoků přibývá. ‚Ukradené údaje mohou poté posloužit při phishingových útocích,‘ varuje expert",
+      "vydavatel": "iROZHLAS",
+      "odkaz": "https://www.irozhlas.cz/veda-technologie/technologie/kyberutoku-pribyva-ukradene-udaje-mohou-pote-poslouzit-pri-phishingovych-utocich_2612291130_ako",
+      "kdy": "2026-12-29T10:30:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "rada-firem-v-cesku-celi-v-poslednich-dnech-kybernetickym-uto",
       "druh": "utok",
-      "titulek": "Platforma GoOut hlásí kybernetický útok. Útočník mohl získat osobní údaje, platební data ale neunikla",
-      "vydavatel": "Český rozhlas",
-      "odkaz": "https://www.irozhlas.cz/veda-technologie/technologie/platforma-goout-hlasi-kyberneticky-utok-utocnik-mohl-ziskat-osobni-udaje_2612282030_dns",
-      "kdy": "2026-12-28T19:30:00.000Z",
+      "titulek": "Řada firem v Česku čelí v posledních dnech kybernetickým útokům",
+      "vydavatel": "ČT24",
+      "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/rada-firem-v-cesku-celila-v-poslednich-dnech-kybernetickym-utokum-380808",
+      "kdy": "2026-12-29T07:17:01.000Z",
       "uredni": false
     },
     {
