@@ -8,7 +8,7 @@ import { vyrezZeStranky, type VyrezZdroje } from "./text-zdroje";
 import { ctenaProfily } from "./socialni";
 import { ctiProfil } from "./cteni-socialni";
 import type { Polozka } from "./typy";
-import { jeJenProjev, jeSankcionovane, POKYNY_TEXTU } from "../nastroje/zasady-textu.mjs";
+import { jeJenProjev, jeSankcionovane, neniDnesniUdalost, POKYNY_TEXTU } from "../nastroje/zasady-textu.mjs";
 import { klicAdresy } from "../nastroje/klic-adresy.mjs";
 
 /*
@@ -109,7 +109,7 @@ const DNI_ODMITNUTYCH = 7;
 /** Strop pro jeden běh, aby posouzení modelem nemohlo utéct do nákladů. */
 const MAX_POSUZOVANYCH = 120;
 
-export type DuvodOdmitnuti = "vylouceno-tematem" | "bez-skutku" | "bez-mista" | "jen-projev";
+export type DuvodOdmitnuti = "vylouceno-tematem" | "bez-skutku" | "bez-mista" | "jen-projev" | "minulost" | "souhrn-dne";
 
 export interface Odmitnuty {
   id: string;
@@ -1454,7 +1454,8 @@ export async function sbirejUdalosti(): Promise<{ novych: number; celkem: number
       if (p.publikovano && new Date(p.publikovano).getTime() < hranice) continue;
       const text = `${p.nadpis} ${p.shrnuti}`;
       // Řeči politiků bez rozhodnutí nejsou událost (24. 9. 2026): posuzuje se titulek.
-      const duvod = duvodOdmitnuti(text) ?? (jeJenProjev(p.nadpis) ? "jen-projev" : null);
+      const duvod = duvodOdmitnuti(text) ?? (jeJenProjev(p.nadpis) ? "jen-projev" : null)
+        ?? neniDnesniUdalost({ titulek: p.nadpis, shrnuti: p.shrnuti, publikovano: p.publikovano, zdroj: { url: p.odkaz } });
       if (duvod) {
         /*
           Nic se nezahazuje: odmítnuté jde do přehledu pro člověka. S jednou
@@ -1536,7 +1537,7 @@ export async function sbirejUdalosti(): Promise<{ novych: number; celkem: number
     stejně drží paměť (vyrizene.json), takže se nevrátí.
   */
   const ceka = (k: Kandidat) => ((k as { stav: string }).stav === "ceka" ? 1 : 0);
-  const vse = [...doplnene, ...zivi]
+  const predVyrezem = [...doplnene, ...zivi]
     .sort((a, b) => ceka(b) - ceka(a) || (b.naliehave ? 1 : 0) - (a.naliehave ? 1 : 0) || (b.publikovano ?? b.zachyceno).localeCompare(a.publikovano ?? a.zachyceno))
     .slice(0, MAX_KANDIDATU);
   /*
@@ -1544,15 +1545,27 @@ export async function sbirejUdalosti(): Promise<{ novych: number; celkem: number
     bez ní ověřovací rutina nemá co číst, protože na zpravodajské weby sama
     nedosáhne. Doplňuje se jen to, co chybí, a od nejnovějšího.
   */
-  const bezVyrezu = vse.filter((k) => !k.vyrez).slice(0, MAX_VYREZU_ZA_BEH);
+  const bezVyrezu = predVyrezem.filter((k) => !k.vyrez).slice(0, MAX_VYREZU_ZA_BEH);
   for (const k of bezVyrezu) {
     k.vyrez = await vyrezZeStranky(k.zdroj.url);
   }
+  /*
+    Podruhé, až je po ruce text článku (27. 12. 2026): únos letadla z roku 1970
+    prozradí někdy až první věta. Vyřazené jde do odmítnutých, ať je vidět proč,
+    a do paměti, ať se příště nevrátí. Platí i pro to, co už ve frontě čeká.
+  */
+  const vse: Kandidat[] = [];
+  const nedneska: { k: Kandidat; duvod: DuvodOdmitnuti }[] = [];
+  for (const k of predVyrezem) {
+    const duvod = k.stav === "ceka" ? neniDnesniUdalost(k) : null;
+    if (duvod) nedneska.push({ k, duvod }); else vse.push(k);
+  }
+  noveOdmitnute.push(...nedneska.map(({ k, duvod }) => ({ id: k.id, zachyceno: k.zachyceno, publikovano: k.publikovano, zdroj: k.zdroj, titulek: k.titulek, shrnuti: k.shrnuti, duvod, kategorie: k.kategorie, posouzeni: null })));
   const sVyrezem = vse.filter((k) => k.vyrez?.text).length;
 
   fs.writeFileSync(SOUBOR, JSON.stringify(vse, null, 2) + "\n", "utf-8");
   fs.mkdirSync(path.dirname(SOUBOR_VYRIZENYCH), { recursive: true });
-  fs.writeFileSync(SOUBOR_VYRIZENYCH, JSON.stringify(aktualizujPamet(pamet, vse as unknown as Parameters<typeof aktualizujPamet>[1]), null, 2) + "\n", "utf-8");
+  fs.writeFileSync(SOUBOR_VYRIZENYCH, JSON.stringify(aktualizujPamet(pamet, [...vse, ...nedneska.map(({ k, duvod }) => ({ ...k, stav: "vyrizen", vyrizeni: { kdy: nyni(), duvod } }))] as unknown as Parameters<typeof aktualizujPamet>[1]), null, 2) + "\n", "utf-8");
 
   /*
     Odmítnuté: krátká paměť a pevný strop. Je to pracovní přehled pro člověka,

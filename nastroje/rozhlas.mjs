@@ -23,6 +23,7 @@ import { fileURLToPath } from "node:url";
 import { maUredniZdroj } from "./uredni-zdroj.mjs";
 import { stop } from "./stop.mjs";
 import { privilegovanePokyny, textyZaznamu } from "./privilegovane-pokyny.mjs";
+import { neniDnesniUdalost } from "./zasady-textu.mjs";
 import { NAZVY_SPEKTRA, radekSpektra, spektrumKandidata } from "./spektrum-medii.mjs";
 
 const koren = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -834,7 +835,7 @@ export function ctiNavrhy() {
 export function vyberSignaly(kandidati, stav, { ted = Date.now(), maxStari = 6 * 3_600_000 } = {}) {
   const poslane = stav.signaly ?? {};
   return (kandidati ?? [])
-    .filter((k) => k?.naliehave?.stupen === 1 && !poslane[k.id])
+    .filter((k) => k?.naliehave?.stupen === 1 && !poslane[k.id] && !neniDnesniUdalost(k))
     /*
       Jen čerstvé. Kandidát může do fronty přijít i s několikadenním zpožděním
       (kanál se probral, zdroj doplnil datum) a rozeslat takovou zprávu jako

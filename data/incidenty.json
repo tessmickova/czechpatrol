@@ -18169,5 +18169,96 @@
         "jazyk": "ro"
       }
     ]
+  },
+  {
+    "id": "i-2026-12-26-gps-britske-aerolinky",
+    "slug": "britanie-falesny-signal-gps-aerolinky-2026",
+    "titulek": "Británie: letadla šesti aerolinek zachytila za rok 2 355krát falešný signál GPS; do řízení se nikdo nenaboural, podezřelé je Rusko",
+    "kratkyTitulek": "Falešný signál GPS u britských aerolinek: 2 355 případů za rok, nikdo se nenaboural do řízení",
+    "zeme": "Spojené království",
+    "kodZeme": "GB",
+    "kategorie": [
+      "infrastruktura",
+      "hybridni"
+    ],
+    "datumUdalosti": "2026-12-26T00:00:00Z",
+    "datumZjisteni": "2026-12-27T00:00:00Z",
+    "aktualizovano": "2026-12-28T16:31:38.606Z",
+    "zavaznost": "Y1",
+    "jistota": "stredni",
+    "stav": "neuvedeno",
+    "atribuce": "neznama",
+    "puvodce": "neznamy",
+    "druh": "pripad",
+    "fakta": [
+      "Co se stalo: letadla British Airways, easyJet, Jet2, Virgin Atlantic, Wizz Air a Ryanair UK zachytila za poslední rok 2 355krát falešný signál GPS. Údaje firmy SkAI Data Services zveřejnil 26. 12. 2026 deník The Telegraph.",
+      "Co to znamená: přijímač v letadle chvíli ukazoval jinou polohu, než kde letadlo opravdu bylo.",
+      "Titulky „Rusko hacklo tisíce letů“ přehánějí: do řízení letadel se nikdo nenaboural a číslo udává případy, ne lety.",
+      "Kde: asi 1 500 případů bylo ve východní Evropě poblízko ruských hranic. Jednomu letu z Londýna do Kuala Lumpur ukázala GPS nad Černým mořem místo vzdálené asi 800 km.",
+      "Bezpečnost: podle odborníků, které The Telegraph oslovil, cestující v ohrožení nebyli.",
+      "Jaké riziko zbývá: posádka při falešném signálu někdy musí dočasně vypnout systémy, které varují třeba před blízkostí země. Pilotní odbory BALPA říkají, že to piloti zvládají, ale nesmí se z toho stát zvyk."
+    ],
+    "neznameho": [
+      "Kdo signál vysílal. Rusko je podezřelé, úřední závěr nemáme. Podle odborníků se nejspíš brání dronům u svých základen a dopravní letadla zasáhne s nimi.",
+      "Zda někdo mířil přímo na dopravní letadla. Část představitelů to podle médií tuší, doložené to není.",
+      "Kolik z těch případů bylo nad Českem, zdroje neuvádějí.",
+      "Všechny články vycházejí z jednoho zdroje, z údajů firmy SkAI. Druhé nezávislé měření jsme nenašli."
+    ],
+    "vyznam": "",
+    "eskalacniSpousteče": [],
+    "deeskalacniSignaly": [],
+    "zdroje": [
+      {
+        "nazev": "Gulf News — Wizz Air, British Airways among airlines hit by 2,355 GPS spoofing incidents",
+        "url": "https://gulfnews.com/business/aviation/british-airlines-log-2355-gps-spoofing-incidents-as-russia-suspicions-grow-1.500797214",
+        "typ": "media",
+        "publikovano": null,
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "LBC — British flights hit by suspected Russian GPS spoofing attacks",
+        "url": "https://www.lbc.co.uk/article/russia-hack-gps-uk-flights-5HjdpxB_2/",
+        "typ": "media",
+        "publikovano": null,
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "GB News — Thousands of British flights believed to be hacked by Russia in spoofing attack",
+        "url": "https://www.gbnews.com/news/british-flights-believed-hacked-russia-spoofing-attack",
+        "typ": "media",
+        "publikovano": null,
+        "primarni": false,
+        "jazyk": "en"
+      },
+      {
+        "nazev": "G4Media (Rumunsko) — Mii de zboruri comerciale, perturbate de semnale GPS false în ultimul an",
+        "url": "https://www.g4media.ro/mii-de-zboruri-comerciale-perturbate-de-semnale-gps-false-in-ultimul-an-rusia-suspectata-ca-s-ar-afla-in-spatele-celor-peste-2-300-de-incidente.html",
+        "typ": "media",
+        "publikovano": "2026-12-27T06:03:22Z",
+        "primarni": false,
+        "jazyk": "ro"
+      }
+    ],
+    "souvisejici": [],
+    "historie": [
+      {
+        "kdy": "2026-12-27T19:52:13.000Z",
+        "text": "Zapsáno podle zpráv o údajích SkAI; články jsme četli jen ve výtahu.",
+        "novySignal": true
+      },
+      {
+        "kdy": "2026-12-28T16:31:38.606Z",
+        "text": "Zveřejněno jako neověřené úředně: dvě nezávislé redakce, úřad zatím nepotvrdil.",
+        "novySignal": false
+      }
+    ],
+    "novy": true,
+    "zapocitanoTyden": "2026-12-26",
+    "aiZpracovano": true,
+    "lidskyOvereno": false,
+    "archivniZaznam": false,
+    "overeni": "neovereno"
   }
 ]

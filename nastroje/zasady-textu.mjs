@@ -275,3 +275,53 @@ export const POKYNY_TEXTU = [
   "Titulek nesmí být silnější než text zprávy.",
   "Projev, výzva, varování nebo komentář politika či instituce (OSN, prezident, ministr) není událost; zapisuje se jen konkrétní bezpečnostní následek, změna nebo rozhodnutí.",
 ].join(" ");
+
+/*
+  Zpráva, která není dnešní událost (27. 12. 2026).
+
+  Na úvodu stálo „Stíhačky se chystaly sestřelit letadlo“ s dnešním datem;
+  článek vyprávěl únos z roku 1970. Provozovatelka: takové věci se nesmějí
+  dostat do výběru a plašit lidi. Datum vydání o stáří UDÁLOSTI nic neříká,
+  proto se čte text:
+  - „minulost“: vyprávění začíná starým letopočtem, titulek ho nese, nebo jde
+    o díl historické série,
+  - „souhrn-dne“: „pět věcí, které dnes stojí za to vědět“. Mísí pět zpráv,
+    takže k němu nepatří žádná jedna země ani naléhavost.
+  „Největší útok od roku 1945“ nebo „letadlo z roku 1970“ je dnešní zpráva se
+  srovnáním; letopočet po od/since/seit/z se proto nepočítá.
+*/
+/* Dvacet let: Vrbětice 2014 nebo Krym 2014 se u soudu řeší dodnes a nová zpráva o nich sem patří. */
+const LET_ZPET = 20;
+/** Číslo je letopočet, jen když to okolí říká: „1762. den“ války ani „2000 mužů“ rok není. */
+const PRED_ROKEM = /(?:^|[(–—-]\s*|(?:^|[^\p{L}])(?:roce|roku|r\.|rok|v|in|w|im|en|jahre?|ledna|února|března|dubna|května|června|července|srpna|září|října|listopadu|prosince|january|february|march|april|may|june|july|august|september|october|november|december|stycznia|lutego|marca|kwietnia|maja|czerwca|lipca|sierpnia|września|października|listopada|grudnia)\s+)$/iu;
+const PO_ROCE = /^(?:\s+(?:roku|rokiem)(?!\p{L})|\))/u;
+const SROVNANI = /(?:\b(?:od|since|seit|depuis|ab|from|z|ze|po|narozen\p{L}*|born|geboren|ur\.|nar\.|vyroben\p{L}*|built)\s+(?:(?:roku|roce|r\.|the|early|late|konce|začátku|dem|jahr|lat)\s+)*)$/iu;
+const SERIE = /(?:díl(?:u|em)?|část|pokračování)\s+(?:\p{L}+\s+)?(?:série|seriálu)|sérii?\s+věnovan|historick(?:ý|ého|ém)\s+seriál|z\s+historie\s+(?:únos|letectv|kriminal)|\b(?:this day|today) in history|dnes je tomu\s+\d+\s+let|kalendárium|kartka z kalendarza/iu;
+const SOUHRN = /\b(?:pět|5|deset|10|tři|3)\s+věcí,?\s+které\b|(?:pięć|5)\s+rzeczy,?\s+które\s+warto|co\s+(?:jeszcze\s+)?warto\s+(?:dziś\s+)?wiedzieć|\b(?:five|5|three|3|ten|10)\s+things\s+(?:you\s+need\s+)?to\s+know|\bmorning\s+(?:briefing|brief)\b|\bdie\s+wichtigsten\s+nachrichten\b|\bpřehled\s+(?:dne|nejdůležitějších\s+událostí)|\bco\s+byste\s+(?:dnes|ráno)\s+neměli\s+přehlédnout/iu;
+const SOUHRN_ADRESA = /piec-rzeczy-ktore-warto|things-to-know|morning-briefing/;
+
+/** Staré letopočty v textu bez srovnání „od roku 1945“: [pozice, rok]. */
+function stareRoky(text, letos) {
+  return [...text.matchAll(/(?<![\d.,-])(1[5-9]\d\d|20\d\d)(?![\d%]|[.,]\d)/g)]
+    .filter((m) => Number(m[1]) <= letos - LET_ZPET && !SROVNANI.test(text.slice(Math.max(0, m.index - 30), m.index))
+      && !/^\.\s*(?:den|dní|day)/iu.test(text.slice(m.index + 4))
+      && (PRED_ROKEM.test(text.slice(0, m.index)) || PO_ROCE.test(text.slice(m.index + 4))));
+}
+
+/** @returns {"minulost" | "souhrn-dne" | null} */
+export function neniDnesniUdalost(k) {
+  const titulek = `${k?.titulek ?? ""}`, puvodni = `${k?.titulekPuvodni ?? ""}`, shrnuti = `${k?.shrnuti ?? ""}`;
+  const vse = `${titulek} . ${puvodni} . ${shrnuti}`;
+  if (SOUHRN.test(vse) || SOUHRN_ADRESA.test(k?.zdroj?.url ?? "")) return "souhrn-dne";
+  if (SERIE.test(vse)) return "minulost";
+  const letos = new Date(k?.publikovano ?? k?.zachyceno ?? Date.now()).getUTCFullYear();
+  const novy = (t) => new RegExp(`\\b(?:${letos}|${letos - 1}|${letos + 1})\\b`).test(t);
+  if (novy(vse)) return null;
+  if (stareRoky(titulek, letos).length || stareRoky(puvodni, letos).length) return "minulost";
+  /* Vyprávění otevírá starý rok: „V první polovině roku 1970 se…“, „In 1968, …“. */
+  if (stareRoky(shrnuti.slice(0, 60), letos).some((m) => /^\W*(?:v|ve|in|on|w|we|im|am|en|dne|psal|byl|bylo|úterý|\d)/iu.test(shrnuti) && m.index < 45)) return "minulost";
+  /* Titulek mlčí, článek ne: „Úterý 5. května 1970. V 7.45 hodin…“ a žádný letošní rok. */
+  const clanek = `${k?.vyrez?.text ?? ""}`;
+  if (!novy(clanek) && [...clanek.matchAll(/\d{1,2}\.\s?(?:\p{L}{4,}|\d{1,2}\.)\s?(1[5-9]\d\d|20\d\d)/gu)].filter((m) => Number(m[1]) <= letos - LET_ZPET && !/(?:od|do|narozen\p{L}*|\*|nar\.|ze?|po)\s+$/iu.test(clanek.slice(Math.max(0, m.index - 14), m.index))).length) return "minulost";
+  return null;
+}
