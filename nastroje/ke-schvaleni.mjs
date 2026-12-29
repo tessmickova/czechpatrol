@@ -11,6 +11,7 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { chybyOtazek } from "./otazky-pravidla.mjs";
 
 const koren = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PAMET = path.join(koren, "data/fronta/ke-schvaleni.json");
@@ -22,10 +23,10 @@ const cti = (f, jinak) => { try { return JSON.parse(fs.readFileSync(f, "utf-8"))
 export const pamet = (x) => (Array.isArray(x) ? {} : x ?? {});
 const hodinaPraha = (ted) => Number(new Intl.DateTimeFormat("cs-CZ", { timeZone: "Europe/Prague", hour: "2-digit", hour12: false }).format(ted).replace(/\D/g, ""));
 
-/** Co teď poslat: nové hned, nezodpovězené jednou po třech hodinách mezi 8. a 21. hodinou. */
+/** Jen návrh, který po schválení opravdu projde. Co teď poslat: nové hned, nezodpovězené jednou po třech hodinách mezi 8. a 21. hodinou. */
 export function coPoslat(navrhy, oznamene, ted = Date.now()) {
   const h = hodinaPraha(ted);
-  return navrhy.filter((n) => n.cekaNaCloveka).flatMap((n) => {
+  return navrhy.filter((n) => n.cekaNaCloveka && !chybyOtazek(n).length && n.neznameho?.length).flatMap((n) => {
     const o = oznamene[n.id];
     if (!o) return [{ n, znovu: false }];
     return o.kdy && !o.pripomenuto && h >= 8 && h < 21 && ted - Date.parse(o.kdy) >= PRIPOMENOUT_PO_H * 3_600_000 ? [{ n, znovu: true }] : [];

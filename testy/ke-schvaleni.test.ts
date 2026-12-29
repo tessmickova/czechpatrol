@@ -10,7 +10,7 @@ import { morePodleTextu, neovereneNaMape } from "../src/lib/uvod/mapa-neoverene"
 import type { Radek, RadkyUdalosti } from "../src/lib/uvod/radky-typy";
 
 describe("návrh ke schválení", () => {
-  const n = { id: "a", kratkyTitulek: "Zkouška", cekaNaCloveka: true };
+  const n = { id: "a", kratkyTitulek: "Zkouška", cekaNaCloveka: true, neznameho: ["x"] };
   it("ohlásí se hned, jednou se připomene a v noci mlčí", () => {
     const kdy = "2026-12-29T09:00:00Z", po = (h: string) => Date.parse(`2026-12-29T${h}:00Z`);
     expect(coPoslat([n, { id: "b" }], {})).toEqual([{ n, znovu: false }]);
@@ -20,6 +20,10 @@ describe("návrh ke schválení", () => {
     expect(coPoslat([n], { a: { kdy, pripomenuto: kdy } }, po("12:30"))).toEqual([]);
     expect(coPoslat([n], pamet(["a"]), po("12:30"))).toEqual([{ n, znovu: false }]);
     expect(zpravaSpravci(n).text).toContain("na webu to zatím není");
+  });
+  it("návrh, který by po schválení spadl, správci vůbec nepřijde", () => {
+    expect(coPoslat([{ ...n, otazky: [{ otazka: "Mám něco dělat?", odpoved: "Tahle odpověď je na tlačítko moc dlouhá.", proc: "" }] }], {})).toEqual([]);
+    expect(coPoslat([{ ...n, neznameho: [] }], {})).toEqual([]);
   });
   it("text, který se nevejde celý, nejde schválit naslepo", () => {
     const z = zpravaSpravci({ ...n, titulek: "x", fakta: ["y".repeat(5000)] });

@@ -12,6 +12,7 @@
  *   případ bez zdroje s URL, ověření starší než 72 h, chybějící čas,
  *   zdroj o pár dní starší než událost, úřední atribuce bez primárního zdroje.
  */
+import { chybyOtazek } from "./otazky-pravidla.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -457,6 +458,7 @@ const shrnuti = `záznamů ${incidenty.length} (případů ${pripady.length}, ak
 /* ---------- praktický dopad a dopad na ČR: jen vyplněné a doložené ---------- */
 const https = (u) => typeof u === "string" && /^https:\/\//.test(u);
 for (const z of [...incidenty, ...navrhy]) {
+  for (const ch of chybyOtazek(z)) chyby.push(`${z.slug ?? z.id}: ${ch}`);
   const d = z.praktickyDopad;
   if (d) {
     if (!platneDatum(d.overeno)) chyby.push(`${z.slug ?? z.id}: praktickyDopad bez platného data ověření`);
