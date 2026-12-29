@@ -1,4 +1,4 @@
-import { stavFront, vOkneFront, type StavFronty, type UdalostFronty } from "./fronty";
+import { posledniVyresena, pretrvavajici, stavFront, vOkneFront, type StavFronty, type UdalostFronty } from "./fronty";
 import { pocasiNaTabuli, type PocasiNaTabuli } from "./pocasi";
 import type { PrehledSluzeb } from "./sluzby-uvodu";
 import type { UredniPrehled } from "./uredni";
@@ -33,6 +33,6 @@ export function stavTabule({ udalosti, vystrahy, kraj, uredni, sluzby, nestanove
   const malo = nestanoveno || !udalosti.some((u) => vOkneFront(u.kdy, ted));
   return {
     fronty, pocasi, malo,
-    verdikt: verdikt({ fronty, pocasi, stare, malo, plati: uredni.plati, narusene: sluzby.hlasene.filter((p) => p.ton === "vazne").map((p) => p.veVete) }),
+    verdikt: verdikt({ trvajici: pretrvavajici(udalosti, ted), vyresena: posledniVyresena(udalosti, ted), fronty, pocasi, stare, malo, plati: uredni.plati, narusene: sluzby.hlasene.filter((p) => p.ton === "vazne").map((p) => p.veVete) }),
   };
 }

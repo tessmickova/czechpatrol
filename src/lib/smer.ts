@@ -14,12 +14,13 @@
 
 export type SmerZmeny = "zlepseni" | "zhorseni" | "neutral";
 
+/* „Zvýšená“ a „Mírně zvýšená“ jsou názvy z metodiky 2 (do 25. 12. 2026), v archivu zůstávají. */
 /* Nižší číslo = klidnější stav. Stupnice se nemíchají — porovnává se jen uvnitř jedné. */
 const STUPNICE: Record<string, number>[] = [
   { "běžný provoz": 0, sledujeme: 1, narušeno: 2 },
   { NE: 0, ANO: 1 },
   { neaktivní: 0, aktivováno: 1 },
-  { "Nízká": 0, "Mírně zvýšená": 1, "Střední": 2, "Zvýšená": 3, "Vysoká": 4, "Vážná": 5 },
+  { "Nízká": 0, "Mírně zvýšená": 1, "Zvýšená": 1, "Střední": 1, "Vysoká": 2, "Vážná": 3 },
 ];
 
 const SIPKA = /^(.*?): (.+?) → (.+)$/u;

@@ -18,9 +18,11 @@ export interface DefiniceUrovne {
 }
 
 /*
-  Názvosloví je jedna řada: Nízká → Mírně zvýšená → Střední → Zvýšená
-  → Vysoká → Vážná (metodika v2, jen názvy; hodnocení se nemění). Barva se z názvu odvozuje, nikdy naopak — „oranžová“
-  není úroveň, jen její barva.
+  Veřejná stupnice je jedna a má čtyři stupně: nízká, střední, vysoká, vážná
+  (metodika v3, 25. 12. 2026). Dřív web ukazoval tři různé najednou: čtyři
+  slova na tabuli, šest názvů u záznamů a číslo z 10 v Telegramu; tatáž
+  událost tak byla „střední“, „zvýšená“ a „6 z 10“. Třináct vnitřních kódů
+  zůstává, ale jen pro řazení a výpočty. Čtenáři se nikdy neukazují.
 */
 export const UROVNE: Record<Uroven, DefiniceUrovne> = {
   G1: {
@@ -45,7 +47,7 @@ export const UROVNE: Record<Uroven, DefiniceUrovne> = {
     posunVys: "Incidenty ve více zemích během krátké doby.",
   },
   Y1: {
-    kod: "Y1", pasmo: "zluta", nazev: "Mírně zvýšená", poradi: 4,
+    kod: "Y1", pasmo: "zluta", nazev: "Střední", poradi: 4,
     znamena: "Zvýšená pozornost. Incidenty tvoří rozpoznatelný vzor.",
     zpusobuje: "Několik incidentů proti infrastruktuře v různých zemích.",
     neznamena: "Neznamená ohrožení běžného života v ČR ani vojenské riziko.",
@@ -59,14 +61,14 @@ export const UROVNE: Record<Uroven, DefiniceUrovne> = {
     posunVys: "Oficiální atribuce státu nebo zásah do kritické infrastruktury.",
   },
   Y3: {
-    kod: "Y3", pasmo: "zluta", nazev: "Zvýšená", poradi: 6,
+    kod: "Y3", pasmo: "zluta", nazev: "Střední", poradi: 6,
     znamena: "Hybridní tlak je zřetelný a dlouhodobý.",
     zpusobuje: "Vzorec incidentů napříč Evropou, opakované vyšetřovací závěry.",
     neznamena: "Neznamená mobilizaci, omezení vycestování ani vojenský konflikt.",
     posunVys: "Oficiální atribuce státního řízení série útoků.",
   },
   YO: {
-    kod: "YO", pasmo: "prechod", nazev: "Zvýšená", poradi: 7,
+    kod: "YO", pasmo: "prechod", nazev: "Střední", poradi: 7,
     znamena: "Na horní hranici střední úrovně. Další podobná událost by byla důvodem k přehodnocení — ne automatickým posunem.",
     zpusobuje: "Kumulace hybridních incidentů spolu s institucionální reakcí států.",
     neznamena: "Neznamená bezprostřední vojenské riziko ani mimořádná opatření v ČR.",
@@ -76,7 +78,7 @@ export const UROVNE: Record<Uroven, DefiniceUrovne> = {
     kod: "O1", pasmo: "oranzova", nazev: "Vysoká", poradi: 8,
     znamena: "Vážný hybridní tlak s doloženým státním podílem nebo velkou škodou.",
     zpusobuje: "Oficiální atribuce, výpadek infrastruktury, zásadní vyšetřovací průlom.",
-    neznamena: "Ani oranžová sama o sobě neznamená válku ani mobilizaci.",
+    neznamena: "Ani vysoká závažnost sama o sobě neznamená válku ani mobilizaci.",
     posunVys: "Aktivace čl. 4 NATO nebo mimořádná bezpečnostní opatření států.",
   },
   O2: {
@@ -180,11 +182,12 @@ export const PASMA: Record<Pasmo, {
     pozadiNoc: "bg-plocha", plnaNoc: "#d9b24c",
   },
   prechod: {
-    nazev: "Zvýšená",
-    tecka: "bg-stari", text: "text-inkoust", ramecek: "border-linka2",
-    pozadi: "bg-plocha", pruh: "bg-stari", plna: "#e08a3c",
-    teckaNoc: "bg-stari", textNoc: "text-inkoust", ramecekNoc: "border-linka2",
-    pozadiNoc: "bg-plocha", plnaNoc: "#e08a3c",
+    nazev: "Střední",
+    // Totéž slovo, tatáž barva: „střední“ nesmí mít dvě různé tečky (metodika v3).
+    tecka: "bg-pozor", text: "text-inkoust", ramecek: "border-linka2",
+    pozadi: "bg-plocha", pruh: "bg-pozor", plna: "#d9b24c",
+    teckaNoc: "bg-pozor", textNoc: "text-inkoust", ramecekNoc: "border-linka2",
+    pozadiNoc: "bg-plocha", plnaNoc: "#d9b24c",
   },
   oranzova: {
     nazev: "Vysoká",
@@ -203,12 +206,11 @@ export const PASMA: Record<Pasmo, {
 };
 
 /**
- * Úroveň vyjádřená číslem 1–10.
+ * Vnitřní číslo 1–10 pro řazení, prahy upozornění a délku měřáku.
  *
- * Je to táž úroveň, jen jinak zapsaná — pro krátká sdělení, kde není místo na
- * vysvětlení (kanály, odznaky). Ne pravděpodobnost a ne procento: nic
- * nepředpovídá, jen říká, kde na stupnici věc stojí. Třináct stupňů se do
- * deseti čísel vejde tak, že sousední stupně se stejným názvem sdílí číslo.
+ * Od metodiky v3 se čtenáři NEUKAZUJE: vedle čtyř slov by to byla druhá
+ * stupnice. Převod na veřejné stupně je v `VEREJNE_STUPNE` a popsaný na
+ * /metodika/. Není to pravděpodobnost ani procento.
  */
 const Z_DESETI: Record<Uroven, number> = {
   G1: 1, G2: 2, G3: 3, Y1: 4, Y2: 5, Y3: 6, YO: 6, O1: 7, O2: 8, O3: 8, R1: 9, R2: 9, R3: 10,
@@ -216,6 +218,27 @@ const Z_DESETI: Record<Uroven, number> = {
 
 export function zDeseti(u: Uroven): number {
   return Z_DESETI[u];
+}
+
+/**
+ * Veřejná stupnice. Jediné místo, kde se vnitřní číslo převádí na to, co
+ * vidí čtenář; tabule, detail, Telegram i API musí dát totéž (hlídá test).
+ */
+export const VEREJNE_STUPNE = [
+  { stupen: 1, nazev: "Nízká", od: 1, do: 3 },
+  { stupen: 2, nazev: "Střední", od: 4, do: 6 },
+  { stupen: 3, nazev: "Vysoká", od: 7, do: 8 },
+  { stupen: 4, nazev: "Vážná", od: 9, do: 10 },
+] as const;
+
+export function verejnyStupen(u: Uroven): (typeof VEREJNE_STUPNE)[number] {
+  const n = Z_DESETI[u];
+  return VEREJNE_STUPNE.find((s) => n >= s.od && n <= s.do)!;
+}
+
+/** „3. stupeň ze 4“: doplněk ke slovu, aby bylo vidět, kde na stupnici stojí. */
+export function stupenSlovy(u: Uroven): string {
+  return `${verejnyStupen(u).stupen}. stupeň ze 4`;
 }
 
 export function definice(u: Uroven): DefiniceUrovne {

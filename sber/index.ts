@@ -362,7 +362,7 @@ async function main() {
 
 const NAZVY_UROVNI: Record<string, string> = {
   G1: "Nízká", G2: "Nízká", G3: "Nízká",
-  Y1: "Mírně zvýšená", Y2: "Střední", Y3: "Zvýšená", YO: "Zvýšená",
+  Y1: "Střední", Y2: "Střední", Y3: "Střední", YO: "Střední",
   O1: "Vysoká", O2: "Vysoká", O3: "Vysoká",
   R1: "Vážná", R2: "Vážná", R3: "Vážná",
 };

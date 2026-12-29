@@ -98,6 +98,13 @@ jobs:
       # neprojdou, vrátí se nejdřív automatické zveřejnění, pak celý běh —
       # web zůstane na poslední dobré verzi místo toho, aby stál. Správce
       # dostane zprávu (krok Upozornit správce na konci).
+      # Nový návrh ke schválení: správci přijde do soukromého chatu odkaz do Správy.
+      - name: Dát vědět o návrhu ke schválení
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SPRAVCE_CHAT: ${{ vars.SPRAVCE_CHAT }}
+        run: node nastroje/ke-schvaleni.mjs
+
       - name: Strážce dat
         id: strazce
         run: node nastroje/strazce-dat.mjs

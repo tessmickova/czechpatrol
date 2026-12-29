@@ -50,19 +50,29 @@ const KLIC = /^(provoz|pr\u00e1vn\u00ed stav|NATO) \u2014 ([a-z0-9-]+): (.+) \u2
 /** Starší zápisy používají dřívější názvy úrovní; čtenář má vidět jedny. */
 const STARE_NAZVY: [RegExp, string][] = [
   [/Zvýšená pozornost/g, "Nízká"],
-  [/Téměř oranžová/g, "Zvýšená"],
+  [/Téměř oranžová/g, "Střední"],
   [/Téměř červená/g, "Vysoká"],
   // Bez \b — hranice slov v JS neumí diakritiku.
-  [/Vyšší/g, "Zvýšená"],
-  [/Menší střední/g, "Mírně zvýšená"],
-  [/Větší střední/g, "Zvýšená"],
+  [/Vyšší/g, "Střední"],
+  [/Menší střední/g, "Střední"],
+  [/Větší střední/g, "Střední"],
+  [/Mírně zvýšená/g, "Střední"],
+  [/Zvýšená/g, "Střední"],
   [/Oranžová/g, "Vysoká"],
   [/Kritická/g, "Vážná"],
 ];
 
-/** Přeloží surový zápis změny na větu pro čtenáře. Neznámý tvar vrací beze změny. */
+/**
+ * Přeloží surový zápis změny na větu pro čtenáře. Neznámý tvar vrací beze změny.
+ *
+ * Prázdný řetězec = změna, kterou čtenář nemůže vidět (posun uvnitř jednoho
+ * veřejného stupně). Volající ji vynechá; v archivu zůstává (pravidlo č. 7).
+ */
 export function lidskaZmena(puvodni: string): string {
   const z = STARE_NAZVY.reduce((s, [r, n]) => s.replace(r, n), puvodni);
+  if (/posun v rámci úrovně/u.test(z)) return "";
+  const stejne = z.match(/^[^:]+: (.+) → (.+)$/u);
+  if (stejne && stejne[1] === stejne[2]) return "";
   const m = z.match(KLIC);
   if (!m) return z.charAt(0).toUpperCase() + z.slice(1);
   const [, oblast, klic, od, do_] = m;

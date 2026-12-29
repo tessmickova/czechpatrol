@@ -8,7 +8,7 @@ export const NAZVY_ZEMI: Record<string, string> = {
   LT: "Litva", LV: "Lotyšsko", EE: "Estonsko", FI: "Finsko", SE: "Švédsko", NO: "Norsko", DK: "Dánsko", NL: "Nizozemsko", BE: "Belgie", LU: "Lucembursko", FR: "Francie", CH: "Švýcarsko",
   IT: "Itálie", ES: "Španělsko", PT: "Portugalsko", GB: "Británie", IE: "Irsko", IS: "Island", SI: "Slovinsko", HR: "Chorvatsko", BA: "Bosna", RS: "Srbsko", ME: "Černá Hora", XK: "Kosovo", AL: "Albánie", MK: "Severní Makedonie",
   GR: "Řecko", TR: "Turecko", MD: "Moldavsko", GE: "Gruzie", AM: "Arménie", AZ: "Ázerbájdžán", CY: "Kypr", MT: "Malta", LI: "Lichtenštejnsko", MC: "Monako", SM: "San Marino", VA: "Vatikán",
-  US: "USA", SA: "Saúdská Arábie", IL: "Izrael", IR: "Írán", CN: "Čína", JP: "Japonsko", KZ: "Kazachstán",
+  US: "USA", CU: "Kuba", SA: "Saúdská Arábie", IL: "Izrael", IR: "Írán", CN: "Čína", JP: "Japonsko", KZ: "Kazachstán",
   KGD: "Kaliningrad", XZ: "mezinárodní vody", XB: "Baltské moře", XC: "Černé moře", XN: "Severní moře", EU: "Evropa",
 };
 export const nazevZeme = (kod: string): string => NAZVY_ZEMI[kod.toUpperCase()] ?? kod;

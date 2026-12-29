@@ -1,7 +1,8 @@
 import type { Otazka } from "../otazky";
 import { frontyUdalosti, type KlicFronty } from "../../../nastroje/fronty.mjs";
 import { UROVNE, zDeseti } from "../skala";
-import type { Pasmo, Uroven } from "../typy";
+import type { Pasmo, PrubehVCesku, Uroven } from "../typy";
+import { jeVyreseno, trvaVCesku } from "../zivotni-cyklus";
 
 export { frontyUdalosti, type KlicFronty };
 
@@ -71,8 +72,10 @@ export interface UdalostFronty {
   vCesku: boolean;
   /** Všechny zasažené země včetně té, kde se to stalo. */
   zasahlo: string[];
-  /** Místo na mapě, když se neshoduje se zemí (Kaliningrad). Nikdy ne souřadnice. */
+  /** Místo na mapě, když se neshoduje se zemí (Kaliningrad, Černé moře). Nikdy ne souřadnice. */
   misto?: string;
+  /** Jestli se Česka ještě dotýká (zivotni-cyklus.ts). Bez zápisu nevíme a neodhadujeme. */
+  prubeh?: PrubehVCesku;
   /** Doložený fakt o Česku u události odjinud („V Česku Orlen Unipetrol dočasně omezil…“). */
   dopad?: string;
 }
@@ -80,9 +83,8 @@ export interface UdalostFronty {
 export interface Mira { uroven: Uroven; bod: number; slovo: string; pasmo: Pasmo; udalosti: number }
 
 /**
- * Tabule má čtyři stupně, protože čtyři stupně má legenda. Šest názvů
- * z metodiky („mírně zvýšená“, „zvýšená“) čtenáři ve zkoušce 22. 12. 2026
- * nedokázali zařadit; přesné číslo z deseti je v podrobnostech.
+ * Tabule má čtyři stupně, protože čtyři stupně má legenda. Od
+ * metodiky v3 (25. 12. 2026) je to jediná veřejná stupnice na celém webu.
  */
 export const SLOVO_PASMA: Record<Pasmo, string> = { zelena: "nízká", zluta: "střední", prechod: "střední", oranzova: "vysoká", cervena: "vážná" };
 /** „Přechod“ je na tabuli žlutá: barva a slovo musí říkat totéž. */
@@ -112,6 +114,10 @@ export interface StavFronty extends PopisFronty {
   /** Nejzávažnější událost s dopadem v Česku, když není hlavní. */
   vCesku: UdalostFronty | null;
   pocet: number;
+  /** Nejzávažnější událost v Česku, o které nemáme zapsáno, že skončila. */
+  nevyresena: UdalostFronty | null;
+  /** V Česku tu událost byla, ale všechny už skončily. */
+  vseVyreseno: boolean;
 }
 
 export interface ZemeNaMape { kod: string; bod: number; pasmo: Pasmo; fronty: KlicFronty[]; udalosti: number }
@@ -132,6 +138,9 @@ export const vOkneFront = (kdy: string, ted: number): boolean => {
   return t > ted - OKNO_FRONT_DNI * DEN && t <= ted + DEN;
 };
 
+/** Co je na mapě: posledních 14 dní a k tomu starší, co v Česku doloženě trvá. Jinak by mapa ukazovala mírnější stav než tabule vedle ní. */
+const jeNaMape = (u: UdalostFronty, ted: number): boolean => vOkneFront(u.kdy, ted) || (u.vCesku && trvaVCesku(u.prubeh, ted));
+
 /** Stav všech front k danému času. Fronta bez doložené události zůstává v seznamu: prázdno je taky odpověď. */
 export function stavFront(udalosti: readonly UdalostFronty[], ted: number): StavFronty[] {
   const platne = udalosti.filter((u) => vOkneFront(u.kdy, ted)).sort(podleVahy);
@@ -151,6 +160,8 @@ export function stavFront(udalosti: readonly UdalostFronty[], ted: number): Stav
       hlavni,
       vCesku: doma[0] && doma[0].slug !== hlavni?.slug ? doma[0] : null,
       pocet: moje.length,
+      nevyresena: doma.find((u) => !jeVyreseno(u.prubeh)) ?? null,
+      vseVyreseno: doma.length > 0 && doma.every((u) => jeVyreseno(u.prubeh)),
     };
   });
 }
@@ -162,7 +173,7 @@ export function stavFront(udalosti: readonly UdalostFronty[], ted: number): Stav
  */
 export function zemeNaMape(udalosti: readonly UdalostFronty[], ted: number): ZemeNaMape[] {
   const mapa = new Map<string, ZemeNaMape>();
-  for (const u of udalosti.filter((x) => vOkneFront(x.kdy, ted)).sort(podleVahy)) {
+  for (const u of udalosti.filter((x) => jeNaMape(x, ted)).sort(podleVahy)) {
     for (const kod of new Set([u.misto ?? u.kodZeme, ...u.zasahlo.filter((k) => k !== u.kodZeme)])) {
       const z = mapa.get(kod) ?? { kod, bod: 0, pasmo: "zelena" as Pasmo, fronty: [], udalosti: 0 };
       if (zDeseti(u.uroven) > z.bod) { z.bod = zDeseti(u.uroven); z.pasmo = pasmoTabule(UROVNE[u.uroven].pasmo); }
@@ -221,7 +232,23 @@ export function udalostKratce(u: Pick<UdalostFronty, "titulek" | "zeme" | "stalo
 /** Událost, podle které má oblast v Česku svou závažnost. */
 export const udalostVCesku = (f: Pick<StavFronty, "hlavni" | "vCesku"> | null): UdalostFronty | null => (f?.hlavni?.vCesku ? f.hlavni : f?.vCesku) ?? null;
 
-/** Fronta, na které se v Česku děje nejvíc; bez události v Česku žádná. */
+/**
+ * Oblast s nejzávažnější událostí v Česku, která podle nás ještě neskončila.
+ * Vyřešená se nepočítá: na úvodu stála jako hlavní zpráva i týden po obnovení.
+ */
 export function nejvicVCesku(f: readonly StavFronty[]): StavFronty | null {
-  return [...f].filter((x) => x.cesko).sort((a, b) => b.cesko!.bod - a.cesko!.bod || b.cesko!.udalosti - a.cesko!.udalosti)[0] ?? null;
+  return [...f].filter((x) => x.nevyresena).sort((a, b) => zDeseti(b.nevyresena!.uroven) - zDeseti(a.nevyresena!.uroven) || b.cesko!.udalosti - a.cesko!.udalosti)[0] ?? null;
+}
+
+/**
+ * Starší události, jejichž dopady v Česku doloženě trvají. Zamlčet
+ * je by bylo stejně špatně jako ukazovat vyřešené.
+ */
+export function pretrvavajici(udalosti: readonly UdalostFronty[], ted: number): UdalostFronty | null {
+  return udalosti.filter((u) => u.vCesku && trvaVCesku(u.prubeh, ted)).sort(podleVahy)[0] ?? null;
+}
+
+/** Poslední doložená událost v Česku, která už skončila. */
+export function posledniVyresena(udalosti: readonly UdalostFronty[], ted: number): UdalostFronty | null {
+  return udalosti.filter((u) => u.vCesku && jeVyreseno(u.prubeh) && vOkneFront(u.kdy, ted)).sort((a, b) => b.stalo.localeCompare(a.stalo))[0] ?? null;
 }

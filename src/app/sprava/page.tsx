@@ -22,7 +22,7 @@ export default function SpravaStranka() {
       />
       <Obsah>
         {/* Další stránky správy: uvnitř obsahu, ne volně mezi hlavičkou a kartami (2. 11. 2026). */}
-        <p className="mb-6 text-male text-tlum"><a href="/sprava/navstevnost/" className="odkaz">Návštěvnost a prokliky →</a> · <a href="/sprava/opravy/" className="odkaz">Opravy dat →</a> · <a href="/sprava/odmitnute/" className="odkaz">Odmítnuté sítem →</a></p>
+        <p className="mb-6 text-male text-tlum"><a href="/sprava/navstevnost/" className="odkaz">Návštěvnost a prokliky →</a> · <a href="/opravy/" className="odkaz">Opravy dat →</a> · <a href="/sprava/odmitnute/" className="odkaz">Odmítnuté sítem →</a></p>
         <SpravaKlient naliehave={naliehave} kandidatu={cekajicich} odmitnutychVazne={odmitnutychVazne} />
       </Obsah>
     </>

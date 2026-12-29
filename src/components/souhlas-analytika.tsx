@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { CLARITY_ID, POSTHOG_HOST, POSTHOG_KEY } from "@/config/web";
+import { ANALYTIKA_SMI, CLARITY_ID, POSTHOG_HOST, POSTHOG_KEY } from "@/config/web";
 
 /*
   Souhlas s analytikou třetích stran (25. 9. 2026).
@@ -37,7 +37,7 @@ function jePrihlasen(): boolean {
 }
 
 function spustAnalytiku() {
-  if (spusteno || jePrihlasen()) return;
+  if (!ANALYTIKA_SMI || spusteno || jePrihlasen()) return;
   spusteno = true;
   // Microsoft Clarity — oficiální vkládací kód, jen po souhlasu.
   if (CLARITY_ID) {
@@ -101,6 +101,7 @@ export function SouhlasAnalytika() {
     // Odvolání souhlasu po spuštění: skripty už běží, čistý stav až po obnovení.
     else if (predtim === "ano") location.reload();
   };
+  if (!ANALYTIKA_SMI) return null;
   return (
     <div role="dialog" aria-label="Souhlas s analytikou" className="souhlas-lista fixed inset-x-0 bottom-[calc(60px+env(safe-area-inset-bottom))] z-[75] px-3 md:bottom-4">
       <div className="mx-auto flex max-w-[640px] flex-wrap items-center justify-between gap-x-4 gap-y-2.5 rounded-[18px] border border-linka bg-plocha px-4 py-3 shadow-[0_12px_40px_rgb(0_0_0/0.35)]">
@@ -118,5 +119,6 @@ export function SouhlasAnalytika() {
 
 /** Odkaz do patičky. */
 export function OdkazNastaveniAnalytiky({ trida = "" }: { trida?: string }) {
+  if (!ANALYTIKA_SMI) return null;
   return <button type="button" onClick={otevriNastaveniAnalytiky} className={trida}>Nastavení analytiky</button>;
 }

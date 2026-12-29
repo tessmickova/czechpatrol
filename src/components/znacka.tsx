@@ -135,16 +135,10 @@ export function Logo({
           beta
         </span>
       )}
-      {/* AI: web sbírá a shrnuje s pomocí AI. Stejná pilulka, tlumenější, ať nesoupeří s BETA. */}
-      {beta && (
-        <span
-          className="inline-block shrink-0 rounded-full border border-tlum2/60 py-[2px] text-center font-mono font-semibold uppercase leading-none tracking-[0.12em] text-tlum"
-          style={{ fontSize: Math.max(10, Math.round(pismo * 0.48)), width: "calc(1.56em + 14px)", paddingLeft: "calc(0.12em + 6px)", paddingRight: 6 }}
-          title="Projekt s pomocí AI: sběr, třídění a shrnutí"
-        >
-          AI
-        </span>
-      )}
+      {/*
+        Druhá pilulka „AI“ zmizela 25. 12. 2026: AI je nástroj, ne to, co web
+        nabízí. Že texty píše, stojí v patičce a u každého záznamu.
+      */}
     </span>
   );
 }

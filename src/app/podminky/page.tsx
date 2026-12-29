@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description: "Co CzechPatrol je a není, jak fungují účty, upozornění a zprávy partnerů IZS.",
 };
 
-const REVIZE = "2026-09-05";
+const REVIZE = "2026-12-25";
 
 function Oddil({ cislo, nadpis, children }: { cislo: string; nadpis: string; children: React.ReactNode }) {
   return (
@@ -31,7 +31,7 @@ export default function PodminkyStranka() {
         stitek="Podmínky"
         ikona="dokument"
         nadpis="Podmínky použití"
-        popis="Krátké, protože služba je jednoduchá: ukazuje ověřený stav, nedává rady a nic nepředstírá."
+        popis="Krátké, protože služba je jednoduchá: shromažďuje veřejné informace, říká, odkud jsou, a pokyny přebírá od úřadů."
         doplnek={<span className="stitek !text-noc-tlum">Platí od {REVIZE}</span>}
       />
       <ObsahStranky />
@@ -45,16 +45,17 @@ export default function PodminkyStranka() {
 
         <div className="mt-10">
           <Oddil cislo="01" nadpis="Co služba je">
-            <p>Nezávislý analytický projekt. Sbírá veřejné informace z úředních zdrojů a důvěryhodných médií, řadí je do jednotné stupnice a ukazuje, co platí a co ne.</p>
+            <p>Nezávislý občanský projekt ve zkušebním provozu. Sbírá veřejné informace z úředních zdrojů a médií, řadí je na jednu stupnici a říká, co je doložené a co ne.</p>
             <p>Není součástí vlády, armády, NATO, EU ani bezpečnostních složek. Hodnocení je náš rozbor, ne úřední stupeň, předpověď ani pokyn.</p>
           </Oddil>
 
           <Oddil cislo="02" nadpis="Co služba není">
-            <p>Sběr dat se může zpozdit nebo něco přehlédnout. Sám nikdy nepotvrdí, že něco platí. Před důležitým rozhodnutím se ptejte úřadů.</p>
+            <p>Není to varovný systém ani náhrada tísňové linky. Sběr se může zpozdit nebo něco přehlédnout. Že tu o něčem nic není, neznamená, že se nic neděje.</p>
+            <p><b>Pokyny „Co dělat“</b> jsou zkrácené podle úřadů. U každého je zdroj a datum, kdy jsme ho ověřili. Odpověď bez zdroje je naše shrnutí. Pokyny neprošly odborným posouzením. Na místě má vždy přednost to, co říkají záchranáři.</p>
           </Oddil>
 
           <Oddil cislo="03" nadpis="Texty, AI a cizí práce">
-            <p>Popisy událostí jsou <b>AI shrnutí veřejných zdrojů</b> — ne oficiální články, ne stanoviska úřadů ani projektu. Jsou tak označené u každého záznamu a štítkem „AI-assisted“ na každé stránce. Celkovou úroveň, zařazení a zveřejnění událostí schvaluje člověk; podrobnosti v <Link href="/metodika/" className="odkaz text-inkoust">metodice</Link>.</p>
+            <p>Popisy událostí jsou <b>AI shrnutí veřejných zdrojů</b> — ne oficiální články, ne stanoviska úřadů ani projektu. Je to napsané u každého záznamu a v patičce každé stránky. Část záznamů kontroluje člověk. Ostatní se zveřejní automaticky, když splní pravidla o počtu a druhu zdrojů, a je to u nich uvedené. Celkovou úroveň počítá automat. Podrobnosti v <Link href="/metodika/" className="odkaz text-inkoust">metodice</Link>.</p>
             <p>Přebíráme fakta, ne znění. Články necitujeme v celku. U každého záznamu uvádíme zdroj a odkaz na originál. Fotografie nepřebíráme. Zákaz automatického čtení respektujeme.</p>
             <p>Platí presumpce neviny. Bez rozsudku píšeme „obviněný“, „podezřelý“ nebo „podle policie“ — nikdy „pachatel“. O opravu může požádat každý přes stránku <Link href="/zapojit-se/#napsat" className="odkaz text-inkoust">Napište nám</Link>.</p>
           </Oddil>

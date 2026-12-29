@@ -1,0 +1,52 @@
+name: ZASTAVIT automatiku
+
+# Hlavní vypínač (nastroje/stop.mjs). Po spuštění se do dalšího běhu nic samo
+# nezveřejní a do Telegramu ani telefonů nic neodejde. Jde spustit z telefonu:
+# Actions → ZASTAVIT automatiku → Run workflow.
+#
+# Vlastní skupina souběhu: vypínač nesmí čekat, až doběhne sběr.
+
+on:
+  workflow_dispatch:
+    inputs:
+      akce:
+        description: "Co udělat"
+        type: choice
+        options: [zastavit, obnovit]
+        default: zastavit
+      duvod:
+        description: "Proč (uvidí to každý, soubor je veřejný)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vypinac
+  cancel-in-progress: false
+
+jobs:
+  vypinac:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Přepnout a uložit
+        # Vstupy přes prostředí, ne do textu příkazu.
+        env:
+          AKCE: ${{ inputs.akce }}
+          DUVOD: ${{ inputs.duvod }}
+        run: |
+          node nastroje/stop.mjs "$AKCE" "$DUVOD"
+          if [ -z "$(git status --porcelain data/fronta/stop.json)" ]; then echo "Beze změny."; exit 0; fi
+          git config user.name "vypinac"
+          git config user.email "sber@users.noreply.github.com"
+          git add -A data/fronta/stop.json
+          git commit -m "Automatika: $AKCE"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            sleep $((2**i))
+            git pull --rebase
+          done
+          exit 1

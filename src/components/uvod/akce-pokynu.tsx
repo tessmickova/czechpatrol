@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { KANALY } from "@/config/web";
-import { kontaktyPro, NAKUP, NAKUP_URL } from "@/lib/kontakty-krize";
+import { kontaktyPro } from "@/lib/kontakty-krize";
 import type { Pokyn } from "@/lib/pokyny";
 import { SCENARE_KRIZE } from "@/lib/scenare-krize";
 import { Ikona, type NazevIkony } from "../ikony";
@@ -15,7 +15,8 @@ import { VyberKraje } from "./vyber-kraje";
 
 /*
   Tlačítka pod kroky (24. 12. 2026, provozovatelka): Co naladit červeně,
-  Kontakty v krizi, Nákup a Co dál. Vedle sebe jsou nejvýš tři a otevřené je
+  Kontakty v krizi a Co dál. Odkaz na obchod odsud zmizel 25. 12. 2026:
+  mezi pokyny pro chvíli ohrožení reklama nepatří. Vedle sebe jsou nejvýš tři a otevřené je
   jedno, ať kroky zůstanou to hlavní. Komponenta má klíč podle situace, takže
   se s jinou situací zavře.
 */
@@ -62,7 +63,6 @@ function CoDal({ p }: { p: Pokyn }) {
       {scenar && <div className="@container"><Navod x={scenar} /></div>}
       <ul aria-label="Další služby webu" className="bez-stropu grid grid-cols-2 gap-2">
         {prvni && <li><Cil {...prvni} /></li>}
-        {NAKUP[p.klic] === "potom" && <li><Cil kam={NAKUP_URL} nazev="Nákup na Rohlíku" pikto="lahev" popis="až nebezpečí pomine" /></li>}
         {DALSI.filter((c) => c.kam !== prvni?.kam).map((c) => <li key={c.kam}><Cil {...c} /></li>)}
       </ul>
     </div>
@@ -107,7 +107,6 @@ export function AkcePokynu({ p, kraj, onKraj }: { p: Pokyn; kraj: string | null;
       <div role="group" aria-label="Další kroky" className={s.akce}>
         {p.radio && tlacitko("naladit", "Co naladit", "radio")}
         {tlacitko("kontakty", "Kontakty v krizi", "telefon")}
-        {NAKUP[p.klic] === "hned" && <a href={NAKUP_URL} target="_blank" rel={VEN} data-mereni="Pokyn: nákup Rohlík" className={s.cta}><Ikona nazev="kosik" velikost={20} tah={2} /><span>Nákup na Rohlíku ↗</span></a>}
         {tlacitko("dal", "Co dál", "seznam")}
       </div>
       <div id="pokyn-vic" className={s.rozbal} data-otevreno={panel ? "" : undefined}><div><div className="pb-4 pt-2">{obsah[panel ?? posledni]}</div></div></div>

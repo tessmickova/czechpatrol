@@ -560,6 +560,8 @@ export function kandidatiUvodu(ted = Date.now()): Kandidat[] {
 export function nepotvrzeneZaznamy(): Incident[] {
   return jako<Incident[]>(ostreNavrhy)
     .filter((n) => (n as Incident & { kam?: string }).kam === "zaznam" && !n.lidskyOvereno)
+    /* Připravené ke schválení ve Správě (29. 12. 2026) na webu nestojí ani jako nepotvrzené, dokud o nich člověk nerozhodne. */
+    .filter((n) => !(n as Incident & { cekaNaCloveka?: boolean }).cekaNaCloveka)
     .map(proCtenare)
     .sort((a, b) => (b.datumZjisteni ?? b.datumUdalosti).localeCompare(a.datumZjisteni ?? a.datumUdalosti));
 }

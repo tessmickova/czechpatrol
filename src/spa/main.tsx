@@ -11,7 +11,7 @@ import Udalosti from "@/app/udalosti/page";
 import Vyvoj from "@/app/vyvoj/page";
 import MujPrehled from "@/app/muj-prehled/page";
 import OProjektu from "@/app/o-projektu/page";
-import Opravy from "@/app/sprava/opravy/page";
+import Opravy from "@/app/opravy/page";
 import Podporit from "@/app/podporit/page";
 import Metodika from "@/app/metodika/page";
 import Zdroje from "@/app/zdroje/page";
@@ -39,7 +39,7 @@ const CESTY: Record<string, () => React.JSX.Element> = {
   "/vyvoj/": Vyvoj,
   "/muj-prehled/": MujPrehled,
   "/o-projektu/": OProjektu,
-  "/sprava/opravy/": Opravy,
+  "/opravy/": Opravy,
   "/podporit/": Podporit,
   "/metodika/": Metodika,
   "/zdroje/": Zdroje,

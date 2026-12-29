@@ -142,12 +142,12 @@ export function UpozorneniKlient() {
   podrobně, ale chytře, aby to bylo minimalizované a přehledné; co není
   potřeba, schovat pod pokročilé“). Tři volby pokryjí skoro všechny;
   vlastní hodiny a práh jsou pod Pokročilé. Volnější než kanál to nejde:
-  co kanál v noci nepošle (pod 7 z 10), nepřijde ani sem.
+  co kanál v noci nepošle (pod vysokou závažností), nepřijde ani sem.
 */
 type Volba = "vazne" | "nejvaznejsi" | "nic" | "vlastni";
 const VOLBY: { hodnota: Exclude<Volba, "vlastni">; nazev: string; popis: string; nocOd: number }[] = [
-  { hodnota: "vazne", nazev: "V noci jen vážné", popis: "Doporučené. Od 7:00 do 21:00 všechno, co máte vybrané; v noci jen závažnost 7 a víc z 10.", nocOd: 7 },
-  { hodnota: "nejvaznejsi", nazev: "V noci jen to nejvážnější", popis: "V noci jen závažnost 9 a víc — třeba vyhlášený mimořádný stav nebo článek 5 NATO.", nocOd: 9 },
+  { hodnota: "vazne", nazev: "V noci jen vážné", popis: "Doporučené. Od 7:00 do 21:00 všechno, co máte vybrané; v noci jen vysoká a vážná závažnost.", nocOd: 7 },
+  { hodnota: "nejvaznejsi", nazev: "V noci jen to nejvážnější", popis: "V noci jen závažnost vážná — třeba vyhlášený mimořádný stav nebo článek 5 NATO.", nocOd: 9 },
   { hodnota: "nic", nazev: "V noci nic", popis: "Všechno počká do rána, i to nejvážnější. Na sirény a varování státu to nemá vliv.", nocOd: V_NOCI_NIC },
 ];
 
@@ -182,8 +182,10 @@ function KdySmiChodit({ cas, onChange }: { cas: CasUpozorneni; onChange: (c: Cas
           </div>
           <div>
             <Popisek pro="noc-od">V noci od závažnosti</Popisek>
-            <select id="noc-od" value={cas.nocOd} onChange={(e) => onChange({ ...cas, nocOd: Number(e.target.value) })} className={POLE}>
-              {[7, 8, 9, 10].map((n) => <option key={n} value={n}>{n} a víc z 10</option>)}
+            {/* Prahy 8 a 10 z dřívější desítkové stupnice se ukážou jako nejbližší přísnější stupeň (metodika v3). */}
+            <select id="noc-od" value={cas.nocOd >= V_NOCI_NIC ? V_NOCI_NIC : cas.nocOd > 7 ? 9 : 7} onChange={(e) => onChange({ ...cas, nocOd: Number(e.target.value) })} className={POLE}>
+              <option value={7}>vysoká a vážná</option>
+              <option value={9}>jen vážná</option>
               <option value={V_NOCI_NIC}>v noci nic</option>
             </select>
           </div>

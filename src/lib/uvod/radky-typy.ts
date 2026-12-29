@@ -34,6 +34,12 @@ export interface Radek {
   naliehaveCeka?: { ma: number; potreba: 2 | 3 } | null;
   /* Titulek v cizím jazyce — čtenář má vědět, proč je ve sloupci anglicky. */
   cizojazycne?: boolean;
+  /*
+    Česky, čeho se zpráva týká, když jsou všechny titulky v cizím jazyce
+    (25. 12. 2026). Není to překlad titulku: je to název druhu události, podle
+    kterého ji síto zařadilo. Původní titulek stojí v rozbalení.
+  */
+  popisCesky?: string | null;
   /* Strojově přeloženo (20. 11. 2026): kód jazyka originálu a původní titulek. Řádek začíná „přeloženo:“. */
   prelozeno?: { z: string; puvodni: string } | null;
   pruh: string;
@@ -97,8 +103,8 @@ export interface RadkyUdalosti {
   dalsich: number;
 }
 
-/** Stalo se v Česku, nebo to záznam výslovně nese v kategoriích. Zmínka v textu nestačí. */
-export const tykaSeCeska = (r: Radek): boolean => r.kodZeme === "CZ" || r.klice.includes("cr");
+/** Stalo se v Česku, nebo to výslovně nese záznam. U zachycené zprávy kategorie nestačí: „cr“ dostane i od zmínky o Česku a mezi českými pak stála reakce Kubánců (29. 12. 2026). */
+export const tykaSeCeska = (r: Radek): boolean => r.kodZeme === "CZ" || (r.klice.includes("cr") && r.stitek !== "zachyceno" && r.stitek !== "naléhavé");
 
 /** Patří řádek mezi to, co má člověk vidět bez hledání? */
 export const jeDulezity = (r: Radek): boolean => Boolean(r.naliehavost) || r.dulezitost?.uroven === "klicove" || r.dulezitost?.uroven === "dulezite";
