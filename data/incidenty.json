@@ -18260,5 +18260,130 @@
     "lidskyOvereno": false,
     "archivniZaznam": false,
     "overeni": "neovereno"
+  },
+  {
+    "id": "i-2026-12-29-banky-kyberutoky",
+    "slug": "cesko-kyberutoky-banky-financni-firmy-2026",
+    "titulek": "Kyberútoky na finanční firmy v Česku: J&T Banka, Patria Finance, Penta Bank a Roklen omezily služby",
+    "kratkyTitulek": "Kyberútoky na banky: některé dočasně omezily služby",
+    "zeme": "Česko",
+    "kodZeme": "CZ",
+    "kategorie": [
+      "kyber",
+      "cr"
+    ],
+    "datumUdalosti": "2026-12-27T00:00:00Z",
+    "datumZjisteni": "2026-12-27T17:01:00Z",
+    "aktualizovano": "2026-12-29T18:30:00.000Z",
+    "zavaznost": "Y2",
+    "jistota": "stredni",
+    "stav": "vysetrovani",
+    "atribuce": "neznama",
+    "puvodce": "neznamy",
+    "druh": "pripad",
+    "sluzby": [
+      "banky"
+    ],
+    "sluzbyPopis": {
+      "banky": {
+        "slovo": "u některých omezené",
+        "veta": "některé finanční firmy po útocích omezily služby"
+      }
+    },
+    "fakta": [
+      "J&T Banka 27. 12. sdělila ČTK, že čelí kybernetickým útokům. Jako bezpečnostní opatření dočasně omezila internetové a mobilní bankovnictví a zpracování transakcí, týká se to všech 120 000 klientů.",
+      "Klienti J&T Banky podle ní o peníze nepřišli a kartami mohou platit dál.",
+      "Služby kvůli útokům omezily také Roklen, Patria Finance ze skupiny ČSOB a Penta Bank. Firmy to 28. 12. sdělily ČTK.",
+      "Česká spořitelna 29. 12. ohlásila, že nejdou platby z účtu na účet přes platební brány. Útok podle serveru Živě.cz odmítá."
+    ],
+    "neznameho": [
+      "Kdo za útoky stojí a jestli spolu souvisejí.",
+      "Kdy se omezené služby plně obnoví."
+    ],
+    "vyznam": "",
+    "otazky": [
+      {
+        "otazka": "Mám vybrat úspory v hotovosti?",
+        "odpoved": "Úřady radí nevybírat.",
+        "proc": "Ministerstvo financí a ČNB podle Echo24 radí nepanikařit a úspory nevybírat."
+      },
+      {
+        "otazka": "Fungují karty?",
+        "odpoved": "U J&T Banky ano.",
+        "proc": "Kartami mohou její klienti platit dál. U ostatních se podívejte na web své banky."
+      }
+    ],
+    "eskalacniSpousteče": [],
+    "deeskalacniSignaly": [],
+    "zdroje": [
+      {
+        "nazev": "ČTK: J&T Banka čelí kyberútokům, omezila internetové bankovnictví",
+        "url": "https://www.ceskenoviny.cz/zpravy/jt-banka-celi-kyberutokum-omezila-internetove-bankovnictvi/2920030",
+        "typ": "wire",
+        "publikovano": "2026-12-27T17:01:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "ČTK: Řada firem čelí kybernetickým útokům",
+        "url": "https://www.ceskenoviny.cz/zpravy/rada-firem-celi-kybernetickym-utokum-jde-treba-o-patria-finance-ci-penta-bank/2920030",
+        "typ": "wire",
+        "publikovano": "2026-12-28T16:17:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "iDNES.cz: České banky čelí kyberútokům",
+        "url": "https://www.idnes.cz/ekonomika/domaci/kyberutok-finance-banky-hackeri-ekonomika-penta-bank.A261229_061755_ekonomika_pluh",
+        "typ": "media",
+        "publikovano": "2026-12-29T05:17:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "iROZHLAS: Česká spořitelna hlásí problém",
+        "url": "https://www.irozhlas.cz/zpravy-domov/ceska-sporitelna-hlasi-problem-platby-z-uctu-na-ucet-v-ramci-platebnich-bran_2612291308_ako",
+        "typ": "media",
+        "publikovano": "2026-12-29T12:08:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Živě.cz: Tak už i Česká spořitelna",
+        "url": "https://zive.cz/clanky/tak-uz-i-ceska-sporitelna-odrizla-dulezitou-platebni-cestu-utok-vsak-odmita/sc-3-a-245252/default.aspx",
+        "typ": "media",
+        "publikovano": "2026-12-29T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      },
+      {
+        "nazev": "Echo24: Nepanikařte a nevybírejte úspory v hotovosti, radí MF a ČNB",
+        "url": "https://www.echo24.cz/a/HJ77P/zpravy-ekonomika-nepodlehejte-panice-vase-uspory-jsou-v-bankach-v-bezpeci-rika-mf-kyberutoky",
+        "typ": "media",
+        "publikovano": "2026-12-29T00:00:00Z",
+        "primarni": false,
+        "jazyk": "cs"
+      }
+    ],
+    "souvisejici": [],
+    "historie": [
+      {
+        "kdy": "2026-12-29T18:30:00.000Z",
+        "text": "Připraveno z ČTK a dalších redakcí ke schválení.",
+        "novySignal": true
+      }
+    ],
+    "novy": true,
+    "zapocitanoTyden": "2026-12-29",
+    "aiZpracovano": true,
+    "lidskyOvereno": true,
+    "archivniZaznam": false,
+    "dopadNaCr": {
+      "stav": "potvrzeny",
+      "procRelevantni": "Omezené bankovní služby se dotýkají klientů v Česku.",
+      "dopad": "Klienti zasažených firem nemusí mít dočasně přístup k internetovému bankovnictví.",
+      "sledujeme": "Obnovení služeb a vyjádření úřadů.",
+      "overeno": "2026-12-29"
+    }
   }
 ]
