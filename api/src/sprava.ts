@@ -40,6 +40,8 @@ export async function zmenRoli(env: Env, req: Request, ucet: Prihlaseny, id: str
     .bind(role, (poznamka ?? "").slice(0, 300) || null, role === "izs" ? (nazev ?? "").trim().slice(0, 120) : null, id)
     .run();
   await env.DB.prepare("INSERT INTO audit (kdy, kdo, co, cil) VALUES (?, ?, ?, ?)").bind(ted(), ucet.id, `role ${cil.role} → ${role}`, id).run();
+  /* Nová role platí až po novém přihlášení; staré přihlášení s ní nezůstane. */
+  if (role !== cil.role) await env.DB.prepare("DELETE FROM relace WHERE ucet_id = ?").bind(id).run();
   return json({ ok: true });
 }
 
@@ -70,7 +72,10 @@ export async function bootstrap(env: Env, req: Request, ucet: Prihlaseny): Promi
   if (!env.ADMIN_BOOTSTRAP_KOD) throw new ChybaHttp(503, "Zavedení správce není nastavené.");
   const spravcu = (await env.DB.prepare("SELECT COUNT(*) AS n FROM ucty WHERE role = 'admin'").first<{ n: number }>())?.n ?? 0;
   if (spravcu > 0) throw new ChybaHttp(409, "Správce už existuje; další přidává správce.");
-  if (!stejne(kod ?? "", env.ADMIN_BOOTSTRAP_KOD)) throw new ChybaHttp(400, "Kód nesedí.");
+  if (!stejne(kod ?? "", env.ADMIN_BOOTSTRAP_KOD)) {
+    await env.DB.prepare("INSERT INTO audit (kdy, kdo, co, cil) VALUES (?, ?, 'neúspěšné zavedení správce', ?)").bind(ted(), ucet.id, ucet.id).run();
+    throw new ChybaHttp(400, "Kód nesedí.");
+  }
   await env.DB.prepare("UPDATE ucty SET role = 'admin' WHERE id = ?").bind(ucet.id).run();
   await env.DB.prepare("INSERT INTO audit (kdy, kdo, co, cil) VALUES (?, ?, 'zaveden první správce', ?)").bind(ted(), ucet.id, ucet.id).run();
   return json({ ok: true });

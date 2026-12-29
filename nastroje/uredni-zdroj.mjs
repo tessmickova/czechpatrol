@@ -34,8 +34,8 @@ const UREDNI_KONCOVKY = [
   ".gv.at",
   ".bund.de",
   ".europa.eu",
-  ".nato.int",
-  ".int",
+  /* Mezinárodní organizace jmenovitě, ne celá koncovka .int (29. 12. 2026). */
+  ".nato.int", ".who.int", ".icao.int", ".eurocontrol.int", ".coe.int", ".ecb.int", ".interpol.int", ".itu.int", ".wmo.int", ".iom.int", ".esa.int",
   ".police.uk",
   ".parliament.uk",
   ".belgium.be",
@@ -111,6 +111,9 @@ const UREDNI_DOMENY = new Set([
   "courtmh17.com",
 ]);
 
+/* Části úředních domén, kam píše veřejnost nebo komunity: adresa je úřední, text ne. */
+const PORTALY_KOMUNIT = ["futurium.ec.europa.eu", "social-network.europa.eu", "civil-protection-knowledge-network.europa.eu", "etwinning.net", "epale.ec.europa.eu", "joinup.ec.europa.eu"];
+
 /**
  * Vede odkaz na úřad?
  *
@@ -123,6 +126,7 @@ export function jeUredniZdroj(url) {
   } catch {
     return false;
   }
+  if (PORTALY_KOMUNIT.some((d) => host === d || host.endsWith(`.${d}`))) return false;
   if (UREDNI_DOMENY.has(host)) return true;
   if (UREDNI_KONCOVKY.some((k) => host === k.slice(1) || host.endsWith(k))) return true;
   /* Podoména úřadu z výčtu: shape.nato.int, press.policie.cz a podobně. */

@@ -82,7 +82,7 @@ const DRUHY_FILTR: { klic: DruhZaznamu; nazev: string }[] = [
 
 const ZAVAZNOSTI: { klic: string; nazev: string; pasma: Pasmo[] }[] = [
   { klic: "nizka", nazev: "Nízká", pasma: ["zelena"] },
-  { klic: "stredni", nazev: "Střední a zvýšená", pasma: ["zluta", "prechod"] },
+  { klic: "stredni", nazev: "Střední", pasma: ["zluta", "prechod"] },
   { klic: "vysoka", nazev: "Vysoká", pasma: ["oranzova"] },
   { klic: "vazna", nazev: "Vážná", pasma: ["cervena"] },
 ];
@@ -177,7 +177,7 @@ function Cip({ aktivni, onClick, children, title }: { aktivni: boolean; onClick:
       aria-pressed={aktivni}
       title={title}
       className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full px-3 text-male font-semibold transition-colors ${
-        aktivni ? "border border-akcent/60 bg-akcent/15 text-akcent-svetla" : "border border-transparent text-tlum hover:bg-plocha2 hover:text-inkoust"
+        aktivni ? "border border-akcent/60 bg-akcent/10 text-akcent-svetla" : "border border-transparent text-tlum hover:bg-plocha2 hover:text-inkoust"
       }`}
     >
       {children}
@@ -333,7 +333,7 @@ export function UdalostiKlient({ zaznamy, neprosle, kandidati = [], nepotvrzene 
               >
                 <span className="flex items-center gap-2 text-male font-bold leading-tight">
                   {z.nazev}
-                  <span className={`cislice rounded-full px-1.5 py-[1px] text-mikro ${akt ? "bg-akcent/25 text-akcent-svetla" : "bg-plocha2 text-tlum2"}`}>{n}</span>
+                  <span className={`cislice rounded-full px-1.5 py-[1px] text-mikro ${akt ? "bg-akcent/10 text-akcent-svetla" : "bg-plocha2 text-tlum2"}`}>{n}</span>
                 </span>
                 <span className="hidden text-mikro leading-tight text-tlum2 sm:block">{z.popis}</span>
               </button>

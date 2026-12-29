@@ -6,7 +6,7 @@ import type { OdchylkaKandidata } from "../odchylky";
 import { jeDolozeno } from "../doklad";
 import { naliehavaBezRedakci, naliehavaDo, naliehavostSkupiny, nazevNaliehave, type NaliehavostSkupiny } from "../naliehave";
 import { jeSignal, jeVecnaVeta, pocetZdroju, seskupSignaly, seskupUdalosti, type SkupinaSignalu, type UdalostSignalu } from "../signaly";
-import { dulezitostUdalosti, jeZasadniVyvoj, type Dulezitost, type ZaznamProDulezitost } from "../dulezitost";
+import { nasledkyTitulku, dulezitostUdalosti, jeZasadniVyvoj, type Dulezitost, type ZaznamProDulezitost } from "../dulezitost";
 import { KATEGORIE } from "../kategorie";
 import { poctyVeci } from "../pocty";
 import { JISTOTY, PASMA, UROVNE } from "../skala";
@@ -78,6 +78,12 @@ function konecNaliehavosti(polozky: Kandidat[]): string | null {
   return konce.length ? new Date(Math.max(...konce)).toISOString() : null;
 }
 
+/** Druh události česky pro zprávu, která česky nevyšla. Když ho neznáme, zůstane původní titulek. */
+function popisCizi(titulek: string, druh: string | null): string | null {
+  const co = druh ? nazevNaliehave(druh) : nasledkyTitulku(titulek)[0];
+  return co ? `Zahraniční média píšou: ${co}` : null;
+}
+
 /** Skupina zachycených zpráv o téže události → jeden řádek. Stejné pro Signály i boxy témat. */
 function zeSkupiny({ hlavni: k, polozky }: { hlavni: Kandidat; polozky: Kandidat[] }, ted: number): Radek {
   const naliehavost = naliehavostSkupiny(polozky, ted);
@@ -85,7 +91,7 @@ function zeSkupiny({ hlavni: k, polozky }: { hlavni: Kandidat; polozky: Kandidat
   const druh = naliehavost?.druh ?? ceka?.druh ?? polozky.find((p) => p.naliehave)?.naliehave?.druh ?? null;
   return {
     klic: `k-${k.id}`, kam: k.zdroj.url, ven: true, kodZeme: k.kodZeme, zeme: k.zeme, kdy: k.publikovano ?? k.zachyceno, stalo: k.publikovano ?? k.zachyceno, titulek: k.titulek, stitek: naliehavost ? "naléhavé" : "zachyceno", pruh: "bg-tlum2",
-    naliehave: druh ? nazevNaliehave(druh) : null, naliehavost, naliehaveSkoncilo: druh && !naliehavost && !ceka ? konecNaliehavosti(polozky) : null, naliehaveCeka: ceka ? { ma: ceka.ma, potreba: ceka.potreba } : null, cizojazycne: !jeCesky(k.titulek), prelozeno: k.preklad ? { z: k.preklad.z, puvodni: k.titulekPuvodni } : null,
+    naliehave: druh ? nazevNaliehave(druh) : null, naliehavost, naliehaveSkoncilo: druh && !naliehavost && !ceka ? konecNaliehavosti(polozky) : null, naliehaveCeka: ceka ? { ma: ceka.ma, potreba: ceka.potreba } : null, cizojazycne: !jeCesky(k.titulek), popisCesky: jeCesky(k.titulek) || k.preklad ? null : popisCizi(k.titulek, druh), prelozeno: k.preklad ? { z: k.preklad.z, puvodni: k.titulekPuvodni } : null,
     zavaznost: null, jistota: null, kategorie: k.kategorie.map((c) => KATEGORIE[c as Kategorie]?.nazev ?? c), klice: k.kategorie, text: k.shrnuti || null, textPopis: "Zachyceno", zdroj: { nazev: k.zdroj.nazev, url: k.zdroj.url },
     zdroje: polozky.map((p) => ({ klic: p.id, nazev: p.zdroj.nazev, url: p.zdroj.url, kdy: p.publikovano ?? p.zachyceno, titulek: p.id === k.id ? null : p.titulek, odchylka: p.odchylka ?? null, prelozeno: Boolean(p.preklad) })),
     pocetZdroju: pocetZdroju(polozky),

@@ -8,7 +8,7 @@
 */
 // Změna verze = nová mezipaměť. Stará se smaže při aktivaci a stránka
 // dostane zprávu, ať nabídne obnovení — nikdy nepřepínáme obsah potichu.
-const VERZE = "cp-v4"; // v4 (30. 9. 2026): pryč z mezipaměti chybové a přesměrované odpovědi
+const VERZE = "cp-v5"; // v5 (25. 12. 2026): stránka /offline/ nese pokyny a má se uložit znovu
 const SKORAPKA = ["/", "/offline/", "/manifest.webmanifest", "/ikona-192.png"];
 
 self.addEventListener("install", (u) => {

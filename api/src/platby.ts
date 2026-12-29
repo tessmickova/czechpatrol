@@ -189,6 +189,7 @@ export async function webhookComgate(env: Env, req: Request): Promise<Response> 
   if (!bezi(env)) return json({ chyba: "Platby nejsou zapnuté." }, 503);
   // Strop těla i tady (30. 9. 2026): webhook je veřejný a čte se bez JSON pomocníka.
   if (Number(req.headers.get("content-length") ?? "0") > MAX_TELA) return json({ chyba: "Příliš velké." }, 413);
+  await omez(env, req, "comgate-push", 60, 10);
   const surove = await req.text();
   if (surove.length > MAX_TELA) return json({ chyba: "Příliš velké." }, 413);
   const push = new URLSearchParams(surove);

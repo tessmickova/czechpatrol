@@ -29,13 +29,15 @@ export default function OProjektu() {
       <HlavickaStranky
         stitek="O projektu"
         nadpis="Jak přehled vzniká"
-        uvod={<>{WEB.nazev} je nezávislý přehled bezpečnostních událostí a úředních opatření, které se mohou dotknout lidí v Česku. Je bez inzerce. Není to úřední zdroj, varovný systém ani předpověď.</>}
+        uvod={<>{WEB.nazev} je nezávislý občanský přehled bezpečnostních událostí a úředních opatření, které se mohou dotknout lidí v Česku. Je bez inzerce. Není to úřední zdroj, varovný systém ani předpověď.</>}
       />
       <ObsahStranky />
       <div className="mt-16 space-y-12 sm:mt-20">
         <Odstavec nadpis="Není to stát">
           <p>Soukromý projekt. Nic vám nenařizuje. Když radí úřad, najdete u rady zdroj, ať si ji můžete ověřit.</p>
           <p>
+            <Link href="/transparentnost/" className="odkaz">Nezávislost a transparentnost</Link>
+            {" · "}
             <Link href="/soukromi/" className="odkaz">Soukromí</Link>
             {" · "}
             <Link href="/podminky/" className="odkaz">Podmínky</Link>
@@ -50,10 +52,10 @@ export default function OProjektu() {
         </Odstavec>
         <Odstavec nadpis="Odkud jsou data">
           <p>Přednost má orgán, který věc sám vyšetřuje nebo provozuje, v kterékoli zemi; pak nezávislé potvrzení z druhé strany; redakce podle toho, jak dokládají, ne odkud jsou. Sociální sítě samy hodnocení nezvyšují. Všechny zdroje jsou na stránce <Link href="/zdroje/" className="odkaz">Zdroje</Link>, pravidla hodnocení v <Link href="/metodika/" className="odkaz">Metodice</Link> (revize {datumPraha(METODIKA_REVIDOVANA)}).</p>
-          <p>Sběr běží {SBER_JAK_CASTO} a web se přestaví do několika minut po každé změně dat. Záznam se zveřejní sám jen tehdy, když ho potvrzují dva nezávislé zdroje a jeden z nich je úřední; válečně významné zprávy jen ze dvou médií vycházejí označené jako <strong>neověřené</strong> a do hodnocení se nepočítají. Ostatní čeká na kontrolu. Texty jsou AI shrnutí zdrojů, ne články. Celkové hodnocení se počítá automaticky podle pravidel v Metodice, nejvýš den stará data. Přebíráme fakta, ne znění, a odkazujeme na originál.</p>
+          <p>Sběr běží {SBER_JAK_CASTO} a web se přestaví do několika minut po každé změně dat. Záznam se zveřejní sám jen tehdy, když ho potvrzují dva nezávislé zdroje a jeden z nich je úřední; válečně významné zprávy jen ze dvou médií vycházejí označené jako <strong>neověřené</strong> a do hodnocení se nepočítají. Ostatní čeká na kontrolu. Texty jsou shrnutí zdrojů psaná s pomocí AI, ne články. Celkové hodnocení se počítá automaticky podle pravidel v Metodice, nejvýš den stará data. Přebíráme fakta, ne znění, a odkazujeme na originál.</p>
         </Odstavec>
         <Odstavec nadpis="Nezávislost a peníze">
-          <p>Bez inzerce a sponzorů. Základ je a zůstane zdarma. Podpořit provoz jde dobrovolně na stránce <Link href="/podporit/" className="odkaz">Podpořit</Link>.</p>
+          <p>Projekt je ve zkušebním provozu a žádný odborník ani úřad ho zatím neposoudil. Bez inzerce a sponzorů. Základ je a zůstane zdarma. Podpořit provoz jde dobrovolně na stránce <Link href="/podporit/" className="odkaz">Podpořit</Link>.</p>
         </Odstavec>
         <Odstavec nadpis="Účet a odběr zpráv">
           <ul className="list-disc space-y-1 pl-5">

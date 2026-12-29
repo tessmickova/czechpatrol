@@ -12,6 +12,7 @@
  *   případ bez zdroje s URL, ověření starší než 72 h, chybějící čas,
  *   zdroj o pár dní starší než událost, úřední atribuce bez primárního zdroje.
  */
+import { chybyOtazek } from "./otazky-pravidla.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -24,6 +25,8 @@ import { klicAdresy } from "./klic-adresy.mjs";
 import { frontyUdalosti } from "./fronty.mjs";
 import { podobnaUdalost } from "./podobna-udalost.mjs";
 import { jeFalesnaRedakce, nezavisleRedakce, potrebnychRedakci } from "./napadane-redakce.mjs";
+import { textyZaznamu } from "./privilegovane-pokyny.mjs";
+import { podvrzenePokyny } from "./podvrzene-pokyny.mjs";
 
 const koren = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const cti = (f) => JSON.parse(fs.readFileSync(path.join(koren, "data", f), "utf-8"));
@@ -131,6 +134,25 @@ for (const i of incidenty) {
     varovani.push(`${i.slug}: úřední připsání odpovědnosti bez primárního zdroje`);
   }
 }
+/*
+  Průběh v Česku (src/lib/zivotni-cyklus.ts, 25. 12. 2026). Podle něj úvod
+  říká, že něco trvá nebo skončilo, takže překlep tu nesmí projít.
+*/
+for (const i of incidenty) {
+  const p = i.prubehVCesku;
+  if (p == null) continue;
+  if (!["probiha", "dopady", "stabilni", "vyreseno"].includes(p.stav)) chyby.push(`${i.slug}: neznámý průběh „${p.stav}“`);
+  if (!platneDatum(p.overeno)) chyby.push(`${i.slug}: průběh nemá datum ověření`);
+  if (p.kdy !== null && !platneDatum(p.kdy)) chyby.push(`${i.slug}: průběh má neplatné datum`);
+  if (p.stav === "vyreseno" && !p.kdy) chyby.push(`${i.slug}: vyřešená událost musí mít datum, kdy dopady skončily`);
+  if (!p.veta || p.veta.length > 140) chyby.push(`${i.slug}: průběh potřebuje jednu větu do 140 znaků`);
+  if (i.kodZeme !== "CZ" && !(i.zasazeneZeme ?? []).includes("CZ")) chyby.push(`${i.slug}: průběh v Česku u události, která se Česka nedotkla`);
+}
+/* Text, který mluví na jazykový model nebo skrývá znaky, na web nepatří (nastroje/podvrzene-pokyny.mjs). */
+for (const i of incidenty) {
+  const p = podvrzenePokyny(textyZaznamu(i));
+  if (p.length) chyby.push(`${i.slug}: text ${p.join(" a ")}`);
+}
 for (const n of nepotvrzene) {
   if (!(n.zdroje ?? []).some((z) => z.url)) varovani.push(`nepotvrzeno/${n.id}: bez zdroje s URL`);
   if (!["vyvraceno", "nepotvrzeno"].includes(n.stav)) chyby.push(`nepotvrzeno/${n.id}: neznámý stav ${n.stav}`);
@@ -145,6 +167,7 @@ for (const o of opravy) {
   const ok = slugy.has(cil)
     || navrhy.some((n) => n.slug === cil)
     || cil === "metodika"
+    || cil === "pokyny"
     || cil === "historicke-zaznamy"
     || (cil.startsWith("nepotvrzeno/") && nepotvrzene.some((n) => n.id === cil.slice(12)));
   if (!ok) chyby.push(`oprava ${o.id}: neznámý cíl ${cil}`);
@@ -435,6 +458,7 @@ const shrnuti = `záznamů ${incidenty.length} (případů ${pripady.length}, ak
 /* ---------- praktický dopad a dopad na ČR: jen vyplněné a doložené ---------- */
 const https = (u) => typeof u === "string" && /^https:\/\//.test(u);
 for (const z of [...incidenty, ...navrhy]) {
+  for (const ch of chybyOtazek(z)) chyby.push(`${z.slug ?? z.id}: ${ch}`);
   const d = z.praktickyDopad;
   if (d) {
     if (!platneDatum(d.overeno)) chyby.push(`${z.slug ?? z.id}: praktickyDopad bez platného data ověření`);

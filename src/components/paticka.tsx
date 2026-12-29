@@ -12,11 +12,11 @@ import { useT } from "@/lib/i18n";
 const SLOUPCE: { nadpis: string; odkazy: [string, string][] }[] = [
   {
     nadpis: "Obsah",
-    odkazy: [["/", "Přehled"], ["/udalosti/", "Události"], ["/manipulace/", "Manipulace"], ["/zeme/", "Země"], ["/analyzy/", "Analýzy"], ["/zapojit-se/", "Zapojit se"], ["/muj-prehled/", "Můj přehled"], ["/odber/", "Odběr a RSS"]],
+    odkazy: [["/", "Přehled"], ["/udalosti/", "Události"], ["/manipulace/", "Manipulace"], ["/zeme/", "Země"], ["/analyzy/", "Analýzy"], ["/vyvoj/", "Vývoj"], ["/zapojit-se/", "Zapojit se"], ["/muj-prehled/", "Můj přehled"], ["/odber/", "Odběr a RSS"]],
   },
   {
     nadpis: "Důvěryhodnost",
-    odkazy: [["/metodika/", "Metodika"], ["/zdroje/", "Zdroje"], ["/vyvoj/", "Vývoj"], ["/o-projektu/", "O projektu"]],
+    odkazy: [["/transparentnost/", "Nezávislost"], ["/metodika/", "Metodika"], ["/zdroje/", "Zdroje"], ["/opravy/", "Opravy"], ["/pro-odborniky/", "Pro odborníky"], ["/o-projektu/", "O projektu"]],
   },
   {
     nadpis: "Projekt",
@@ -56,13 +56,13 @@ export function Paticka() {
         <div className="grid grid-cols-2 gap-x-6 gap-y-8 md:grid-cols-[minmax(0,1.4fr)_repeat(3,minmax(0,1fr))] md:gap-10">
           <div className="col-span-2 md:col-span-1">
             {/* Odkaz jako v hlavičce: pilulky BETA a AI v patičce jinak vybízely ke klepnutí bez odezvy (audit mrtvých kliků). */}
-            <Odkaz href="/" className="inline-flex" aria-label={`${WEB.nazev} — přehled`}><Logo velikost={32} pismo={17} tmave /></Odkaz>
+            <Odkaz href="/" className="inline-flex" aria-label={`${WEB.nazev} beta, přehled`}><Logo velikost={32} pismo={17} tmave /></Odkaz>
             {/* Motto webu (4. 11. 2026, provozovatelka): totéž, co stojí u značky na úvodu, na každé stránce. */}
             <p className="stitek-znacky mt-2 text-noc-tlum">{t("Přehled namísto paniky")}</p>
             {/* Na mobilu krátce (22. 12. 2026): lišta s touto větou nad menu je pryč, tak tu musí být vidět všude. */}
-            <p className="mt-3 text-zaklad leading-relaxed text-noc-tlum md:hidden">{t("Nezávislý AI projekt, ne úřední zdroj. Shrnutí píše AI podle uvedených zdrojů. V nouzi volejte 112.")}</p>
+            <p className="mt-3 text-zaklad leading-relaxed text-noc-tlum md:hidden">{t("Nezávislý občanský projekt ve zkušebním provozu, ne úřední zdroj. Shrnutí píše AI podle uvedených zdrojů. V nouzi volejte 112.")}</p>
             <p className="mt-3 max-w-[38ch] text-zaklad leading-relaxed text-noc-tlum max-md:hidden">
-              {t("Nezávislý AI projekt: sběr, ověřování a vyhodnocení bezpečnostních událostí a změn, které mohou mít dopad na lidi v Česku. Shrnutí píše AI podle uvedených zdrojů. Není to úřední zdroj ani varovný systém. V nouzi volejte 112.")}
+              {t("Nezávislý občanský projekt ve zkušebním provozu. Sbírá bezpečnostní události, které se mohou dotknout lidí v Česku, a ke každé dává zdroj. Shrnutí píše AI podle uvedených zdrojů. Není to úřední zdroj ani varovný systém. V nouzi volejte 112.")}
             </p>
             <p className="mt-3 text-male text-noc-tlum/80">
               {t("Metodika revidována")} {datum(METODIKA_REVIDOVANA)}

@@ -53,18 +53,18 @@ jobs:
       # daty, push mu neprošel a rebase skončil konfliktem v data/incidenty.json
       # — dva zápisy na konec téhož pole se sloučit nedají. Schválení tiše
       # spadlo a do kanálu ani na web nešlo nic.
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "24"
           cache: npm
 
       - name: Balíčky z mezipaměti
         id: moduly
-        uses: actions/cache@v6
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: node_modules
           key: moduly-${{ runner.os }}-node24-${{ hashFiles('package-lock.json') }}
@@ -223,6 +223,28 @@ jobs:
             git pull --rebase
           done
 
+
+      # Rozhodnout jde i z telefonu; člověk se musí dozvědět, že to nevyšlo.
+      - name: Říct správci, když rozhodnutí selhalo
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SPRAVCE_CHAT: ${{ vars.SPRAVCE_CHAT }}
+          NAVRH: ${{ inputs.id }}
+        run: node nastroje/upozorni-spravce.mjs "Rozhodnutí o návrhu $NAVRH se neprovedlo, na webu se nic nezměnilo. Otevřete ho ve Správě."
+
+  hotovo:
+    needs: [rozhodnout, nasadit]
+    if: inputs.akce == 'schval' && needs.nasadit.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Potvrdit zveřejnění
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SPRAVCE_CHAT: ${{ vars.SPRAVCE_CHAT }}
+        run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$SPRAVCE_CHAT" ] || exit 0
+          curl -sS -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" -d "chat_id=${SPRAVCE_CHAT}" --data-urlencode "text=✅ Je to na webu: https://czechpatrol.cz/udalosti/" || true
 
   # Nasazení se volá přímo, ne přes push. Commit z workflow žádný další
   # workflow nespustí, takže by schválený záznam zůstal v repozitáři

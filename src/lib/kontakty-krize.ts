@@ -26,11 +26,7 @@ export function kontaktyPro(situace: string): KontaktKrize[] {
 }
 
 /*
-  Nákup: provozovatelka ho chtěla jen u situací, kde jde elektřina. Výrazné
-  tlačítko má jen ta, ve které úřady neříkají zůstat uvnitř nebo odejít; jinde
-  by web posílal člověka ke dveřím a kurýra do nebezpečí. Tam stojí nákup až
-  mezi dalšími kroky a s poznámkou. Kde nejde proud, síť, nebo nákup nedává
-  smysl, není vůbec.
+  Odkaz na obchod tu do 25. 12. 2026 byl. Zmizel při auditu: v návodu pro
+  chvíli ohrožení vypadal jako reklama a lidem, kteří mají zůstat uvnitř,
+  nic neřešil. Že se nevrátí, hlídá testy/kontakty-krize.test.ts.
 */
-export const NAKUP: Record<string, "hned" | "potom"> = { zpravy: "hned", sirena: "potom", vzduch: "potom", latka: "potom", radiace: "potom", povoden: "potom" };
-export const NAKUP_URL = "https://www.rohlik.cz/";

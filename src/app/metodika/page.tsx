@@ -5,8 +5,9 @@ import { HlavickaStranky, Obsah } from "@/components/hlavicka";
 import { Karta, OdznakTypu, Sekce } from "@/components/zaklad";
 import { METODIKA_REVIDOVANA, METODIKA_VERZE, SBER_JAK_CASTO } from "@/config/web";
 import { datum } from "@/lib/format";
-import { PASMA, UROVNE, zDeseti } from "@/lib/skala";
+import { PASMA, UROVNE } from "@/lib/skala";
 import type { Uroven } from "@/lib/typy";
+import { ARCHIV_PO_DNECH, LHUTA_OVERENI_DNI, STAVY_CYKLU } from "@/lib/zivotni-cyklus";
 
 export const metadata: Metadata = {
   title: "Metodika",
@@ -37,7 +38,7 @@ const NEZAPOCITAVAME = [
   "komentář bez nového faktu",
   "repost a přejatou zprávu",
   "starou událost publikovanou znovu",
-  "běžný incident odpovídající dlouhodobému baseline",
+  "běžný incident, jakých bývá dlouhodobě stejně",
 ];
 
 const ZMENA_VZORCE = [
@@ -69,7 +70,13 @@ const PREFEROVANE = [
   "Tento vývoj sledujeme jako možný eskalační signál",
 ];
 
-const UKAZKA_STUPNICE: Uroven[] = ["G1", "G3", "Y1", "Y3", "YO", "O1", "O2", "O3", "R1"];
+/* Kódy, které vidí jen výpočet, a věta zástupce stupně (metodika v3). */
+const STUPNE_TABULKY: { u: Uroven; kody: string }[] = [
+  { u: "G2", kody: "G1–G3 (1–3)" },
+  { u: "Y2", kody: "Y1–Y3, YO (4–6)" },
+  { u: "O1", kody: "O1–O3 (7–8)" },
+  { u: "R1", kody: "R1–R3 (9–10)" },
+];
 
 function Seznam({ polozky, znak, barva }: { polozky: string[]; znak: string; barva: string }) {
   return (
@@ -91,14 +98,14 @@ export default function Metodika() {
         ikona="kniha"
         stitek="Metodika"
         nadpis="Podle čeho web hodnotí"
-        popis="Upozornění, že web je experimentální a používá AI, není omluvenka pro nepodložené tvrzení. Proto je metodika popsaná takhle konkrétně."
+        popis="Pravidla jsou veřejná, aby šlo každé hodnocení přepočítat a zpochybnit. Nezávislý odborník je zatím neposoudil."
         doplnek={
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="stitek-tmavy rounded-[18px] border border-linka px-2 py-1 text-tlum">
               Verze {METODIKA_VERZE}
             </span>
             <span className="text-drobne text-tlum2">
-              Revidováno {datum(METODIKA_REVIDOVANA)} · verze 2 mění jen názvy úrovní (Nízká → Mírně zvýšená → Střední → Zvýšená → Vysoká → Vážná), prahy a hodnocení zůstávají
+              Revidováno {datum(METODIKA_REVIDOVANA)} · verze 3 zavádí jednu stupnici o čtyřech stupních, průběh události a přednost toho, co ještě trvá
             </span>
           </div>
         }
@@ -125,8 +132,8 @@ export default function Metodika() {
       </Sekce>
 
       <Sekce
-        nadpis="Baseline a změna vzorce"
-        popis="Bez baseline by každá jednotlivá událost vypadala jako zhoršení."
+        nadpis="Co je běžné a co je změna"
+        popis="Bez srovnání s běžným stavem by každá jednotlivá událost vypadala jako zhoršení."
       >
         <Karta className="mb-5 p-5 sm:p-6">
           <h3 className="podnadpis mb-2 text-zaklad">Jak vzniká celkové hodnocení</h3>
@@ -171,7 +178,7 @@ export default function Metodika() {
             <h3 className="podnadpis mb-3 text-zaklad">Nadpis a stupnice</h3>
             <ul className="space-y-2 text-male leading-relaxed text-tlum">
               <li>Nadpis říká, co je v Česku za posledních 14 dní <b className="font-semibold text-inkoust">nejvážnější</b>, kdy se to stalo a jak to je teď. Přednost má vyhlášené opatření, hlášené narušení služby a vysoká výstraha ČHMÚ.</li>
-              <li>Tabule má čtyři stupně: nízká, střední, vysoká a vážná. „Střední“ tu zahrnuje i úrovně Mírně zvýšená a Zvýšená z podrobné stupnice níž.</li>
+              <li>Stupnice je na celém webu i v Telegramu jedna a má čtyři stupně: nízká, střední, vysoká a vážná.</li>
               <li>Když za 14 dní nejsou alespoň dva ověřené případy, úroveň nestanovujeme. Neznamená to klid ani ohrožení.</li>
               <li>Počasí má vlastní stupnici: barvy výstrah ČHMÚ. S naší závažností se nesčítá.</li>
             </ul>
@@ -248,20 +255,20 @@ export default function Metodika() {
 
       <Sekce
         nadpis="Stupnice závažnosti"
-        popis="Jemnější než čtyři barvy. Uvnitř každého pásma rozlišujeme více úrovní, aby drobné posuny nezmizely a zároveň se nepřeháněly."
+        popis="Čtyři stupně, všude stejné. Závažnost říká, jak velký byl následek události. Neříká, jestli ještě trvá ani jestli se týká vás."
       >
         <Karta className="overflow-hidden">
-          <div className="overflow-x-auto">
+          <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Tabulka závažnosti">
             <table className="w-full min-w-[640px] border-collapse text-left">
               <thead>
                 <tr className="border-b border-linka">
-                  {["Úroveň", "Číslo", "Znamená", "Neznamená"].map((h) => (
+                  {["Stupeň", "Vnitřní kódy", "Znamená", "Neznamená"].map((h) => (
                     <th key={h} className="stitek px-4 py-3 font-medium first:pl-5 last:pr-5">{h}</th>
                   ))}
                 </tr>
               </thead>
               <tbody>
-                {UKAZKA_STUPNICE.map((u) => {
+                {STUPNE_TABULKY.map(({ u, kody }) => {
                   const d = UROVNE[u];
                   const t = PASMA[d.pasmo];
                   return (
@@ -272,7 +279,7 @@ export default function Metodika() {
                           {d.nazev}
                         </span>
                       </td>
-                      <td className="cislice whitespace-nowrap px-4 py-3.5 text-drobne text-tlum">{zDeseti(u)} z 10</td>
+                      <td className="cislice whitespace-nowrap px-4 py-3.5 text-drobne text-tlum">{kody}</td>
                       <td className="px-4 py-3.5 text-drobne leading-relaxed text-tlum">{d.znamena}</td>
                       <td className="px-4 py-3.5 pr-5 text-drobne leading-relaxed text-tlum2">
                         {d.neznamena === "—" ? "" : d.neznamena}
@@ -284,7 +291,27 @@ export default function Metodika() {
             </table>
           </div>
           <p className="border-t border-linka px-5 py-3.5 text-mikro leading-relaxed text-tlum2">
-            Číslo „z 10“ je táž úroveň zapsaná krátce, aby se vešla do zprávy. Stupnice má třináct stupňů a deset čísel, sousední stupně se stejným názvem sdílí číslo. Není to pravděpodobnost. Procenta neuvádíme: „riziko války 63 %“ by předstíralo model, který nemáme.
+            Výpočet uvnitř rozlišuje třináct kódů a čísla 1 až 10, aby šly události řadit a porovnávat. Čtenářům je neukazujeme, tady jsou jen kvůli kontrole. Není to pravděpodobnost ani úřední stupeň ohrožení. Procenta neuvádíme: „riziko války 63 %“ by předstíralo model, který nemáme.
+          </p>
+        </Karta>
+      </Sekce>
+
+      <Sekce
+        id="prubeh"
+        nadpis="Průběh události"
+        popis="Jestli něco ještě trvá, je jiná otázka než jak vážné to bylo. Vyřešená událost proto není hlavní zprávou dne, ať byla jakkoli závažná."
+      >
+        <Karta className="p-5 sm:p-6">
+          <dl className="grid gap-x-10 gap-y-4 sm:grid-cols-2">
+            {Object.values(STAVY_CYKLU).map((x) => (
+              <div key={x.nazev}>
+                <dt className="text-male font-semibold text-inkoust">{x.nazev}</dt>
+                <dd className="mt-0.5 text-male leading-relaxed text-tlum">{x.popis}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-6 max-w-[46rem] border-t border-linka pt-4 text-male leading-relaxed text-tlum">
+            Že něco trvá, zapisuje člověk podle zdroje a s datem. Když to {LHUTA_OVERENI_DNI} dní nikdo znovu neověří, přestaneme to tvrdit. Po {ARCHIV_PO_DNECH} dnech bez novinky jde událost do archivu. U záznamu rozlišujeme, kdy se událost stala, kdy se na ni přišlo, kdy jsme ho naposledy změnili a kdy jsme ověřili dopady. Další článek o téže věci novou událost nezakládá.
           </p>
         </Karta>
       </Sekce>
@@ -420,7 +447,10 @@ export default function Metodika() {
           <h2 className="podnadpis mb-3 text-vetsi">Role automatizace</h2>
           <div className="max-w-[46rem] space-y-3 text-male leading-relaxed text-tlum">
             <p>
-              Sběr běží {SBER_JAK_CASTO}, ale nic nezveřejňuje — jen ukládá zprávy ke kontrole. Na web jde záznam se zdrojem po kontrole, nebo se dvěma zdroji včetně úředního.
+              Sběr běží {SBER_JAK_CASTO} a ukládá zprávy ke kontrole. Bez člověka se záznam zveřejní ve dvou případech: když ho dokládají dva nezávislé zdroje a aspoň jeden je úřední, nebo když o závažné věci píšou aspoň dvě redakce. V druhém případě nese označení „neověřeno úředně“ a do hodnocení nevstupuje.
+            </p>
+            <p>
+              Pokyny k chování, třeba výzvu k evakuaci, automat nezveřejní nikdy. Stejně tak text, který se snaží ovlivnit jazykový model. Obojí čeká na člověka.
             </p>
             <p>
               Úřední stavy ověřujeme proti úředním zdrojům. Když ověření neproběhlo, napíšeme to. Nic nedopočítáváme z médií.

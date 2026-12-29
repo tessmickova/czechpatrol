@@ -1,15 +1,51 @@
 {
-  "aktualizovano": "2026-12-29T12:31:26.958Z",
-  "nacteno": "2026-12-29T12:31:26.958Z",
+  "aktualizovano": "2026-12-29T21:01:35.279Z",
+  "nacteno": "2026-12-29T21:01:35.279Z",
   "stav": "pozor",
   "zpravy": [
     {
-      "id": "kyberutoku-pribyva-ukradene-udaje-mohou-pote-poslouzit-pri-p",
-      "druh": "podvod",
-      "titulek": "Kyberútoků přibývá. ‚Ukradené údaje mohou poté posloužit při phishingových útocích,‘ varuje expert",
-      "vydavatel": "iROZHLAS",
-      "odkaz": "https://www.irozhlas.cz/veda-technologie/technologie/kyberutoku-pribyva-ukradene-udaje-mohou-pote-poslouzit-pri-phishingovych-utocich_2612291130_ako",
-      "kdy": "2026-12-29T10:30:00.000Z",
+      "id": "polsko-celi-stovkam-kybernetickych-utoku-provadenych-ai",
+      "druh": "utok",
+      "titulek": "Polsko čelí stovkám kybernetických útoků prováděných AI",
+      "vydavatel": "Seznam Zprávy",
+      "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-polsko-celi-stovkam-kybernetickych-utoku-provadenych-ai-323943",
+      "kdy": "2026-12-29T19:01:14.000Z",
+      "uredni": false
+    },
+    {
+      "id": "j-t-banka-od-stredy-obnovi-cast-sluzeb-po-kyberutoku",
+      "druh": "utok",
+      "titulek": "J&T Banka od středy obnoví část služeb po kyberútoku",
+      "vydavatel": "Seznam Zprávy",
+      "odkaz": "https://www.seznamzpravy.cz/clanek/ekonomika-j-t-banka-od-stredy-obnovi-cast-sluzeb-po-kyberutoku-323944",
+      "kdy": "2026-12-29T18:47:36.000Z",
+      "uredni": false
+    },
+    {
+      "id": "hackerum-staci-najit-jednu-diru-v-plote-zatimco-ai-pracuje-m",
+      "druh": "utok",
+      "titulek": "Hackerům stačí najít jednu díru v plotě. Zatímco AI pracuje, můžou si zajít třeba na kafe, říká kyberexpert k útokům",
+      "vydavatel": "Deník N",
+      "odkaz": "https://denikn.cz/2535705/hackerum-staci-najit-jednu-diru-v-plote-zatimco-ai-pracuje-muzou-si-zajit-treba-na-kafe-rika-kyberexpert/",
+      "kdy": "2026-12-29T17:21:43.000Z",
+      "uredni": false
+    },
+    {
+      "id": "prisel-vam-e-mail-o-uniku-dat-na-nic-neklikejte-a-postupujte",
+      "druh": "utok",
+      "titulek": "Přišel vám e-mail o úniku dat? Na nic neklikejte a postupujte podle návodu",
+      "vydavatel": "Seznam Zprávy",
+      "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-prisel-vam-e-mail-o-uniku-dat-na-nic-neklikejte-a-postupujte-podle-navodu-323922",
+      "kdy": "2026-12-29T13:45:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "co-kdyz-vam-hackeri-ukradnou-penize-a-je-lepsi-vybrat-si-ted",
+      "druh": "utok",
+      "titulek": "Co když vám hackeři ukradnou peníze? A je lepší vybrat si teď hotovost? Otázky a odpovědi k vlně kyberútoků",
+      "vydavatel": "Deník N",
+      "odkaz": "https://denikn.cz/2535544/co-kdyz-hackeri-ukradnou-vase-penize-a-je-lepsi-vybrat-si-ted-hotovost-otazky-a-odpovedi-k-vlne-kyberutoku/",
+      "kdy": "2026-12-29T12:59:35.000Z",
       "uredni": false
     },
     {
@@ -28,15 +64,6 @@
       "vydavatel": "Živě.cz",
       "odkaz": "https://mobilmania.zive.cz/clanky/t-mobile-resi-vypadek-zakaznickych-systemu-sluzby-si-ted-nenastavite-v-aplikaci-ani-na-prodejne/sc-3-a-1365956/default.aspx",
       "kdy": "2026-12-28T17:45:00.000Z",
-      "uredni": false
-    },
-    {
-      "id": "rada-firem-celi-kybernetickym-utokum-jde-treba-o-patria-fina",
-      "druh": "utok",
-      "titulek": "Řada firem čelí kybernetickým útokům, jde třeba o Patria Finance či Penta Bank",
-      "vydavatel": "ČTK",
-      "odkaz": "https://www.ceskenoviny.cz/zpravy/rada-firem-celi-kybernetickym-utokum-jde-treba-o-patria-finance-ci-penta-bank/2920030?utm_source=rss&utm_medium=feed",
-      "kdy": "2026-12-28T16:17:00.000Z",
       "uredni": false
     },
     {
@@ -64,15 +91,6 @@
       "vydavatel": "Lupa.cz",
       "odkaz": "https://www.lupa.cz/aktuality/ceska-banka-po-kyberutoku-vypla-bankovnictvi-i-platby-unikla-data-zakazniku/?utm_source=rss&utm_medium=text&utm_campaign=rss",
       "kdy": "2026-12-27T21:49:44.000Z",
-      "uredni": false
-    },
-    {
-      "id": "j-t-banka-celi-kyberutokum-omezila-internetove-i-mobilni-ban",
-      "druh": "utok",
-      "titulek": "J&T Banka čelí kyberútokům, omezila internetové i mobilní bankovnictví",
-      "vydavatel": "ČT24",
-      "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/jt-banka-celi-kyberutokum-omezila-internetove-i-mobilni-bankovnictvi-380780",
-      "kdy": "2026-12-27T17:09:24.000Z",
       "uredni": false
     }
   ]

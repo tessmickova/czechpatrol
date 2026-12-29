@@ -3,14 +3,14 @@ import Link from "next/link";
 import { ObsahStranky } from "@/components/obsah-stranky";
 import { HlavickaStranky, Obsah } from "@/components/hlavicka";
 import { Karta } from "@/components/zaklad";
-import { KONTAKTY_PRIJIMAME, PROVOZOVATEL, PROVOZOVATEL_TEXT, WEB } from "@/config/web";
+import { ANALYTIKA_SMI, KONTAKTY_PRIJIMAME, PROVOZOVATEL, PROVOZOVATEL_TEXT, WEB } from "@/config/web";
 
 export const metadata: Metadata = {
   title: "Soukromí",
   description: "Co o vás CzechPatrol ví, proč, jak dlouho a jak to smažete. Krátce a bez právničiny.",
 };
 
-const REVIZE = "2026-12-24";
+const REVIZE = "2026-12-25";
 
 function Oddil({ cislo, nadpis, children }: { cislo: string; nadpis: string; children: React.ReactNode }) {
   return (
@@ -36,7 +36,7 @@ export default function SoukromiStranka() {
         stitek="Soukromí"
         ikona="zamek"
         nadpis="Co o vás víme. Skoro nic."
-        popis="Web se dá číst bez účtu a bez sledování; analytika třetích stran běží jen s vaším souhlasem. Účet je anonymní. Tady je přesně, co se ukládá, proč, na jak dlouho a jak to smažete."
+        popis="Web se dá číst bez účtu a bez sledování. Účet je anonymní. Tady je přesně, co se ukládá, proč, na jak dlouho a jak to smažete."
         doplnek={<span className="stitek !text-noc-tlum">Platí od {REVIZE}</span>}
       />
       <ObsahStranky />
@@ -55,7 +55,7 @@ export default function SoukromiStranka() {
         <div className="grid gap-4 md:grid-cols-3">
           <Karta odstin="zelena" className="p-5">
             <div className="stitek mb-2">Čtení webu</div>
-            <p className="text-zaklad leading-relaxed text-tlum">Bez souhlasu žádné sledovací cookies ani analytika třetích stran, žádný účet. Nic se neukládá k vám.</p>
+            <p className="text-zaklad leading-relaxed text-tlum">Bez souhlasu žádné sledovací cookies ani analytika třetích stran, žádný účet. Vaše předvolby a výsledek kvízu si pamatuje jen váš prohlížeč.</p>
           </Karta>
           <Karta odstin="modra" className="p-5">
             <div className="stitek mb-2 !text-akcent">Účet</div>
@@ -85,7 +85,7 @@ export default function SoukromiStranka() {
             <p><b>Anonymní otázky na úvodu</b> („Vydržíte tři dny?“): ukládáme jen počet odpovědí za kraj a měsíc. Ze země připojení ověříme, že jste v Česku, a nezapíšeme ji. Proti opakovanému klikání držíme nejdéle dva dny otisk adresy, ze kterého se IP adresa nedá přečíst. Kraj s malým počtem odpovědí neukazujeme.</p>
             <p><b>Hlášení potíží</b> („Jak je u vás?“): ukládáme okres, druh potíže, čas a počet lidí, kteří ji potvrdili nebo vyvrátili. Nejdéle rok a měsíc. Aby jeden člověk nehlasoval víckrát, držíme nejdéle dva dny otisk adresy, ze kterého se IP adresa nedá přečíst; u každého hlášení je jiný. Hlášení můžete vzít zpět.</p>
             <p><b>Kvíz a datum poslední návštěvy</b> si pamatuje jen váš prohlížeč. K nám nejdou.</p>
-            <p>Když si web přidáte na plochu, prohlížeč si u sebe uloží kopii stránek pro čtení bez signálu. To je jen ve vašem zařízení.</p>
+            <p>Prohlížeč si u sebe uloží pokyny a stránky, které jste otevřeli, abyste je měli i bez signálu. Kopie je jen ve vašem zařízení a smažete ji s daty webu v nastavení prohlížeče.</p>
           </Oddil>
 
           <Oddil cislo="03" nadpis="Účet">
@@ -143,7 +143,7 @@ export default function SoukromiStranka() {
               <li><b>Cloudflare, Inc.</b> — hosting webu, běh API a databáze. Zpracovatel; data mohou být zpracována i mimo EU na základě standardních smluvních doložek a rámce EU–US Data Privacy Framework.</li>
               <li><b>Telegram Messenger Inc.</b> a <b>Meta Platforms Ireland Ltd.</b> — jen pokud si kanál propojíte; doručují zprávy jako samostatní správci.</li>
               <li><b>Služba upozornění vašeho prohlížeče</b> (Google u Chrome a Androidu, Apple u Safari a iPhonu, Mozilla u Firefoxu, Microsoft u Edge) — jen pokud si upozornění zapnete; předá zašifrovanou zprávu do vašeho zařízení. Obsah nepřečte.</li>
-                          </ul>
+            </ul>
             <p>Nikomu údaje neprodáváme a nepoužíváme je k reklamě.</p>
           </Oddil>
 
@@ -154,9 +154,13 @@ export default function SoukromiStranka() {
           </Oddil>
 
           <Oddil cislo="10" nadpis="Cookies a úložiště prohlížeče">
-            <p>Bez vašeho souhlasu web nepoužívá cookies. V prohlížeči ukládá jen přihlášení a vaše předvolby. To je nutné pro službu, kterou chcete, a souhlas se nevyžaduje. Vlastní měření návštěvnosti v prohlížeči neukládá nic, kromě vaší volby měření vypnout.</p>
+            <p>Bez vašeho souhlasu web nepoužívá cookies. V prohlížeči ukládá jen přihlášení, vaše předvolby a kopie stránek pro chvíli bez signálu. To je nutné pro službu, kterou chcete, a souhlas se nevyžaduje. Vlastní měření návštěvnosti v prohlížeči neukládá nic, kromě vaší volby měření vypnout.</p>
             <p id="partneri" className="scroll-mt-[84px]"><b>Poptávka partnera (banner).</b> Z formuláře na /partneri/ ukládáme název firmy, web, kontaktní e-mail, zvolený obor, umístění a období a text zprávy, s časem a verzí souhlasu. Slouží jen k vyřízení poptávky; právní základ je souhlas a jednání o smlouvě. Nevyřízené a zamítnuté poptávky mažeme do roka. O výmaz můžete požádat kdykoli.</p>
-            <p id="analytika" className="scroll-mt-[84px]"><b>Analytika třetích stran — jen se souhlasem.</b> Když v liště dole zvolíte „Povolit“, spustí se Microsoft Clarity (Microsoft Corporation; teplotní mapy a záznam průchodu stránkou, vstupní pole jsou maskovaná) a PostHog (PostHog Inc., data v EU; zobrazení stránek a kliknutí). Oba ukládají cookies a zpracovávají technické údaje o zařízení a IP adresu jako zpracovatelé. Právní základ je váš souhlas; odvoláte ho odkazem „Nastavení analytiky“ v patičce a volbou „Odmítnout“. Bez souhlasu ani s nastaveným Global Privacy Control se nic z toho nespustí.</p>
+            {ANALYTIKA_SMI ? (
+              <p id="analytika" className="scroll-mt-[84px]"><b>Analytika třetích stran — jen se souhlasem.</b> Když v liště dole zvolíte „Povolit“, spustí se Microsoft Clarity (Microsoft Corporation; teplotní mapy a záznam průchodu stránkou, vstupní pole jsou maskovaná) a PostHog (PostHog Inc., data v EU; zobrazení stránek a kliknutí). Oba ukládají cookies a zpracovávají technické údaje o zařízení a IP adresu jako zpracovatelé. Právní základ je váš souhlas; odvoláte ho odkazem „Nastavení analytiky“ v patičce a volbou „Odmítnout“. Bez souhlasu ani s nastaveným Global Privacy Control se nic z toho nespustí.</p>
+            ) : (
+              <p id="analytika" className="scroll-mt-[84px]"><b>Analytika třetích stran neběží.</b> Microsoft Clarity ani PostHog web nespouští a na souhlas se neptá.</p>
+            )}
           </Oddil>
 
           <Oddil cislo="11" nadpis="Automatizace a AI">

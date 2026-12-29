@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react"
 import { kdyKratce, pevneDatum } from "@/lib/cas";
 import type { CelkovyStav, Pasmo } from "@/lib/typy";
 import type { MapaUvodu } from "@/lib/uvod/data-uvodu";
-import { denUdalosti, podleVahy, STUPNICE, udalostVCesku, vOkneFront, zemeNaMape, type KlicFronty, type Mira, type StavFronty, type UdalostFronty } from "@/lib/uvod/fronty";
+import { denUdalosti, podleVahy, SLOVO_PASMA, STUPNICE, udalostVCesku, vOkneFront, zemeNaMape, type KlicFronty, type Mira, type StavFronty, type UdalostFronty } from "@/lib/uvod/fronty";
 import type { PrehledDne } from "@/lib/uvod/klient";
 import type { StavTabule } from "@/lib/uvod/stav-tabule";
 import { ROZLOZENI_SIROKE, ROZLOZENI_TELEFON, vyrezMapy } from "@/lib/uvod/vyrez";
@@ -38,7 +38,7 @@ import s from "./tabule.module.css";
   část 11). Co je zmátlo, je v komentářích u toho, co to nahradilo.
 */
 /** Jméno vlevo od značky tam, kde by vpravo leželo přes jinou značku. */
-const JMENO_VLEVO = new Set(["KGD", "DE", "AT", "SI", "HR", "BA", "ME", "XK", "AL", "NO", "SE", "DK", "IT", "GB", "IE", "FR", "ES", "PT"]);
+const JMENO_VLEVO = new Set(["KGD", "XC", "DE", "AT", "SI", "HR", "BA", "ME", "XK", "AL", "NO", "SE", "DK", "IT", "GB", "IE", "FR", "ES", "PT"]);
 const vycet = (x: string[]) => (x.length <= 1 ? x.join("") : `${x.slice(0, -1).join(", ")} a ${x[x.length - 1]}`);
 
 /** Ke kdy je přehled. Stojí v rohu mapy. */
@@ -59,14 +59,14 @@ export const TLACITKO_OBRYS = `${TLACITKO} border border-akcent text-inkoust hov
 /**
  * Stupnice v barvách pásem. Se slovy má čtyři díly a je zároveň legendou
  * k mapě: „vysoká“ samotné neříká, jestli je nad ní ještě něco, a deset dílků
- * vedle „3. stupeň ze 4“ vypadalo jako chyba. Deset jich je v podrobnostech.
+ * vedle „3. stupeň ze 4“ vypadalo jako chyba. Podrobnosti ukazují totéž.
  */
 function Stupnice({ bod, slova = false, popis }: { bod: number; slova?: boolean; popis?: string }) {
   return (
     <span className={s.stupnice} {...(popis ? { role: "img", "aria-label": popis } : { "aria-hidden": true })}>
       {STUPNICE.map((z) => (
-        <span key={z.pasmo} className={s[z.pasmo]} style={{ flex: slova ? 1 : z.do - z.od + 1 }}>
-          <span className={s.dilky}>{Array.from({ length: slova ? 1 : z.do - z.od + 1 }, (_, i) => <span key={i} className={z.od + i <= bod ? s.plny : ""} style={{ animationDelay: `${(z.od + i) * 45}ms` }} />)}</span>
+        <span key={z.pasmo} className={s[z.pasmo]} style={{ flex: 1 }}>
+          <span className={s.dilky}>{<span className={z.od <= bod ? s.plny : ""} style={{ animationDelay: `${z.od * 45}ms` }} />}</span>
           {slova && <span className={`mt-1 block text-[13px] leading-tight ${bod >= z.od && bod <= z.do ? `font-bold ${s.slovo}` : "text-tlum"}`}>{z.slovo}</span>}
         </span>
       ))}
@@ -86,7 +86,7 @@ function Pruh({ nazev, m, dovetek, prazdno }: { nazev: string; m: Mira | null; d
     <div className={m ? s[m.pasmo] : s.zadna}>
       <div className="mb-1.5 flex items-baseline justify-between gap-3 text-male">
         <span className="font-semibold text-inkoust">{nazev}</span>
-        <span className={m ? `font-bold ${s.slovo}` : "text-tlum"}>{m ? <><span className="lg:sr-only">závažnost </span>{m.slovo}, {m.bod} z 10</> : prazdno}</span>
+        <span className={m ? `font-bold ${s.slovo}` : "text-tlum"}>{m ? <><span className="lg:sr-only">závažnost </span>{m.slovo}, {STUPNICE.findIndex((z) => m.bod >= z.od && m.bod <= z.do) + 1}. stupeň ze 4</> : prazdno}</span>
       </div>
       <Stupnice bod={m?.bod ?? 0} />
       {dovetek && <p className="mt-1.5 text-drobne leading-snug text-tlum">{dovetek}</p>}
@@ -121,7 +121,7 @@ function DetailFronty({ f, udalosti, neovereno }: { f: StavFronty; udalosti: Uda
   return (
     <div className="space-y-4">
       <div className="grid gap-4 sm:grid-cols-2">
-        <Pruh prazdno={prazdno} nazev="Česko" m={f.cesko} dovetek={f.cesko ? `${f.cesko.udalosti} ${sklon(f.cesko.udalosti, "událost", "události", "událostí")} za 14 dní` : "neznamená, že se nic nestalo"} />
+        <Pruh prazdno={prazdno} nazev="Česko" m={f.cesko} dovetek={f.cesko ? `${f.cesko.udalosti} ${sklon(f.cesko.udalosti, "událost", "události", "událostí")} za 14 dní${f.vseVyreseno ? (f.cesko.udalosti === 1 ? ", už vyřešená" : ", všechny vyřešené") : ""}` : "neznamená, že se nic nestalo"} />
         <Pruh prazdno={prazdno} nazev="Evropa" m={f.okoli} dovetek={f.zeme.length ? f.zeme.slice(0, 5).map(nazevZeme).join(", ") : undefined} />
       </div>
       {udalosti.length > 0 && <div className="space-y-2">{udalosti.map((u) => <Udalost key={u.slug} u={u} />)}</div>}
@@ -145,7 +145,7 @@ function Mapa({ mapa, udalosti, ted, vybrano, filtr: fronta, onVyber, fronty }: 
   const cesko = mapa.zeme.CZ?.znacka ?? [mapa.sirka / 2, mapa.vyska / 2];
   /* Výřez podle všech zasažených zemí, ne podle vybrané fronty: mapa se pod prstem nesmí přeskládat. */
   const vyrez = useMemo(() => {
-    const body = vse.map((z) => mapa.zeme[z.kod]?.znacka).filter((b): b is number[] => Boolean(b));
+    const body = [...vse, ...mapa.neoverene].map((z) => mapa.zeme[z.kod]?.znacka).filter((b): b is number[] => Boolean(b));
     const a = vyrezMapy(mapa, cesko, body, ROZLOZENI_TELEFON), b = vyrezMapy(mapa, cesko, body, ROZLOZENI_SIROKE);
     return { "--x1": a.x, "--y1": a.y, "--s1": a.s, "--v1": a.v, "--x2": b.x, "--y2": b.y, "--s2": b.s, "--v2": b.v } as CSSProperties;
   }, [mapa, vse, cesko]);
@@ -174,11 +174,23 @@ function Mapa({ mapa, udalosti, ted, vybrano, filtr: fronta, onVyber, fronty }: 
         const f = popis(fronta && v ? fronta : z.fronty[0]);
         const doma = z.kod === "CZ";
         return (
-          <button key={z.kod} type="button" tabIndex={v ? undefined : -1} aria-hidden={v ? undefined : true} aria-expanded={vybrano === f.klic} aria-controls="detail-fronty" onClick={(e) => onVyber(f.klic, e.currentTarget, z.kod)} data-mereni={`Mapa: ${z.kod}`} aria-label={`${nazevZeme(z.kod)}: ${f.nazev.toLowerCase()}, závažnost ${(v ?? z).bod} z 10`}
+          <button key={z.kod} type="button" tabIndex={v ? undefined : -1} aria-hidden={v ? undefined : true} aria-expanded={vybrano === f.klic} aria-controls="detail-fronty" onClick={(e) => onVyber(f.klic, e.currentTarget, z.kod)} data-mereni={`Mapa: ${z.kod}`} aria-label={`${nazevZeme(z.kod)}: ${f.nazev.toLowerCase()}, závažnost ${SLOVO_PASMA[(v ?? z).pasmo]}`}
             className={`${s.znacka} ${s[(v ?? z).pasmo]} ${doma ? s.doma : ""} ${v ? "" : s.mimo}`} style={{ ...bodCss(misto), animationDelay: `${120 + i * 70}ms` }}>
             <Ikona nazev={f.ikona} velikost={doma ? 24 : 17} tah={2} />
             <span aria-hidden className={`${s.jmeno} ${doma ? s.dole : JMENO_VLEVO.has(z.kod) ? s.vlevo : ""}`}>{doma ? <span><Vlajka kod="CZ" /> Česko</span> : <><Vlajka kod={z.kod} /> {nazevZeme(z.kod)}</>}</span>
           </button>
+        );
+      })}
+      {/* Píše se o tom, doložené to není: bez barvy závažnosti a se slovem, ať značka neplatí za potvrzení. */}
+      {mapa.neoverene.map((z) => {
+        const skryt = Boolean(fronta && fronta !== z.fronta);
+        const kam = z.kod.startsWith("X") ? "/udalosti/?tema=vody" : `/zeme/${z.kod.toLowerCase()}/`;
+        return (
+          <Link key={z.kod} href={kam} tabIndex={skryt ? -1 : undefined} aria-hidden={skryt || undefined} data-mereni={`Mapa: neověřené ${z.kod}`} aria-label={`${nazevZeme(z.kod)}: neověřené zprávy, ${popis(z.fronta).nazev.toLowerCase()}`}
+            className={`${s.znacka} ${s.bezUdalosti} ${s.neovereno} ${skryt ? s.mimo : ""}`} style={bodCss(mapa.zeme[z.kod].znacka!)}>
+            <Ikona nazev={popis(z.fronta).ikona} velikost={17} tah={2} />
+            <span aria-hidden className={`${s.jmeno} ${JMENO_VLEVO.has(z.kod) ? s.vlevo : ""}`}><Vlajka kod={z.kod} /> {nazevZeme(z.kod)}<small>neověřeno</small></span>
+          </Link>
         );
       })}
     </div>
@@ -273,7 +285,7 @@ function ZpravaTelefon({ v, oblast }: { v: StavTabule["verdikt"]; oblast?: KlicF
     <>
       <Piktogram nazev={oblast ? PIKTO_OBLASTI[oblast] : "dulezite"} trida="h-8 w-8 shrink-0" />
       <span className="min-w-0 flex-1">
-        <span className="flex items-baseline justify-between gap-3"><h2 className="min-w-0 text-[17px] font-bold leading-tight tracking-[-0.02em] text-inkoust">{v.nadpis}</h2>{u && <span className="shrink-0 text-[13px] text-tlum">{u.den}</span>}</span>
+        <span className="flex items-baseline justify-between gap-3"><h2 className="min-w-0 text-[17px] font-bold leading-tight tracking-[-0.02em] text-inkoust">{v.nadpis}</h2>{u && <span className="shrink-0 text-[13px] text-tlum">{v.klic === "trva" ? "ještě trvá" : u.den}</span>}</span>
         <span className="mt-0.5 block text-drobne leading-snug text-tlum">{u?.otazka ? <>{u.otazka.otazka} <b className="font-bold text-inkoust">{u.otazka.odpoved}</b></> : u?.body[0] ?? v.stupen ?? v.kdy}</span>
       </span>
       {u && <Ikona nazev="nahoru" velikost={13} tah={2.2} trida="shrink-0 rotate-90 text-tlum" />}
@@ -356,10 +368,10 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy }:
             {v.mira ? (
               <>
                 <p className="mb-2 flex max-w-none items-baseline justify-between gap-3 text-drobne leading-tight text-tlum">
-                  <span aria-hidden>Naše hodnocení: <b className="whitespace-nowrap font-bold text-inkoust">{stupen}. stupeň ze {STUPNICE.length}</b></span>
+                  <span aria-hidden>Závažnost události: <b className="whitespace-nowrap font-bold text-inkoust">{stupen}. stupeň ze {STUPNICE.length}</b></span>
                   <Link href="/metodika/#fronty" data-mereni="Tabule: jak hodnotíme" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Jak hodnotíme</Link>
                 </p>
-                <Stupnice bod={v.mira.bod} slova popis={`Naše hodnocení závažnosti: ${v.mira.slovo}, ${stupen}. stupeň ze ${STUPNICE.length}`} />
+                <Stupnice bod={v.mira.bod} slova popis={`Závažnost události podle nás: ${v.mira.slovo}, ${stupen}. stupeň ze ${STUPNICE.length}`} />
               </>
             ) : <Legenda trida="" />}
           </div>
@@ -368,7 +380,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy }:
           {nove > 0 && <a href="#udalosti" onClick={() => onNove("den")} data-mereni="Mapa: nové události" className={s.novych}><span className={s.pocetVRadku}>{nove}</span>{slovoNovych(nove)} za 24 hodin<Ikona nazev="dolu" velikost={12} tah={2.4} trida="shrink-0 text-tlum" /></a>}
           <div className={s.mapa}>
             <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} filtr={filtr} onVyber={vyber} fronty={fronty} />
-            <p className={`${s.cas} pointer-events-none absolute left-3.5 top-1 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:left-auto sm:right-14 sm:top-auto`}>{aktualizovano}</p>
+            <p className={`${s.cas} pointer-events-none absolute left-3.5 top-1 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:top-auto`}>{aktualizovano}</p>
             <div className="absolute bottom-0 right-0 z-[4] sm:bottom-1.5 sm:right-1.5"><PauzaPohybu /></div>
           </div>
           <FiltrMapy fronty={fronty} filtr={filtr} onFiltr={(k) => { setFiltr(k); setVybrano(null); }} onDetail={vyber} prazdno={prazdno} />

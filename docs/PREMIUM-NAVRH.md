@@ -352,34 +352,6 @@ A/B/C, voda, energie, zvířata, evakuace (jen oficiální postupy odkazem
 a shrnutím), zásoby, ověřené základní postupy z katalogu nástrojů.
 Stáří plánu se počítá z data generování a zobrazuje v dashboardu.
 
-## 17. Model hrozeb pro soukromí
-
-| Riziko | Zmírnění |
-|---|---|
-| profil domácnosti na serveru = mapa slabých míst konkrétních lidí | server jen po zaplacení, jen šifrovaný blok (AES-GCM, klíč v tajemství Workeru, nikdy v D1); bez adresy, bez jmen; smazání s účtem |
-| zdravotní údaje | jen „dny léků“ a „přístroj závislý na elektřině ano/ne“; žádné diagnózy, názvy léků; nikdy do měření |
-| e-mail | šifrovaně, dobrovolný, jen pro kód a „poslat znovu“; nikdy pro marketing bez zvláštního souhlasu |
-| měření | jen názvy událostí ze zadání (audit_started … dependency_resolved); nikdy hodnoty profilu |
-| zpracovatelé | Cloudflare (DPA), Comgate (zpracovatel platby, vlastní správce), e-mailová služba (DPA, EU) — vše do `/soukromi/` |
-| export | JSON a tisk jsou uživatelovy; server ho nikdy nesdílí s nikým |
-
-## 18. Model hrozeb pro platby a kredit
-
-| Hrozba | Zmírnění |
-|---|---|
-| podvržený webhook | tajemství porovnané bez úniku času + **autoritativní dotaz na stav u brány**; bez shody se nic nezapíše |
-| duplicitní webhook | UNIQUE (provider, provider_payment_id); přechod jen z PENDING; dávka `batch()` je vše-nebo-nic |
-| odemknutí bez platby | klient nic neodemyká; stránka výsledků čte oprávnění z API; *engine v klientském JS je veřejný — viz red team* |
-| hádání kódu | 2^40 prostor, otisk v DB, brzda `limity` 10 pokusů / 10 min / otisk IP, kód se nikdy nepotvrzuje „existuje/neexistuje“ jinak než při uplatnění přihlášeného e-shopu |
-| souběžné uplatnění | podmíněný UPDATE (stav='ACTIVE') + UNIQUE idempotency_key |
-| eskalace správce | práva v tabulce, `kredity.vydat_rucne` odděleně, každý zásah v auditu, „poslední správce nejde odebrat“ zůstává |
-| CSRF / XSS | API jen JSON s tokenem v hlavičce (ne cookie), CORS na původ webu (existuje); CSP doplnit do `_headers` |
-| převzetí účtu / změna e-mailu | passkey; změna e-mailu jen po čerstvém ověření; kredit se e-mailem nepřenáší, jen zobrazuje |
-| IDOR | všechny dotazy filtrují `ucet_id` z tokenu; kredity správce hledá jen podle otisku/posledních 4 |
-| zneužití refundu | refund jen u brány rukou správce; kredit ACTIVE → REVOKED automaticky; REDEEMED → rozhodnutí |
-| výpadek brány | platba zůstane PENDING, cron dotáže stav; uživatel vidí „čekáme na potvrzení banky“, ne chybu |
-| DB zapíše platbu, e-mail selže | e-mail je samostatná úloha s opakováním; kód v účtu |
-
 ## 19. Kontrolní seznam pro právníka (LEGAL / CONSUMER LAW REVIEW REQUIRED)
 
 1. Identita provozovatele, oprávnění k podnikání, DPH režim (150 Kč s DPH nebo bez), evidence tržeb.

@@ -21,6 +21,7 @@ import { dostRedakci } from "./napadane-redakce.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { maUredniZdroj } from "./uredni-zdroj.mjs";
+import { stop } from "./stop.mjs";
 import { privilegovanePokyny, textyZaznamu } from "./privilegovane-pokyny.mjs";
 import { neniDnesniUdalost } from "./zasady-textu.mjs";
 import { NAZVY_SPEKTRA, radekSpektra, spektrumKandidata } from "./spektrum-medii.mjs";
@@ -36,13 +37,23 @@ const PRVNI_BEH_DNI = 2;
 const NEJSTARSI_DNI = 14;
 
 const NAZVY_UROVNI = {
-  G1: "Nízká", G2: "Nízká", G3: "Nízká", Y1: "Mírně zvýšená", Y2: "Střední", Y3: "Zvýšená", YO: "Zvýšená",
+  G1: "Nízká", G2: "Nízká", G3: "Nízká", Y1: "Střední", Y2: "Střední", Y3: "Střední", YO: "Střední",
   O1: "Vysoká", O2: "Vysoká", O3: "Vysoká", R1: "Vážná", R2: "Vážná", R3: "Vážná",
 };
-/** Úroveň jako číslo 1–10. Táž tabulka jako `zDeseti()` v src/lib/skala.ts — hlídá test. */
+/** Vnitřní číslo 1–10 pro prahy a řazení; do zpráv se nepíše. Táž tabulka jako `zDeseti()` v src/lib/skala.ts — hlídá test. */
 const Z_DESETI = { G1: 1, G2: 2, G3: 3, Y1: 4, Y2: 5, Y3: 6, YO: 6, O1: 7, O2: 8, O3: 8, R1: 9, R2: 9, R3: 10 };
 // Kopie číselníku z src/lib/typy.ts — skript je prostý .mjs. Test hlídá, že se nerozejdou.
 const PUVODCI = { rusko: "Rusko", ukrajina: "Ukrajina", "jiny-stat": "jiný stát", "neni-stat": "nestátní skupina", domaci: "domácí pachatel", neznamy: "neznámý" };
+/** Veřejný stupeň ze 4: kopie `VEREJNE_STUPNE` ze src/lib/skala.ts, hlídá test. */
+export function stupenZeCtyr(u) {
+  const n = Z_DESETI[u];
+  return n ? (n <= 3 ? 1 : n <= 6 ? 2 : n <= 8 ? 3 : 4) : null;
+}
+/** „vysoká (3. stupeň ze 4)“: stejná slova jako na webu. */
+export function zavaznostSlovy(u) {
+  const s = stupenZeCtyr(u);
+  return s ? `${NAZVY_UROVNI[u].toLowerCase()} (${s}. stupeň ze 4)` : "neurčena";
+}
 const DRUHY = { pripad: "případ", aktualizace: "aktualizace", opatreni: "opatření", reakce: "reakce" };
 /** Šestý pád názvu země, aby věta „stalo se v…“ byla česky. Neznámá země se opíše jinak. */
 const V_ZEMI = {
@@ -138,7 +149,7 @@ export function radekData(i) {
   return `stalo se ${datumCz(udalost)} · vyšlo najevo ${datumCz(zjisteno)}`;
 }
 const vazne = (i) => /^[OR]/.test(i.zavaznost);
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export function tecka(i) {
   const d = druh(i);
@@ -146,7 +157,7 @@ export function tecka(i) {
   if (d === "reakce") return "💬";
   if (d === "aktualizace") return "🔁";
   const u = i.zavaznost;
-  return u.startsWith("R") ? "🔴" : u.startsWith("O") || u === "YO" ? "🟠" : u.startsWith("Y") ? "🟡" : "🟢";
+  return u.startsWith("R") ? "🔴" : u.startsWith("O") ? "🟠" : u.startsWith("Y") ? "🟡" : "🟢";
 }
 
 /**
@@ -162,9 +173,8 @@ export function tecka(i) {
 */
 export function radekZavaznosti(i) {
   const u = String(i.zavaznost ?? "");
-  const barva = u.startsWith("R") ? "🔴" : u.startsWith("O") || u === "YO" ? "🟠" : u.startsWith("Y") ? "🟡" : "🟢";
-  const nazev = (NAZVY_UROVNI[u] ?? u).toLowerCase();
-  return `${barva} Závažnost: ${Z_DESETI[u] ?? "?"} z 10 · ${nazev}`;
+  const barva = u.startsWith("R") ? "🔴" : u.startsWith("O") ? "🟠" : u.startsWith("Y") ? "🟡" : "🟢";
+  return `${barva} Závažnost: ${zavaznostSlovy(u)}`;
 }
 
 export function zahlavi(i, ted = Date.now()) {
@@ -539,6 +549,35 @@ export function vyberMimoradne(fronta, zaznamy, stav) {
     .filter((x) => x.i && overeny(x.i));
 }
 
+/*
+  Oprava odeslané zprávy (25. 12. 2026). Do té doby se chyba opravila na webu
+  a kdo četl jen kanál, se to nedozvěděl. Oprava odchází tam, kam šla chybná
+  zpráva, jako odpověď na ni. Zapisuje ji člověk do
+  data/fronta/opravy-kanalu.json: { id, slug, bylo, plati }.
+
+  Když původní zpráva nikdy neodešla, neposílá se ani oprava: upozorňovat na
+  chybu, kterou nikdo neviděl, by jen mátlo.
+*/
+export function ctiOpravyKanalu(soubor = path.join(koren, "data", "fronta", "opravy-kanalu.json")) {
+  try { return JSON.parse(fs.readFileSync(soubor, "utf-8")); } catch { return []; }
+}
+export function vyberOpravy(fronta, zaznamy, stav) {
+  return (fronta ?? []).filter((o) => o?.id && o.bylo && o.plati && !(stav.opravy ?? {})[o.id]).flatMap((o) => {
+    const i = zaznamy.find((z) => z.slug === o.slug);
+    const puvodni = i && (stav.mimoradne?.[i.id] ?? stav.zaznamy?.[i.id]);
+    return puvodni && !puvodni.ticho ? [{ o, i, odpovedNa: puvodni.messageId ?? null }] : [];
+  });
+}
+export function sestavOpravu(o, i) {
+  return [
+    "✏️ <b>Oprava</b>",
+    `Napsali jsme: ${esc(o.bylo)}`,
+    `<b>Platí:</b> ${esc(o.plati)}`,
+    "",
+    `Opravený záznam: ${WEB}/incident/${i.slug}/`,
+  ].join("\n");
+}
+
 export function sestavMimoradnou(i) {
   const uredne = i.lidskyOvereno || i.overeni === "automaticke";
   // Mimořádná zpráva nese dvě doložená fakta: u výroku bývá podstata ve dvou větách.
@@ -585,7 +624,7 @@ export function sestavKratkouMimoradnou(i, nadpis, dalsi = [], ted = Date.now(),
       Další závažné zachycené (2. 10. 2026): jedna řádka na záznam se
       závažností a odkazem, ať nejde několik zpráv za sebou.
     */
-    ...(dalsi.length ? ["", "<b>Další:</b>", ...dalsi.map((d) => `${radekZavaznosti(d).split(" · ")[0]} · <a href="${WEB}/incident/${d.slug}/">${esc(zkrat(String(d.kratkyTitulek || d.titulek), 120))}</a>`)] : []),
+    ...(dalsi.length ? ["", "<b>Další:</b>", ...dalsi.map((d) => `${radekZavaznosti(d)} · <a href="${WEB}/incident/${d.slug}/">${esc(zkrat(String(d.kratkyTitulek || d.titulek), 120))}</a>`)] : []),
   ].join("\n");
 }
 
@@ -630,7 +669,7 @@ export function sestavSouhrn(polozky, { ted = Date.now(), limit = 3500, cast = n
   const zaznamy = razene.map((p) => p.i);
   const hlavicka = [`<b>CzechPatrol · ${cast === "rano" ? "ranní" : cast === "vecer" ? "večerní" : "denní"} přehled ${datumCz(new Date(ted).toISOString())}</b>`];
   const radky = razene.slice(0, MAX_TITULKU_V_PREHLEDU).map(({ i, aktualizace }) => {
-    const cislo = Z_DESETI[i.zavaznost] ? ` ${Z_DESETI[i.zavaznost]}/10 ·` : "";
+    const cislo = Z_DESETI[i.zavaznost] ? ` ${NAZVY_UROVNI[i.zavaznost].toLowerCase()} ·` : "";
     const titulek = esc(zkrat(String(i.kratkyTitulek || i.titulek), 110));
     return `${tecka(i)}${cislo} ${aktualizace ? "Aktualizace: " : ""}<a href="${WEB}/incident/${i.slug}/">${titulek}</a>`;
   });
@@ -790,7 +829,8 @@ export function ctiKandidaty() {
 export function ctiNavrhy() {
   const soubor = path.join(koren, "data", "navrhy.json");
   if (!fs.existsSync(soubor)) return [];
-  try { return JSON.parse(fs.readFileSync(soubor, "utf-8")); } catch { return []; }
+  /* Návrh, o kterém má rozhodnout člověk, do kanálu nesmí ani v přehledu dne. */
+  try { return JSON.parse(fs.readFileSync(soubor, "utf-8")).filter((n) => !n.cekaNaCloveka); } catch { return []; }
 }
 
 export function vyberSignaly(kandidati, stav, { ted = Date.now(), maxStari = 6 * 3_600_000 } = {}) {
@@ -1088,7 +1128,7 @@ const STUPNICE_SMERU = [
   { "běžný provoz": 0, sledujeme: 1, narušeno: 2 },
   { NE: 0, ANO: 1 },
   { neaktivní: 0, aktivováno: 1 },
-  { "Nízká": 0, "Mírně zvýšená": 1, "Střední": 2, "Zvýšená": 3, "Vysoká": 4, "Vážná": 5 },
+  { "Nízká": 0, "Mírně zvýšená": 1, "Zvýšená": 1, "Střední": 1, "Vysoká": 2, "Vážná": 3 },
 ];
 export function smerZmeny(text) {
   const m = String(text).trim().match(/^(.*?): (.+?) \u2192 (.+)$/u);
@@ -1141,7 +1181,7 @@ function radekNavrhu(n) {
   const uredni = (n.zdroje ?? []).filter((z) => z.primarni === true || z.typ === "primary").length;
   /* Datum události, ne zpracování — jinak by se týden stará věc četla jako dnešní. */
   const kdy = n.datumUdalosti ? `${datumCz(n.datumUdalosti)} · ` : "";
-  const zav = n.zavaznost && Z_DESETI[n.zavaznost] ? ` · závažnost ${Z_DESETI[n.zavaznost]} z 10` : "";
+  const zav = n.zavaznost && Z_DESETI[n.zavaznost] ? ` · závažnost ${NAZVY_UROVNI[n.zavaznost].toLowerCase()}` : "";
   const spektrum = radekSpektra(n.zdroje);
   return `• ${kdy}<a href="${WEB}/nepotvrzeno/${esc(n.id)}/">${esc(zkrat(n.kratkyTitulek || n.titulek, 110))}</a>${zav} · zdrojů ${(n.zdroje ?? []).length}${uredni ? `, z toho úřední ${uredni}` : ", bez úředního"}${spektrum ? `\n   ${spektrum}` : ""}`;
 }
@@ -1214,7 +1254,7 @@ export function sestavPrehledDne({ ted = Date.now(), cast = castDne(ted), zmeny 
   radky.push("✅ <b>Ověřené záznamy za 24 h</b>" + (overene.length ? "" : ": žádný"));
   for (const i of overene) {
     const kdy = i.datumUdalosti ? `${datumCz(i.datumUdalosti)} · ` : "";
-    const zav = Z_DESETI[i.zavaznost] ? ` · závažnost ${Z_DESETI[i.zavaznost]} z 10` : "";
+    const zav = Z_DESETI[i.zavaznost] ? ` · závažnost ${NAZVY_UROVNI[i.zavaznost].toLowerCase()}` : "";
     const spektrum = radekSpektra(i.zdroje);
     radky.push(`• ${kdy}<a href="${WEB}/incident/${esc(i.slug)}/">${esc(zkrat(i.kratkyTitulek || i.titulek, 110))}</a>${zav}${spektrum ? `\n   ${spektrum}` : ""}`);
   }
@@ -1549,7 +1589,7 @@ const LIMIT_MS = 20_000;
   kterou se hlásí výpadek sběru. Ověřit ji až ve chvíli, kdy výpadek nastane,
   je pozdě.
 */
-async function posliTelegram(text, { nahled = true, pokusu = 3, komu = "kanal" } = {}) {
+async function posliTelegram(text, { nahled = true, pokusu = 3, komu = "kanal", odpovedNa = null } = {}) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const kanal = komu === "spravce"
     ? process.env.SPRAVCE_CHAT
@@ -1563,7 +1603,7 @@ async function posliTelegram(text, { nahled = true, pokusu = 3, komu = "kanal" }
       r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ chat_id: kanal, text, parse_mode: "HTML", disable_web_page_preview: !nahled }),
+        body: JSON.stringify({ chat_id: kanal, text, parse_mode: "HTML", disable_web_page_preview: !nahled, ...(odpovedNa ? { reply_parameters: { message_id: odpovedNa, allow_sending_without_reply: true } } : {}) }),
         signal: AbortSignal.timeout(LIMIT_MS),
       });
     } catch (e) {
@@ -1704,9 +1744,9 @@ async function main() {
     po obnovení se neztratí žádný záznam. Zkouška správci a náhled
     (--nacisto) jdou dál — na nich se nový formát ladí.
   */
-  const pauza = pozastaveno();
+  const pauza = stop() ?? pozastaveno();
   if (pauza && !nacisto && !(test && arg.includes("--test-spravce"))) {
-    console.log(`[rozhlas] POZASTAVENO od ${pauza.od ?? "?"} (${pauza.duvod ?? "bez důvodu"}) — do kanálu se nic neposílá. Obnovení: smazat data/fronta/rozhlas-pozastaveno.json.`);
+    console.log(`[rozhlas] POZASTAVENO od ${pauza.od ?? "?"} (${pauza.duvod ?? "bez důvodu"}) — do kanálu se nic neposílá. Obnovení: smazat data/fronta/rozhlas-pozastaveno.json, u hlavního vypínače data/fronta/stop.json.`);
     return;
   }
 
@@ -1802,6 +1842,20 @@ async function main() {
       if (v.ok) await telefon(sestavVystrahu(vystraha), "hned", undefined, 10);
       if (v.ok) { stav.vystrahy[vystraha.klic] = { kdy: new Date(ted).toISOString(), messageId: v.messageId ?? null }; odeslano++; }
       else { selhalo++; console.log(`[rozhlas] výstraha neodešla: ${v.chyba}`); }
+    }
+  }
+
+  /* 0z. opravy dřívějších zpráv: kdo dostal chybu, má dostat i opravu, a to dřív než další novinky. */
+  if (rezim === "okamzite" && !prvniBeh) {
+    for (const { o, i, odpovedNa } of vyberOpravy(ctiOpravyKanalu(), zaznamy, stav)) {
+      if (!smiTed(zavaznostZaznamu(i), ted)) { noc(`oprava „${o.id}"`); continue; }
+      const text = sestavOpravu(o, i);
+      const v = await posli(text, { nahled: false, odpovedNa });
+      if (!v.ok && !v.nejisty) { selhalo++; console.log(`[rozhlas] oprava neodešla: ${v.chyba}`); continue; }
+      await telefon(text, "hned", undefined, zavaznostZaznamu(i));
+      stav.opravy ??= {};
+      stav.opravy[o.id] = { kdy: new Date(ted).toISOString(), slug: i.slug, messageId: v.messageId ?? null, ...(v.nejisty ? { nejisty: true } : {}) };
+      odeslano++;
     }
   }
 

@@ -1,3 +1,4 @@
+import { STAVY_CYKLU } from "@/lib/zivotni-cyklus";
 import Link from "next/link";
 import { Otazky } from "./otazky";
 import { RadaKTypu } from "./rada-k-typu";
@@ -6,7 +7,7 @@ import { otazkyUdalosti } from "@/lib/otazky";
 import { datumCasPraha, datumPraha } from "@/lib/cas";
 import { datumZdroje } from "@/lib/format";
 import { ATRIBUCE, PUVODCI, STAVY, TYPY_ZDROJU } from "@/lib/kategorie";
-import { JISTOTY, UROVNE, zDeseti } from "@/lib/skala";
+import { JISTOTY, stupenSlovy, UROVNE } from "@/lib/skala";
 import type { Incident, Oprava } from "@/lib/typy";
 import type { Zaznam } from "@/lib/agregace";
 import { Ikona, type NazevIkony } from "./ikony";
@@ -127,7 +128,7 @@ export function HlavickaDetailu({ i, vse, velka = false }: { i: Incident; vse: Z
             <Napoveda popis={<VykladUrovne uroven={i.zavaznost} />}>
               <span className="underline decoration-dotted underline-offset-4">{d.nazev}</span>
             </Napoveda>
-            <span className="ml-1.5 text-drobne font-normal text-tlum">{zDeseti(i.zavaznost)} z 10</span>
+            <span className="ml-1.5 text-drobne font-normal text-tlum">{stupenSlovy(i.zavaznost)}</span>
           </dd>
         </div>
         <div>
@@ -135,10 +136,16 @@ export function HlavickaDetailu({ i, vse, velka = false }: { i: Incident; vse: Z
           <dd>{JISTOTY[jistota].nazev}{jistota !== i.jistota && <span className="block text-drobne font-normal text-tlum">chybí odkaz na zdroj</span>}</dd>
         </div>
         <div>
-          <dt>Stav</dt>
+          {/* Vyšetřování a dopady jsou dvě věci: vyšetřuje se i to, co už nikoho neomezuje. */}
+          <dt>Vyšetřování</dt>
           <dd>{STAVY[i.stav]}</dd>
         </div>
       </dl>
+      {i.prubehVCesku && (
+        <p className="mt-2 max-w-none rounded-[16px] bg-plocha px-4 py-3.5 text-male leading-snug text-tlum">
+          <b className="font-bold text-inkoust">{STAVY_CYKLU[i.prubehVCesku.stav].nazev}.</b> {i.prubehVCesku.veta} <span className="whitespace-nowrap">Ověřeno {datumPraha(i.prubehVCesku.overeno)}.</span> <Link href="/metodika/#prubeh" className="odkaz">Co to znamená</Link>
+        </p>
+      )}
     </header>
   );
 }

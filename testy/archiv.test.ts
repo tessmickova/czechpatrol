@@ -70,9 +70,10 @@ describe("lidský popis změn", () => {
     expect(lidskaZmena("právní stav — valecny-stav: neověřeno → NE")).toBe("Válečný stav: neověřeno → NE");
     expect(lidskaZmena("NATO — clanek-4: neověřeno → NE")).toBe("NATO čl. 4 (konzultace): neověřeno → NE");
   });
-  it("věty, které už jsou lidské, nechá být", () => {
-    expect(lidskaZmena("celková úroveň: Střední → Vyšší")).toBe("Celková úroveň: Střední → Zvýšená");
-    expect(lidskaZmena("celková úroveň: Střední → Téměř oranžová")).toBe("Celková úroveň: Střední → Zvýšená");
+  it("změnu, která na dnešní stupnici není vidět, vynechá", () => {
+    expect(lidskaZmena("celková úroveň: Střední → Vyšší")).toBe("");
+    expect(lidskaZmena("celková úroveň: Střední → Téměř oranžová")).toBe("");
+    expect(lidskaZmena("celková úroveň: Střední → Vysoká")).toBe("Celková úroveň: Střední → Vysoká");
     expect(lidskaZmena("začátek archivu")).toBe("Začátek archivu");
   });
   it("v archivu nezůstává žádný surový klíč", () => {

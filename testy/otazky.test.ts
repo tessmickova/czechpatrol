@@ -20,7 +20,7 @@ describe("otázky, které zůstanou v hlavě", () => {
   });
   it("nikoho neposílá do fronty a vážnou událost v Česku nebagatelizuje", () => {
     const z = { kodZeme: "CZ", kategorie: ["infrastruktura"], stav: "probiha", zavaznost: "Y2" } as unknown as Incident;
-    expect(otazkyUdalosti({ ...z, sluzby: ["palivo", "banky"] }).slice(0, 2).map((o) => o.odpoved)).toEqual(["Ne.", "Ne."]);
+    expect(otazkyUdalosti({ ...z, sluzby: ["palivo", "banky"] }).slice(0, 2).map((o) => o.odpoved)).toEqual(["Ne.", "Hned nemusíte."]);
     expect(otazkyUdalosti({ ...z, zavaznost: "R1" }).at(-1)!.odpoved).not.toBe("Ne.");
   });
 });

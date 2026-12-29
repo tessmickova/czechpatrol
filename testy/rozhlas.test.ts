@@ -4,7 +4,7 @@ import path from "node:path";
 import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
 import { stojiRanniPrehled, sestavVyjasneni, vyberMimoradne, castDne, cestaZaznamu, jeCasPrehledu, sestavKratky, sestavPrazdnyPrehled, vyberKratky, vyberTip, jeCesky, palivoDoPrehledu, sestavPrehledDne, sluzbyDoPrehledu, vyberNavrhyDoPrehledu, zmenyStavuZaDen, klicovaVeta, legendaTecek, pocetZdroju, pruhTecek, PUVODCI, radekPokryti, jeArchivni, radekData, rozdelZpravu, sestavPalivo, sestavSouhrn, sestavPrehledZachycenych, sestavSignal, sestavTest, sestavVystrahu, sestavZdroje, sestavZmenuStavu, sestavZpravu, vyberDoPrehledu, vyberNove, vyberPalivo, vyberSignaly, vyberVystrahu, vyberZmenyStavu, zahlavi, sestavVaznyNavrh, vyberVazneNavrhy, smerZmeny, sestavMimoradnou, sestavKratkouMimoradnou, sestavTip, jeDen, smiTed, zavaznostZmeny, zavaznostZaznamu, NOC_OD_ZAVAZNOSTI } from "../nastroje/rozhlas.mjs";
 import { smerZmeny as smerZmenyWeb } from "../src/lib/smer";
-import { UROVNE, zDeseti } from "../src/lib/skala";
+import { UROVNE, stupenSlovy, zDeseti } from "../src/lib/skala";
 import { PUVODCI as PUVODCI_WEB } from "../src/lib/kategorie";
 import type { Uroven } from "../src/lib/typy";
 
@@ -32,7 +32,7 @@ describe("rozhlas", () => {
   it("zpráva má titulek, závažnost, odkaz na celý záznam a únik HTML", () => {
     const z = sestavZpravu(zaznam({}));
     // Nadpis nese datum v závorce; řádek „země · případ · datum" pod ním zanikl.
-    expect(z).toContain("🟠 Závažnost: 7 z 10 · vysoká\n<b>Titulek &lt;b&gt; (1. 9. 2026)</b>");
+    expect(z).toContain("🟠 Závažnost: vysoká (3. stupeň ze 4)\n<b>Titulek &lt;b&gt; (1. 9. 2026)</b>");
     expect(z).toContain("<b>Původce: zatím neurčen.</b>");
     expect(z).toContain("https://czechpatrol.cz/incident/x/");
   });
@@ -127,7 +127,7 @@ describe("rozhlas", () => {
   it("zpráva je členěná: puntík a krátký titulek, co se stalo, co nevíme, odkaz", () => {
     const z = sestavZpravu(zaznam({ kratkyTitulek: "Krátce", fakta: ["První fakt."], neznameho: ["Nevíme kdo."] }));
     const radky = z.split("\n");
-    expect(radky[0]).toBe("🟠 Závažnost: 7 z 10 · vysoká");
+    expect(radky[0]).toBe("🟠 Závažnost: vysoká (3. stupeň ze 4)");
     expect(radky[1]).toBe("<b>Krátce (1. 9. 2026)</b>");
     /*
       Třetí řádek zprávy už není „Německo · případ · 1. 9. 2026". Země stála
@@ -153,10 +153,10 @@ describe("rozhlas", () => {
     const { kusy, razene } = sestavSouhrn(polozky, { ted: new Date("2026-09-06T17:00:00Z").getTime() });
     expect(razene.map((x: { i: { id: string } }) => x.i.id)).toEqual(["b", "c", "a"]);
     expect(kusy).toHaveLength(1);
-    expect(kusy[0].startsWith("<b>CzechPatrol · denní přehled 6. 9. 2026</b>\n\n📋 7/10 · <a")).toBe(true);
-    expect(kusy[0]).toContain('📋 7/10 · <a href="https://czechpatrol.cz/incident/b/">ČR: opatření</a>');
-    expect(kusy[0]).toContain('🔴 9/10 · Aktualizace: <a href="https://czechpatrol.cz/incident/c/">Vážné</a>');
-    expect(kusy[0]).toContain('🟡 5/10 · <a href="https://czechpatrol.cz/incident/a/">Mírné</a>');
+    expect(kusy[0].startsWith("<b>CzechPatrol · denní přehled 6. 9. 2026</b>\n\n📋 vysoká · <a")).toBe(true);
+    expect(kusy[0]).toContain('📋 vysoká · <a href="https://czechpatrol.cz/incident/b/">ČR: opatření</a>');
+    expect(kusy[0]).toContain('🔴 vážná · Aktualizace: <a href="https://czechpatrol.cz/incident/c/">Vážné</a>');
+    expect(kusy[0]).toContain('🟡 střední · <a href="https://czechpatrol.cz/incident/a/">Mírné</a>');
     // Žádné rozepsané položky, fakta ani legenda.
     expect(kusy[0].split("\n").length).toBeLessThanOrEqual(8);
     expect(kusy[0]).not.toContain("Původce");
@@ -179,16 +179,16 @@ describe("rozhlas", () => {
     for (const k of kusy) expect(k.length).toBeLessThanOrEqual(4096);
   });
 
-  it("zpráva začíná puntíkem a závažností číslem; číslo je totéž co na webu", () => {
-    expect(zahlavi(zaznam({ zavaznost: "R3" }))).toBe("🔴 Závažnost: 10 z 10 · vážná");
-    expect(zahlavi(zaznam({ zavaznost: "G1" }))).toBe("🟢 Závažnost: 1 z 10 · nízká");
+  it("zpráva začíná puntíkem a stupněm závažnosti; slovo i stupeň jsou tytéž co na webu", () => {
+    expect(zahlavi(zaznam({ zavaznost: "R3" }))).toBe("🔴 Závažnost: vážná (4. stupeň ze 4)");
+    expect(zahlavi(zaznam({ zavaznost: "G1" }))).toBe("🟢 Závažnost: nízká (1. stupeň ze 4)");
     // Závažnost je na začátku i u opatření a prohlášení (1. 10. 2026).
-    expect(zahlavi(zaznam({ druh: "opatreni", puvodce: undefined }))).toBe("🟠 Závažnost: 7 z 10 · vysoká\n📋 Oficiální opatření");
-    expect(zahlavi(zaznam({ druh: "reakce", puvodce: undefined }))).toBe("🟠 Závažnost: 7 z 10 · vysoká\n💬 Prohlášení nebo reakce");
+    expect(zahlavi(zaznam({ druh: "opatreni", puvodce: undefined }))).toBe("🟠 Závažnost: vysoká (3. stupeň ze 4)\n📋 Oficiální opatření");
+    expect(zahlavi(zaznam({ druh: "reakce", puvodce: undefined }))).toBe("🟠 Závažnost: vysoká (3. stupeň ze 4)\n💬 Prohlášení nebo reakce");
     // Tabulka v rozhlas.mjs se nesmí rozejít se stupnicí webu.
     const kody = Object.keys(UROVNE) as Uroven[];
     for (const kod of kody) {
-      expect(zahlavi(zaznam({ zavaznost: kod }))).toContain(`Závažnost: ${zDeseti(kod)} z 10`);
+      expect(zahlavi(zaznam({ zavaznost: kod }))).toContain(`Závažnost: ${UROVNE[kod].nazev.toLowerCase()} (${stupenSlovy(kod)})`);
     }
     // Číslo s rostoucí úrovní nikdy neklesá a drží se v rozsahu 1–10.
     const cisla = [...kody].sort((a, b) => UROVNE[a].poradi - UROVNE[b].poradi).map((k) => zDeseti(k));
@@ -196,14 +196,14 @@ describe("rozhlas", () => {
     expect(Math.min(...cisla)).toBe(1);
     expect(Math.max(...cisla)).toBe(10);
   });
-  it("číslo závažnosti má v přehledu každý záznam", () => {
+  it("závažnost má v přehledu každý záznam", () => {
     const ted = new Date("2026-09-06T17:00:00Z").getTime();
     const { kusy } = sestavSouhrn([
       { i: zaznam({ id: "a", slug: "a", zavaznost: "R1" }), aktualizace: false },
       { i: zaznam({ id: "c", slug: "c", druh: "opatreni", puvodce: undefined }), aktualizace: false },
     ], { ted });
-    expect(kusy[0]).toContain("🔴 9/10 ·");
-    expect(kusy[0]).toMatch(/📋 7\/10 · <a /);
+    expect(kusy[0]).toContain("🔴 vážná ·");
+    expect(kusy[0]).toMatch(/📋 vysoká · <a /);
   });
 
   const zdroj = (n: Record<string, unknown>) => ({
@@ -795,7 +795,7 @@ describe("přehled dne — česky, dvakrát denně", () => {
     expect(text.split("Polsko: útok na rozvodnu").length).toBe(2);
     expect(text.indexOf("/nepotvrzeno/i-y/")).toBeGreaterThan(iNeov);
     expect(text).toContain("/incident/cz-1/");
-    expect(text).toContain("závažnost 8 z 10");
+    expect(text).toContain("závažnost vysoká");
   });
 
   it("návrh s jediným zdrojem do přehledu nejde", () => {
@@ -887,7 +887,7 @@ describe("mimořádná zpráva", () => {
   const i = zaznam({ druh: "reakce", puvodce: undefined, kodZeme: "RU", zeme: "Rusko", lidskyOvereno: false, overeni: "neovereno", fakta: ["První fakt.", "Druhý fakt."] });
   it("nese označení, upozornění na neověřenost a obě fakta", () => {
     const t = sestavMimoradnou(i);
-    expect(t.split("\n")[0]).toMatch(/^🟠 Závažnost: 7 z 10/);
+    expect(t.split("\n")[0]).toMatch(/^🟠 Závažnost: vysoká/);
     expect(t.split("\n")[1]).toContain("MIMOŘÁDNÁ ZPRÁVA");
     expect(t).toContain("Úředně neověřeno");
     expect(t).toContain("První fakt.");
@@ -1046,7 +1046,7 @@ describe("krátká mimořádná zpráva", () => {
     const { sestavKratkouMimoradnou } = await import("../nastroje/rozhlas.mjs");
     const i = zaznam({ druh: "reakce", puvodce: undefined, kodZeme: "RU", zeme: "Rusko", fakta: ["A.", "B.", "C."], neznameho: ["X.", "Y."] });
     const t = sestavKratkouMimoradnou(i, "Nadpis");
-    expect(t.split("\n")).toEqual(["🟠 Závažnost: 7 z 10 · vysoká", "❗ <b>Nadpis (1. 9. 2026)</b>", "• A.", "• B.", "<i>Y.</i>", "Pro Česko z toho neplyne žádné nové úřední opatření.", "Podrobnosti a zdroje: https://czechpatrol.cz/incident/x/"]);
+    expect(t.split("\n")).toEqual(["🟠 Závažnost: vysoká (3. stupeň ze 4)", "❗ <b>Nadpis (1. 9. 2026)</b>", "• A.", "• B.", "<i>Y.</i>", "Pro Česko z toho neplyne žádné nové úřední opatření.", "Podrobnosti a zdroje: https://czechpatrol.cz/incident/x/"]);
   });
 });
 
@@ -1068,7 +1068,7 @@ describe("krátká mimořádná s dalšími závažnými (2. 10. 2026)", () => {
     const i = zaznam({ druh: "reakce", puvodce: undefined, kodZeme: "UA", fakta: ["A."], neznameho: ["X."] });
     const d = zaznam({ slug: "dalsi", kratkyTitulek: "Další věc", zavaznost: "O1" });
     const t = sestavKratkouMimoradnou(i, "Nadpis", [d]);
-    expect(t).toContain('<b>Další:</b>\n🟠 Závažnost: 7 z 10 · <a href="https://czechpatrol.cz/incident/dalsi/">Další věc</a>');
+    expect(t).toContain('<b>Další:</b>\n🟠 Závažnost: vysoká (3. stupeň ze 4) · <a href="https://czechpatrol.cz/incident/dalsi/">Další věc</a>');
     expect(sestavKratkouMimoradnou(i, "Nadpis")).not.toContain("Další:");
   });
 });

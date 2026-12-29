@@ -48,7 +48,8 @@ const sucho = process.argv.includes("--sucho");
 
 const kandidati = cti("data/kandidati.json", []);
 const incidenty = cti("data/incidenty.json", []);
-const navrhy = cti("data/navrhy.json", []);
+/* Návrh, který čeká na člověka, na webu není; jeho zdroje proto zůstávají mezi zachycenými zprávami, jinak by událost do schválení zmizela úplně. */
+const navrhy = cti("data/navrhy.json", []).filter((n) => !n.cekaNaCloveka);
 const zadani = cti("data/fronta/pro-patrola.json", []);
 
 /*

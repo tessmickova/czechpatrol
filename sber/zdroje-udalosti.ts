@@ -161,12 +161,12 @@ const URADY: ZdrojUdalosti[] = [
   { klic: "eu-komise", nazev: "Evropská komise — presscorner", url: "https://ec.europa.eu/commission/presscorner/api/rss?language=en", jazyk: "en", primarni: true, typ: "primary" },
 
   /* Česko */
-  { klic: "policie-rss", nazev: "Policie ČR — aktuality", url: "https://www.policie.cz/", jazyk: "cs", primarni: true, typ: "primary" },
+  { klic: "policie-rss", nazev: "Policie ČR — aktuality", url: "https://policie.gov.cz/", jazyk: "cs", primarni: true, typ: "primary" },
   { klic: "nukib-rss", nazev: "NÚKIB — aktuality", url: "https://nukib.gov.cz/cs/infoservis/aktuality/", jazyk: "cs", primarni: true, typ: "primary" },
   { klic: "vlada-rss", nazev: "Vláda ČR — tiskové zprávy", url: "https://vlada.gov.cz/cz/media-centrum/tiskove-zpravy/", jazyk: "cs", primarni: true, typ: "primary" },
-  { klic: "mvcr", nazev: "Ministerstvo vnitra — tiskové zprávy", url: "https://www.mvcr.cz/", jazyk: "cs", primarni: true, typ: "primary" },
+  { klic: "mvcr", nazev: "Ministerstvo vnitra — tiskové zprávy", url: "https://mv.gov.cz/", jazyk: "cs", primarni: true, typ: "primary" },
   { klic: "bis", nazev: "BIS — aktuality", url: "https://www.bis.cz/aktuality/", jazyk: "cs", primarni: true, typ: "primary" },
-  { klic: "hzscr", nazev: "Hasičský záchranný sbor — zpravodajství", url: "https://www.hzscr.cz/", jazyk: "cs", primarni: true, typ: "primary" },
+  { klic: "hzscr", nazev: "Hasičský záchranný sbor — zpravodajství", url: "https://www.hzscr.gov.cz/", jazyk: "cs", primarni: true, typ: "primary" },
   /*
     Provozovatelé sítí. Výpadek přenosové soustavy nebo zásah do železnice
     oznamuje jejich správce dřív a přesněji než kdokoli jiný.
@@ -274,6 +274,20 @@ const REDAKCE: ZdrojUdalosti[] = [
     nedal (blokovaná síť), proto titulní stránka: sběr ji čte jako stránku.
   */
   { klic: "czdefence", nazev: "CZ Defence", url: "https://www.czdefence.cz/", jazyk: "cs", primarni: false, typ: "media" },
+  /* Od 29. 12. 2026, čitelnost ověřená během 52581913291: kdo hrozby v Evropě sleduje denně. Bez světových kanálů (GDACS, USNI), zaplavily by odmítnuté. */
+  { klic: "cert-eu", nazev: "CERT-EU — hrozby pro instituce EU", url: "https://cert.europa.eu/publications/threat-intelligence-rss", jazyk: "en", primarni: true, typ: "primary" },
+  { klic: "cert-pl", nazev: "CERT Polska", url: "https://cert.pl/en/rss.xml", jazyk: "en", primarni: true, typ: "primary" },
+  { klic: "iaea", nazev: "MAAE — jaderná bezpečnost", url: "https://www.iaea.org/feeds/topnews", jazyk: "en", primarni: true, typ: "primary" },
+  { klic: "easa", nazev: "EASA — bezpečnost létání", url: "https://www.easa.europa.eu/en/newsroom-and-events/news/feed.xml", jazyk: "en", primarni: true, typ: "primary" },
+  { klic: "euvsdisinfo", nazev: "EUvsDisinfo — dezinformace", url: "https://euvsdisinfo.eu/feed/", jazyk: "en", primarni: false, typ: "media" },
+  { klic: "bellingcat", nazev: "Bellingcat", url: "https://www.bellingcat.com/feed/", jazyk: "en", primarni: false, typ: "media" },
+  { klic: "insider", nazev: "The Insider (anglicky)", url: "https://theins.press/en/feed", jazyk: "en", primarni: false, typ: "media" },
+  { klic: "osw", nazev: "OSW — Centrum východních studií (Polsko)", url: "https://www.osw.waw.pl/en/rss.xml", jazyk: "en", primarni: false, typ: "media" },
+  { klic: "defence24", nazev: "Defence24 (Polsko)", url: "https://defence24.pl/_rss", jazyk: "pl", primarni: false, typ: "media" },
+  { klic: "the-record", nazev: "The Record — kyberbezpečnost", url: "https://therecord.media/feed/", jazyk: "en", primarni: false, typ: "media" },
+  { klic: "lupa", nazev: "Lupa.cz", url: "https://www.lupa.cz/rss/clanky/", jazyk: "cs", primarni: false, typ: "media" },
+  { klic: "hlidacipes", nazev: "HlídacíPes.org", url: "https://hlidacipes.org/feed/", jazyk: "cs", primarni: false, typ: "media" },
+  { klic: "zdopravy", nazev: "Zdopravy.cz", url: "https://zdopravy.cz/feed/", jazyk: "cs", primarni: false, typ: "media" },
   { klic: "bbc-europe", nazev: "BBC News — Europe", url: "https://feeds.bbci.co.uk/news/world/europe/rss.xml", jazyk: "en", primarni: false, typ: "media" },
   { klic: "dw-europe", nazev: "Deutsche Welle — Europe", url: "https://rss.dw.com/rdf/rss-en-eu", jazyk: "en", primarni: false, typ: "media" },
   { klic: "yle-en", nazev: "Yle News (Finsko)", url: "https://yle.fi/rss/t/18-205950/en", jazyk: "en", primarni: false, typ: "media" },

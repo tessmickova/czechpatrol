@@ -79,6 +79,30 @@ const OKNO_SKUPINY = 48 * 3_600_000;
 const SPOLECNYCH_KMENU = 3;
 
 /*
+  Sestřel přes jazyky (25. 12. 2026). Na úvodu stál tentýž objekt nad Finskem
+  dvakrát: jednou česky, jednou polsky jako naléhavá zpráva. Česká a polská
+  věta nesdílejí ani jedno slovo, takže je společná vzácná slova nespojí. Sestřel
+  je ale skutek, kterých v jedné zemi mimo válku nebývá víc za dva dny; stejná
+  země a stejný skutek proto stačí. Neplatí pro Ukrajinu, Rusko a Bělorusko
+  (tam jsou denně) a nepovedený sestřel sestřel není.
+*/
+const SESTREL = /sestrel|zostrel|zestrzel|shot down|shoots? down|shooting down|downed (?:a |an |the )?(?:drone|object|aircraft)|abgeschoss|abgefangen und zerstort|dobor[aâ]t|numus|notriek|alla tulis|ampui alas|ampuivat alas|skot ner|skutt ner/;
+const NESESTREL = /nepodaril|nesestrel|nezostrel|nie zestrzel|nie udalo|fail(?:ed|s) to|did not shoot|chtel sestrel|muze sestrel|smi sestrel|sestrelovat|zestrzeliwa|zostrelova/;
+const ZEME_VALKY = new Set(["UA", "RU", "BY"]);
+export function jeSestrel(titulek: string): boolean {
+  const t = bezDiakritiky(titulek).replace(/ł/g, "l");
+  return SESTREL.test(t) && !NESESTREL.test(t);
+}
+
+/*
+  Slova, která titulek přidává k faktu. „Nepřátelský dron“ psala jedna redakce,
+  ČTK, ČT24 i BBC „neznámý objekt“. Událost zastupuje střízlivý titulek, když je
+  z čeho vybrat; ostatní zůstávají v seznamu zdrojů.
+*/
+const ZESILUJE = /neprat|sok(?:uj|oval|uje)|masivn|desiv|drtiv|apokalyp|panik|chaos|peklo|na pokraji|treti svetov/;
+const jeVypjaty = (titulek: string) => ZESILUJE.test(bezDiakritiky(titulek));
+
+/*
   Tatáž událost chodí z několika redakcí (nouzové přistání u Varšavy 3. 11.
   2026: Seznam, iDNES, Novinky, SME, Rzeczpospolita). Ve sloupci má být
   jednou, s počtem zdrojů. Dvě zprávy patří k sobě, když jsou o téže zemi,
@@ -108,6 +132,11 @@ export function seskupSignaly<K extends ProSkupinu>(kandidati: readonly K[]): Sk
     if (a.kodZeme !== b.kodZeme || Math.abs(casZpravy(a) - casZpravy(b)) > OKNO_SKUPINY) return false;
     if (a.naliehave && b.naliehave && a.naliehave.druh === b.naliehave.druh) return true;
     if (ruznaZadrzeni(zadrzeniZpravy.get(a.id)!, zadrzeniZpravy.get(b.id)!)) return false;
+    if (a.kodZeme && !ZEME_VALKY.has(a.kodZeme) && jeSestrel(a.titulek) && jeSestrel(b.titulek)) {
+      /* Každá zpráva jmenuje jiné místo: to můžou být dva sestřely. */
+      const ja = jmenaTitulku(a.titulek), jb = jmenaTitulku(b.titulek);
+      if (!ja.size || !jb.size || [...ja].some((x) => jb.has(x))) return true;
+    }
     const moje = vzacne(a.id);
     let spolecne = 0;
     for (const x of vzacne(b.id)) if (moje.has(x)) spolecne += 1;
@@ -135,7 +164,8 @@ export function seskupSignaly<K extends ProSkupinu>(kandidati: readonly K[]): Sk
       řádek nezastupuje, když je z čeho vybrat — ani tehdy, když střízlivé zprávy
       ostatních redakcí síto za signál nepovažuje („vybuchl sklad“ proti „jaderný útok“).
     */
-    g.hlavni = g.polozky.find((p) => jeSignal(p) && !jePodezrela(p)) ?? g.polozky.find((p) => !jePodezrela(p) && g.polozky.some(jeSignal)) ?? g.polozky.find(jeSignal) ?? g.polozky[0];
+    /* Čtenář čte česky: naléhavá zpráva v cizím jazyce řádek zastupuje, jen když česká není. */
+    g.hlavni = g.polozky.find((p) => jeCesky(p.titulek) && jeSignal(p) && !jePodezrela(p) && !jeVypjaty(p.titulek)) ?? g.polozky.find((p) => jeSignal(p) && !jePodezrela(p)) ?? g.polozky.find((p) => !jePodezrela(p) && g.polozky.some(jeSignal)) ?? g.polozky.find(jeSignal) ?? g.polozky[0];
   }
   return skupiny.sort((a, b) => casZpravy(b.polozky[0]) - casZpravy(a.polozky[0]));
 }
@@ -242,7 +272,7 @@ const JMENA_POLITIKU = new Set(["putin", "zelen", "trump", "babis", "fiala", "pa
 const JMENA_ZEMI = new Set([
   "rusko", "ruska", "ruske", "rusky", "ruske", "russi", "ukraj", "polsk", "nemec", "nemci", "germa", "franc", "brita", "britsk", "ameri", "spoje",
   "cinsk", "china", "japon", "izrae", "turec", "litva", "litev", "lotys", "eston", "finsk", "slove", "madar", "rakou", "rumun", "molda", "belor",
-  "roman", "bulga", "bulha", "norsk", "norwe", "svede", "swede", "dansk", "denma", "danis", "spane", "itals", "itali", "recko", "greec",
+  "roman", "bulga", "bulha", "finla", "finov", "norsk", "norwe", "svede", "swede", "dansk", "denma", "danis", "spane", "itals", "itali", "recko", "greec",
   "russe", "dutch", "nizoz", "austr", "zelan", "ukrai", "polan", "polis", "serbi", "europ", "rusie", "rusia", "rusii",
 ]);
 const ZADRZENI = "zmařená sabotáž nebo zatčení";

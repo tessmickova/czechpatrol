@@ -22,9 +22,9 @@ jobs:
     # Tajemství jen v krocích, které je potřebují (30. 9. 2026, audit): na úrovni
     # úlohy by je viděly i instalační skripty cizích balíčků při `npm ci`.
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: "24"
           cache: npm
@@ -111,16 +111,18 @@ jobs:
 
       # Telegram musí vědět, kam posílat zprávy botovi.
       - name: Webhook Telegramu
-        if: ${{ env.TELEGRAM_BOT_TOKEN != '' && env.TELEGRAM_WEBHOOK_SECRET != '' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_WEBHOOK_SECRET: ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
           API_URL: ${{ vars.API_URL }}
         run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] || { echo "Bez tokenu robota, webhook nenastaven."; exit 0; }
+          # Bez vlastního tajemství se odvodí z tokenu, stejně jako v api/src/telegram.ts.
+          [ -n "$TELEGRAM_WEBHOOK_SECRET" ] || TELEGRAM_WEBHOOK_SECRET=$(printf '%s:webhook' "$TELEGRAM_BOT_TOKEN" | sha256sum | cut -d' ' -f1)
           # Vlastní doména, když odpovídá (30. 9. 2026); jinak dosavadní adresa.
           if curl -fsS -m 10 https://api.czechpatrol.cz/zdravi >/dev/null; then API_URL=https://api.czechpatrol.cz; fi
           [ -n "$API_URL" ] || { echo "Chybí proměnná API_URL, webhook nenastaven."; exit 0; }
           curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/setWebhook" \
             -H 'Content-Type: application/json' \
-            -d "{\"url\":\"${API_URL%/}/telegram/webhook\",\"secret_token\":\"${TELEGRAM_WEBHOOK_SECRET}\",\"allowed_updates\":[\"message\"]}" \
+            -d "{\"url\":\"${API_URL%/}/telegram/webhook\",\"secret_token\":\"${TELEGRAM_WEBHOOK_SECRET}\",\"allowed_updates\":[\"message\",\"callback_query\"]}" \
             | grep -q '"ok":true' && echo "Webhook nastaven." || echo "Webhook se nepodařilo nastavit."

@@ -78,6 +78,7 @@ function Podrobnosti({ r, id }: { r: Radek; id: string }) {
   return (
     <div id={id} className="space-y-2.5 pb-4 pt-1 text-male leading-relaxed text-tlum sm:pl-[58px]">
       {r.prelozeno && <p className="text-drobne text-tlum2">{vetaPrekladu(r.prelozeno.z)} Původně: <span lang={r.prelozeno.z}>„{r.prelozeno.puvodni}“</span></p>}
+      {r.popisCesky && <p>Původní titulek: <a href={r.kam} target="_blank" rel="nofollow noopener noreferrer" lang="mul" className="odkaz">{r.titulek}</a></p>}
       {r.cizojazycne && !r.prelozeno && <PoznamkaPrekladu />}
       {r.text && <p>{r.text}</p>}
       {r.naliehave && r.naliehavost && <p className="text-inkoust">Týká se: {r.naliehave}. Zatím neověřeno, nahoře zůstane do {datumPraha(r.naliehavost.platiDo)}.</p>}
@@ -144,7 +145,7 @@ export function RadekUdalosti({ r, ted, otevreno, prepni, trida = "" }: { r: Rad
             {stalo && <span className="whitespace-nowrap tabular-nums">{r.kodZeme && "· "}{stalo}</span>}
             {r.dopadCesko && <span className="whitespace-nowrap">· s dopadem v Česku</span>}
           </span>
-          <span className="block text-[18px] font-bold leading-[1.25] tracking-[-0.015em] text-inkoust [text-wrap:pretty] sm:text-[18px]">{r.prelozeno && <span className="font-normal text-tlum2">přeloženo: </span>}{r.titulek}</span>
+          <span className="block text-[18px] font-bold leading-[1.25] tracking-[-0.015em] text-inkoust [text-wrap:pretty] sm:text-[18px]">{r.prelozeno && <span className="font-normal text-tlum2">přeloženo: </span>}{r.popisCesky ?? r.titulek}</span>
           {/* Tečka patří k údaji před sebou, ať nezačíná řádek sama. */}
           <span className="mt-1 block text-drobne leading-snug text-tlum2">
             {doklad(r)}
