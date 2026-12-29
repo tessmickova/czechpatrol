@@ -223,7 +223,7 @@ jobs:
       # ---------------------------------------------------------------
       - name: Mezipaměť upozornění
         if: always()
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@v6
         with:
           path: .strazce/posledni.json
           key: strazce-${{ github.run_id }}
@@ -248,7 +248,7 @@ jobs:
 
       - name: Uložit mezipaměť upozornění
         if: always()
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@v6
         with:
           path: .strazce/posledni.json
           key: strazce-${{ github.run_id }}
