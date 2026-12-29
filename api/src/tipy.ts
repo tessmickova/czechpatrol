@@ -2,6 +2,7 @@ import { posliTelegram } from "./dorucovani";
 import { omez, vLimituCelkem } from "./limit";
 import { osobniUdajePovoleny } from "./osobni-udaje";
 import { ChybaHttp, json, ted, telo } from "./pomocne";
+import { desifruj, sifrovaniNastaveno, zasifruj } from "./sifrovani";
 import type { Env, Prihlaseny } from "./typy";
 
 /*
@@ -26,13 +27,15 @@ export async function prijmi(env: Env, req: Request): Promise<Response> {
   if (popis.length < 20) throw new ChybaHttp(400, "Popište prosím, co chybí — aspoň pár vět.");
   const ořež = (s: string | undefined, n: number) => (s ?? "").trim().slice(0, n) || null;
   // Hlášení samo o sobě osobní údaj není; kontakt k němu ano — bez provozovatele ho zahodíme.
-  const kontakt = osobniUdajePovoleny(env);
+  /* Kontakt se ukládá jen zašifrovaný; bez klíče se neuloží vůbec. */
+  const kontakt = osobniUdajePovoleny(env) && sifrovaniNastaveno(env);
+  const tajne = async (s: string | null) => (kontakt && s ? zasifruj(env, s) : null);
   const odkaz = ořež(t.odkaz, MAX.odkaz);
   if (odkaz && !/^https?:\/\//.test(odkaz)) throw new ChybaHttp(400, "Odkaz musí začínat http:// nebo https://.");
   // Celkový strop až po kontrolách — prázdné a robotí požadavky ho nevyčerpají.
   if (!(await vLimituCelkem(env, "tip", TIPU_ZA_DEN, 24 * 60))) throw new ChybaHttp(429, "Hlášení je teď hodně. Zkuste to prosím zítra.");
   await env.DB.prepare("INSERT INTO tipy (id, vytvoreno, popis, odkaz, jmeno, email, telefon) VALUES (?, ?, ?, ?, ?, ?, ?)")
-    .bind(crypto.randomUUID(), ted(), popis.slice(0, MAX.popis), odkaz, kontakt ? ořež(t.jmeno, MAX.jmeno) : null, kontakt ? ořež(t.email, MAX.email) : null, kontakt ? ořež(t.telefon, MAX.telefon) : null)
+    .bind(crypto.randomUUID(), ted(), popis.slice(0, MAX.popis), odkaz, await tajne(ořež(t.jmeno, MAX.jmeno)), await tajne(ořež(t.email, MAX.email)), await tajne(ořež(t.telefon, MAX.telefon)))
     .run();
   /*
     Upozornění správci do Telegramu (26. 9. 2026). Hlášení dřív jen leželo
@@ -68,8 +71,12 @@ export function zpravaOTipu(popis: string, odkaz: string | null): string {
 
 export async function seznam(env: Env, ucet: Prihlaseny): Promise<Response> {
   if (ucet.role !== "admin") throw new ChybaHttp(403, "Jen pro správce.");
-  const { results } = await env.DB.prepare("SELECT * FROM tipy ORDER BY vytvoreno DESC LIMIT 200").all();
-  return json({ tipy: results });
+  const { results } = await env.DB.prepare("SELECT * FROM tipy ORDER BY vytvoreno DESC LIMIT 200").all<Record<string, unknown>>();
+  const POLE = ["jmeno", "email", "telefon"];
+  const cti = async (x: unknown) => (typeof x === "string" && x.startsWith("v1.") ? desifruj(env, x).catch(() => "nejde přečíst") : x);
+  const tipy = await Promise.all(results.map(async (r) => ({ ...r, ...Object.fromEntries(await Promise.all(POLE.map(async (k) => [k, await cti(r[k])]))) })));
+  if (results.some((r) => POLE.some((k) => r[k]))) await env.DB.prepare("INSERT INTO audit (kdy, kdo, co, cil) VALUES (?, ?, 'čtení kontaktů u hlášení', 'tipy')").bind(ted(), ucet.id).run();
+  return json({ tipy });
 }
 
 export async function vyrid(env: Env, req: Request, ucet: Prihlaseny, id: string): Promise<Response> {

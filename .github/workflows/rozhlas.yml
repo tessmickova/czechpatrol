@@ -72,7 +72,7 @@ jobs:
       # Upozornění do telefonu (webová aplikace): stejné zprávy jako do kanálu, doručuje API.
       PUSH_API: ${{ vars.PUSH_API || 'https://api.czechpatrol.cz' }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: main
 

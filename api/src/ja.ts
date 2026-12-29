@@ -78,6 +78,11 @@ export async function ulozWhatsapp(env: Env, req: Request, ucet: Prihlaseny): Pr
  * už nejde.
  */
 export async function smazUcet(env: Env, ucet: Prihlaseny): Promise<Response> {
+  /* Bez správce by se znovu otevřelo zavedení prvního správce. */
+  if (ucet.role === "admin") {
+    const n = (await env.DB.prepare("SELECT COUNT(*) AS n FROM ucty WHERE role = 'admin'").first<{ n: number }>())?.n ?? 0;
+    if (n <= 1) throw new ChybaHttp(409, "Jste jediný správce. Nejdřív přidejte dalšího, pak účet půjde smazat.");
+  }
   const doklad = await env.DB.prepare("SELECT (SELECT COUNT(*) FROM platby WHERE ucet_id = ?) + (SELECT COUNT(*) FROM kredity WHERE ucet_id = ?) AS n").bind(ucet.id, ucet.id).first<{ n: number }>();
   if ((doklad?.n ?? 0) === 0) {
     await env.DB.prepare("DELETE FROM ucty WHERE id = ?").bind(ucet.id).run();

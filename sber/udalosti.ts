@@ -1302,7 +1302,8 @@ async function doplnModelem(nove: Kandidat[]): Promise<Kandidat[]> {
     for (const k of davka) {
       const v = podleId.get(k.id);
       if (!v) { vystup.push(k); continue; }
-      if (!v.relevantni) continue;
+      /* Model zprávu nezahazuje: text zdroje by ho k tomu mohl navést. Nechá se podle pravidel a rozhodne člověk (pravidlo č. 4a). */
+      if (!v.relevantni) { vystup.push(k); continue; }
       vystup.push({
         ...k,
         titulek: v.titulekCs || k.titulek,

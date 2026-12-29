@@ -149,7 +149,7 @@ export function radekData(i) {
   return `stalo se ${datumCz(udalost)} · vyšlo najevo ${datumCz(zjisteno)}`;
 }
 const vazne = (i) => /^[OR]/.test(i.zavaznost);
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export function tecka(i) {
   const d = druh(i);
