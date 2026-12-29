@@ -985,34 +985,6 @@ potvrzení.
 
 ---
 
-## O. Model hrozeb pro samotný CzechPatrol
-
-| Aktivum | Hrozba | Dopad | Opatření |
-|---|---|---|---|
-| Veřejná data na mapě | agregace jako mapa slabých míst (kde vypadává nejdéle, kde je jediný zdroj) | pomoc útočníkovi | veřejně jen okres/ORP; žádné pořadí „nejslabších“ okresů; žádná topologie; histogramy bez identifikace konkrétních uzlů (část 14) |
-| Ingest | otrávený zdroj (falešná stavová stránka, podvržené RSS) | falešný výpadek na mapě | registr s pevnými adresami, TLS, kontrola domény (`uredni-zdroj.mjs`), žádné automatické přidávání zdrojů, dva nezávislé zdroje pro „výpadek“ na mapě |
-| Ingest | DoS na zdroj naším sběrem | ztráta přístupu, právní problém | rate limit v registru, exponenciální zpomalení, User-Agent s kontaktem |
-| Worker/API | zneužití zápisových cest | poškození dat | token jen pro Actions, RBAC pro správce, audit log, validace vstupu (schéma), žádný volný SQL |
-| Databáze | únik | syrová data obsahují přesnější polohy než veřejné | oddělené role (ingest zapisuje, API jen čte agregáty), šifrování, EU region, zálohy s testem obnovy |
-| Repozitář | vložení tajemství, změna workflow | kompromitace celého toku | tajemství jen v GitHub/Cloudflare secrets (platí už dnes), branch protection na `main`, review změn workflow, dependency scanning (Dependabot), `npm audit` v CI |
-| Web | XSS z textů zdrojů | krádež tokenu účtu | CSP bez inline skriptů, escapování všech textů ze zdrojů, žádné HTML ze zdrojů |
-| Účty | passkey, obnovovací kód | převzetí účtu | existuje (viz `docs/PRAVNI-KONTROLA.md`); rate limit na pokusy |
-| Telegram/WhatsApp | falešná zpráva „od CzechPatrol“ | panika | každá zpráva nese větu „ne úřední varování“, kanál jen pro čtení, podpis běhu |
-| Reputace | mapa vypadá jako oficiální | zaměnitelnost s IZS | disclaimer v hlavičce každé stránky, žádné státní symboly, „Zdroj: NÚKIB“ textem |
-| Dostupnost | výpadek Cloudflare (sami ho sledujeme) | web nedostupný v krizi | statický export je i v repozitáři; postup ručního nasazení jinam v `docs/PROVOZ.md` (doplnit) |
-| Provoz | jediný správce | ztráta přístupu | dva správci, zálohy tajemství mimo repozitář |
-
-Kontrolní seznam ze zadání a stav: RBAC (existuje pro účty, rozšířit na
-data), audit log (existuje pro účty), secret management (existuje), rate
-limiting (API ano, doplnit pro veřejné cesty), WAF (Cloudflare, zapnout
-pravidla), API auth (token), validace vstupu (doplnit schémata), dependency
-scanning (doplnit Dependabot), CSP (doplnit v `_headers`), security headers
-(částečně v `_headers`, doplnit), backup (D1 Time Travel + měsíční export do R2, doplnit workflow), incident
-response (doplnit dokument), monitoring (Actions + Cloudflare observability;
-doplnit upozornění na selhání ingestu).
-
----
-
 ## P. GDPR checklist
 
 | Bod | Stav | Co udělat |

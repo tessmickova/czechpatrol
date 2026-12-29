@@ -7,7 +7,6 @@ oprava / akceptační test) jsou v přílohách v `docs/audit-2026-09-23/`:
 | Příloha | Oblast |
 |---|---|
 | `audit-1-stranky.md` | registr rout, texty, stavy funkcí, test pěti vteřin |
-| `audit-2-bezpecnost.md` | tajemství v historii, osobní údaje, API, sběr a otrávení dat, supply chain |
 | `audit-3-data.md` | taxonomie, klasifikace zdrojů, atribuce, zastaralá data, celková úroveň, LLM, opravy |
 | `audit-4-pravo-ucty.md` | Soukromí, Podmínky, provozovatel, účty, Premium, IZS, odběry, registr funkcí |
 | `audit-5-mobil-a11y.md` | 320–1280 px, WCAG 2.2, výkon, SEO a sdílení, offline, stavy selhání |
