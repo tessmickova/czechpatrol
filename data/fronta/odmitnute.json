@@ -1,5 +1,21 @@
 [
   {
+    "id": "k-1a449eaa35a5fb31",
+    "zachyceno": "2026-12-29T02:18:27.565Z",
+    "publikovano": "2026-12-29T02:03:17.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708018.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "tagesschau in 100 Sekunden",
+    "shrnuti": "tagesschau in 100 Sekunden",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-3225b7ac0f56f1b9",
     "zachyceno": "2026-12-29T02:03:31.783Z",
     "publikovano": "2026-12-29T01:52:48.000Z",
@@ -77,6 +93,24 @@
     "shrnuti": "Belgium's Foreign Ministry has voiced serious concern over the overnight military escalation in Cuba following U.S. strikes on military facilities in Havana, saying the attacks violate international law.",
     "duvod": "bez-skutku",
     "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-cfaecbef5f5bacf3",
+    "zachyceno": "2026-12-29T02:18:29.685Z",
+    "publikovano": "2026-12-29T01:07:51.000Z",
+    "zdroj": {
+      "nazev": "El Mundo (Španělsko)",
+      "url": "https://www.elmundo.es/internacional/2026/12/29/6b330667e85ecee00d8b45b1.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Estados Unidos destruye un dron marítimo iraní sospechoso de colocar minas en Ormuz",
+    "shrnuti": "Un avión militar estadounidense ha atacado la embarcación no tripulada con municiones de precisión Leer",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "drony"
+    ],
     "posouzeni": null
   },
   {
@@ -8135,40 +8169,6 @@
     "shrnuti": "Asumisoikeusjärjestelmä tarvitsee lakimuutosten lisäksi uusia koteja.",
     "duvod": "bez-skutku",
     "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-ac559e3d4e17e3d9",
-    "zachyceno": "2026-12-28T17:03:33.797Z",
-    "publikovano": "2026-12-28T16:45:00.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/onderzoek-geopend-naar-vrouw-die-250-000-euro-ontvreemde-van-91.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Onderzoek geopend naar vrouw die 250.000 euro ontvreemde van 91-jarige vrouw die ze begeleidde in Brussel",
-    "shrnuti": "Een vrouw wordt ervan verdacht bijna 250.000 euro te hebben ontfutseld van een 91-jarige dame die ze begeleidde in Brussel. De fraudesectie van de politie kon intussen iets minder dan de helft van het geld recupereren. Dat meldt de politiezone Brussel-Hoofdstad/Elsene.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-5b19cbeaf4f13690",
-    "zachyceno": "2026-12-28T17:03:32.103Z",
-    "publikovano": "2026-12-28T16:44:51.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-vymena-dalsich-700-zajatcu-mezi-ruskem-a-ukrajinou-se-uskutecni-30-prosince-40615794",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Výměna dalších 700 zajatců mezi Ruskem a Ukrajinou se uskuteční 30. prosince",
-    "shrnuti": "Další výměna po 700 válečných zajatcích mezi Ukrajinou a Ruskem se uskuteční 30. prosince. V pondělí o tom informoval předseda poslaneckého klubu ukrajinské vládnoucí strany Sluha národa Davyd Arachamija na síti Telegram.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
     "posouzeni": null
   }
 ]
