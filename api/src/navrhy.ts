@@ -127,14 +127,10 @@ export async function rozhodni(env: Env, req: Request, ucet: Prihlaseny, id: str
   jenSpravce(ucet);
   /* Brzda: rozhodnutí je běh workflow, ne dotaz do databáze. */
   await omez(env, req, "rozhodnuti", 30, 60);
-  const { repo, token } = nastaveni(env);
-
   const { akce, duvod, upravy } = await telo<{ akce?: string; duvod?: string; upravy?: Record<string, unknown> }>(req);
   if (akce !== "schval" && akce !== "znovu" && akce !== "zamitni") {
     throw new ChybaHttp(400, "Akce je schval, znovu, nebo zamitni.");
   }
-  /* Id jde do příkazu na běžci — pustí se jen tvar, který sem opravdu patří. */
-  if (!/^[\w.-]{1,80}$/.test(id)) throw new ChybaHttp(400, "Podivné id návrhu.");
 
   let upravyText = "";
   if (upravy && Object.keys(upravy).length) {
@@ -146,12 +142,26 @@ export async function rozhodni(env: Env, req: Request, ucet: Prihlaseny, id: str
     if (upravyText.length > MAX_UPRAVY) throw new ChybaHttp(400, "Úprav je příliš mnoho.");
   }
 
+  await odesliRozhodnuti(env, { id, akce, duvod: duvod ?? "", upravy: upravyText, kdo: ucet.id });
+
+  /*
+    Rozhodnutí je odeslané, ne hotové — workflow teprve poběží. Stránka to
+    musí říct stejně, aby se „odesláno" nečetlo jako „na webu".
+  */
+  return json({ ok: true, stav: "odeslano" }, 202);
+}
+
+/** Jediné místo, odkud rozhodnutí odchází: ze Správy i z tlačítka v Telegramu (api/src/schvaleni.ts). */
+export async function odesliRozhodnuti(env: Env, r: { id: string; akce: "schval" | "znovu" | "zamitni"; duvod: string; upravy: string; kdo: string }): Promise<void> {
+  const { repo, token } = nastaveni(env);
+  /* Id jde do příkazu na běžci — pustí se jen tvar, který sem opravdu patří. */
+  if (!/^[\w.-]{1,80}$/.test(r.id)) throw new ChybaHttp(400, "Podivné id návrhu.");
   const odpoved = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${WORKFLOW}/dispatches`, {
     method: "POST",
     headers: { ...hlavicky(token), "content-type": "application/json" },
     body: JSON.stringify({
       ref: "main",
-      inputs: { id, akce, duvod: (duvod ?? "").slice(0, 300), upravy: upravyText },
+      inputs: { id: r.id, akce: r.akce, duvod: r.duvod.slice(0, 300), upravy: r.upravy },
     }),
   });
 
@@ -163,14 +173,17 @@ export async function rozhodni(env: Env, req: Request, ucet: Prihlaseny, id: str
   }
 
   await env.DB.prepare("INSERT INTO audit (kdy, kdo, co, cil) VALUES (?, ?, ?, ?)")
-    .bind(ted(), ucet.id, `návrh ${akce}${upravyText ? " (upraveno)" : ""}`, id)
+    .bind(ted(), r.kdo, `návrh ${r.akce}${r.upravy ? " (upraveno)" : ""}`, r.id)
     .run();
+}
 
-  /*
-    Rozhodnutí je odeslané, ne hotové — workflow teprve poběží. Stránka to
-    musí říct stejně, aby se „odesláno" nečetlo jako „na webu".
-  */
-  return json({ ok: true, stav: "odeslano" }, 202);
+/** Návrh, jak teď leží v repozitáři; null, když už o něm někdo rozhodl. */
+export async function najdiNavrh(env: Env, id: string): Promise<Record<string, unknown> | null> {
+  const { repo, token } = nastaveni(env);
+  const o = await fetch(`https://api.github.com/repos/${repo}/contents/data/navrhy.json?ref=main`, { headers: { ...hlavicky(token), accept: "application/vnd.github.raw" } });
+  if (!o.ok) throw new ChybaHttp(502, `GitHub odpověděl ${o.status}.`);
+  const vse = (await o.json().catch(() => [])) as Record<string, unknown>[];
+  return (Array.isArray(vse) ? vse : []).find((n) => n.id === id) ?? null;
 }
 
 /*

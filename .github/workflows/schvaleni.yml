@@ -224,6 +224,28 @@ jobs:
           done
 
 
+      # Rozhodnout jde i z telefonu; člověk se musí dozvědět, že to nevyšlo.
+      - name: Říct správci, když rozhodnutí selhalo
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SPRAVCE_CHAT: ${{ vars.SPRAVCE_CHAT }}
+          NAVRH: ${{ inputs.id }}
+        run: node nastroje/upozorni-spravce.mjs "Rozhodnutí o návrhu $NAVRH se neprovedlo, na webu se nic nezměnilo. Otevřete ho ve Správě."
+
+  hotovo:
+    needs: [rozhodnout, nasadit]
+    if: inputs.akce == 'schval' && needs.nasadit.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Potvrdit zveřejnění
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SPRAVCE_CHAT: ${{ vars.SPRAVCE_CHAT }}
+        run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$SPRAVCE_CHAT" ] || exit 0
+          curl -sS -o /dev/null "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" -d "chat_id=${SPRAVCE_CHAT}" --data-urlencode "text=✅ Je to na webu: https://czechpatrol.cz/udalosti/" || true
+
   # Nasazení se volá přímo, ne přes push. Commit z workflow žádný další
   # workflow nespustí, takže by schválený záznam zůstal v repozitáři
   # a na web by se dostal až s nejbližší jinou změnou.

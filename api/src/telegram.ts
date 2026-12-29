@@ -1,20 +1,34 @@
 import { posliTelegram } from "./dorucovani";
-import { json, stejne } from "./pomocne";
+import { json, sha256, stejne } from "./pomocne";
+import { klepnuti, type Klepnuti } from "./schvaleni";
 import type { Env } from "./typy";
 
 /*
-  Webhook Telegramu. Bot umí dvě věci: /start <kód> propojí chat s účtem,
-  /stop ho odpojí. Nic jiného nečte a nikam neposílá.
+  Webhook Telegramu. Bot umí tři věci: /start <kód> propojí chat s účtem,
+  /stop ho odpojí a správci přijme tlačítko pod návrhem (schvaleni.ts).
 */
 
 interface Aktualizace {
+  callback_query?: Klepnuti;
   message?: { chat: { id: number }; text?: string };
+}
+
+/*
+  Tajemství webhooku se bez vlastního nastavení odvodí z tokenu robota
+  (29. 12. 2026). Samostatné nikdo nenastavil, takže robot od začátku nepřijal
+  jedinou odpověď. Stejný výpočet je v nasazeni-api.yml.
+*/
+export async function tajemstviWebhooku(env: Env): Promise<string | null> {
+  if (env.TELEGRAM_WEBHOOK_SECRET) return env.TELEGRAM_WEBHOOK_SECRET;
+  return env.TELEGRAM_BOT_TOKEN ? sha256(`${env.TELEGRAM_BOT_TOKEN}:webhook`) : null;
 }
 
 export async function webhook(env: Env, req: Request): Promise<Response> {
   const tajemstvi = req.headers.get("X-Telegram-Bot-Api-Secret-Token") ?? "";
-  if (!env.TELEGRAM_WEBHOOK_SECRET || !stejne(tajemstvi, env.TELEGRAM_WEBHOOK_SECRET)) return json({ chyba: "nepovoleno" }, 401);
+  const ocekavane = await tajemstviWebhooku(env);
+  if (!ocekavane || !stejne(tajemstvi, ocekavane)) return json({ chyba: "nepovoleno" }, 401);
   const u = (await req.json().catch(() => ({}))) as Aktualizace;
+  if (u.callback_query) { await klepnuti(env, u.callback_query); return json({ ok: true }); }
   const zprava = u.message;
   if (!zprava?.text) return json({ ok: true });
   const chat = String(zprava.chat.id);
@@ -48,11 +62,12 @@ export async function webhook(env: Env, req: Request): Promise<Response> {
 
 /** Zaregistruje webhook u Telegramu — volá se z nasazení. */
 export async function nastavWebhook(env: Env, url: string): Promise<Response> {
-  if (!env.TELEGRAM_BOT_TOKEN || !env.TELEGRAM_WEBHOOK_SECRET) return json({ chyba: "chybí token nebo tajemství" }, 503);
+  const tajemstvi = await tajemstviWebhooku(env);
+  if (!env.TELEGRAM_BOT_TOKEN || !tajemstvi) return json({ chyba: "chybí token nebo tajemství" }, 503);
   const r = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/setWebhook`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ url, secret_token: env.TELEGRAM_WEBHOOK_SECRET, allowed_updates: ["message"] }),
+    body: JSON.stringify({ url, secret_token: tajemstvi, allowed_updates: ["message", "callback_query"] }),
   });
   return json(await r.json());
 }

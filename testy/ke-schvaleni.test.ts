@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import { describe, expect, it } from "vitest";
 // @ts-expect-error — .mjs nástroj bez typů
-import { noveKeSchvaleni, zpravaSpravci } from "../nastroje/ke-schvaleni.mjs";
+import { coPoslat, klavesnice, pamet, zpravaSpravci } from "../nastroje/ke-schvaleni.mjs";
 // @ts-expect-error — .mjs nástroj bez typů
 import { ctiNavrhy } from "../nastroje/rozhlas.mjs";
 import { nepotvrzeneZaznamy } from "../src/lib/data";
@@ -11,10 +11,20 @@ import type { Radek, RadkyUdalosti } from "../src/lib/uvod/radky-typy";
 
 describe("návrh ke schválení", () => {
   const n = { id: "a", kratkyTitulek: "Zkouška", cekaNaCloveka: true };
-  it("ohlásí se jednou a řekne, že na webu není", () => {
-    expect(noveKeSchvaleni([n, { id: "b" }], [])).toEqual([n]);
-    expect(noveKeSchvaleni([n], ["a"])).toEqual([]);
-    expect(zpravaSpravci([n])).toContain("Na webu to zatím není");
+  it("ohlásí se hned, jednou se připomene a v noci mlčí", () => {
+    const kdy = "2026-12-29T09:00:00Z", po = (h: string) => Date.parse(`2026-12-29T${h}:00Z`);
+    expect(coPoslat([n, { id: "b" }], {})).toEqual([{ n, znovu: false }]);
+    expect(coPoslat([n], { a: { kdy } }, po("10:00"))).toEqual([]);
+    expect(coPoslat([n], { a: { kdy } }, po("12:30"))).toEqual([{ n, znovu: true }]);
+    expect(coPoslat([n], { a: { kdy } }, po("22:30"))).toEqual([]);
+    expect(coPoslat([n], { a: { kdy, pripomenuto: kdy } }, po("12:30"))).toEqual([]);
+    expect(coPoslat([n], pamet(["a"]), po("12:30"))).toEqual([{ n, znovu: false }]);
+    expect(zpravaSpravci(n).text).toContain("na webu to zatím není");
+  });
+  it("text, který se nevejde celý, nejde schválit naslepo", () => {
+    const z = zpravaSpravci({ ...n, titulek: "x", fakta: ["y".repeat(5000)] });
+    expect(z.cele).toBe(false);
+    expect(klavesnice(n, z.cele).inline_keyboard).toHaveLength(1);
   });
   it("sám se nezveřejní žádnou z obou cest", () => {
     const kod = fs.readFileSync("nastroje/spravce.mjs", "utf8");
