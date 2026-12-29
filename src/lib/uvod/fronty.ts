@@ -138,6 +138,9 @@ export const vOkneFront = (kdy: string, ted: number): boolean => {
   return t > ted - OKNO_FRONT_DNI * DEN && t <= ted + DEN;
 };
 
+/** Co je na mapě: posledních 14 dní a k tomu starší, co v Česku doloženě trvá. Jinak by mapa ukazovala mírnější stav než tabule vedle ní. */
+const jeNaMape = (u: UdalostFronty, ted: number): boolean => vOkneFront(u.kdy, ted) || (u.vCesku && trvaVCesku(u.prubeh, ted));
+
 /** Stav všech front k danému času. Fronta bez doložené události zůstává v seznamu: prázdno je taky odpověď. */
 export function stavFront(udalosti: readonly UdalostFronty[], ted: number): StavFronty[] {
   const platne = udalosti.filter((u) => vOkneFront(u.kdy, ted)).sort(podleVahy);
@@ -170,7 +173,7 @@ export function stavFront(udalosti: readonly UdalostFronty[], ted: number): Stav
  */
 export function zemeNaMape(udalosti: readonly UdalostFronty[], ted: number): ZemeNaMape[] {
   const mapa = new Map<string, ZemeNaMape>();
-  for (const u of udalosti.filter((x) => vOkneFront(x.kdy, ted)).sort(podleVahy)) {
+  for (const u of udalosti.filter((x) => jeNaMape(x, ted)).sort(podleVahy)) {
     for (const kod of new Set([u.misto ?? u.kodZeme, ...u.zasahlo.filter((k) => k !== u.kodZeme)])) {
       const z = mapa.get(kod) ?? { kod, bod: 0, pasmo: "zelena" as Pasmo, fronty: [], udalosti: 0 };
       if (zDeseti(u.uroven) > z.bod) { z.bod = zDeseti(u.uroven); z.pasmo = pasmoTabule(UROVNE[u.uroven].pasmo); }
@@ -238,9 +241,8 @@ export function nejvicVCesku(f: readonly StavFronty[]): StavFronty | null {
 }
 
 /**
- * Starší události, jejichž dopady v Česku doloženě trvají. Do míry ani na mapu
- * nevstupují (ta měří 14 dní), ale zamlčet je by bylo stejně špatně jako
- * ukazovat vyřešené.
+ * Starší události, jejichž dopady v Česku doloženě trvají. Zamlčet
+ * je by bylo stejně špatně jako ukazovat vyřešené.
  */
 export function pretrvavajici(udalosti: readonly UdalostFronty[], ted: number): UdalostFronty | null {
   return udalosti.filter((u) => u.vCesku && trvaVCesku(u.prubeh, ted)).sort(podleVahy)[0] ?? null;

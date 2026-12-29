@@ -18,7 +18,7 @@ import { odchylkySkupiny } from "../src/lib/odchylky";
 import { POKYNY, overenoSlovy } from "../src/lib/pokyny";
 import { jeSestrel, pocetZdroju, seskupSignaly } from "../src/lib/signaly";
 import type { PrubehVCesku, Uroven } from "../src/lib/typy";
-import { posledniVyresena, pretrvavajici, stavFront, type UdalostFronty } from "../src/lib/uvod/fronty";
+import { posledniVyresena, pretrvavajici, stavFront, zemeNaMape, type UdalostFronty } from "../src/lib/uvod/fronty";
 import type { PocasiNaTabuli } from "../src/lib/uvod/pocasi";
 import { verdikt } from "../src/lib/uvod/verdikt";
 import { LHUTA_OVERENI_DNI, stavCyklu } from "../src/lib/zivotni-cyklus";
@@ -101,6 +101,11 @@ describe("5. vážná událost se vyřešila", () => {
     const v = tabule([u("Kyberútok na Orlen: omezil velkoobchod", "R1", { prubeh: prubeh("vyreseno") }), u("Kyberútok na vnitro: doklady fungují", "Y2", { kdy: "2026-12-01T10:00:00Z", prubeh: prubeh("dopady") })]);
     expect(v.klic).toBe("trva");
     expect(v.nadpis).toContain("vnitro");
+  });
+  it("co v Česku trvá, drží i mapa, ať neukazuje mírnější stav než tabule", () => {
+    const stara = u("vnitro", "O1", { kdy: "2026-12-01T10:00:00Z", prubeh: prubeh("dopady") });
+    expect(zemeNaMape([stara], TED)[0]).toMatchObject({ kod: "CZ", pasmo: "oranzova" });
+    expect(zemeNaMape([{ ...stara, prubeh: undefined }], TED)).toEqual([]);
   });
   it(`„trvá“ po ${LHUTA_OVERENI_DNI} dnech bez ověření přestane platit`, () => {
     const i = { datumUdalosti: "2026-12-01T00:00:00Z", prubehVCesku: prubeh("probiha", { overeno: "2026-12-05T10:00:00Z" }) };
