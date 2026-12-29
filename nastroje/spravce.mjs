@@ -222,7 +222,7 @@ function schval(id) {
   }
 
   /* Schválení je právě ta lidská kontrola, kterou testy i kontrola dat vyžadují. */
-  const { kam: _kam, pripravil: _p, pripraveno: _k, ...zaznam } = z;
+  const { kam: _kam, pripravil: _p, pripraveno: _k, cekaNaCloveka: _c, ...zaznam } = z;
   zaznam.lidskyOvereno = true;
 
   if (kam === "overujeme") {
@@ -567,6 +567,8 @@ function maNedolozenaCisla(n) {
 }
 
 function dobreDolozeny(n) {
+  /* Připravené ke schválení ve Správě (29. 12. 2026): o něm rozhodne člověk, ani dva zdroje s úřadem ho nepustí samy. */
+  if (n.cekaNaCloveka) return false;
   const zdroje = n.zdroje ?? [];
   return (
     (n.kam ?? "zaznam") === "zaznam" &&
@@ -693,7 +695,7 @@ function zverejniNeoverene() {
   /* Aktualizace bez existujícího případu shodí kontrolu dat (25. 9. 2026) — zůstane ve frontě, dokud ji člověk nenaváže. */
   const slugy = new Set(inc.map((x) => x.slug));
   const { ven: kZverejneni, odlozene } = bezDuplicit(navrhy.filter((n) =>
-    (n.kam ?? "zaznam") === "zaznam" && !jiz.has(n.id) && (n.fakta ?? []).length > 0 &&
+    (n.kam ?? "zaznam") === "zaznam" && !n.cekaNaCloveka && !jiz.has(n.id) && (n.fakta ?? []).length > 0 &&
     dostRedakci(n.zdroje) && !(n.zdroje ?? []).some((z) => jeFalesnaRedakce(z)) && !maUredniZdroj(n.zdroje ?? []) && valecneRelevantni(n) &&
     privilegovanePokyny(textyZaznamu(n)).length === 0 && podvrzenePokyny(textyZaznamu(n)).length === 0 &&
     (n.druh !== "aktualizace" || slugy.has(n.navazujeNa)) && !maNedolozenaCisla(n)), inc);

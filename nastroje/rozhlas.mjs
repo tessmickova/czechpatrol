@@ -829,7 +829,8 @@ export function ctiKandidaty() {
 export function ctiNavrhy() {
   const soubor = path.join(koren, "data", "navrhy.json");
   if (!fs.existsSync(soubor)) return [];
-  try { return JSON.parse(fs.readFileSync(soubor, "utf-8")); } catch { return []; }
+  /* Návrh, o kterém má rozhodnout člověk, do kanálu nesmí ani v přehledu dne. */
+  try { return JSON.parse(fs.readFileSync(soubor, "utf-8")).filter((n) => !n.cekaNaCloveka); } catch { return []; }
 }
 
 export function vyberSignaly(kandidati, stav, { ted = Date.now(), maxStari = 6 * 3_600_000 } = {}) {

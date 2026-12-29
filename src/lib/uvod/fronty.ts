@@ -72,7 +72,7 @@ export interface UdalostFronty {
   vCesku: boolean;
   /** Všechny zasažené země včetně té, kde se to stalo. */
   zasahlo: string[];
-  /** Místo na mapě, když se neshoduje se zemí (Kaliningrad). Nikdy ne souřadnice. */
+  /** Místo na mapě, když se neshoduje se zemí (Kaliningrad, Černé moře). Nikdy ne souřadnice. */
   misto?: string;
   /** Jestli se Česka ještě dotýká (zivotni-cyklus.ts). Bez zápisu nevíme a neodhadujeme. */
   prubeh?: PrubehVCesku;

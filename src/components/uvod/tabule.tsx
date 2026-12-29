@@ -38,7 +38,7 @@ import s from "./tabule.module.css";
   část 11). Co je zmátlo, je v komentářích u toho, co to nahradilo.
 */
 /** Jméno vlevo od značky tam, kde by vpravo leželo přes jinou značku. */
-const JMENO_VLEVO = new Set(["KGD", "DE", "AT", "SI", "HR", "BA", "ME", "XK", "AL", "NO", "SE", "DK", "IT", "GB", "IE", "FR", "ES", "PT"]);
+const JMENO_VLEVO = new Set(["KGD", "XC", "DE", "AT", "SI", "HR", "BA", "ME", "XK", "AL", "NO", "SE", "DK", "IT", "GB", "IE", "FR", "ES", "PT"]);
 const vycet = (x: string[]) => (x.length <= 1 ? x.join("") : `${x.slice(0, -1).join(", ")} a ${x[x.length - 1]}`);
 
 /** Ke kdy je přehled. Stojí v rohu mapy. */
@@ -145,7 +145,7 @@ function Mapa({ mapa, udalosti, ted, vybrano, filtr: fronta, onVyber, fronty }: 
   const cesko = mapa.zeme.CZ?.znacka ?? [mapa.sirka / 2, mapa.vyska / 2];
   /* Výřez podle všech zasažených zemí, ne podle vybrané fronty: mapa se pod prstem nesmí přeskládat. */
   const vyrez = useMemo(() => {
-    const body = vse.map((z) => mapa.zeme[z.kod]?.znacka).filter((b): b is number[] => Boolean(b));
+    const body = [...vse, ...mapa.neoverene].map((z) => mapa.zeme[z.kod]?.znacka).filter((b): b is number[] => Boolean(b));
     const a = vyrezMapy(mapa, cesko, body, ROZLOZENI_TELEFON), b = vyrezMapy(mapa, cesko, body, ROZLOZENI_SIROKE);
     return { "--x1": a.x, "--y1": a.y, "--s1": a.s, "--v1": a.v, "--x2": b.x, "--y2": b.y, "--s2": b.s, "--v2": b.v } as CSSProperties;
   }, [mapa, vse, cesko]);
@@ -179,6 +179,18 @@ function Mapa({ mapa, udalosti, ted, vybrano, filtr: fronta, onVyber, fronty }: 
             <Ikona nazev={f.ikona} velikost={doma ? 24 : 17} tah={2} />
             <span aria-hidden className={`${s.jmeno} ${doma ? s.dole : JMENO_VLEVO.has(z.kod) ? s.vlevo : ""}`}>{doma ? <span><Vlajka kod="CZ" /> Česko</span> : <><Vlajka kod={z.kod} /> {nazevZeme(z.kod)}</>}</span>
           </button>
+        );
+      })}
+      {/* Píše se o tom, doložené to není: bez barvy závažnosti a se slovem, ať značka neplatí za potvrzení. */}
+      {mapa.neoverene.map((z) => {
+        const skryt = Boolean(fronta && fronta !== z.fronta);
+        const kam = z.kod.startsWith("X") ? "/udalosti/?tema=vody" : `/zeme/${z.kod.toLowerCase()}/`;
+        return (
+          <Link key={z.kod} href={kam} tabIndex={skryt ? -1 : undefined} aria-hidden={skryt || undefined} data-mereni={`Mapa: neověřené ${z.kod}`} aria-label={`${nazevZeme(z.kod)}: neověřené zprávy, ${popis(z.fronta).nazev.toLowerCase()}`}
+            className={`${s.znacka} ${s.bezUdalosti} ${s.neovereno} ${skryt ? s.mimo : ""}`} style={bodCss(mapa.zeme[z.kod].znacka!)}>
+            <Ikona nazev={popis(z.fronta).ikona} velikost={17} tah={2} />
+            <span aria-hidden className={`${s.jmeno} ${JMENO_VLEVO.has(z.kod) ? s.vlevo : ""}`}><Vlajka kod={z.kod} /> {nazevZeme(z.kod)}<small>neověřeno</small></span>
+          </Link>
         );
       })}
     </div>
@@ -368,7 +380,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy }:
           {nove > 0 && <a href="#udalosti" onClick={() => onNove("den")} data-mereni="Mapa: nové události" className={s.novych}><span className={s.pocetVRadku}>{nove}</span>{slovoNovych(nove)} za 24 hodin<Ikona nazev="dolu" velikost={12} tah={2.4} trida="shrink-0 text-tlum" /></a>}
           <div className={s.mapa}>
             <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} filtr={filtr} onVyber={vyber} fronty={fronty} />
-            <p className={`${s.cas} pointer-events-none absolute left-3.5 top-1 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:left-auto sm:right-14 sm:top-auto`}>{aktualizovano}</p>
+            <p className={`${s.cas} pointer-events-none absolute left-3.5 top-1 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:top-auto`}>{aktualizovano}</p>
             <div className="absolute bottom-0 right-0 z-[4] sm:bottom-1.5 sm:right-1.5"><PauzaPohybu /></div>
           </div>
           <FiltrMapy fronty={fronty} filtr={filtr} onFiltr={(k) => { setFiltr(k); setVybrano(null); }} onDetail={vyber} prazdno={prazdno} />

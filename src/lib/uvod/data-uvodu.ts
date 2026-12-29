@@ -5,6 +5,8 @@ import { incidenty, nato, pravniStav, provoz } from "../data";
 import { aktivniVypadek } from "../vypadky-uradu";
 import type { NatoPolozka, PravniPolozka, Zdroj } from "../typy";
 import { KONFIGURACE_CERSTVOSTI, snimekPrehledu } from "../prehled/data";
+import { morePodleTextu, neovereneNaMape, type NeoverenaZnacka } from "./mapa-neoverene";
+import type { RadkyUdalosti } from "./radky-typy";
 import { frontyUdalosti, vOkneFront, zemeNaMape, type UdalostFronty } from "./fronty";
 import mapaEvropy from "./mapa-evropy.json";
 import type { VstupyPrehledu } from "./klient";
@@ -120,23 +122,28 @@ export function udalostiFront(ted: number): UdalostFronty[] {
         ...(i.prubehVCesku ? { prubeh: i.prubehVCesku } : {}),
         zasahlo: [...new Set([i.kodZeme, ...zasahlo])],
         ...(i.kodZeme === "RU" && /kaliningrad/i.test(i.zeme) ? { misto: "KGD" } : {}),
+        /* Lodě zasažené v Černém moři nejsou událost na území země, která je hlásí. */
+        ...(moreUdalosti(i) ? { misto: moreUdalosti(i)! } : {}),
         ...(i.kodZeme !== "CZ" && zasahlo.includes("CZ") ? { dopad: i.fakta.find((f) => /^V Česku\b/.test(f)) } : {}),
       };
     })
     .filter((u) => u.fronty.length > 0);
 }
 
-export interface MapaUvodu { sirka: number; vyska: number; zeme: Record<string, { d?: string; znacka?: number[] }> }
+const moreUdalosti = (i: { titulek: string; zeme: string }) => morePodleTextu(`${i.titulek} ${i.zeme}`);
+
+export interface MapaUvodu { sirka: number; vyska: number; zeme: Record<string, { d?: string; znacka?: number[] }>; neoverene: NeoverenaZnacka[] }
 
 /**
  * Z mapy jen země, které mají co rozsvítit; podklad je samostatný obrázek
  * (public/mapa-evropy.svg). Ukrajina jde vždycky: je na ní válka, a i když
  * v okně nemáme její událost, prázdná mapa vedle Česka by to zamlčela.
  */
-export function mapaUvodu(udalosti: readonly UdalostFronty[]): MapaUvodu {
+export function mapaUvodu(udalosti: readonly UdalostFronty[], radky: RadkyUdalosti, ted: number): MapaUvodu {
   const vse = { ...mapaEvropy.zeme, ...mapaEvropy.mista } as Record<string, { d?: string; znacka?: number[] }>;
-  const kody = new Set(["CZ", "UA", "VALKA", ...zemeNaMape(udalosti, Date.now()).map((z) => z.kod)]);
-  return { sirka: mapaEvropy.sirka, vyska: mapaEvropy.vyska, zeme: Object.fromEntries([...kody].filter((k) => vse[k]).map((k) => [k, vse[k]])) };
+  const kody = new Set(["CZ", "UA", "VALKA", ...zemeNaMape(udalosti, ted).map((z) => z.kod)]);
+  const neoverene = neovereneNaMape(radky, kody, (k) => Boolean(vse[k]?.znacka), ted);
+  return { sirka: mapaEvropy.sirka, vyska: mapaEvropy.vyska, zeme: { ...Object.fromEntries([...kody].filter((k) => vse[k]).map((k) => [k, vse[k]])), ...Object.fromEntries(neoverene.map((n) => [n.kod, { znacka: vse[n.kod].znacka }])) }, neoverene };
 }
 
 /** Všechno, co potřebuje usePrehledDne: úvod i postranní sloupec ostatních stránek. */

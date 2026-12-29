@@ -27,6 +27,7 @@ export default function Prehled() {
     .filter((k) => ted - Date.parse(k.odhaleno) <= OKNO_MANIPULACE && k.kodyZemi.includes("CZ"))
     .sort((a, b) => b.odhaleno.localeCompare(a.odhaleno))[0];
   const fronty = udalostiFront(ted);
+  const udalosti = udalostiUvodu(ted);
   const stav = celkovyStav();
   /* Podklad mapy je v CSS; bez předběžného stažení by ho prohlížeč objevil až po stylech. */
   preload("/mapa-evropy.svg", { as: "image" });
@@ -34,11 +35,11 @@ export default function Prehled() {
     <Uvod
       prehled={vstupyPrehledu(ted)}
       fronty={fronty}
-      mapa={mapaUvodu(fronty)}
+      mapa={mapaUvodu(fronty, udalosti, ted)}
       /* Málo ověřených případů: prázdná tabule pak nesmí tvrdit klid. */
       nestanoveno={stav.uroven === null}
       mimoradny={stav.mimoradny ?? null}
-      udalosti={udalostiUvodu(ted)}
+      udalosti={udalosti}
       internet={souhrnInternetu(ted)}
       priprava={pripravitTed(ted)}
       veciDoma={seznamy().reduce((n, x) => n + x.polozky.length, 0)}

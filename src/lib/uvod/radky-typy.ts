@@ -103,8 +103,8 @@ export interface RadkyUdalosti {
   dalsich: number;
 }
 
-/** Stalo se v Česku, nebo to záznam výslovně nese v kategoriích. Zmínka v textu nestačí. */
-export const tykaSeCeska = (r: Radek): boolean => r.kodZeme === "CZ" || r.klice.includes("cr");
+/** Stalo se v Česku, nebo to výslovně nese záznam. U zachycené zprávy kategorie nestačí: „cr“ dostane i od zmínky o Česku a mezi českými pak stála reakce Kubánců (29. 12. 2026). */
+export const tykaSeCeska = (r: Radek): boolean => r.kodZeme === "CZ" || (r.klice.includes("cr") && r.stitek !== "zachyceno" && r.stitek !== "naléhavé");
 
 /** Patří řádek mezi to, co má člověk vidět bez hledání? */
 export const jeDulezity = (r: Radek): boolean => Boolean(r.naliehavost) || r.dulezitost?.uroven === "klicove" || r.dulezitost?.uroven === "dulezite";

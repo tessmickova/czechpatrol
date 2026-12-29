@@ -750,6 +750,8 @@ const ZEME: { kod: string; nazev: string; slova: string[]; presna?: string[] }[]
     celé „usa“ — anglické „us“ je zájmeno.
   */
   { kod: "US", nazev: "USA", slova: ["spojene staty", "spojenych statu", "spojenych statech", "americk", "united states", "washington", "pentagon"], presna: ["usa"] },
+  /* Kuba (29. 12. 2026): zprávy o útoku na Havanu nesly vlajku USA i Česka, protože Kuba v seznamu chyběla. */
+  { kod: "CU", nazev: "Kuba", slova: ["cuba", "cuban", "kuba", "kube", "kubu", "kuby", "kuban", "havan"] },
   { kod: "EU", nazev: "EU", slova: ["european union", "european commission", "evropska unie", "evropska komise"], presna: ["eu"] },
 ];
 
@@ -830,7 +832,9 @@ const MIMO_EVROPSKA_FRONTA = new Set(["RU", "UA", "BY"]);
 */
 export function zemeZTitulku(titulek: string): { kod: string; nazev: string } | null {
   const tt = normalizuj(titulek);
-  const v = ZEME.filter((z) => !MIMO_EVROPSKA_FRONTA.has(z.kod)).map((z) => ({ z, i: kdeZeme(tt, z) })).filter((x) => x.i >= 0).sort((a, b) => a.i - b.i)[0];
+  const vse = ZEME.filter((z) => !MIMO_EVROPSKA_FRONTA.has(z.kod)).map((z) => ({ z, i: kdeZeme(tt, z) })).filter((x) => x.i >= 0).sort((a, b) => a.i - b.i);
+  /* Vlajka je země, kde se to stalo: „útok USA na Kubu“ i „Macron o útoku na Kubu“ se stal na Kubě. */
+  const v = vse.find((x) => x.z.kod === "CU") ?? vse[0];
   return v ? { kod: v.z.kod, nazev: v.z.nazev } : null;
 }
 

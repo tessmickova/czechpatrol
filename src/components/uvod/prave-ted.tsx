@@ -22,7 +22,7 @@ import s from "./tabule.module.css";
 function MiniMapa({ mapa, udalosti, ted, trida }: { mapa: MapaUvodu; udalosti: UdalostFronty[]; ted: number; trida: string }) {
   const { zeme, vyrez } = useMemo(() => {
     const zeme = zemeNaMape(udalosti, ted).flatMap((z) => (mapa.zeme[z.kod]?.znacka ? [{ ...z, misto: mapa.zeme[z.kod].znacka! }] : []));
-    const v = vyrezMapy(mapa, mapa.zeme.CZ?.znacka ?? [mapa.sirka / 2, mapa.vyska / 2], zeme.map((z) => z.misto), ROZLOZENI_TELEFON);
+    const v = vyrezMapy(mapa, mapa.zeme.CZ?.znacka ?? [mapa.sirka / 2, mapa.vyska / 2], [...zeme.map((z) => z.misto), ...mapa.neoverene.map((n) => mapa.zeme[n.kod].znacka!)], ROZLOZENI_TELEFON);
     return { zeme, vyrez: { "--x1": v.x, "--y1": v.y, "--s1": v.s, "--v1": v.v } as CSSProperties };
   }, [mapa, udalosti, ted]);
   return (
