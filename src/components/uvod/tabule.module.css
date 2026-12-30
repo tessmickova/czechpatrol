@@ -145,6 +145,12 @@
 .situace { min-height: 90px; }
 .situace[aria-pressed="true"] { --pod: var(--color-inkoust); --pikto: #c1272d; color: var(--color-papir); }
 :root[data-motiv="svetly"] .situace[aria-pressed="true"] { --pikto: #f0565d; }
+/* Zmenšené situace: na telefonu dvě řady do strany, na počítači všechny v jedné. */
+.situaceKratce { display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, 1fr); grid-auto-columns: 98px; gap: 8px; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+.situaceKratce::-webkit-scrollbar { display: none; }
+@media (min-width: 640px) { .situaceKratce { grid-auto-flow: row; grid-template-rows: none; grid-template-columns: repeat(6, minmax(0, 1fr)); margin-inline: 0; padding-inline: 0; overflow: visible; } }
+@media (min-width: 1024px) { .situaceKratce { grid-template-columns: repeat(12, minmax(0, 1fr)); } }
+.situace.mala { min-height: 84px; padding: 9px 4px; gap: 6px; }
 .zasoba { min-height: 132px; padding-top: 22px; }
 .zasoba[aria-pressed="true"] { --pikto: var(--color-klid); box-shadow: inset 0 0 0 2.5px var(--color-klid); }
 .fajfka { position: absolute; right: 12px; top: 12px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--color-linka); color: #fff; }

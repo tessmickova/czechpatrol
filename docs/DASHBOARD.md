@@ -1,7 +1,7 @@
 # Úvod jako tabule stavů
 
 > **30. 12. 2026:** místo jednoho velkého verdiktu jsou vedle mapy tři hlavní události a nadpis
-> „Váš osobní přehled místo paniky“. Hned pod mapou jsou další události a služby, pokyny až po nich.
+> „Váš osobní přehled místo paniky“. Pod mapou je zmenšené Co dělat, kroky se rozbalí po klepnutí, a hned za ním události a služby.
 > Počasí je jen v dlaždici nahoře. Kde se části níž liší, platí tohle.
 
 Jak má úvodní stránka vypadat, co na ní musí být vidět za vteřinu, odkud bere

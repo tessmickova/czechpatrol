@@ -492,7 +492,7 @@ během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka.
 úvod změníš, přečti si tam části 1, 3 a 4. V kostce:
 
 - **pořadí úvodu** (30. 12. 2026): dlaždice s cestou k pokynům, vedle mapy tři hlavní
-  události, pod nimi další události se službami, potom Co dělat, když se něco stane.
+  události, pod nimi zmenšené Co dělat (kroky po klepnutí) a hned další události se službami.
   Kroky jsou jen podle úřadů a s odkazem (`src/lib/pokyny.ts`). Počasí má jediné místo:
   dlaždici nahoře (`src/components/uvod/pocasi.tsx`),
 - **web nikomu nenařizuje** (24. 12. 2026, provozovatelka: lidé chtějí úřední

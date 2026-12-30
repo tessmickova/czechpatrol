@@ -24,7 +24,7 @@ import { OdMinula, useMinule } from "./od-minula";
 import { VelkeKarty } from "./velke-karty";
 import { PartnerskyProstor } from "../partnersky-prostor";
 import { KamDal } from "./kam-dal";
-import { CoDelat } from "./co-delat";
+import { CoDelat, CoDelatKratce } from "./co-delat";
 import { BoxPodvodu, type ManipulaceVstup } from "./podvody";
 import { Priprava } from "./priprava";
 import { StavCeska } from "./stav-ceska";
@@ -35,7 +35,7 @@ import { BoxUdalosti } from "./udalosti";
   Úvod jako přehled pro každého v Česku (22. 12. 2026, docs/DASHBOARD.md).
 
   Pořadí od 30. 12. 2026 (provozovatelka): mapa a tři hlavní události, pod nimi
-  seznam událostí se službami a pak co dělat. Kdo přijde v nouzi, má nahoře
+  zmenšené Co dělat a hned za ním seznam událostí se službami. Kdo přijde v nouzi, má nahoře
   červené tlačítko k pokynům; při mimořádném signálu jdou pokyny první samy.
   Nad vším stojí jen pruhy: starý přehled a vyhlášené opatření.
 
@@ -105,7 +105,7 @@ export function Uvod(p: PropsUvodu) {
   const nove = stari.stare ? 0 : novychUdalosti(p.udalosti, ted);
   const zpravy = hlavniZpravy(p.udalosti, 3);
   const mimoradne = Boolean(p.mimoradny && ted <= new Date(p.mimoradny.platiDo).getTime());
-  const pokyny = <CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} dalsi={<DalsiDlazdice onNove={setVyberNovych} ted={ted} nove={nove} dulezite={stari.stare ? 0 : novychUdalosti(p.udalosti, ted, true)} sluzby={hlaseni} mapa={p.mapa} udalosti={p.fronty} />} />;
+  const pokyny = mimoradne && <CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} dalsi={<DalsiDlazdice onNove={setVyberNovych} ted={ted} nove={nove} dulezite={stari.stare ? 0 : novychUdalosti(p.udalosti, ted, true)} sluzby={hlaseni} mapa={p.mapa} udalosti={p.fronty} />} />;
   const odMinula = <OdMinula radky={p.udalosti} ted={ted} stare={stari.stare} minule={minule} onNove={setVyberNovych} />;
   return (
     <div className="mx-auto max-w-[1280px] px-4 pb-4 pt-2.5 sm:px-6 sm:pt-5">
@@ -113,7 +113,7 @@ export function Uvod(p: PropsUvodu) {
 
       <Pruhy d={d} stari={stari} mimoradny={p.mimoradny} />
       {/* Běžný den je první dění; když platí mimořádný signál, jdou první pokyny. */}
-      {mimoradne && <div className="mb-14 sm:mb-[88px]">{pokyny}</div>}
+      {pokyny && <div className="mb-14 sm:mb-[88px]">{pokyny}</div>}
       {/*
         Tři mezery a žádná jiná (24. 12. 2026, provozovatelka: „větší odsazení,
         když je sloupec či řádek za celou sekcí, stejně vyvážené“):
@@ -121,21 +121,23 @@ export function Uvod(p: PropsUvodu) {
         mezi částmi. Sloupec vedle celé části má 32/64 px.
       */}
       <div className="space-y-14 sm:space-y-[88px]">
+        <div className="space-y-8 sm:space-y-10">
         <Tabule nove={nove} onNove={setVyberNovych} zpravy={zpravy} d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari}
           nadpis="Váš osobní přehled místo paniky"
           podnadpis={<>Soukromý web, ne státní. <Link href="/o-projektu/" data-mereni="Úvod: jak web vzniká" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Jak vzniká</Link></>} />
-        {/* Pořadí od 30. 12. 2026 (provozovatelka): události a služby hned pod mapou, teprve pak co dělat. */}
+        {/* Pořadí od 30. 12. 2026 (provozovatelka): mapa, zmenšené Co dělat, hned za ním události a služby. */}
+        {!mimoradne && <CoDelatKratce kraj={d.klicKraje} onKraj={d.vyberKraj} />}
+        </div>
         <div>
           <div className="grid items-start gap-14 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-16">
             <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} nahore={zpravy} novych={nove} onNove={setVyberNovych} nove={vyberNovych && { nazev: NAZEV_NOVYCH[vyberNovych], radky: radkyNovych(p.udalosti, vyberNovych, ted, minule) }} />
               {p.souhrn.veta && <p className="mt-8 max-w-[90ch] text-male leading-relaxed text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
-          <div className="mt-8">{odMinula}</div>
+              <div className="mt-8">{odMinula}</div>
             </div>
             <div className="min-w-0 space-y-14"><StavCeska d={d} /><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
           </div>
         </div>
         <OtazkaZOkoli h={zOkoli} kraj={d.klicKraje} />
-        {!mimoradne && pokyny}
         <VelkeKarty />
         {/* Důvod vrátit se zítra: jedna otázka denně a hlas z krajů bez psaní. Bez API zůstane kvíz sám. */}
         <div className={`grid gap-6 lg:gap-8 ${API_URL ? "lg:grid-cols-2" : ""}`}><KvizDenni ted={ted} /><JakJeUVas h={zOkoli} kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
