@@ -2005,6 +2005,72 @@
     }
   },
   {
+    "id": "k-3e6e22599c20b5e8",
+    "zachyceno": "2026-12-30T06:33:21.375Z",
+    "publikovano": null,
+    "zdroj": {
+      "nazev": "RTL Today (Lucembursko)",
+      "url": "https://today.rtl.lu/news/luxembourg/luxembourg-customers-potentially-affected-by-monoprix-data-breach-577448223",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Personal data exposed Luxembourg customers potentially affected by Monoprix data breach",
+    "titulekPuvodni": "Personal data exposed Luxembourg customers potentially affected by Monoprix data breach",
+    "shrnuti": "",
+    "kodZeme": "LU",
+    "zeme": "Lucembursko",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "data breach"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Personal data exposed: Luxembourg customers potentially affected by Monoprix data breach - RTL Today\nPersonal data exposed Luxembourg customers potentially affected by Monoprix data breach\nAFP\nadapted for RTL Today\nCustomers of Monoprix, which operates five stores in Luxembourg City, may have had their personal data exposed following a cyberattack on the French supermarket chain.\nPublished: 30.12.26 07:14\nThe company emphasised, however, that banking details and passwords were not involved in the breach.\n© CAROLINE PAUX/Hans Lucas via AFP\nFrench supermarket chain Monoprix, part of the Plesio Group, has become the target of a cyberattack. The company notified its customers about the incident in an email sent on Tuesday, a communication also obtained by news agency AFP.\nMonoprix operates five shops in Luxembourg, all of which are located in the capital.\nMonoprix reported that the breach may have led to the theft of a range of personal data such as first and last names, residential and email addresses, phone numbers, dates of birth, and other information associated with customer accounts.\nThe company emphasised, however, that banking details and passwords were not involved in the…",
+      "stazeno": "2026-12-30T06:33:24.435Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-4f115bced663c984",
+    "zachyceno": "2026-12-30T06:33:21.562Z",
+    "publikovano": "2026-12-30T06:22:25.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2026/12/30/explosions-rock-ukraines-capital-as-russia-fires-missiles-ahead-of-new-year-truce",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Explosions rock Ukraine's capital as Russia fires missiles ahead of New Year truce",
+    "titulekPuvodni": "Explosions rock Ukraine's capital as Russia fires missiles ahead of New Year truce",
+    "shrnuti": "Despite the agreement to temporarily halt attacks, there has been no progress towards a long-term ceasefire or deal to end the war, Europe's bloodiest since World War II.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Explosions rock Ukraine's capital as Russia fires missiles ahead of New Year truce | Euronews\nAdvertisement\nBy&nbsp Gavin Blackburn\nPublished on\n30 December 2026 - 7:22 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nDespite the agreement to temporarily halt attacks, there has been no progress towards a long-term ceasefire or deal to end the war, Europe's bloodiest since World War II.\nBlasts rang out over the Ukrainian capital on Wednesday morning from a Russian missile attack hours after President Volodymyr Zelenskyyy warned Moscow was planning a massive strike ahead of a New Year truce set to start in under 24 hours.\nADVERTISEMENT\nADVERTISEMENT\nThere were at least four loud explosions shortly after midnight, minutes after the air force said ballistic missiles were incoming and air raid sirens blared out, reporters in the city said.\nKyiv Mayor Vitali Klitschko said hits had been recorded at two sites on the eastern bank of the Dnipro river, which splits the city.\nIn Boryspil, a suburb of the capital, one person was killed and another wounded in an \"enemy attack\", the capital's military administration head Tymur Tkachenko…",
+      "stazeno": "2026-12-30T06:33:24.605Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-95cc060e8171fd82",
     "zachyceno": "2026-12-30T06:03:22.571Z",
     "publikovano": "2026-12-30T05:43:55.000Z",
@@ -10338,78 +10404,6 @@
       "stazeno": "2026-12-27T19:03:32.984Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-67e0c009921d104b",
-    "zachyceno": "2026-12-27T18:33:11.518Z",
-    "publikovano": "2026-12-27T18:19:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian drone attack on Kremenchuk kills one, injures 29",
-    "titulekPuvodni": "Russian drone attack on Kremenchuk kills one, injures 29",
-    "shrnuti": "The number of people injured in a Russian drone attack on Kremenchuk, Poltava region, has risen to 29, including a child. Eight of the injured have been hospitalized.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "hybridni",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian drone attack on Kremenchuk kills one, injures 29\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nSunday, 27 December 2026, 20:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThe number of people injured in a Russian drone attack on Kremenchuk, Poltava region, has risen to 29, including a child. Eight of the injured have been hospitalized.\nHead of the Poltava Regional Military Administration Vitalii Diakivnych provided the updated casualty figures in a Telegram post, Ukrinform reports.\n\r\n\r\n&ldquo;The number of injured has risen to 29. A child is among them. Eight people have been hospitalized,&rdquo; Diakivnych said.\n\r\n\r\nRead also: Russian drone attack on Kyiv kills one, injures four, including 13-year-old child \r\n\r\nAs Ukrinform…",
-      "stazeno": "2026-12-27T18:33:11.727Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-55143035bcd8acbf",
-    "zachyceno": "2026-12-27T18:03:01.737Z",
-    "publikovano": "2026-12-27T18:01:49.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
-    "titulekPuvodni": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
-    "shrnuti": "The attack comes as Britain's cyber chief warns that artificial intelligence could help criminals and hostile states target critical infrastructure within the next two years.",
-    "kodZeme": "GB",
-    "zeme": "Spojené království",
-    "kategorie": [
-      "kyber",
-      "infrastruktura"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "cyberattack",
-      "cyber",
-      "critical infrastructure"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "VodafoneThree hit by cyberattack as UK faces record year for security breaches | Euronews\nAdvertisement\nBy&nbsp Saskia O'Donoghue\nPublished on\n27 December 2026 - 19:01 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nThe attack comes as Britain's cyber chief warns that artificial intelligence could help criminals and hostile states target critical infrastructure within the next two years.\nBritish telecommunications company Vodafone has said that some parts of its digital activities were hit by a cyberattack last week – but that its communications services were not affected.\nADVERTISEMENT\nADVERTISEMENT\nThe company said “limited information” about some customers was accessed and that users who were affected were told via email on Sunday.\nVodafone merged with Three last year to create Britain's biggest mobile phone network. Called VodafoneThree, it now has around 28 million customers.\nThe company said that, on 22 December, it had identified unauthorised access to limited parts of its digital environment, and that it had taken affected services offline.\n“We’ve detected no further suspicious activity since the incident,\" it…",
-      "stazeno": "2026-12-27T18:03:04.664Z",
-      "stav": 200
     }
   }
 ]
