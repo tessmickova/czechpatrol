@@ -51,13 +51,19 @@ describe("neověřené zprávy na mapě", () => {
   it("Finsko dostane značku, i když nic doloženého nemáme", () => {
     expect(mapa([r("a", "FI", "Finsko vyšetřuje narušení vzdušného prostoru"), r("b", "FI", "Střela dopadla ve Finsku")])).toEqual([{ kod: "FI", fronta: "drony", zprav: 2 }]);
   });
+  it("západ Evropy: jen co se stalo; zadržení se řekne slovem", () => {
+    const z = (x: Radek[]) => neovereneNaMape({ cesko: [], evropa: x, hranice: [], more: [], dalsich: 0 } as RadkyUdalosti, new Set(), () => true, TED);
+    expect(z([r("a", "ES", "Španělská policie zadržela podezřelého z kyberútoku", { fronty: ["kyber"] })])).toEqual([{ kod: "ES", fronta: "kyber", zprav: 1, zadrzeni: true }]);
+    expect(z([r("a", "AT", "Žhářský útok ve Vídni", { fronty: ["sabotaz"] })])[0].kod).toBe("AT");
+    expect(z([r("a", "FR", "Francie zvažuje sestřelování raket"), r("b", "DE", "Zřícení domu: Za výbuchem by mohl být spor", { fronty: ["sabotaz"] }), r("c", "NL", "Dron nad letištěm", { dulezitost: null, pocetZdroju: 1 })])).toEqual([]);
+  });
   it("moře jen podle jména v titulku", () => {
     expect(mapa([r("a", "RO", "Dron nad Černým mořem")])[0].kod).toBe("XC");
     expect(morePodleTextu("Loď zadrželi ve Finském zálivu")).toBe("XB");
     expect(morePodleTextu("Rumunsko sestřelilo dron")).toBeNull();
   });
   it("běžná, stará, doložená ani už zakreslená zpráva značku nedostane", () => {
-    expect(mapa([r("a", "FI", "x", { dulezitost: null }), r("b", "FI", "x", { kdy: "2026-12-10T10:00:00Z" }), r("c", "FI", "x", { stitek: "doloženo" }), r("d", "FI", "x", { fronty: [] }), r("e", "US", "x")])).toEqual([]);
+    expect(mapa([r("a", "FI", "x", { dulezitost: null, pocetZdroju: 1 }), r("b", "FI", "x", { kdy: "2026-12-10T10:00:00Z" }), r("c", "FI", "x", { stitek: "doloženo" }), r("d", "FI", "x", { fronty: [] }), r("e", "US", "x")])).toEqual([]);
     expect(mapa([r("a", "FI", "x")], ["FI"])).toEqual([]);
   });
 });

@@ -33,7 +33,7 @@ function uvnitr(d: string, [px, py]: number[]): boolean {
 function promitni([l, f]: number[]): number[] {
   const R = Math.PI / 180, dl = l * R - 17 * R, fi = f * R, F0 = 52 * R, M = 1000 / 0.62;
   const k = Math.sqrt(2 / (1 + Math.sin(F0) * Math.sin(fi) + Math.cos(F0) * Math.cos(fi) * Math.cos(dl)));
-  return [k * Math.cos(fi) * Math.sin(dl) * M + 438, -k * (Math.cos(F0) * Math.sin(fi) - Math.sin(F0) * Math.cos(fi) * Math.cos(dl)) * M + 372];
+  return [k * Math.cos(fi) * Math.sin(dl) * M + 600, -k * (Math.cos(F0) * Math.sin(fi) - Math.sin(F0) * Math.cos(fi) * Math.cos(dl)) * M + 420];
 }
 
 describe("mapa Evropy", () => {
@@ -51,6 +51,12 @@ describe("mapa Evropy", () => {
     const [x, y] = zeme.CZ.znacka!;
     expect(Math.abs(x / mapa.sirka - 0.5)).toBeLessThan(0.08);
     expect(Math.abs(y / mapa.vyska - 0.55)).toBeLessThan(0.08);
+  });
+  it("jsou na ní všechny země EU a rozměr sedí se stylem", () => {
+    for (const k of "AT BE BG CY CZ DE DK EE ES FI FR GR HR HU IE IT LT LU LV MT NL PL PT RO SE SI SK GB NO CH".split(" ")) expect(zeme[k]?.znacka, k).toBeTruthy();
+    const css = fs.readFileSync("src/components/uvod/tabule.module.css", "utf8");
+    expect(css).toContain(`calc(${mapa.sirka} /`);
+    expect(css).toContain(`calc(${mapa.vyska} /`);
   });
   it("značka každé země leží v jejím obrysu", () => {
     for (const [k, z] of Object.entries(zeme)) if (z.d && z.znacka) expect(uvnitr(z.d, z.znacka), k).toBe(true);

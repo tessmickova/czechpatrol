@@ -32,7 +32,8 @@ export function proStranku(r: Radek): Radek {
   };
 }
 
-export function udalostiUvodu(ted: number, naPohled = NA_POHLED): RadkyUdalosti {
+/** Všechny řádky bez ořezu: mapa nesmí přijít o zemi jen proto, že je zpráva v seznamu jedenáctá. */
+export function vsechnyRadky(ted: number): RadkyUdalosti {
   const posledni = (i: { aktualizovano?: string; datumZjisteni?: string; datumUdalosti: string }) => Math.max(Date.parse(i.aktualizovano ?? "") || 0, Date.parse(i.datumZjisteni ?? i.datumUdalosti) || 0);
   const cerstve = <T extends { aktualizovano?: string; datumZjisteni?: string; datumUdalosti: string }>(x: T[]) => x.filter((i) => ted - posledni(i) <= OKNO_ZAZNAMU);
   const vse = radkyUdalostiUvodu({
@@ -42,7 +43,12 @@ export function udalostiUvodu(ted: number, naPohled = NA_POHLED): RadkyUdalosti 
     temata: kandidatiTemat(),
     ted,
   });
+  const cele = (x: Radek[]) => x.map(proStranku);
+  return { cesko: cele(vse.cesko), evropa: cele(vse.evropa), hranice: cele(vse.hranice), more: cele(vse.more), dalsich: vse.dalsich };
+}
+
+export function udalostiUvodu(ted: number, naPohled = NA_POHLED, vse = vsechnyRadky(ted)): RadkyUdalosti {
   /* Naléhavé se nikdy neuříznou, i kdyby jich bylo víc než míst. */
-  const vyber = (x: Radek[]) => x.filter((r, i) => i < naPohled || r.naliehavost).map(proStranku);
+  const vyber = (x: Radek[]) => x.filter((r, i) => i < naPohled || r.naliehavost);
   return { cesko: vyber(vse.cesko), evropa: vyber(vse.evropa), hranice: vyber(vse.hranice), more: vyber(vse.more), dalsich: vse.dalsich };
 }

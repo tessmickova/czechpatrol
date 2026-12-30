@@ -2,6 +2,7 @@
 
 > **30. 12. 2026:** místo jednoho velkého verdiktu jsou vedle mapy tři hlavní události a nadpis
 > „Váš osobní přehled místo paniky“. Pod mapou je zmenšené Co dělat, kroky se rozbalí po klepnutí, a hned za ním události a služby.
+> Mapa ukazuje celou Evropu: neověřený skutek má čárkovanou značku, zadržení je napsané slovem.
 > Počasí je jen v dlaždici nahoře. Kde se části níž liší, platí tohle.
 
 Jak má úvodní stránka vypadat, co na ní musí být vidět za vteřinu, odkud bere

@@ -37,8 +37,8 @@
   position: absolute;
   left: calc(var(--x) / var(--s) * -100%);
   top: calc(var(--y) / var(--v) * -100%);
-  width: calc(880 / var(--s) * 100%);
-  height: calc(740 / var(--v) * 100%);
+  width: calc(1045 / var(--s) * 100%);
+  height: calc(885 / var(--v) * 100%);
 }
 .podklad { background: url("/mapa-evropy.svg") 0 0 / 100% 100% no-repeat; }
 :root[data-motiv="svetly"] .podklad { background-image: url("/mapa-evropy-svetla.svg"); }
@@ -76,7 +76,14 @@
 .bezUdalosti { color: var(--color-inkoust); background: var(--color-plocha2); box-shadow: 0 0 0 3px var(--color-linka), 0 6px 16px rgb(0 0 0 / 0.5); }
 /* Přerušovaný okraj: píše se o tom, doložené to není. */
 .neovereno { outline: 2px dashed var(--color-tlum); outline-offset: 1px; box-shadow: 0 6px 16px rgb(0 0 0 / 0.5); }
-.neovereno small { display: block; margin-top: 3px; font-size: 11.5px; font-weight: 500; color: var(--color-tlum); }
+.jmeno small { display: block; text-align: left; margin-top: 3px; font-size: 11.5px; font-weight: 500; color: var(--color-tlum); }
+.domov { font-size: 14px; font-weight: 700; }
+/* Telefon: u neověřených jen vlajka, jinak se jména překrývají; slovo nese legenda. */
+@media (max-width: 639px) {
+  .jmeno small, .neovereno .siroke { display: none; }
+  .znacka.neovereno { width: 24px; height: 24px; margin: -12px 0 0 -12px; outline-width: 1.5px; z-index: 1; }
+  .znacka.neovereno > svg { width: 13px; height: 13px; }
+}
 .mimo { opacity: 0; pointer-events: none; }
 .jmeno { position: absolute; top: 50%; left: calc(100% + 6px); margin-top: -0.5em; font-size: 12.5px; font-weight: 600; line-height: 1; letter-spacing: -0.01em; color: var(--color-inkoust); text-shadow: 0 0 3px #0b0b08, 0 0 6px #0b0b08; white-space: nowrap; pointer-events: none; }
 .jmeno svg { margin-right: 3px; }
@@ -92,6 +99,7 @@
   .jmeno { font-size: 14.5px; left: calc(100% + 8px); }
   .vlevo { left: auto; right: calc(100% + 8px); }
   .dole { left: 50%; font-size: 16px; top: calc(100% + 10px); }
+  .domov { font-size: 16px; }
   .popisekValky { font-size: 14px; }
 }
 
@@ -102,6 +110,8 @@
 .legenda { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
 .legenda > span { display: inline-flex; align-items: center; gap: 5px; }
 .legenda > span::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--b); }
+
+.legenda > .legendaNeovereno::before { background: none; border: 1.5px dashed var(--color-tlum); }
 
 /* ---------- stupnice 0–10: pásma ve svých barvách ---------- */
 .stupnice { display: flex; gap: 4px; }

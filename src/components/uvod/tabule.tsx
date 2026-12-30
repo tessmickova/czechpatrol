@@ -38,7 +38,7 @@ import s from "./tabule.module.css";
   část 11). Co je zmátlo, je v komentářích u toho, co to nahradilo.
 */
 /** Jméno vlevo od značky tam, kde by vpravo leželo přes jinou značku. */
-const JMENO_VLEVO = new Set(["KGD", "XC", "DE", "AT", "SI", "HR", "BA", "ME", "XK", "AL", "NO", "SE", "DK", "IT", "GB", "IE", "FR", "ES", "PT"]);
+const JMENO_VLEVO = new Set(["KGD", "XC", "DE", "AT", "SI", "HR", "BA", "ME", "XK", "AL", "NO", "SE", "DK", "IT", "IE", "FR"]);
 const vycet = (x: string[]) => (x.length <= 1 ? x.join("") : `${x.slice(0, -1).join(", ")} a ${x[x.length - 1]}`);
 
 /** Ke kdy je přehled. Stojí v rohu mapy. */
@@ -77,7 +77,7 @@ function Stupnice({ bod, slova = false, popis }: { bod: number; slova?: boolean;
 /** Co znamená která barva na mapě. */
 function Legenda({ trida }: { trida: string }) {
   /* Třída pro šířku stojí na obalu: v modulu má legenda vlastní display a přebila by ji. */
-  return <div className={trida}><p className={`${s.legenda} text-[13px] leading-tight text-tlum`}>{STUPNICE.map((z) => <span key={z.pasmo} className={s[z.pasmo]}>{z.slovo}</span>)}</p></div>;
+  return <div className={trida}><p className={`${s.legenda} text-[13px] leading-tight text-tlum`}>{STUPNICE.map((z) => <span key={z.pasmo} className={s[z.pasmo]}>{z.slovo}</span>)}<span className={s.legendaNeovereno}>neověřeno</span></p></div>;
 }
 
 /* ---------- podrobnosti ---------- */
@@ -148,6 +148,8 @@ function Mapa({ mapa, udalosti, ted, vybrano, filtr: fronta, onVyber, fronty }: 
     const a = vyrezMapy(mapa, cesko, body, ROZLOZENI_TELEFON), b = vyrezMapy(mapa, cesko, body, ROZLOZENI_SIROKE);
     return { "--x1": a.x, "--y1": a.y, "--s1": a.s, "--v1": a.v, "--x2": b.x, "--y2": b.y, "--s2": b.s, "--v2": b.v } as CSSProperties;
   }, [mapa, vse, cesko]);
+  /* Rakousko leží přesně pod Českem: jméno Česka jde vedle, ať ho nezakryje. */
+  const jmenoCeska = mapa.neoverene.some((z) => z.kod === "AT") || vse.some((z) => z.kod === "AT") ? s.vlevo : s.dole;
   const popis = (k: KlicFronty) => fronty.find((f) => f.klic === k)!;
   const valka = mapa.zeme.VALKA?.znacka;
   /* Česko je na mapě vždycky, i když se ho vybraná oblast netýká: podle něj se člověk na mapě najde. */
@@ -173,22 +175,22 @@ function Mapa({ mapa, udalosti, ted, vybrano, filtr: fronta, onVyber, fronty }: 
         const f = popis(fronta && v ? fronta : z.fronty[0]);
         const doma = z.kod === "CZ";
         return (
-          <button key={z.kod} type="button" tabIndex={v ? undefined : -1} aria-hidden={v ? undefined : true} aria-expanded={vybrano === f.klic} aria-controls="detail-fronty" onClick={(e) => onVyber(f.klic, e.currentTarget, z.kod)} data-mereni={`Mapa: ${z.kod}`} aria-label={`${nazevZeme(z.kod)}: ${f.nazev.toLowerCase()}, závažnost ${SLOVO_PASMA[(v ?? z).pasmo]}`}
+          <button key={z.kod} type="button" tabIndex={v ? undefined : -1} aria-hidden={v ? undefined : true} aria-expanded={vybrano === f.klic} aria-controls="detail-fronty" onClick={(e) => onVyber(f.klic, e.currentTarget, z.kod)} data-mereni={`Mapa: ${z.kod}`} aria-label={`${nazevZeme(z.kod)}: ${f.nazev.toLowerCase()}, závažnost ${SLOVO_PASMA[(v ?? z).pasmo]}${z.zadrzeni ? ", zadržení" : ""}`}
             className={`${s.znacka} ${s[(v ?? z).pasmo]} ${doma ? s.doma : ""} ${v ? "" : s.mimo}`} style={{ ...bodCss(misto), animationDelay: `${120 + i * 70}ms` }}>
             <Ikona nazev={f.ikona} velikost={doma ? 24 : 17} tah={2} />
-            <span aria-hidden className={`${s.jmeno} ${doma ? s.dole : JMENO_VLEVO.has(z.kod) ? s.vlevo : ""}`}>{doma ? <span><Vlajka kod="CZ" /> Česko</span> : <><Vlajka kod={z.kod} /> {nazevZeme(z.kod)}</>}</span>
+            <span aria-hidden className={`${s.jmeno} ${doma ? `${s.domov} ${jmenoCeska}` : JMENO_VLEVO.has(z.kod) ? s.vlevo : ""}`}>{doma ? <span><Vlajka kod="CZ" /> Česko</span> : <><Vlajka kod={z.kod} /> {nazevZeme(z.kod)}{z.zadrzeni && <small>zadržení</small>}</>}</span>
           </button>
         );
       })}
       {/* Píše se o tom, doložené to není: bez barvy závažnosti a se slovem, ať značka neplatí za potvrzení. */}
       {mapa.neoverene.map((z) => {
         const skryt = Boolean(fronta && fronta !== z.fronta);
-        const kam = z.kod.startsWith("X") ? "/udalosti/?tema=vody" : `/zeme/${z.kod.toLowerCase()}/`;
+        const kam = z.kam ? z.kam : z.kod.startsWith("X") ? "/udalosti/?tema=vody" : `/udalosti/?zeme=${z.kod}&tab=cekajici`;
         return (
-          <Link key={z.kod} href={kam} tabIndex={skryt ? -1 : undefined} aria-hidden={skryt || undefined} data-mereni={`Mapa: neověřené ${z.kod}`} aria-label={`${nazevZeme(z.kod)}: neověřené zprávy, ${popis(z.fronta).nazev.toLowerCase()}`}
+          <Link key={z.kod} href={kam} tabIndex={skryt ? -1 : undefined} aria-hidden={skryt || undefined} data-mereni={`Mapa: neověřené ${z.kod}`} aria-label={`${nazevZeme(z.kod)}: neověřené zprávy${z.zadrzeni ? " o zadržení" : ""}, ${popis(z.fronta).nazev.toLowerCase()}`}
             className={`${s.znacka} ${s.bezUdalosti} ${s.neovereno} ${skryt ? s.mimo : ""}`} style={bodCss(mapa.zeme[z.kod].znacka!)}>
             <Ikona nazev={popis(z.fronta).ikona} velikost={17} tah={2} />
-            <span aria-hidden className={`${s.jmeno} ${JMENO_VLEVO.has(z.kod) ? s.vlevo : ""}`}><Vlajka kod={z.kod} /> {nazevZeme(z.kod)}<small>neověřeno</small></span>
+            <span aria-hidden className={`${s.jmeno} ${JMENO_VLEVO.has(z.kod) ? s.vlevo : ""}`}><Vlajka kod={z.kod} /> <span className={s.siroke}>{nazevZeme(z.kod)}</span><small>{z.zadrzeni ? "zadržení, neověřeno" : "neověřeno"}</small></span>
           </Link>
         );
       })}
@@ -335,7 +337,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy, n
           {nove > 0 && <a href="#udalosti" onClick={() => onNove("den")} data-mereni="Mapa: nové události" className={s.novych}><span className={s.pocetVRadku}>{nove}</span>{slovoNovych(nove)} za 24 hodin<Ikona nazev="dolu" velikost={12} tah={2.4} trida="shrink-0 text-tlum" /></a>}
           <div className={s.mapa}>
             <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} filtr={filtr} onVyber={vyber} fronty={fronty} />
-            <p className={`${s.cas} pointer-events-none absolute left-3.5 top-1 z-[4] text-[13px] leading-tight text-tlum sm:bottom-4 sm:top-auto`}>{aktualizovano}</p>
+            <p className={`${s.cas} pointer-events-none absolute left-3.5 top-1 z-[4] text-[13px] leading-tight text-tlum sm:left-auto sm:right-4 sm:top-4`}>{aktualizovano}</p>
             <div className="absolute bottom-0 right-0 z-[4] sm:bottom-1.5 sm:right-1.5"><PauzaPohybu /></div>
           </div>
           <FiltrMapy fronty={fronty} filtr={filtr} onFiltr={(k) => { setFiltr(k); setVybrano(null); }} onDetail={vyber} prazdno={prazdno} />

@@ -72,6 +72,7 @@ export interface UdalostFronty {
   vCesku: boolean;
   /** Všechny zasažené země včetně té, kde se to stalo. */
   zasahlo: string[];
+  zadrzeni?: boolean;
   /** Místo na mapě, když se neshoduje se zemí (Kaliningrad, Černé moře). Nikdy ne souřadnice. */
   misto?: string;
   /** Jestli se Česka ještě dotýká (zivotni-cyklus.ts). Bez zápisu nevíme a neodhadujeme. */
@@ -120,7 +121,7 @@ export interface StavFronty extends PopisFronty {
   vseVyreseno: boolean;
 }
 
-export interface ZemeNaMape { kod: string; bod: number; pasmo: Pasmo; fronty: KlicFronty[]; udalosti: number }
+export interface ZemeNaMape { kod: string; bod: number; pasmo: Pasmo; fronty: KlicFronty[]; udalosti: number; /** Úřad tu v okně oznámil zadržení nebo obvinění. */ zadrzeni?: boolean }
 
 /** Od nejzávažnější; při shodě ta z Česka, pak novější. */
 export const podleVahy = (a: UdalostFronty, b: UdalostFronty) =>
@@ -179,6 +180,7 @@ export function zemeNaMape(udalosti: readonly UdalostFronty[], ted: number): Zem
       if (zDeseti(u.uroven) > z.bod) { z.bod = zDeseti(u.uroven); z.pasmo = pasmoTabule(UROVNE[u.uroven].pasmo); }
       for (const f of u.fronty) if (!z.fronty.includes(f)) z.fronty.push(f);
       z.udalosti += 1;
+      if (u.zadrzeni && kod === (u.misto ?? u.kodZeme)) z.zadrzeni = true;
       mapa.set(kod, z);
     }
   }

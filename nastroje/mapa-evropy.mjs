@@ -51,8 +51,8 @@ const promitni = ([l, f]) => {
   const k = Math.sqrt(2 / (1 + Math.sin(F0) * Math.sin(fi) + Math.cos(F0) * Math.cos(fi) * Math.cos(dl)));
   return [k * Math.cos(fi) * Math.sin(dl) * M - X0, -k * (Math.cos(F0) * Math.sin(fi) - Math.sin(F0) * Math.cos(fi) * Math.cos(dl)) * M - Y0];
 };
-/** Výřez: od Irska po východ Ukrajiny, od Laponska po Krétu. */
-const X0 = -438, Y0 = -372, SIRKA = 880, VYSKA = 740;
+/** Výřez: od Portugalska po Kypr a východ Ukrajiny, od Laponska po Maltu (31. 12. 2026; do té doby na mapě Pyrenejský poloostrov chyběl). Rozměr opakuje tabule.module.css, hlídá to test. */
+const X0 = -600, Y0 = -420, SIRKA = 1045, VYSKA = 885;
 
 const zjednodus = (b, e) => {
   if (b.length < 3) return b;
