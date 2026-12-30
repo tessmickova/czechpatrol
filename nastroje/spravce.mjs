@@ -744,7 +744,13 @@ else if (prikaz === "stahni") stahniZaznam(arg[0], arg.slice(1).join(" "));
 else if (prikaz === "zverejni") {
   const s = stop();
   if (s) console.log(`AUTOMATIKA ZASTAVENA od ${s.od ?? "?"} (${s.duvod ?? "bez důvodu"}). Nic se nezveřejňuje, návrhy čekají ve frontě.`);
-  else { zverejniAutomaticky(); zverejniNeoverene(); }
+  else {
+    /* Co smí vyjít bez člověka, určuje provozovatel (data/nastaveni-webu.json). */
+    const { zverejnovani } = cti("data/nastaveni-webu.json", {});
+    if (zverejnovani === "uredni" || zverejnovani === "media") zverejniAutomaticky();
+    else console.log("Podle nastavení schvaluje všechno člověk. Návrhy čekají ve frontě.");
+    if (zverejnovani === "media") zverejniNeoverene();
+  }
 }
 else if (prikaz === "tip") tip(arg[0]);
 else if (prikaz === "prijmi") {

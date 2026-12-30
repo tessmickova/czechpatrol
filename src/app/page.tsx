@@ -6,7 +6,7 @@ import { seznamy } from "@/lib/priprava";
 import { pripravitTed } from "@/lib/priprava-ted";
 import { souhrnSituace } from "@/lib/souhrn-situace";
 import { mapaUvodu, udalostiFront, vstupyPrehledu } from "@/lib/uvod/data-uvodu";
-import { udalostiUvodu } from "@/lib/uvod/udalosti-uvodu";
+import { udalostiUvodu, vsechnyRadky } from "@/lib/uvod/udalosti-uvodu";
 
 /*
   Úvod = přehled pro každého v Česku (docs/DASHBOARD.md). Tady se jen
@@ -27,7 +27,8 @@ export default function Prehled() {
     .filter((k) => ted - Date.parse(k.odhaleno) <= OKNO_MANIPULACE && k.kodyZemi.includes("CZ"))
     .sort((a, b) => b.odhaleno.localeCompare(a.odhaleno))[0];
   const fronty = udalostiFront(ted);
-  const udalosti = udalostiUvodu(ted);
+  const radky = vsechnyRadky(ted);
+  const udalosti = udalostiUvodu(ted, undefined, radky);
   const stav = celkovyStav();
   /* Podklad mapy je v CSS; bez předběžného stažení by ho prohlížeč objevil až po stylech. */
   preload("/mapa-evropy.svg", { as: "image" });
@@ -35,7 +36,7 @@ export default function Prehled() {
     <Uvod
       prehled={vstupyPrehledu(ted)}
       fronty={fronty}
-      mapa={mapaUvodu(fronty, udalosti, ted)}
+      mapa={mapaUvodu(fronty, radky, ted)}
       /* Málo ověřených případů: prázdná tabule pak nesmí tvrdit klid. */
       nestanoveno={stav.uroven === null}
       mimoradny={stav.mimoradny ?? null}

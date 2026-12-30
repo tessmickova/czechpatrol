@@ -1,5 +1,6 @@
 "use client";
 
+import { jeStranka } from "@/config/web";
 import Link from "next/link";
 import { useState } from "react";
 import { casPraha, denPraha, kdyKratce, pevneDatum } from "@/lib/cas";
@@ -48,7 +49,7 @@ function DetailSluzby({ p, stavy, kdy, ted }: { p: SluzbaUvodu; stavy: ZivyStav[
       {p.souvislosti.map((x) => <p key={x.kam}><Link href={x.kam} className="odkaz inline-block py-1 font-semibold text-inkoust">{x.titulek}</Link></p>)}
       {/* „Nehlásí“ jen o těch, které se podařilo přečíst; mlčení nenačtené stránky není dobrá zpráva. */}
       {p.klic === "komunikace" && <p>{vypadek.length > 0 && `Výpadek hlásí ${vycet(vypadek)}. `}{bezVypadku.length > 0 && `${vycet(bezVypadku)} výpadek nehlásí${kdy ? `, zkontrolováno ${casPraha(kdy)}` : ""}. `}Stav českých sítí a bank číst neumíme, hlášení od lidí sbírá <a href="https://downdetector.cz/" target="_blank" rel="nofollow noopener noreferrer" className="odkaz">Downdetector</a>.</p>}
-      {p.klic === "urady" && <Link href="/vypadky-uradu/" data-mereni="Služby: výpadky úřadů" className={`${TLACITKO_OBRYS} mt-1`}>Co nejde na úřadech</Link>}
+      {p.klic === "urady" && jeStranka("/vypadky-uradu/") && <Link href="/vypadky-uradu/" data-mereni="Služby: výpadky úřadů" className={`${TLACITKO_OBRYS} mt-1`}>Co nejde na úřadech</Link>}
       {p.ton === "nevime" && (p.odkazy ?? []).map((o) => <p key={o.url}><a href={o.url} target="_blank" rel="nofollow noopener noreferrer" data-mereni={`Služby: ověřit ${p.klic}`} className="odkaz inline-block py-1 font-semibold text-inkoust">{o.nazev} ↗</a></p>)}
       {p.precteno.length > 0 && <p className="text-drobne text-tlum">Zkontrolováno: {vycet(p.precteno)}.</p>}
     </>
@@ -136,7 +137,7 @@ export function StavCeska({ d }: { d: PrehledDne }) {
     <>
         <Skupina id="sluzby" idNadpisu="stav-nadpis" druh="sluzba" d={d} dlazdice={dlazdice.filter((x) => x.druh === "sluzba")} nadpis="Služby v Česku"
           veta={<>{veta.hlaseni && <span className="text-inkoust">{veta.hlaseni} </span>}{veta.zbytek}</>}
-          akce={<p className="mt-1 max-w-[70ch] text-[13px] leading-relaxed text-tlum2">Místní výpadek hlaste dodavateli.{cteno ? ` Zkontrolováno ${pevneDatum(kdyKratce(cteno, d.ted))}.` : ""} <Link href="/zdroje/" data-mereni="Úřední: zdroje" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Které weby kontrolujeme</Link></p>} />
+          akce={<p className="mt-1 max-w-[70ch] text-[13px] leading-relaxed text-tlum2">Místní výpadek hlaste dodavateli.{cteno ? ` Zkontrolováno ${pevneDatum(kdyKratce(cteno, d.ted))}.` : ""}</p>} />
       {/* Kotva `opatreni` je z dřívějška: vedou na ni /cr/, /nato/ i odkazy z kanálů. */}
         <Skupina id="opatreni" druh="opatreni" d={d} dlazdice={opatreni} nadpis="Co stát vyhlásil" veta={vetaOpatreni(dlazdice)} />
     </>

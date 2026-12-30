@@ -458,6 +458,8 @@ const shrnuti = `záznamů ${incidenty.length} (případů ${pripady.length}, ak
 /* ---------- praktický dopad a dopad na ČR: jen vyplněné a doložené ---------- */
 const https = (u) => typeof u === "string" && /^https:\/\//.test(u);
 for (const z of [...incidenty, ...navrhy]) {
+  /* Neznámé vyšetřování nechalo na webu prázdné políčko (30. 12. 2026). */
+  if (z.stav && !["probiha", "uzavreno", "obvineni", "bez-vysetrovani", "neuvedeno"].includes(z.stav)) chyby.push(`${z.slug ?? z.id}: neznámý stav vyšetřování „${z.stav}“`);
   for (const ch of chybyOtazek(z)) chyby.push(`${z.slug ?? z.id}: ${ch}`);
   const d = z.praktickyDopad;
   if (d) {

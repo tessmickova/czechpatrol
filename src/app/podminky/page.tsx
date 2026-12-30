@@ -55,7 +55,7 @@ export default function PodminkyStranka() {
           </Oddil>
 
           <Oddil cislo="03" nadpis="Texty, AI a cizí práce">
-            <p>Popisy událostí jsou <b>AI shrnutí veřejných zdrojů</b> — ne oficiální články, ne stanoviska úřadů ani projektu. Je to napsané u každého záznamu a v patičce každé stránky. Část záznamů kontroluje člověk. Ostatní se zveřejní automaticky, když splní pravidla o počtu a druhu zdrojů, a je to u nich uvedené. Celkovou úroveň počítá automat. Podrobnosti v <Link href="/metodika/" className="odkaz text-inkoust">metodice</Link>.</p>
+            <p>Popisy událostí jsou <b>AI shrnutí veřejných zdrojů</b> — ne oficiální články, ne stanoviska úřadů ani projektu. Je to napsané u každého záznamu a v patičce každé stránky. Část záznamů kontroluje člověk. Ostatní se zveřejní automaticky, když splní pravidla o počtu a druhu zdrojů, a je to u nich uvedené. Celkovou úroveň počítá automat.</p>
             <p>Přebíráme fakta, ne znění. Články necitujeme v celku. U každého záznamu uvádíme zdroj a odkaz na originál. Fotografie nepřebíráme. Zákaz automatického čtení respektujeme.</p>
             <p>Platí presumpce neviny. Bez rozsudku píšeme „obviněný“, „podezřelý“ nebo „podle policie“ — nikdy „pachatel“. O opravu může požádat každý přes stránku <Link href="/zapojit-se/#napsat" className="odkaz text-inkoust">Napište nám</Link>.</p>
           </Oddil>

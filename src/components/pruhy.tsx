@@ -1,32 +1,4 @@
-import Link from "next/link";
 import { JE_UKAZKA } from "@/config/web";
-import { Napoveda } from "./zaklad";
-
-/** Proužek zkušebního provozu. Je vidět na každé stránce, hned pod navigací. */
-export function BetaPruh() {
-  return (
-    <div className="neni-tisk border-b border-linka bg-plocha">
-      <div className="mx-auto flex max-w-[1280px] items-center gap-3 px-4 py-2 sm:px-6">
-        <Napoveda
-          label="Co tento web je"
-          popis={
-            <span className="block">
-              Nezávislý projekt. Veřejné zdroje čte automat s pomocí AI. Není to úřední varování.
-            </span>
-          }
-        >
-          <span className="stitek-tmavy inline-flex items-center gap-1.5 rounded-full border border-linka px-2.5 py-1 text-tlum">
-            <span aria-hidden className="h-[5px] w-[5px] rounded-full bg-tlum2" />
-            Zkušební provoz
-          </span>
-        </Napoveda>
-        <Link href="/metodika/" className="stitek transition-colors hover:text-inkoust">
-          Metodika
-        </Link>
-      </div>
-    </div>
-  );
-}
 
 /** Varovný pruh ukázkového režimu. V produkčním buildu se nevykreslí. */
 export function UkazkaPruh() {

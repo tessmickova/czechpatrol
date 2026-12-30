@@ -17,12 +17,15 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { ciziKopie } from "./nastaveni.mjs";
 
 const koren = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const SOUBOR_STOP = path.join(koren, "data", "fronta", "stop.json");
 
 /** Záznam o zastavení, nebo null, když automatika smí běžet. */
 export function stop(soubor = SOUBOR_STOP) {
+  /* Kopie projektu v cizím repozitáři nic sama nezveřejní, dokud si její provozovatel nenastaví vlastní pravidla. */
+  if (ciziKopie()) return { zastaveno: true, duvod: "nový provozovatel ještě neprošel nastavení (npm run nastaveni)" };
   let text;
   try { text = fs.readFileSync(soubor, "utf-8"); } catch (e) {
     return e?.code === "ENOENT" ? null : { zastaveno: true, duvod: "vypínač nejde přečíst" };

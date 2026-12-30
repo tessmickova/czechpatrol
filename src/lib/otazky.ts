@@ -29,7 +29,7 @@ const BANKER: Zdroj = { nazev: "Policie ČR", url: "https://policie.gov.cz/kyber
 const SPOOFING: Zdroj = { nazev: "Policie ČR", url: "https://policie.gov.cz/clanek/vishing-a-spoofing.aspx" };
 
 const DETI: Otazka = { otazka: "Mám jet pro děti do školy?", odpoved: "Během poplachu ne.", proc: "Postarají se o ně učitelé, vědí, co dělat. Venku byste ohrozili sebe.", zdroj: POLICIE_MU };
-const VEN: Otazka = { otazka: "Kdy můžu ven?", odpoved: "Až to odvolají.", proc: "Uslyšíte to v rádiu nebo televizi. Ticho venku neznamená konec." };
+const VEN: Otazka = { otazka: "Kdy můžu ven?", odpoved: "Až to odvolají.", proc: "Uslyšíte to v rádiu nebo televizi.", zdroj: UKRYTI };
 
 /** Ke každé situaci na úvodu (pokyny.ts) tři otázky. */
 export const OTAZKY_POKYNU: Readonly<Record<string, readonly Otazka[]>> = {

@@ -1,5 +1,6 @@
 "use client";
 
+import { jeStranka } from "@/config/web";
 import { Odkaz } from "./odkaz";
 import { usePathname } from "next/navigation";
 import { Ikona, type NazevIkony } from "./ikony";
@@ -11,7 +12,7 @@ const POLOZKY: { href: string; label: string; ikona: NazevIkony }[] = [
   { href: "/udalosti/", label: "Události", ikona: "osa" },
   /* Připravenost místo Manipulace (revize 24. 9. 2026): je to hlavní akce webu; Manipulace zůstává v liště nahoře a v menu. */
   { href: "/pripravenost/", label: "Připravenost", ikona: "stit" },
-  { href: "/analyzy/", label: "Analýzy", ikona: "graf" },
+  jeStranka("/analyzy/") ? { href: "/analyzy/", label: "Analýzy", ikona: "graf" } : { href: "/manipulace/", label: "Manipulace", ikona: "bublina" },
 ];
 
 /** Spodní lišta na mobilu: čtyři stránky a Menu, každý cíl aspoň 44 px vysoký. */

@@ -2,7 +2,7 @@
 
 import { Odkaz } from "./odkaz";
 import { usePathname } from "next/navigation";
-import { WEB } from "@/config/web";
+import { WEB, jeStranka } from "@/config/web";
 import { Ikona } from "./ikony";
 import { otevriPanel } from "./postranni-panel";
 import { Logo } from "./znacka";
@@ -25,7 +25,7 @@ export const HLAVNI = [
   { href: "/pripravenost/", label: "Připravenost" },
   { href: "/manipulace/", label: "Manipulace" },
   { href: "/zeme/", label: "Země" },
-  { href: "/analyzy/", label: "Analýzy" },
+  ...(jeStranka("/analyzy/") ? [{ href: "/analyzy/", label: "Analýzy" }] : []),
   { href: "/zkusenosti/", label: "Zkušenosti" },
 ];
 

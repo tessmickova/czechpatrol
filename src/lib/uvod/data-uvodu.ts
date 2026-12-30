@@ -5,7 +5,7 @@ import { incidenty, nato, pravniStav, provoz } from "../data";
 import { aktivniVypadek } from "../vypadky-uradu";
 import type { NatoPolozka, PravniPolozka, Zdroj } from "../typy";
 import { KONFIGURACE_CERSTVOSTI, snimekPrehledu } from "../prehled/data";
-import { morePodleTextu, neovereneNaMape, type NeoverenaZnacka } from "./mapa-neoverene";
+import { jeZadrzeni, morePodleTextu, neovereneNaMape, type NeoverenaZnacka } from "./mapa-neoverene";
 import type { RadkyUdalosti } from "./radky-typy";
 import { frontyUdalosti, vOkneFront, zemeNaMape, type UdalostFronty } from "./fronty";
 import mapaEvropy from "./mapa-evropy.json";
@@ -118,6 +118,7 @@ export function udalostiFront(ted: number): UdalostFronty[] {
         slug: i.slug, titulek, kodZeme: i.kodZeme, zeme: i.zeme, kdy: kdyZjisteno(i), stalo: i.datumUdalosti, uroven: i.zavaznost,
         fronty: frontyUdalosti({ kategorie: i.kategorie, titulek, sluzby: i.sluzby }),
         vCesku: vCeskuDopadlo(i),
+        ...(jeZadrzeni(titulek) ? { zadrzeni: true } : {}),
         ...(vCeskuDopadlo(i) ? { otazka: otazkyUdalosti(i)[0] } : {}),
         ...(i.prubehVCesku ? { prubeh: i.prubehVCesku } : {}),
         zasahlo: [...new Set([i.kodZeme, ...zasahlo])],

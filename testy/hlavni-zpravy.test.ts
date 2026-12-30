@@ -2,14 +2,19 @@ import { describe, expect, it } from "vitest";
 import { hlavniZpravy, kdyStalo } from "../src/components/uvod/hlavni-zpravy";
 import type { Radek, RadkyUdalosti } from "../src/lib/uvod/radky-typy";
 
-const r = (klic: string, jine: object = {}) => ({ klic, kam: `/incident/${klic}/`, kdy: "2026-12-24T08:00:00Z", klice: [], dulezitost: { uroven: "klicove" }, ...jine }) as unknown as Radek;
+const r = (klic: string, jine: object = {}) => ({ klic, kam: `/incident/${klic}/`, kdy: "2026-12-24T08:00:00Z", kodZeme: "CZ", fronty: ["kyber"], klice: [], dulezitost: { uroven: "klicove" }, ...jine }) as unknown as Radek;
 const radky = (cesko: Radek[], hranice: Radek[] = []): RadkyUdalosti => ({ cesko, evropa: [], hranice, more: [], dalsich: 0 });
 
 describe("zprávy u mapy", () => {
-  it("vynechá verdikt, běžné a nepřeložené; každou ukáže jednou", () => {
-    const a = r("a");
-    const vse = radky([r("verdikt"), a, r("bezna", { dulezitost: { uroven: "bezne" } }), r("polsky", { cizojazycne: true })], [a, r("prelozena", { cizojazycne: true, prelozeno: { z: "pl", puvodni: "x" } })]);
-    expect(hlavniZpravy(vse, "/incident/verdikt/", 5).map((x) => x.klic)).toEqual(["a", "prelozena"]);
+  it("naléhavé a klíčové první, pak podle důležitosti; běžné, nepřeložené, mimo Evropu a bez oblasti ne", () => {
+    const d = (skore: number) => ({ dulezitost: { uroven: "dulezite", skore } });
+    const a = r("banky", { dulezitost: { uroven: "klicove", skore: 100 } });
+    const vse = radky(
+      [a, r("bezna", { dulezitost: { uroven: "bezne" } }), r("polsky", { cizojazycne: true }), r("pozar", { fronty: [] })],
+      [a, r("viden", d(53)), r("dron", { ...d(41), naliehavost: { druh: "x" } }), r("havana", { kodZeme: "CU" }), r("prelozena", { ...d(60), cizojazycne: true, prelozeno: { z: "pl", puvodni: "x" } })],
+    );
+    expect(hlavniZpravy(vse, 9).map((x) => x.klic)).toEqual(["banky", "dron", "prelozena", "viden"]);
+    expect(hlavniZpravy(vse, 3)).toHaveLength(3);
   });
 });
 

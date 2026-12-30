@@ -1,5 +1,6 @@
 "use client";
 
+import { jeStranka } from "@/config/web";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { denPraha } from "@/lib/cas";
@@ -89,7 +90,7 @@ export function Priprava({ priprava, celkem, ted }: { priprava?: PripravitTed; /
                     <p>{x.text}</p>
                     {x.body && x.body.length > 0 && <ul className="list-disc space-y-1 pl-5">{x.body.map((b) => <li key={b}>{b}</li>)}</ul>}
                     <p className="flex flex-wrap gap-x-4 text-drobne text-tlum2 [&>a]:py-1.5">
-                      {x.odkaz && <Link href={x.odkaz} className="odkaz">Podrobně na webu</Link>}
+                      {x.odkaz && jeStranka(x.odkaz) && <Link href={x.odkaz} className="odkaz">Podrobně na webu</Link>}
                       {x.zdroje.map((z) => <a key={z.url} href={z.url} target="_blank" rel="nofollow noopener noreferrer" className="odkaz">{z.nazev}</a>)}
                     </p>
                   </div>

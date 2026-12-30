@@ -37,8 +37,8 @@
   position: absolute;
   left: calc(var(--x) / var(--s) * -100%);
   top: calc(var(--y) / var(--v) * -100%);
-  width: calc(880 / var(--s) * 100%);
-  height: calc(740 / var(--v) * 100%);
+  width: calc(1045 / var(--s) * 100%);
+  height: calc(885 / var(--v) * 100%);
 }
 .podklad { background: url("/mapa-evropy.svg") 0 0 / 100% 100% no-repeat; }
 :root[data-motiv="svetly"] .podklad { background-image: url("/mapa-evropy-svetla.svg"); }
@@ -76,7 +76,14 @@
 .bezUdalosti { color: var(--color-inkoust); background: var(--color-plocha2); box-shadow: 0 0 0 3px var(--color-linka), 0 6px 16px rgb(0 0 0 / 0.5); }
 /* Přerušovaný okraj: píše se o tom, doložené to není. */
 .neovereno { outline: 2px dashed var(--color-tlum); outline-offset: 1px; box-shadow: 0 6px 16px rgb(0 0 0 / 0.5); }
-.neovereno small { display: block; margin-top: 3px; font-size: 11.5px; font-weight: 500; color: var(--color-tlum); }
+.jmeno small { display: block; text-align: left; margin-top: 3px; font-size: 11.5px; font-weight: 500; color: var(--color-tlum); }
+.domov { font-size: 14px; font-weight: 700; }
+/* Telefon: u neověřených jen vlajka, jinak se jména překrývají; slovo nese legenda. */
+@media (max-width: 639px) {
+  .jmeno small, .neovereno .siroke { display: none; }
+  .znacka.neovereno { width: 24px; height: 24px; margin: -12px 0 0 -12px; outline-width: 1.5px; z-index: 1; }
+  .znacka.neovereno > svg { width: 13px; height: 13px; }
+}
 .mimo { opacity: 0; pointer-events: none; }
 .jmeno { position: absolute; top: 50%; left: calc(100% + 6px); margin-top: -0.5em; font-size: 12.5px; font-weight: 600; line-height: 1; letter-spacing: -0.01em; color: var(--color-inkoust); text-shadow: 0 0 3px #0b0b08, 0 0 6px #0b0b08; white-space: nowrap; pointer-events: none; }
 .jmeno svg { margin-right: 3px; }
@@ -92,6 +99,7 @@
   .jmeno { font-size: 14.5px; left: calc(100% + 8px); }
   .vlevo { left: auto; right: calc(100% + 8px); }
   .dole { left: 50%; font-size: 16px; top: calc(100% + 10px); }
+  .domov { font-size: 16px; }
   .popisekValky { font-size: 14px; }
 }
 
@@ -102,6 +110,8 @@
 .legenda { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
 .legenda > span { display: inline-flex; align-items: center; gap: 5px; }
 .legenda > span::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--b); }
+
+.legenda > .legendaNeovereno::before { background: none; border: 1.5px dashed var(--color-tlum); }
 
 /* ---------- stupnice 0–10: pásma ve svých barvách ---------- */
 .stupnice { display: flex; gap: 4px; }
@@ -134,11 +144,23 @@
 .radek { flex-direction: row; justify-content: flex-start; gap: 11px; min-height: 60px; padding: 9px 12px; text-align: left; }
 .radek.hlasi::after { left: 0; bottom: 50%; width: 4px; height: 30px; margin: 0 0 -15px; border-radius: 0 4px 4px 0; }
 .zivy { min-height: 48px; padding-block: 5px; }
+/* Čtyři dlaždice nahoře: na telefonu ikona nad slovem, aby se vešly vedle sebe. */
+@media (max-width: 1023px) { .horni { flex-direction: column; justify-content: center; gap: 5px; min-height: 84px; padding: 9px 4px; text-align: center; } }
+/* Nejvyšší výstraha ČHMÚ: barva na hraně, ne celá plocha; tu má jen cesta k pomoci. */
+.vystrazna { --b: var(--color-akcent); }
+.dalsi { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding-inline: 20px; border: 1px solid var(--color-linka); border-radius: 999px; font-size: 15px; font-weight: 700; color: var(--color-inkoust); transition: border-color 0.18s ease; }
+.dalsi:hover { border-color: var(--color-inkoust); }
 .radek .odznak { position: static; margin-left: auto; flex: none; }
 /* Situace: čtverec, na počítači s velkým piktogramem. Vybraná má barvu plakátu, aby bylo vidět, co patří k sobě. */
 .situace { min-height: 90px; }
 .situace[aria-pressed="true"] { --pod: var(--color-inkoust); --pikto: #c1272d; color: var(--color-papir); }
 :root[data-motiv="svetly"] .situace[aria-pressed="true"] { --pikto: #f0565d; }
+/* Zmenšené situace: na telefonu dvě řady do strany, na počítači všechny v jedné. */
+.situaceKratce { display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, 1fr); grid-auto-columns: 98px; gap: 8px; margin-inline: -16px; padding-inline: 16px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+.situaceKratce::-webkit-scrollbar { display: none; }
+@media (min-width: 640px) { .situaceKratce { grid-auto-flow: row; grid-template-rows: none; grid-template-columns: repeat(6, minmax(0, 1fr)); margin-inline: 0; padding-inline: 0; overflow: visible; } }
+@media (min-width: 1024px) { .situaceKratce { grid-template-columns: repeat(12, minmax(0, 1fr)); } }
+.situace.mala { min-height: 84px; padding: 9px 4px; gap: 6px; }
 .zasoba { min-height: 132px; padding-top: 22px; }
 .zasoba[aria-pressed="true"] { --pikto: var(--color-klid); box-shadow: inset 0 0 0 2.5px var(--color-klid); }
 .fajfka { position: absolute; right: 12px; top: 12px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--color-linka); color: #fff; }
@@ -171,21 +193,11 @@
   .filtrPopis { position: absolute; z-index: 4; min-height: 0; margin: 0; left: 12px; bottom: 12px; padding: 10px 14px; border-radius: 16px; background: var(--color-plocha); box-shadow: 0 0 0 1px var(--color-linka); }
   .filtrNic { display: none; }
 }
-/* Nejvážnější zpráva na telefonu: jeden řádek, barva závažnosti na hraně. */
-.zpravaTelefon { --pod: var(--color-plocha); --pikto: var(--b); display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 10px 14px 10px 12px; border-radius: 18px; background: var(--pod); box-shadow: inset 4px 0 0 var(--b); color: var(--color-inkoust); }
-@media (min-width: 1024px) { .zpravaTelefon { display: none; } }
 /* ---------- zmenšená mapa a počet nových událostí ---------- */
 .miniPlatno { position: absolute; inset: 0; --x: var(--x1); --y: var(--y1); --s: var(--s1); --v: var(--v1); }
 .tecka { position: absolute; left: calc((var(--px) - var(--x)) / var(--s) * 100%); top: calc((var(--py) - var(--y)) / var(--v) * 100%); width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--b); }
 .teckaDoma { width: 10px; height: 10px; margin: -5px 0 0 -5px; box-shadow: 0 0 0 2.5px color-mix(in srgb, var(--b) 40%, transparent); }
 .pocet { position: absolute; right: -7px; top: -7px; z-index: 2; display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 999px; font-size: 13px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; color: #fff; background: #c1272d; box-shadow: 0 0 0 2.5px var(--pod); }
-/* Údaje pod verdiktem: jeden na řádek, ikona drží sloupec. */
-.bodVerdiktu { display: grid; grid-template-columns: 17px 1fr; gap: 11px; align-items: start; font-size: 16px; line-height: 1.4; color: var(--color-inkoust); }
-.bodVerdiktu > svg { margin-top: 3px; color: var(--b, var(--color-tlum)); }
-/* Odpověď na otázku, která po zprávě zůstane v hlavě: rozhodné slovo je největší. */
-.odpoved { max-width: none; margin-top: 16px; padding: 12px 16px; border-radius: 16px; font-size: 14px; line-height: 1.4; color: var(--color-inkoust); background: var(--color-plocha); }
-.odpoved > span { display: block; font-weight: 600; color: var(--color-tlum); }
-.odpoved > b { display: block; margin: 3px 0 4px; font-size: 24px; line-height: 1.1; letter-spacing: -0.03em; }
 /* Totéž na velké mapě, tam i se slovy. */
 .novych { position: absolute; left: 12px; top: 12px; z-index: 4; display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px 5px 5px; border-radius: 999px; font-size: 13px; font-weight: 600; line-height: 1.2; color: var(--color-inkoust); background: var(--color-plocha); box-shadow: 0 0 0 1px var(--color-linka); transition: background-color 0.18s ease; }
 .novych:hover { background: var(--color-plocha2); }

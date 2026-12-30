@@ -1,6 +1,5 @@
-import Link from "next/link";
 import { datumPraha } from "@/lib/cas";
-import { POTREBY, POTREBY_OVERENO, POTREBY_ZDROJE, SOBESTACNOST } from "@/lib/potreby";
+import { POTREBY, POTREBY_OVERENO, POTREBY_ZDROJE } from "@/lib/potreby";
 import { Ikona } from "./ikony";
 
 /*
@@ -27,12 +26,8 @@ export function Potreby() {
           </details>
         ))}
       </div>
-      <h3 className="mt-8 text-velke font-bold leading-tight text-inkoust">Osm věcí, které jdou udělat dnes a zadarmo</h3>
-      <ul className="mt-3 grid gap-x-8 gap-y-3 sm:grid-cols-2">
-        {SOBESTACNOST.map((x) => <li key={x.nazev} className="text-zaklad leading-snug text-tlum"><b className="font-semibold text-inkoust">{x.nazev}.</b> {x.krok}</li>)}
-      </ul>
       <p className="mt-4 text-drobne leading-relaxed text-tlum">
-        Podle {POTREBY_ZDROJE.map((z, i) => <span key={z.url}>{i > 0 && " a "}<a href={z.url} target="_blank" rel="nofollow noopener noreferrer" className="odkaz">{z.nazev}</a></span>)}, ověřeno {datumPraha(POTREBY_OVERENO)}. Rady označené „naše rada“ odborník zatím neposoudil. <Link href="/offline/" className="odkaz">Pokyny k vytištění</Link>
+        Podle {POTREBY_ZDROJE.map((z, i) => <span key={z.url}>{i > 0 && " a "}<a href={z.url} target="_blank" rel="nofollow noopener noreferrer" className="odkaz">{z.nazev}</a></span>)}, ověřeno {datumPraha(POTREBY_OVERENO)}.
       </p>
     </section>
   );

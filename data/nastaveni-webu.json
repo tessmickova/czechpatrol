@@ -1,0 +1,22 @@
+{
+  "repozitar": "tessmickova/czechpatrol",
+  "nazev": "CzechPatrol",
+  "podtitul": "Nezávislý přehled bezpečnosti v Česku a v Evropě",
+  "nadpisUvodu": "Váš osobní přehled místo paniky",
+  "adresa": "https://czechpatrol.cz",
+  "telegram": "https://t.me/czechpatrol",
+  "zverejnovani": "media",
+  "vypnuteStranky": {
+    "/analyzy/": "/udalosti/",
+    "/vyvoj/": "/udalosti/",
+    "/metodika/": "/o-projektu/",
+    "/zdroje/": "/udalosti/",
+    "/vesmir/": "/",
+    "/transparentnost/": "/o-projektu/",
+    "/pro-odborniky/": "/o-projektu/",
+    "/partneri/": "/",
+    "/vypadky-uradu/": "/#sluzby"
+  },
+  "metodika": [],
+  "vlastniPravidla": []
+}

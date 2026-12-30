@@ -117,7 +117,7 @@ function zeSnimku(snimky: Snimek[]): Radek[] {
         nahled: {
           titulek: z,
           radky: [datumPraha(s.kdy), `změna úředního stavu · ${SLOVA_SMERU[smerZmeny(z)]}`],
-          poznamka: "Zapsáno při kontrole zdrojů. Celý archiv změn je na stránce Vývoj.",
+          poznamka: "Zapsáno při kontrole zdrojů.",
         },
       })),
   );
