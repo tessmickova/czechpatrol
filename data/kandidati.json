@@ -2005,6 +2005,39 @@
     }
   },
   {
+    "id": "k-43eb8aaff665ac8f",
+    "zachyceno": "2026-12-30T04:03:45.662Z",
+    "publikovano": "2026-12-30T03:56:48.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/pocet-obeti-zrutenia-domu-v-nemeckom-leverkusene-stupol-na-styri?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Počet obetí zrútenia domu v nemeckom Leverkusene stúpol na štyri",
+    "titulekPuvodni": "Počet obetí zrútenia domu v nemeckom Leverkusene stúpol na štyri",
+    "shrnuti": "Miestni obyvatelia tvrdili, že predtým začuli výbuch.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2026-12-30T04:03:47.591Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-dae81998a64fd479",
     "zachyceno": "2026-12-30T02:03:46.397Z",
     "publikovano": "2026-12-30T00:00:00.000Z",
@@ -10384,40 +10417,6 @@
       "stazeno": "2026-12-27T17:03:24.659Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-e6666bc9f0344218",
-    "zachyceno": "2026-12-27T17:33:16.129Z",
-    "publikovano": "2026-12-27T16:29:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/27/8069635/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian attack causes fire in a multi-storey building in Kyiv",
-    "titulekPuvodni": "Russian attack causes fire in a multi-storey building in Kyiv",
-    "shrnuti": "A Russian attack on Kyiv's Desnianskyi district on 27 December hit an 18-storey building, damaging upper floors.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Drone attack causes fire in 18-storey building in Kyiv's Desnianskyi district | Ukrainska Pravda\nWreckage of a Russian asset in Kyiv on 27 December. Photo: Kyiv Police\nA fire broke out in an 18-storey residential building as a result of a Russian attack on the Desnianskyi district of Kyiv on the evening of 27 December.\nSource: Kyiv City Military Administration ; Kyiv Mayor Vitali Klitschko\nQuote: \"In the Desnianskyi district, a fire broke out in an 18-storey residential building as a result of an enemy attack.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nAll teams needed to respond are heading to the scene.\"\nDetails: Klitschko later reported that a façade was damaged on the level of the ninth to tenth floors in the damaged building. Emergency services are working at the scene.\nBackground: Earlier on 27 December in the Dniprovskyi district of Kyiv, one person was killed and three others injured as a result of a Russian drone hit on a five-storey residential building.\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nKyiv\ndrones\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKyiv\nOne killed and three injured in Russian drone strike on residential building in Kyiv\nRussian drone debris falls on…",
-      "stazeno": "2026-12-27T17:33:18.477Z",
-      "stav": 200
     }
   }
 ]
