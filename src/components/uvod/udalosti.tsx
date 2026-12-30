@@ -172,8 +172,10 @@ export function vyberPrehledu(radky: readonly Radek[], kolik: number, ted: numbe
   return [...dulezite, ...cerstve.slice(0, Math.max(0, DOST - dulezite.length))].slice(0, Math.max(kolik, povinne));
 }
 
-export function BoxUdalosti({ radky, ted, stari, novych, nove, onNove }: {
+export function BoxUdalosti({ radky, ted, stari, nahore, novych, nove, onNove }: {
   radky: RadkyUdalosti; ted: number; stari: { stare: boolean; kdy: string | null };
+  /** Události, které už stojí vedle mapy: ve výchozím výběru se neopakují. */
+  nahore: readonly Radek[];
   /** Kolik jich je za 24 hodin; bez nových se volba „Nové“ neukáže. */
   novych: number;
   /** Zprávy, na jejichž číslo člověk klepl u mapy, v dlaždici nebo u návštěvy. */
@@ -192,9 +194,13 @@ export function BoxUdalosti({ radky, ted, stari, novych, nove, onNove }: {
       trida={strop && !vseNaTelefonu && i >= NA_TELEFONU && !r.naliehavost ? "max-sm:hidden" : ""} />
   );
 
-  const cesko = vyberPrehledu(radky.cesko, V_CESKU, ted);
+  const uz = new Set(nahore.map((r) => r.klic));
+  const zbyva = (x: Radek[]) => x.filter((r) => !uz.has(r.klic));
+  const cesko = zbyva(vyberPrehledu(radky.cesko, V_CESKU, ted));
   /* Okolí: hranice a moře se počítají mezi důležité dění v Evropě, jen když je to opravdu důležité. */
-  const okoli = vyberPrehledu([...radky.evropa, ...radky.hranice.filter(jeDulezity), ...radky.more.filter(jeDulezity)].sort((a, b) => poradiRadku(a) - poradiRadku(b) || (b.kdy ?? "").localeCompare(a.kdy ?? "")), V_OKOLI, ted, (r) => jeEvropa(r.kodZeme));
+  const okoli = zbyva(vyberPrehledu([...radky.evropa, ...radky.hranice.filter(jeDulezity), ...radky.more.filter(jeDulezity)].sort((a, b) => poradiRadku(a) - poradiRadku(b) || (b.kdy ?? "").localeCompare(a.kdy ?? "")), V_OKOLI, ted, (r) => jeEvropa(r.kodZeme)));
+  /* Prázdná skupina je tvrzení; když je jen nahoře u mapy, neukáže se vůbec. */
+  const ceskoNahore = nahore.some((r) => radky.cesko.some((x) => x.klic === r.klic)), okoliNahore = nahore.some((r) => !radky.cesko.some((x) => x.klic === r.klic));
 
   /* „Nic jsme nenašli“ smí říct jen čerstvý přehled; ze starého by to byl falešný klid. */
   const prazdno = (kde: string) => (stari.stare ? `Dnešní události neznáme, přehled je ${stari.kdy ? `z ${pevneDatum(kdyKratce(stari.kdy, ted))}` : "starý"}.` : `Za poslední dva dny jsme ${kde} žádnou důležitou bezpečnostní událost nenašli.`);
@@ -205,7 +211,7 @@ export function BoxUdalosti({ radky, ted, stari, novych, nove, onNove }: {
 
   return (
     <section id="udalosti" aria-labelledby="udalosti-nadpis" className="@container min-w-0 scroll-mt-[92px]">
-      <Hlava id="udalosti-nadpis" nadpis="Události" veta="Jen to, co se týká bezpečnosti. Řeči politiků a nedůležité zprávy vynecháváme." akce={<Link href="/udalosti/" data-mereni="Události: všechny" className="odkaz inline-block py-2 text-male">Všechny události</Link>} />
+      <Hlava id="udalosti-nadpis" nadpis="Další události" veta="Jen to, co se týká bezpečnosti. Politiku vynecháváme." akce={<Link href="/udalosti/" data-mereni="Události: všechny" className="odkaz inline-block py-2 text-male">Všechny události</Link>} />
       <div role="group" aria-label="Které události ukázat" className="pas-scroll pas-okraj -mx-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0">
         {(novych > 0 || nove) && <button type="button" aria-pressed={Boolean(nove)} onClick={() => { setOtevreny(null); onNove("den"); }} data-mereni="Události: Nové" className={sty.filtr}><Ikona nazev="hodiny" velikost={16} tah={2} trida="shrink-0" />Nové</button>}
         {POHLEDY.map((p) => (
@@ -217,18 +223,18 @@ export function BoxUdalosti({ radky, ted, stari, novych, nove, onNove }: {
       {nove ? (
         <>
           <Radky navesti={nove.nazev}>{nove.radky.length ? nove.radky.map((r) => radek(r)) : <li className="py-3 text-male text-tlum">Nic nového tu není.</li>}</Radky>
-          {nove.radky.some((r) => r.stitek !== "doloženo") && <p className="mt-4 text-drobne leading-snug text-tlum2">Neověřené zprávy se do hodnocení nepočítají.</p>}
+          {nove.radky.some((r) => r.stitek !== "doloženo") && <p className="mt-4 text-drobne leading-snug text-tlum2">Závažnost hodnotíme jen u ověřených zpráv.</p>}
         </>
       ) : pohled === "dulezite" ? (
         <>
-          <Radky navesti="V Česku">{cesko.length ? cesko.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v Česku")}</li>}</Radky>
-          <Radky navesti="V zahraničí">{okoli.length ? okoli.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v zahraničí")}</li>}</Radky>
+          {(cesko.length > 0 || !ceskoNahore) && <Radky navesti="V Česku">{cesko.length ? cesko.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v Česku")}</li>}</Radky>}
+          {(okoli.length > 0 || !okoliNahore) && <Radky navesti="V zahraničí">{okoli.length ? okoli.map((r, i) => radek(r, i, true)) : <li className="py-3 text-male text-tlum">{prazdno("v zahraničí")}</li>}</Radky>}
           {!vseNaTelefonu && Math.max(0, cesko.length - NA_TELEFONU) + Math.max(0, okoli.length - NA_TELEFONU) > 0 && (
             <button type="button" onClick={() => setVseNaTelefonu(true)} data-mereni="Události: další důležité (telefon)" className="mt-4 inline-flex min-h-[44px] items-center rounded-full border border-linka px-5 text-male font-semibold text-inkoust transition-colors hover:border-tlum2 sm:hidden">
               Další důležité ({Math.max(0, cesko.length - NA_TELEFONU) + Math.max(0, okoli.length - NA_TELEFONU)})
             </button>
           )}
-          {[...cesko, ...okoli].some((r) => r.stitek !== "doloženo") && <p className="mt-4 text-drobne leading-snug text-tlum2">Neověřené zprávy se do hodnocení nepočítají.</p>}
+          {[...cesko, ...okoli].some((r) => r.stitek !== "doloženo") && <p className="mt-4 text-drobne leading-snug text-tlum2">Závažnost hodnotíme jen u ověřených zpráv.</p>}
         </>
       ) : (
         <>

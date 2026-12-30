@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { kdyKratce, pevneDatum } from "@/lib/cas";
 import type { CelkovyStav, Pasmo } from "@/lib/typy";
 import type { MapaUvodu } from "@/lib/uvod/data-uvodu";
@@ -22,8 +22,8 @@ import s from "./tabule.module.css";
 /*
   Tabule: co se ve které oblasti děje, jak moc a jestli se to týká Česka
   (22. 12. 2026, zadání provozovatelky: „pochopit v jedné vteřině“).
-    verdikt   — nejvážnější věc v Česku, kdy se stala, jak to je teď a jak
-                je závažná,
+    události  — tři nejdůležitější vedle mapy (30. 12. 2026), ne jedna velká:
+                titulek přes půl obrazovky působil poplašně,
     mapa      — kde se co děje: na zemi vlajka, jméno a ikona oblasti,
     filtr     — pět ikon na kraji mapy: ukáže jen země vybrané oblasti.
                 Dlaždice pod mapou zmizely (24. 12. 2026, provozovatelka:
@@ -219,7 +219,7 @@ function FiltrMapy({ fronty, filtr, onFiltr, onDetail, prazdno }: { fronty: Stav
             <span className="mt-0.5 block text-[13px] leading-tight text-tlum"><span className="whitespace-nowrap">Česko: {f.cesko?.slovo ?? prazdno}</span>{f.okoli && <> · <span className="whitespace-nowrap">Evropa: {f.okoli.slovo}</span></>}</span>
             <button type="button" aria-controls="detail-fronty" onClick={(e) => onDetail(f.klic, e.currentTarget)} data-mereni={`Filtr mapy: podrobnosti ${f.nazev}`} className="relative text-[13px] font-bold max-sm:col-start-2 max-sm:row-span-2 max-sm:row-start-1 sm:mt-1 text-akcent-svetla hover:underline after:absolute after:-inset-x-3 after:-inset-y-3">Podrobnosti</button>
           </>
-        ) : <span className="text-[13px] leading-tight text-tlum">Klepnutím vyberete, co mapa ukáže</span>}
+        ) : <span className="text-[13px] leading-tight text-tlum">Vyberte, co chcete na mapě vidět</span>}
       </div>
     </div>
   );
@@ -274,27 +274,6 @@ export function Pruhy({ d, stari, mimoradny }: Pick<PropsTabule, "d" | "stari" |
   );
 }
 
-/**
- * Telefon (24. 12. 2026, provozovatelka: „nejdřív mapa a hned co dělat, jedna
- * kompaktní urgentní zpráva, méně slov“): z verdiktu zbyde řádek pod mapou.
- * Datum v něm zůstává, aby starší věc nevypadala jako dnešní.
- */
-function ZpravaTelefon({ v, oblast }: { v: StavTabule["verdikt"]; oblast?: KlicFronty }) {
-  const u = v.udalost;
-  const obsah = (
-    <>
-      <Piktogram nazev={oblast ? PIKTO_OBLASTI[oblast] : "dulezite"} trida="h-8 w-8 shrink-0" />
-      <span className="min-w-0 flex-1">
-        <span className="flex items-baseline justify-between gap-3"><h2 className="min-w-0 text-[17px] font-bold leading-tight tracking-[-0.02em] text-inkoust">{v.nadpis}</h2>{u && <span className="shrink-0 text-[13px] text-tlum">{v.klic === "trva" ? "ještě trvá" : u.den}</span>}</span>
-        <span className="mt-0.5 block text-drobne leading-snug text-tlum">{u?.otazka ? <>{u.otazka.otazka} <b className="font-bold text-inkoust">{u.otazka.odpoved}</b></> : u?.body[0] ?? v.stupen ?? v.kdy}</span>
-      </span>
-      {u && <Ikona nazev="nahoru" velikost={13} tah={2.2} trida="shrink-0 rotate-90 text-tlum" />}
-    </>
-  );
-  const trida = `${s.zpravaTelefon} ${v.pasmo ? s[v.pasmo] : s.zadna} lg:hidden`;
-  return u ? <Link href={`/incident/${u.slug}/`} data-mereni="Tabule: nejvážnější událost (telefon)" className={trida}>{obsah}</Link> : <div className={trida}>{obsah}</div>;
-}
-
 /* ---------- celá tabule ---------- */
 export interface PropsTabule {
   d: PrehledDne;
@@ -307,7 +286,7 @@ export interface PropsTabule {
   stari: { stare: boolean; kdy: string | null };
 }
 
-export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy }: Omit<PropsTabule, "mimoradny"> & { /** Události za 24 hodin, číslo v kolečku na mapě. */ nove: number; onNove: (v: VyberNovych) => void; zpravy: Radek[] }) {
+export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy, nadpis, podnadpis }: Omit<PropsTabule, "mimoradny"> & { /** Události za 24 hodin, číslo v kolečku na mapě. */ nove: number; onNove: (v: VyberNovych) => void; zpravy: Radek[]; nadpis: string; podnadpis: ReactNode }) {
   const [filtr, setFiltr] = useState<Vybrano>(null);
   const [vybrano, setVybrano] = useState<Vybrano>(null);
   /* Podrobnosti se při zavírání skládají i s obsahem; bez toho by se prázdné zaklaply naráz. */
@@ -333,9 +312,8 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy }:
     return () => clearTimeout(t);
   }, [vybrano, zeme]);
 
-  const { fronty, malo, verdikt: v } = stav;
+  const { fronty, malo } = stav;
   const { stare } = stari;
-  const stupen = v.mira ? STUPNICE.findIndex((z) => v.mira!.bod >= z.od && v.mira!.bod <= z.do) + 1 : 0;
   const aktualizovano = <Aktualizovano stari={stari} ted={d.ted} />;
 
   /* Prázdno je tvrzení: smí zaznít, jen když je přehled čerstvý a ověřených zpráv dost. */
@@ -345,38 +323,16 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy }:
   return (
     <section aria-labelledby="tabule-nadpis" id="dnes" className="scroll-mt-[92px]" onKeyDown={(e) => { if (e.key === "Escape" && vybrano) zavri(); }}>
       {/* Pořadí v kódu: verdikt, mapa s filtrem, podrobnosti. Na počítači je verdikt vedle mapy, ne na ní. */}
-      <div className={`relative gap-y-3 lg:gap-y-8 max-lg:grid lg:grid lg:grid-cols-12 lg:gap-x-4`}>
-        <div className={`min-w-0 max-lg:hidden lg:col-span-4 flex flex-col lg:row-start-1 lg:pr-8 ${v.pasmo ? s[v.pasmo] : s.zadna}`}>
-          <p aria-hidden className="text-male leading-tight text-tlum">{v.kdy}</p>
-          <h2 id="tabule-nadpis" className={`mt-2 font-bold leading-[1] tracking-[-0.04em] text-inkoust [text-wrap:balance] sm:mt-3 ${v.nadpis.length <= 24 ? "text-[32px] sm:text-[44px]" : "text-[27px] sm:text-[34px]"}`}><span className="sr-only">{v.kdy}: </span>{v.nadpis}</h2>
-          {v.udalost && (
-            <div className="mt-4 sm:mt-5">
-              <ul className="bez-stropu space-y-2.5">
-                <li className={s.bodVerdiktu}><Ikona nazev="hodiny" velikost={17} tah={2} />Stalo se {v.udalost.den}</li>
-                {v.udalost.body.map((b) => <li key={b} className={s.bodVerdiktu}><Ikona nazev="info" velikost={17} tah={2} />{b}</li>)}
-              </ul>
-              {v.udalost.otazka && <p className={s.odpoved}><span>{v.udalost.otazka.otazka}</span><b>{v.udalost.otazka.odpoved}</b>{v.udalost.otazka.proc}</p>}
-              <Link href={`/incident/${v.udalost.slug}/`} data-mereni="Tabule: nejvážnější událost" className="mt-1 inline-flex min-h-[44px] items-center gap-2 text-male font-bold text-akcent-svetla hover:underline">Co se stalo a co platí<Ikona nazev="nahoru" velikost={12} tah={2.4} trida="rotate-90" /></Link>
-            </div>
-          )}
-          {v.stupen && <p className={`mt-2 text-zaklad font-bold leading-tight ${s.slovo}`}>{v.stupen}</p>}
-          {/* Když nahoře stojí událost, co dělat řeknou pokyny pod mapou. */}
-          {!v.udalost && <p className="mt-3 text-zaklad leading-relaxed text-inkoust [text-wrap:pretty]">{v.proMe}</p>}
-          {/* S odpovědí nad sebou by druhá zpráva sloupec protáhla pod mapu. */}
-          <HlavniZpravy zpravy={v.udalost?.otazka ? zpravy.slice(0, 1) : zpravy} ted={d.ted} trida="mt-2 border-t border-linka pt-4 max-lg:hidden" />
-          <div className="mt-5 lg:mt-auto lg:pt-3">
-            {v.mira ? (
-              <>
-                <p className="mb-2 flex max-w-none items-baseline justify-between gap-3 text-drobne leading-tight text-tlum">
-                  <span aria-hidden>Závažnost události: <b className="whitespace-nowrap font-bold text-inkoust">{stupen}. stupeň ze {STUPNICE.length}</b></span>
-                  <Link href="/metodika/#fronty" data-mereni="Tabule: jak hodnotíme" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Jak hodnotíme</Link>
-                </p>
-                <Stupnice bod={v.mira.bod} slova popis={`Závažnost události podle nás: ${v.mira.slovo}, ${stupen}. stupeň ze ${STUPNICE.length}`} />
-              </>
-            ) : <Legenda trida="" />}
+      <div className={`relative gap-y-3 lg:gap-y-8 max-lg:grid lg:grid lg:grid-cols-12 lg:gap-x-4 lg:items-start`}>
+        <div className="min-w-0 max-lg:contents lg:col-span-4 lg:row-start-1 lg:pr-8">
+          <div className="max-lg:order-1 max-lg:mb-1">
+            <h1 id="tabule-nadpis" className="text-[32px] font-bold leading-[1.02] tracking-[-0.04em] text-inkoust [text-wrap:balance] sm:text-[44px]">{nadpis}</h1>
+            <p className="mt-2.5 text-male leading-snug text-tlum sm:mt-3">{podnadpis}</p>
           </div>
+          <div className="max-lg:order-3 lg:mt-6"><HlavniZpravy zpravy={zpravy} ted={d.ted} stare={stare} /></div>
         </div>
-        <div className={`${s.scena} min-w-0 lg:col-span-8 lg:row-start-1`}>
+        <div className="min-w-0 max-lg:order-2 lg:col-span-8 lg:row-start-1">
+        <div className={s.scena}>
           {nove > 0 && <a href="#udalosti" onClick={() => onNove("den")} data-mereni="Mapa: nové události" className={s.novych}><span className={s.pocetVRadku}>{nove}</span>{slovoNovych(nove)} za 24 hodin<Ikona nazev="dolu" velikost={12} tah={2.4} trida="shrink-0 text-tlum" /></a>}
           <div className={s.mapa}>
             <Mapa mapa={mapa} udalosti={udalosti} ted={d.ted} vybrano={vybrano} filtr={filtr} onVyber={vyber} fronty={fronty} />
@@ -385,9 +341,10 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy }:
           </div>
           <FiltrMapy fronty={fronty} filtr={filtr} onFiltr={(k) => { setFiltr(k); setVybrano(null); }} onDetail={vyber} prazdno={prazdno} />
         </div>
+          <div className="mt-2.5 flex flex-wrap items-center justify-between gap-x-6 gap-y-1"><Legenda trida="" /><Link href="/metodika/#fronty" data-mereni="Tabule: jak hodnotíme" className="odkaz relative text-[13px] after:absolute after:-inset-x-2 after:-inset-y-3">Jak závažnost hodnotíme</Link></div>
+        </div>
 
-        <ZpravaTelefon v={v} oblast={udalosti.find((x) => x.slug === v.udalost?.slug)?.fronty[0]} />
-        <div id="detail-fronty" ref={detail} className={`${s.rozbal} ${s.detail}`} data-otevreno={vybrano ? "" : undefined}>
+        <div id="detail-fronty" ref={detail} className={`${s.rozbal} ${s.detail} max-lg:order-2`} data-otevreno={vybrano ? "" : undefined}>
           <div>
             <div className="rounded-[20px] border border-linka bg-plocha p-4 sm:p-5">
               <div className="mb-3 flex items-start justify-between gap-3">

@@ -12,7 +12,7 @@ import { useT } from "@/lib/i18n";
 const SLOUPCE: { nadpis: string; odkazy: [string, string][] }[] = [
   {
     nadpis: "Obsah",
-    odkazy: [["/", "Přehled"], ["/udalosti/", "Události"], ["/manipulace/", "Manipulace"], ["/zeme/", "Země"], ["/analyzy/", "Analýzy"], ["/vyvoj/", "Vývoj"], ["/zapojit-se/", "Zapojit se"], ["/muj-prehled/", "Můj přehled"], ["/odber/", "Odběr a RSS"]],
+    odkazy: [["/", "Přehled"], ["/udalosti/", "Události"], ["/manipulace/", "Manipulace"], ["/zeme/", "Země"], ["/offline/", "Pokyny bez internetu"], ["/analyzy/", "Analýzy"], ["/vyvoj/", "Vývoj"], ["/zapojit-se/", "Zapojit se"], ["/muj-prehled/", "Můj přehled"], ["/odber/", "Odběr a RSS"]],
   },
   {
     nadpis: "Důvěryhodnost",

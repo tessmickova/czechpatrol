@@ -6,9 +6,10 @@ import type { MapaUvodu } from "@/lib/uvod/data-uvodu";
 import { zemeNaMape, type UdalostFronty } from "@/lib/uvod/fronty";
 import { slovoNovych, type VyberNovych } from "@/lib/uvod/nove";
 import type { StavTabule } from "@/lib/uvod/stav-tabule";
-import { ODKAZ_CHMI } from "@/lib/uvod/vystrahy";
+import type { PrehledDne } from "@/lib/uvod/klient";
 import { ROZLOZENI_TELEFON, vyrezMapy } from "@/lib/uvod/vyrez";
 import { Piktogram, type NazevPiktogramu } from "../piktogram";
+import { DlazdicePocasi } from "./pocasi";
 import s from "./tabule.module.css";
 
 /*
@@ -38,25 +39,26 @@ function MiniMapa({ mapa, udalosti, ted, trida }: { mapa: MapaUvodu; udalosti: U
 /** Kolečko s číslem jako u aplikací v telefonu; slovem ho řekne popisek vedle nebo čtečka. */
 const Pocet = ({ n }: { n: number }) => (n > 0 ? <span aria-hidden className={s.pocet}>{n > 99 ? "99+" : n}</span> : null);
 
-export function PraveTed({ ted, tabule, sluzby, zpravy }: { ted: number; tabule: StavTabule; sluzby: number; zpravy: string | null }) {
-  const { pocasi } = tabule;
-  const cile: { kam: string; pikto: NazevPiktogramu; nazev: string; stav: string; barva: string }[] = [
-    { kam: "#co-delat", pikto: "sirena", nazev: "Něco se děje?", stav: "Co dělat", barva: s.cervena },
-    { kam: "#udalosti", pikto: "dulezite", nazev: "Důležité zprávy", stav: zpravy ? kdyKratce(zpravy, ted) : "bez politiky", barva: s.zadna },
-    { kam: "#sluzby", pikto: "blesk", nazev: "Služby", stav: sluzby ? `${sluzby} hlášení` : "bez hlášení", barva: sluzby ? s.zluta : s.zadna },
-    { kam: pocasi.bod || pocasi.jinde ? "#vystrahy" : ODKAZ_CHMI, pikto: "mrak", nazev: "Počasí", stav: pocasi.slovo, barva: pocasi.pasmo ? s[pocasi.pasmo] : s.zadna },
+export function PraveTed({ d, tabule, sluzby, zpravy }: { d: PrehledDne; tabule: StavTabule; sluzby: number; zpravy: string | null }) {
+  const { ted } = d;
+  /* `kratce` je jméno na telefonu, kde jsou čtyři dlaždice vedle sebe. */
+  const cile: { kam: string; pikto: NazevPiktogramu; nazev: string; kratce: string; stav: string; stavKratce?: string; barva: string }[] = [
+    { kam: "#co-delat", pikto: "sirena", nazev: "Něco se děje?", kratce: "Co dělat", stavKratce: "v nouzi", stav: "Co dělat", barva: s.cervena },
+    { kam: "#udalosti", pikto: "dulezite", nazev: "Důležité zprávy", kratce: "Zprávy", stav: zpravy ? kdyKratce(zpravy, ted) : "bez politiky", barva: s.zadna },
+    { kam: "#sluzby", pikto: "blesk", nazev: "Služby", kratce: "Služby", stav: sluzby ? `${sluzby} hlášení` : "bez hlášení", barva: sluzby ? s.zluta : s.zadna },
   ];
   return (
-    <nav aria-label="Právě teď" className="max-lg:hidden lg:col-span-8">
-      <ul className="bez-stropu grid grid-cols-2 gap-2 sm:grid-cols-4">
+    <nav aria-label="Právě teď" className="relative z-10">
+      <ul className="bez-stropu grid grid-cols-4 gap-2 lg:gap-3">
         {cile.map((c) => (
           <li key={c.nazev}>
-            <a href={c.kam} {...(c.kam.startsWith("http") ? { target: "_blank", rel: "nofollow noopener noreferrer" } : {})} data-mereni={`Právě teď: ${c.nazev}`} className={`${s.app} ${s.radek} ${s.zivy} ${c.barva} ${c.barva === s.zadna ? s.klidna : c.barva === s.cervena ? "" : s.hlasi}`}>
+            <a href={c.kam} data-mereni={`Právě teď: ${c.nazev}`} className={`${s.app} ${s.radek} ${s.zivy} ${s.horni} ${c.barva} ${c.barva === s.zadna ? s.klidna : c.barva === s.cervena ? "" : s.hlasi}`}>
               <Piktogram nazev={c.pikto} trida="h-7 w-7 shrink-0" />
-              <span className="min-w-0"><span className="block text-male font-bold leading-tight">{c.nazev}{c.kam.startsWith("http") ? " ↗" : ""}</span><span className={`block text-[13px] leading-tight ${c.barva === s.zadna ? "text-tlum" : `font-semibold ${s.slovo}`}`}>{c.stav}</span></span>
+              <span className="min-w-0"><span className="block text-male font-bold leading-tight max-lg:hidden">{c.nazev}</span><span className="block text-[13px] font-bold leading-tight lg:hidden">{c.kratce}</span><span className={`block text-[13px] leading-tight max-lg:text-[12px] ${c.barva === s.zadna ? "text-tlum" : `font-semibold ${s.slovo}`}`}>{c.stavKratce ? <><span className="max-lg:hidden">{c.stav}</span><span className="lg:hidden">{c.stavKratce}</span></> : c.stav}</span></span>
             </a>
           </li>
         ))}
+        <li id="vystrahy" className="scroll-mt-[92px]"><DlazdicePocasi v={d.vystrahy} pocasi={tabule.pocasi} kraj={d.kraj} ted={ted} /></li>
       </ul>
     </nav>
   );

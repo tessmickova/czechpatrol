@@ -491,8 +491,10 @@ jsou v `docs/TEXTY.md`; přečti si je, než napíšeš čtenáři první větu.
 během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka. Než
 úvod změníš, přečti si tam části 1, 3 a 4. V kostce:
 
-- **úplně nahoře je Co dělat, když se něco stane** (24. 12. 2026): kroky jen podle
-  úřadů a s odkazem (`src/lib/pokyny.ts`), pod nimi zvlášť tipy, potom mapa,
+- **pořadí úvodu** (30. 12. 2026): dlaždice s cestou k pokynům, vedle mapy tři hlavní
+  události, pod nimi další události se službami, potom Co dělat, když se něco stane.
+  Kroky jsou jen podle úřadů a s odkazem (`src/lib/pokyny.ts`). Počasí má jediné místo:
+  dlaždici nahoře (`src/components/uvod/pocasi.tsx`),
 - **web nikomu nenařizuje** (24. 12. 2026, provozovatelka: lidé chtějí úřední
   informace, ale odmítají, co zní jako nařízení). Žádné „řiďte se pokyny“ ani
   „buďte připraveni“: řekni, co udělat a proč, a dej zdroj. Žádná hesla a věty,
@@ -500,8 +502,8 @@ během vteřiny pochopit, co se kde děje, jak moc a jestli se to týká Česka.
 - **web o provozovateli nemluví** (24. 12. 2026, rozhodnutí provozovatelky): žádné
   jméno, IČO, kontakt ani „na pokyn provozovatelky“ v textech, v historii
   záznamů ani v hlášeních; hlídá to test (`testy/bez-provozovatele.test.ts`),
-- na tabuli s mapou stojí nejvážnější doložená událost v Česku za 14 dní s datem a tím, jak
-  to je teď; skládá se z krátkého titulku záznamu („Kyberútok na vnitro: doklady
+- vedle mapy stojí tři nejdůležitější události a u doložených závažnost slovem;
+  skládají se z krátkého titulku záznamu („Kyberútok na vnitro: doklady
   znovu fungují“), takže se podle toho titulky píšou,
 - stav se ukazuje (mapa, vlajka, měřák, světlo, ikona), text ho jen doplňuje;
   podrobnosti jsou na klepnutí,

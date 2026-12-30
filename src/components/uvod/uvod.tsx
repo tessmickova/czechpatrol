@@ -15,7 +15,7 @@ import { usePrehledDne, type VstupyPrehledu } from "@/lib/uvod/klient";
 import type { UdalostFronty } from "@/lib/uvod/fronty";
 import { stavTabule } from "@/lib/uvod/stav-tabule";
 import { jeDulezity, jeKPrecteni, type RadkyUdalosti } from "@/lib/uvod/radky-typy";
-import { HlavniZpravy, hlavniZpravy } from "./hlavni-zpravy";
+import { hlavniZpravy } from "./hlavni-zpravy";
 import { API_URL } from "@/config/web";
 import { JakJeUVas } from "./jak-je-u-vas";
 import { KvizDenni } from "./kviz-denni";
@@ -30,13 +30,12 @@ import { Priprava } from "./priprava";
 import { StavCeska } from "./stav-ceska";
 import { Pruhy, Tabule } from "./tabule";
 import { BoxUdalosti } from "./udalosti";
-import { BoxVystrah } from "./vystrahy";
 
 /*
   Úvod jako přehled pro každého v Česku (22. 12. 2026, docs/DASHBOARD.md).
 
-  Pořadí od 24. 12. 2026 (provozovatelka: „nechceme působit jako další úřední
-  web“): mapa a hlavní zprávy, pod nimi co dělat. Kdo přijde v nouzi, má nahoře
+  Pořadí od 30. 12. 2026 (provozovatelka): mapa a tři hlavní události, pod nimi
+  seznam událostí se službami a pak co dělat. Kdo přijde v nouzi, má nahoře
   červené tlačítko k pokynům; při mimořádném signálu jdou pokyny první samy.
   Nad vším stojí jen pruhy: starý přehled a vyhlášené opatření.
 
@@ -89,8 +88,6 @@ export function stariPrehledu(sestaveni: string | null, snimek: string | null, t
   return { stare: ted - kdy > STARE_PO_MS, kdy: kdy ? new Date(kdy).toISOString() : null };
 }
 
-const velkym = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
-
 export function Uvod(p: PropsUvodu) {
   const d = usePrehledDne(p.prehled);
   const minule = useMinule();
@@ -103,21 +100,16 @@ export function Uvod(p: PropsUvodu) {
     () => stavTabule({ udalosti: p.fronty, vystrahy: d.vystrahy, kraj: d.kraj?.nazev ?? null, uredni: d.uredni, sluzby: d.sluzby, nestanoveno: p.nestanoveno, stare: stari.stare, ted }),
     [p.fronty, p.nestanoveno, d.vystrahy, d.kraj, d.uredni, d.sluzby, stari.stare, ted],
   );
-  const vystraha = d.vystrahy.moje.length > 0 || d.vystrahy.jinde.length > 0;
   const hlaseni = dlazdiceStavu(d.sluzby, d.uredni).filter((x) => x.druh === "sluzba" && (x.ton === "pozor" || x.ton === "vazne")).length;
   const nejnovejsi = [...p.udalosti.cesko, ...p.udalosti.evropa].filter((r) => jeDulezity(r) && jeKPrecteni(r)).map((r) => r.kdy ?? "").sort().at(-1) || null;
   const nove = stari.stare ? 0 : novychUdalosti(p.udalosti, ted);
-  const zpravy = hlavniZpravy(p.udalosti, tabule.verdikt.udalost ? `/incident/${tabule.verdikt.udalost.slug}/` : null, 2);
+  const zpravy = hlavniZpravy(p.udalosti, 3);
   const mimoradne = Boolean(p.mimoradny && ted <= new Date(p.mimoradny.platiDo).getTime());
   const pokyny = <CoDelat kraj={d.klicKraje} onKraj={d.vyberKraj} dalsi={<DalsiDlazdice onNove={setVyberNovych} ted={ted} nove={nove} dulezite={stari.stare ? 0 : novychUdalosti(p.udalosti, ted, true)} sluzby={hlaseni} mapa={p.mapa} udalosti={p.fronty} />} />;
   const odMinula = <OdMinula radky={p.udalosti} ted={ted} stare={stari.stare} minule={minule} onNove={setVyberNovych} />;
   return (
     <div className="mx-auto max-w-[1280px] px-4 pb-4 pt-2.5 sm:px-6 sm:pt-5">
-      <header className="mb-3 grid max-w-none items-center gap-x-6 gap-y-2.5 text-drobne text-tlum sm:mb-5 lg:grid-cols-12">
-        <div className="lg:col-span-4"><h1 className="text-male font-bold text-inkoust">Přehled namísto paniky.</h1><p className="max-w-none"><span className="max-sm:hidden">{velkym(denSlovy(ted))}. </span>Soukromý web, ne státní. <Link href="/o-projektu/" data-mereni="Úvod: jak web vzniká" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Jak vzniká</Link></p></div>
-        <PraveTed ted={ted} tabule={tabule} sluzby={hlaseni} zpravy={nejnovejsi} />
-      </header>
-      <div className="max-lg:hidden">{odMinula}</div>
+      <div className="mb-6 sm:mb-8"><PraveTed d={d} tabule={tabule} sluzby={hlaseni} zpravy={nejnovejsi} /></div>
 
       <Pruhy d={d} stari={stari} mimoradny={p.mimoradny} />
       {/* Běžný den je první dění; když platí mimořádný signál, jdou první pokyny. */}
@@ -129,25 +121,24 @@ export function Uvod(p: PropsUvodu) {
         mezi částmi. Sloupec vedle celé části má 32/64 px.
       */}
       <div className="space-y-14 sm:space-y-[88px]">
-        {/* Na telefonu patří mapa, řádek se zprávou a pokyny k sobě; zprávy a odběr jsou až za nimi. */}
-        <div className="max-lg:!mb-5">
-          <Tabule nove={nove} onNove={setVyberNovych} zpravy={zpravy} d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari} />
-          {p.souhrn.veta && <p className="mt-6 max-w-[90ch] sm:mt-8 max-lg:hidden text-male leading-relaxed text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
-          {/* Kotva vede ze sloupce ostatních stránek; bez výstrahy končí u počasí na tabuli. */}
-          {!vystraha && <span id="vystrahy" className="block scroll-mt-[420px]" />}
+        <Tabule nove={nove} onNove={setVyberNovych} zpravy={zpravy} d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari}
+          nadpis="Váš osobní přehled místo paniky"
+          podnadpis={<>Soukromý web, ne státní. <Link href="/o-projektu/" data-mereni="Úvod: jak web vzniká" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Jak vzniká</Link></>} />
+        {/* Pořadí od 30. 12. 2026 (provozovatelka): události a služby hned pod mapou, teprve pak co dělat. */}
+        <div>
+          <div className="grid items-start gap-14 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-16">
+            <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} nahore={zpravy} novych={nove} onNove={setVyberNovych} nove={vyberNovych && { nazev: NAZEV_NOVYCH[vyberNovych], radky: radkyNovych(p.udalosti, vyberNovych, ted, minule) }} />
+              {p.souhrn.veta && <p className="mt-8 max-w-[90ch] text-male leading-relaxed text-inkoust">{p.souhrn.veta} <span className="text-drobne text-tlum">Shrnula AI z doložených záznamů{p.souhrn.aktualizovano ? `, ${kdyKratce(p.souhrn.aktualizovano, ted)}` : ""}.</span></p>}
+          <div className="mt-8">{odMinula}</div>
+            </div>
+            <div className="min-w-0 space-y-14"><StavCeska d={d} /><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
+          </div>
         </div>
         <OtazkaZOkoli h={zOkoli} kraj={d.klicKraje} />
-        {vystraha && <BoxVystrah v={d.vystrahy} kraj={d.kraj} ted={ted} />}
         {!mimoradne && pokyny}
-        <div className="space-y-3 lg:hidden"><HlavniZpravy zpravy={zpravy} ted={ted} />{odMinula}</div>
         <VelkeKarty />
         {/* Důvod vrátit se zítra: jedna otázka denně a hlas z krajů bez psaní. Bez API zůstane kvíz sám. */}
         <div className={`grid gap-6 lg:gap-8 ${API_URL ? "lg:grid-cols-2" : ""}`}><KvizDenni ted={ted} /><JakJeUVas h={zOkoli} kraj={d.klicKraje} onKraj={d.vyberKraj} /></div>
-        {/* Další, kvůli čemu web je: očištěné zprávy a vedle nich stav služeb a státu. */}
-        <div className="grid items-start gap-14 lg:grid-cols-[minmax(0,2fr)_minmax(0,1fr)] lg:gap-16">
-          <div className="min-w-0"><BoxUdalosti radky={p.udalosti} ted={ted} stari={stari} novych={nove} onNove={setVyberNovych} nove={vyberNovych && { nazev: NAZEV_NOVYCH[vyberNovych], radky: radkyNovych(p.udalosti, vyberNovych, ted, minule) }} /></div>
-          <div className="min-w-0 space-y-14"><StavCeska d={d} /><BoxPodvodu internet={p.internet} manipulace={p.manipulace} ted={ted} /></div>
-        </div>
         <Priprava priprava={p.priprava} celkem={p.veciDoma} ted={ted} />
         <KamDal />
       </div>

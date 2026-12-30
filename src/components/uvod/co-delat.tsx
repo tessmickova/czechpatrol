@@ -99,8 +99,7 @@ export function CoDelat({ kraj, onKraj, dalsi }: { kraj: string | null; onKraj: 
       {OTAZKY_POKYNU[p.klic] && (
         <div className="mt-6 sm:mt-8">
           <h3 className="text-velke font-bold leading-tight tracking-[-0.02em] text-inkoust">Časté otázky</h3>
-          <Otazky otazky={OTAZKY_POKYNU[p.klic]} trida="mt-3 grid gap-3 md:grid-cols-3 [&>div]:rounded-[20px] [&>div]:bg-plocha [&>div]:p-5" />
-          <p className="mt-3 max-w-none text-drobne text-tlum">Odpověď bez odkazu je naše shrnutí, ne pokyn úřadu. Na místě má vždy přednost to, co říkají záchranáři. <Link href="/offline/" data-mereni="Pokyny bez internetu" className="odkaz">Pokyny pro chvíli bez internetu</Link></p>
+          <Otazky naseRada otazky={OTAZKY_POKYNU[p.klic]} trida="mt-3 grid gap-3 md:grid-cols-3 [&>div]:rounded-[20px] [&>div]:bg-plocha [&>div]:p-5" />
         </div>
       )}
 

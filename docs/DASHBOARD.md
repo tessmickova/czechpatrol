@@ -1,5 +1,9 @@
 # Úvod jako tabule stavů
 
+> **30. 12. 2026:** místo jednoho velkého verdiktu jsou vedle mapy tři hlavní události a nadpis
+> „Váš osobní přehled místo paniky“. Hned pod mapou jsou další události a služby, pokyny až po nich.
+> Počasí je jen v dlaždici nahoře. Kde se části níž liší, platí tohle.
+
 Jak má úvodní stránka vypadat, co na ní musí být vidět za vteřinu, odkud bere
 data a co smí tvrdit. Platí od 23. 12. 2026, pořadí částí od 24. 12. večer: nahoře
 stojí pokyny úřadů, pod nimi tipy a teprve potom tabule s mapou. Část 5 (box)
