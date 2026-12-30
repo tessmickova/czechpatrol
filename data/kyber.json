@@ -1,8 +1,17 @@
 {
-  "aktualizovano": "2026-12-30T12:31:25.720Z",
-  "nacteno": "2026-12-30T12:31:25.720Z",
+  "aktualizovano": "2026-12-30T13:01:37.055Z",
+  "nacteno": "2026-12-30T13:01:37.055Z",
   "stav": "pozor",
   "zpravy": [
+    {
+      "id": "danovy-portal-nefunguje",
+      "druh": "vypadek",
+      "titulek": "Daňový portál nefunguje",
+      "vydavatel": "Novinky.cz",
+      "odkaz": "https://www.novinky.cz/clanek/ekonomika-portal-moje-dane-se-potyka-s-vypadky-40616124",
+      "kdy": "2026-12-30T12:25:38.000Z",
+      "uredni": false
+    },
     {
       "id": "asociaci-malych-a-strednich-podniku-postihl-kyberutok-mohla-",
       "druh": "utok",
