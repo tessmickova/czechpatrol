@@ -1,11 +1,11 @@
 import type { MetadataRoute } from "next";
-import { WEB } from "@/config/web";
+import { jeStranka, WEB } from "@/config/web";
 import { incidenty } from "@/lib/data";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const stranky = ["", "/udalosti", "/tyden", "/vypadky-uradu", "/typy-utoku", "/vesmir", "/vyvoj", "/metodika", "/opravy", "/transparentnost", "/pro-odborniky", "/zdroje", "/o-projektu", "/podporit", "/odber", "/upozorneni", "/letaky", "/zkusenosti", "/izs", "/soukromi", "/podminky"];
+  const stranky = ["", "/udalosti", "/tyden", "/vypadky-uradu", "/typy-utoku", "/vesmir", "/vyvoj", "/metodika", "/opravy", "/transparentnost", "/pro-odborniky", "/zdroje", "/o-projektu", "/podporit", "/odber", "/upozorneni", "/letaky", "/zkusenosti", "/izs", "/soukromi", "/podminky"].filter((x) => jeStranka(x || "/"));
   return [
     ...stranky.map((s) => ({
       url: `${WEB.url}${s}/`,

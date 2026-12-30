@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
-import { KANALY } from "@/config/web";
+import { KANALY, jeStranka } from "@/config/web";
 import { kontaktyPro } from "@/lib/kontakty-krize";
 import type { Pokyn } from "@/lib/pokyny";
 import { SCENARE_KRIZE } from "@/lib/scenare-krize";
@@ -32,7 +32,7 @@ const K_SITUACI: Record<string, { kam: string; nazev: string; pikto: NazevPiktog
   elektrina: { kam: "/typy-utoku/#infrastruktura", nazev: "Útoky na sítě", pikto: "blesk" },
   podvody: { kam: "/typy-utoku/#podvod", nazev: "Jak podvod poznat", pikto: "hovor" },
 };
-const DALSI: { kam: string; nazev: string; pikto: NazevPiktogramu }[] = [
+const DALSI = ([
   { kam: "#dnes", nazev: "Mapa a hodnocení", pikto: "globus" },
   { kam: "#udalosti", nazev: "Zprávy a události", pikto: "overit" },
   { kam: "#sluzby", nazev: "Co v Česku funguje", pikto: "wifi" },
@@ -45,7 +45,7 @@ const DALSI: { kam: string; nazev: string; pikto: NazevPiktogramu }[] = [
   ...(KANALY.telegram ? [{ kam: KANALY.telegram, nazev: "Telegram", pikto: "poslat" as const }] : []),
   { kam: "/manipulace/", nazev: "Poznat manipulaci", pikto: "bublina" },
   { kam: "/zkusenosti/", nazev: "Zkušenosti z Ukrajiny", pikto: "kniha" },
-];
+] as { kam: string; nazev: string; pikto: NazevPiktogramu }[]).filter((x) => jeStranka(x.kam));
 
 function Cil({ kam, nazev, pikto, popis }: { kam: string; nazev: string; pikto: NazevPiktogramu; popis?: string }) {
   const trida = `${s.app} ${s.radek} ${s.zivy} ${s.naPlakatu}`;
@@ -57,7 +57,8 @@ function Cil({ kam, nazev, pikto, popis }: { kam: string; nazev: string; pikto: 
 
 function CoDal({ p }: { p: Pokyn }) {
   const scenar = p.scenar ? SCENARE_KRIZE.find((x) => x.klic === p.scenar) : undefined;
-  const prvni = K_SITUACI[p.klic];
+  const cil = K_SITUACI[p.klic];
+  const prvni = cil && jeStranka(cil.kam) ? cil : undefined;
   return (
     <div className="space-y-4">
       {scenar && <div className="@container"><Navod x={scenar} /></div>}

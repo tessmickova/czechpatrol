@@ -1,16 +1,25 @@
+import nastaveni from "../../data/nastaveni-webu.json";
+
 /**
- * Jediné místo, kde se mění identita a nastavení webu.
+ * Identita a nastavení webu. Co si má zvolit provozovatel, je v
+ * data/nastaveni-webu.json (postup v docs/NOVY-PROVOZOVATEL.md), zbytek tady.
  */
+const VYPNUTE: Readonly<Record<string, string>> = nastaveni.vypnuteStranky;
+/** Je stránka na webu? Odkaz na vypnutou se neukazuje. */
+export const jeStranka = (href: string): boolean => !(`${href.split(/[?#]/)[0].replace(/\/?$/, "")}/` in VYPNUTE);
+export const NADPIS_UVODU = nastaveni.nadpisUvodu;
+/** Pravidla hodnocení, jak je napsal provozovatel. Prázdné = stránka Metodika se neukazuje. */
+export const METODIKA: readonly { nadpis: string; text: string }[] = nastaveni.metodika;
 
 export const WEB = {
   /** Název záměrně nestojí na slově „válka“ — působilo by to poplašně. */
-  nazev: "CzechPatrol",
+  nazev: nastaveni.nazev,
   /** „Nezávislý“ na prvním místě: ve výsledcích hledání a v náhledu odkazu nesmí web vypadat jako úřední (23. 12. 2026). */
-  podtitul: "Nezávislý přehled bezpečnosti v Česku a v Evropě",
+  podtitul: nastaveni.podtitul,
   popis:
     "Ověřené bezpečnostní události z Česka a Evropy, jejich kontext a možné další kroky — bez zbytečného strašení.",
   /** Vlastní doména od září 2026; `czechpatrol.pages.dev` zůstává záložní vstup. Používá se pro OpenGraph, sitemap a kanál. */
-  url: "https://czechpatrol.cz",
+  url: nastaveni.adresa,
   jazyk: "cs",
 } as const;
 
@@ -55,7 +64,7 @@ export const METODIKA_REVIDOVANA = "2026-12-25";
  * Kanál `rss` se generuje při buildu a je funkční vždy.
  */
 export const KANALY: Record<string, string> = {
-  telegram: "https://t.me/czechpatrol",
+  telegram: nastaveni.telegram,
   whatsapp: "",
   signal: "",
   bluesky: "",

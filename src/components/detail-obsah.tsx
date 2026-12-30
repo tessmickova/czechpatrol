@@ -143,7 +143,7 @@ export function HlavickaDetailu({ i, vse, velka = false }: { i: Incident; vse: Z
       </dl>
       {i.prubehVCesku && (
         <p className="mt-2 max-w-none rounded-[16px] bg-plocha px-4 py-3.5 text-male leading-snug text-tlum">
-          <b className="font-bold text-inkoust">{STAVY_CYKLU[i.prubehVCesku.stav].nazev}.</b> {i.prubehVCesku.veta} <span className="whitespace-nowrap">Ověřeno {datumPraha(i.prubehVCesku.overeno)}.</span> <Link href="/metodika/#prubeh" className="odkaz">Co to znamená</Link>
+          <b className="font-bold text-inkoust">{STAVY_CYKLU[i.prubehVCesku.stav].nazev}.</b> {i.prubehVCesku.veta} <span className="whitespace-nowrap">Ověřeno {datumPraha(i.prubehVCesku.overeno)}.</span>
         </p>
       )}
     </header>

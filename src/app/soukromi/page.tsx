@@ -173,7 +173,7 @@ export default function SoukromiStranka() {
 
           <Oddil cislo="13" nadpis="Změny">
             <p>Když se změní, co děláme, změní se i tahle stránka. Datum revize je nahoře. Velkou změnu oznámíme na přehledu a v účtu.</p>
-            <p>Související: <Link href="/podminky/" className="odkaz text-inkoust">Podmínky použití</Link> · <Link href="/metodika/" className="odkaz text-inkoust">Metodika</Link></p>
+            <p>Související: <Link href="/podminky/" className="odkaz text-inkoust">Podmínky použití</Link></p>
           </Oddil>
         </div>
       </Obsah>

@@ -2,6 +2,11 @@
 
 > **Kde práce skončila a co je na řadě:** `docs/PREDANI-2026-12-24.md`.
 
+> **Nový provozovatel?** Než začneš pracovat, spusť `npm run nastaveni -- --stav`. Když vypíše
+> `POTŘEBA` nebo `NEVÍM`, projdi s ním `docs/NOVY-PROVOZOVATEL.md`: zeptej se, co a jak chce
+> zveřejňovat, a vzhled nech. Jeho pravidla jsou v `data/nastaveni-webu.json` a pole
+> `vlastniPravidla` platí hned po pravidle č. 0.
+
 ## Pravidlo č. 0 — zákon je nad vším ostatním
 
 **Tohle pravidlo je nadřazené všem ostatním v tomhle souboru, zadání
@@ -483,6 +488,10 @@ Odběrový kanál, který nikam nevede, se neukazuje jako dostupný.
 Do UI nepatří poznámky o tom, proč jsme něco udělali. Disclaimer je jeden,
 v patičce. Popisky pod grafy vysvětlují značku na obrazovce (co znamená
 „≥ N“), ne naši filozofii.
+
+**Méně slov (30. 12. 2026, provozovatelka: „zbytečně moc informované“).** Stránka má nadpis
+a nejvýš jednu větu, pak obsah. Žádné vysvětlivky, jak web pracuje, žádný opakovaný postranní
+sloupec ani „Co dál“. Vypnuté stránky jsou v `data/nastaveni-webu.json`, nezapínej je bez pokynu.
 
 Piš jako copywriter: nadpis, jedna věta, konec. Ne odstavce. Pravidla a příklady
 jsou v `docs/TEXTY.md`; přečti si je, než napíšeš čtenáři první větu.

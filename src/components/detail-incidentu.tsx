@@ -3,7 +3,6 @@ import { GrafSouvislosti } from "@/components/graf-souvislosti";
 import { DetailObsah, HlavickaDetailu } from "@/components/detail-obsah";
 import { UlozitUdalost } from "@/components/muj-prehled-klient";
 import { OdznakUkazky } from "@/components/pruhy";
-import { CoDal } from "@/components/co-dal";
 import { incident, incidenty, opravy } from "@/lib/data";
 
 /**
@@ -33,7 +32,6 @@ export function DetailIncidentu({ slug }: { slug: string }) {
       <HlavickaDetailu i={i} vse={incidenty()} velka />
       <div className="mt-3 sm:mt-4"><DetailObsah i={i} vse={incidenty()} opravy={opravy()} /></div>
       {souvisejici.length > 0 && <div className="mt-10 overflow-x-auto"><GrafSouvislosti stred={i} souvisejici={souvisejici} /></div>}
-      <CoDal bez="/udalosti/" />
     </article>
   );
 }

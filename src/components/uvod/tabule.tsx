@@ -129,7 +129,6 @@ function DetailFronty({ f, udalosti, neovereno }: { f: StavFronty; udalosti: Uda
         <Link href={f.rada.kam} data-mereni={`Fronta: rada ${f.klic}`} className={`${TLACITKO_PLNE} max-sm:w-full`}><Ikona nazev="seznam" velikost={17} tah={2} />{f.rada.text}</Link>
         <Link href={`/udalosti/?tema=${f.tema}`} data-mereni={`Fronta: události ${f.klic}`} className={`${TLACITKO_OBRYS} max-sm:w-full`}>{f.udalosti}</Link>
       </div>
-      <p className="text-drobne text-tlum"><Link href="/metodika/#fronty" data-mereni="Tabule: jak se počítá" className="odkaz inline-block py-1">Jak se závažnost počítá</Link></p>
     </div>
   );
 }
@@ -341,7 +340,7 @@ export function Tabule({ d, stav, udalosti, mapa, stari, nove, onNove, zpravy, n
           </div>
           <FiltrMapy fronty={fronty} filtr={filtr} onFiltr={(k) => { setFiltr(k); setVybrano(null); }} onDetail={vyber} prazdno={prazdno} />
         </div>
-          <div className="mt-2.5 flex flex-wrap items-center justify-between gap-x-6 gap-y-1"><Legenda trida="" /><Link href="/metodika/#fronty" data-mereni="Tabule: jak hodnotíme" className="odkaz relative text-[13px] after:absolute after:-inset-x-2 after:-inset-y-3">Jak závažnost hodnotíme</Link></div>
+          <div className="mt-2.5 flex flex-wrap items-center justify-between gap-x-6 gap-y-1"><Legenda trida="" /><p className="text-[13px] leading-tight text-tlum">Závažnost hodnotíme my, ne úřad.</p></div>
         </div>
 
         <div id="detail-fronty" ref={detail} className={`${s.rozbal} ${s.detail} max-lg:order-2`} data-otevreno={vybrano ? "" : undefined}>

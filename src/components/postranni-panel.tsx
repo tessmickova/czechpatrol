@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { BUY_ME_A_COFFEE_URL, DISKUZE, KANALY, POMOCNIK, TISNOVA, UCTY_ZAPNUTE, WEB, SPUSTENO } from "@/config/web";
+import { BUY_ME_A_COFFEE_URL, DISKUZE, KANALY, POMOCNIK, TISNOVA, UCTY_ZAPNUTE, WEB, SPUSTENO, jeStranka } from "@/config/web";
 import { odhlasit, ROLE, useUcet } from "@/lib/ucet";
 import { Ikona, type NazevIkony } from "./ikony";
 import { TlacitkoInstalace } from "./pwa";
@@ -33,7 +33,7 @@ export const HLAVNI_STRANKY: { href: string; label: string; ikona: NazevIkony; p
   { href: "/zeme/", label: "Země", ikona: "globus", popis: "přehled pro každou sledovanou zemi" },
   { href: "/analyzy/", label: "Analýzy", ikona: "graf", popis: "vývoj v čase a jak situaci hodnotíme" },
   { href: "/zkusenosti/", label: "Zkušenosti z Ukrajiny", ikona: "kniha", popis: "co ve válce přestalo fungovat a jak si lidé poradili" },
-];
+].filter((x) => jeStranka(x.href)) as { href: string; label: string; ikona: NazevIkony; popis: string }[];
 
 /*
   Funkce po přihlášení. Nepřihlášený je vidí zašedlé se zámkem v barvě
@@ -51,11 +51,13 @@ export const DALSI_STRANKY = [
   { href: "/vyvoj/", label: "Vývoj" },
   { href: "/metodika/", label: "Metodika" },
   { href: "/zdroje/", label: "Zdroje" },
+  { href: "/opravy/", label: "Opravy" },
+  { href: "/offline/", label: "Pokyny bez internetu" },
   { href: "/o-projektu/", label: "O projektu" },
   ...(SPUSTENO.izs ? [{ href: "/izs/", label: "Pro záchranné složky" }] : []),
   { href: "/soukromi/", label: "Soukromí" },
   { href: "/podminky/", label: "Podmínky" },
-];
+].filter((x) => jeStranka(x.href));
 
 /*
   Kanály v panelu. Telegram je první a největší — je to jediný kanál, kterým

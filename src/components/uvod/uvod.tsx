@@ -5,7 +5,7 @@ import { useMemo, useState } from "react";
 import { dlazdiceStavu } from "@/lib/uvod/stav-ceska";
 import { DalsiDlazdice, PraveTed } from "./prave-ted";
 import { NAZEV_NOVYCH, novychUdalosti, radkyNovych, type VyberNovych } from "@/lib/uvod/nove";
-import { denSlovy, kdyKratce } from "@/lib/cas";
+import { kdyKratce } from "@/lib/cas";
 import type { SouhrnInternetu } from "@/lib/kyber-souhrn";
 import type { PripravitTed } from "@/lib/priprava";
 import type { SouhrnSituace } from "@/lib/souhrn-situace";
@@ -16,7 +16,7 @@ import type { UdalostFronty } from "@/lib/uvod/fronty";
 import { stavTabule } from "@/lib/uvod/stav-tabule";
 import { jeDulezity, jeKPrecteni, type RadkyUdalosti } from "@/lib/uvod/radky-typy";
 import { hlavniZpravy } from "./hlavni-zpravy";
-import { API_URL } from "@/config/web";
+import { API_URL, NADPIS_UVODU } from "@/config/web";
 import { JakJeUVas } from "./jak-je-u-vas";
 import { KvizDenni } from "./kviz-denni";
 import { OtazkaZOkoli, useHlaseni } from "./hlaseni-lidi";
@@ -123,7 +123,7 @@ export function Uvod(p: PropsUvodu) {
       <div className="space-y-14 sm:space-y-[88px]">
         <div className="space-y-8 sm:space-y-10">
         <Tabule nove={nove} onNove={setVyberNovych} zpravy={zpravy} d={d} stav={tabule} udalosti={p.fronty} mapa={p.mapa} stari={stari}
-          nadpis="Váš osobní přehled místo paniky"
+          nadpis={NADPIS_UVODU}
           podnadpis={<>Soukromý web, ne státní. <Link href="/o-projektu/" data-mereni="Úvod: jak web vzniká" className="odkaz relative whitespace-nowrap after:absolute after:-inset-x-2 after:-inset-y-3">Jak vzniká</Link></>} />
         {/* Pořadí od 30. 12. 2026 (provozovatelka): mapa, zmenšené Co dělat, hned za ním události a služby. */}
         {!mimoradne && <CoDelatKratce kraj={d.klicKraje} onKraj={d.vyberKraj} />}

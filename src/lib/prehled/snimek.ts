@@ -175,8 +175,8 @@ export function sestavSnimek(v: VstupySnimku): SnimekPrehledu {
       uzemi: { druh: "zahranici", zeme: "Evropa" },
       coNevime: v.celkovy.mimoradny ? [v.celkovy.mimoradny.mez] : [],
       jistota: "měření z ověřených případů za 14 dní, ne předpověď",
-      puvod: "výpočet CzechPatrol (metodika)",
-      detail: "/metodika/",
+      puvod: "výpočet CzechPatrol",
+      detail: null,
     });
   }
 

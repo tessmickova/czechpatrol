@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node nastroje/vypnute-stranky.mjs",
     "start": "next start",
     "lint": "next lint",
+    "nastaveni": "node nastroje/nastaveni.mjs",
     "typecheck": "tsc --noEmit",
     "sber": "tsx sber/index.ts",
     "kmitocty": "node nastroje/kmitocty-cro.mjs",

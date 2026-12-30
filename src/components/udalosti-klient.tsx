@@ -7,19 +7,17 @@ import { jeCesky } from "@/lib/jazyk";
 import { nazevNaliehave } from "@/lib/naliehave";
 import { RadaKTypu } from "./rada-k-typu";
 
-import Link from "next/link";
 import { Fragment, useCallback, useEffect, useMemo, useState } from "react";
-import { druh, jistotaZobrazena, kdyZjisteno, pachatelPotvrzen, uredniZdroj, type Zaznam } from "@/lib/agregace";
+import { druh, kdyZjisteno, pachatelPotvrzen, uredniZdroj, type Zaznam } from "@/lib/agregace";
 import { datumPraha } from "@/lib/cas";
 import { KATEGORIE, PORADI_KATEGORII } from "@/lib/kategorie";
 import { zaznamejUdalost } from "@/lib/mereni";
-import { JISTOTY, PASMA, tokeny, UROVNE } from "@/lib/skala";
+import { PASMA, UROVNE } from "@/lib/skala";
 import type { DruhZaznamu, Kandidat, Kategorie, Nepotvrzene, Oprava, Pasmo } from "@/lib/typy";
 import { ctiDotaz, sledujDotaz, zapisDotaz } from "@/lib/url-stav";
 import { DetailObsah, HlavickaDetailu } from "./detail-obsah";
 import { Ikona } from "./ikony";
 import { Nahlaseni } from "./nahlaseni";
-import { RadaUdaju, Udaj, UdajZavaznosti } from "./udaje";
 import { Odznak, OdznakZavaznosti, RadekSeznamu, Sdeleni, TeckaZavaznosti, Tlacitko } from "./ui";
 import { SeznamZdroju } from "./zdroje";
 import { Prazdno } from "./zaklad";
@@ -53,16 +51,16 @@ type Obdobi = (typeof OBDOBI)[number]["klic"];
   záložky se musí otevřít vědomě.
 */
 const ZALOZKY = [
-  { klic: "overene", nazev: "Doložené záznamy", popis: "dva nezávislé nebo úřední zdroje, schválené k zveřejnění; počítají se" },
+  { klic: "overene", nazev: "Doložené", popis: "" },
   /*
     Nepotvrzené stojí mezi ověřenými a zachycenými schválně. Je to zpracovaná
     zpráva se zdroji — víc než holý titulek ze sběru, míň než záznam, za
     kterým projekt stojí. Kdyby se schovala k jednomu z obou sousedů, jeden
     by se tím nafoukl a druhý zlehčil.
   */
-  { klic: "nepotvrzene", nazev: "Nepotvrzené", popis: "zpracované, čekají na schválení nebo úřední zdroj" },
-  { klic: "cekajici", nazev: "Čeká na posouzení", popis: "automatický sběr; do žádného počtu nevstupuje" },
-  { klic: "neproslo", nazev: "Nedoloženo", popis: "vyvráceno nebo bez dokladu; do žádného počtu nevstupuje" },
+  { klic: "nepotvrzene", nazev: "Nepotvrzené", popis: "" },
+  { klic: "cekajici", nazev: "Zachycené", popis: "" },
+  { klic: "neproslo", nazev: "Nedoložené", popis: "" },
 ] as const;
 type Zalozka = (typeof ZALOZKY)[number]["klic"];
 
@@ -86,10 +84,6 @@ const ZAVAZNOSTI: { klic: string; nazev: string; pasma: Pasmo[] }[] = [
   { klic: "vysoka", nazev: "Vysoká", pasma: ["oranzova"] },
   { klic: "vazna", nazev: "Vážná", pasma: ["cervena"] },
 ];
-
-const PUVODCE_NAZVY: Record<string, string> = {
-  rusko: "Rusko", ukrajina: "Ukrajina", "jiny-stat": "jiný stát", "neni-stat": "nestátní skupina", domaci: "domácí", neznamy: "neznámý",
-};
 
 interface Filtr {
   zalozka: Zalozka;
@@ -306,7 +300,6 @@ export function UdalostiKlient({ zaznamy, neprosle, kandidati = [], nepotvrzene 
   const maPokrocile = pocetUpresneni > 0;
 
   const zobrazene = vysledek.slice(0, limit);
-  const pripadu = vysledek.filter((r) => r.typ === "zaznam" && druh(r.z) === "pripad").length;
 
   return (
     <div className={`grid gap-8 ${siroky && otevreny ? "lg:grid-cols-[minmax(0,1fr)_minmax(380px,44%)] lg:gap-x-16" : ""}`}>
@@ -343,17 +336,17 @@ export function UdalostiKlient({ zaznamy, neprosle, kandidati = [], nepotvrzene 
 
         {f.zalozka === "nepotvrzene" && (
           <Sdeleni ton="akcent" ikona="otaznik" carkovane nadpis="Zprávy čekají na druhý nezávislý nebo úřední zdroj." trida="mt-3">
-            Zpracované zprávy se zdroji. Do počtů ani hodnocení nevstupují; zveřejní se schválením, nebo samy se dvěma zdroji včetně úředního.
+            Zatím nejsou potvrzené.
           </Sdeleni>
         )}
         {f.zalozka === "cekajici" && (
           <Sdeleni ton="akcent" ikona="otaznik" carkovane nadpis="Tohle CzechPatrol netvrdí." trida="mt-3">
-            Zprávy, které sběr zachytil a nikdo zatím neověřil. Do počtů ani hodnocení nejdou.
+            Píší o tom média, ověřené to zatím není.
           </Sdeleni>
         )}
         {f.zalozka === "neproslo" && (
           <Sdeleni ikona="krizek" nadpis="Co ověřením neprošlo." trida="mt-3">
-            Vedeme to schválně: bez toho by web ukazoval jen to, co vyšlo, a nešlo by poznat, kolik věcí padlo.
+            Koluje to, ale není to pravda nebo to nikdo nedoložil.
           </Sdeleni>
         )}
 
@@ -442,10 +435,10 @@ export function UdalostiKlient({ zaznamy, neprosle, kandidati = [], nepotvrzene 
           {vysledek.length === 0
             ? "Žádný záznam neodpovídá filtru."
             : f.zalozka === "overene"
-              ? `${vysledek.length} ${sklon(vysledek.length, "doložený záznam", "doložené záznamy", "doložených záznamů")} · z toho ${pripadu} ${sklon(pripadu, "případ", "případy", "případů")} · řazeno podle data zjištění`
+              ? `${vysledek.length} ${sklon(vysledek.length, "doložený záznam", "doložené záznamy", "doložených záznamů")}`
               : f.zalozka === "nepotvrzene"
-                ? `${vysledek.length} ${sklon(vysledek.length, "nepotvrzený záznam", "nepotvrzené záznamy", "nepotvrzených záznamů")} · do počtů nevstupují · řazeno podle data`
-                : `${vysledek.length} ${sklon(vysledek.length, "položka", "položky", "položek")} · řazeno podle data`}
+                ? `${vysledek.length} ${sklon(vysledek.length, "nepotvrzený záznam", "nepotvrzené záznamy", "nepotvrzených záznamů")}`
+                : `${vysledek.length} ${sklon(vysledek.length, "položka", "položky", "položek")}`}
         </p>
 
         {vysledek.length ? (
@@ -519,9 +512,6 @@ export function UdalostiKlient({ zaznamy, neprosle, kandidati = [], nepotvrzene 
 
 function RadekZaznamu({ z, otevreny, onOtevri, siroky }: { z: Zaznam; otevreny: boolean; onOtevri: () => void; siroky: boolean }) {
   const dr = druh(z);
-  const jistota = jistotaZobrazena(z);
-  const dobraInfo = jistota === "potvrzeno" || jistota === "vysoka";
-  const pachatel = pachatelPotvrzen(z);
   const jeZjisteni = Boolean(z.datumZjisteni && z.datumZjisteni.slice(0, 10) !== z.datumUdalosti.slice(0, 10));
   return (
     <RadekSeznamu
@@ -544,29 +534,9 @@ function RadekZaznamu({ z, otevreny, onOtevri, siroky }: { z: Zaznam; otevreny: 
         cerstvost: kdyZjisteno(z),
         titulek: <span className={otevreny ? "text-akcent-svetla" : undefined}>{z.titulek}</span>,
         znacky: (
-          /*
-            Čtyři údaje, podle kterých se pozná, jestli se dá záznamu věřit —
-            jako jeden řádek (revize 24. 9. 2026). Čtyři bloky s popiskem
-            a hodnotou pod sebou dělaly ze záznamu na mobilu 330 px. Plné
-            popisky jsou na stránce záznamu.
-          */
+          /* Jen jak je to doložené; závažnost stojí nahoře u země, jistota a původce v detailu (30. 12. 2026). */
           <span className="mt-1.5 flex flex-wrap items-center gap-x-1.5 gap-y-1 text-drobne leading-snug text-tlum">
-            {dr === "pripad" && (
-              <span className="flex items-center gap-1.5 font-semibold text-inkoust">
-                <span aria-hidden className={`h-[7px] w-[7px] rounded-full ${PASMA[UROVNE[z.zavaznost].pasmo].tecka}`} />
-                {UROVNE[z.zavaznost].nazev}
-              </span>
-            )}
-            {dr === "pripad" && <span aria-hidden className="text-tlum2">·</span>}
-            <span>jistota <b className={`font-semibold ${dobraInfo ? "text-klid-text" : "text-inkoust"}`}>{JISTOTY[jistota].nazev.toLowerCase()}</b></span>
-            {dr === "pripad" && (
-              <>
-                <span aria-hidden className="text-tlum2">·</span>
-                <span>původce <b className={`font-semibold ${pachatel ? "text-klid-text" : "text-inkoust"}`}>{z.puvodce ? PUVODCE_NAZVY[z.puvodce].toLowerCase() : "neznámý"}</b>{z.puvodce && !pachatel ? " (nepotvrzeno)" : ""}</span>
-              </>
-            )}
-            <span aria-hidden className="text-tlum2">·</span>
-            <span className={uredniZdroj(z) ? "font-semibold text-klid-text" : ""}>{uredniZdroj(z) ? "úřední zdroj" : "média"}</span>
+            <span className={uredniZdroj(z) ? "font-semibold text-klid-text" : ""}>{uredniZdroj(z) ? "Úřední zdroj" : "Z médií"}</span>
           </span>
         ),
       }}
