@@ -1,245 +1,245 @@
 {
   "e-sbirka": {
     "posledniUspech": null,
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "chyba",
     "chyba": "fetch failed",
-    "neuspechuZaSebou": 2028
+    "neuspechuZaSebou": 2029
   },
   "vlada": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "psp": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "senat": {
     "posledniUspech": "2026-11-20T09:01:06.352Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "obsah",
     "chyba": "nečekaný obsah",
-    "neuspechuZaSebou": 1252
+    "neuspechuZaSebou": 1253
   },
   "hrad": {
     "posledniUspech": null,
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "chyba",
     "chyba": "HTTP 403",
-    "neuspechuZaSebou": 2028
+    "neuspechuZaSebou": 2029
   },
   "mvcr": {
     "posledniUspech": "2026-12-10T14:01:37.528Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "chyba",
     "chyba": "HTTP 503",
-    "neuspechuZaSebou": 1003
+    "neuspechuZaSebou": 1004
   },
   "mzv": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "nato": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "army": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "ceps": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "eru": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "ote": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "sshr": {
     "posledniUspech": null,
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "chyba",
     "chyba": "HTTP 403",
-    "neuspechuZaSebou": 2028
+    "neuspechuZaSebou": 2029
   },
   "mpo": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "cnb": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "ctu": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "nukib": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "hzs": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "dopravni-info": {
     "posledniUspech": null,
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "chyba",
     "chyba": "fetch failed",
-    "neuspechuZaSebou": 2028
+    "neuspechuZaSebou": 2029
   },
   "policie": {
     "posledniUspech": "2026-12-10T14:01:37.528Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "chyba",
     "chyba": "HTTP 503",
-    "neuspechuZaSebou": 1003
+    "neuspechuZaSebou": 1004
   },
   "md": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "sprava-zeleznic": {
     "posledniUspech": "2026-11-16T06:00:33.305Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "chyba",
     "chyba": "fetch failed",
-    "neuspechuZaSebou": 1298
+    "neuspechuZaSebou": 1299
   },
   "letiste-praha": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "celni-sprava": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "sujb": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "chmi": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "mzd": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "bundespolizei": {
     "posledniUspech": "2026-12-29T16:01:26.895Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "chyba",
     "chyba": "fetch failed",
-    "neuspechuZaSebou": 65
+    "neuspechuZaSebou": 66
   },
   "bmi-de": {
     "posledniUspech": null,
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "chyba",
     "chyba": "fetch failed",
-    "neuspechuZaSebou": 2028
+    "neuspechuZaSebou": 2029
   },
   "bmi-at": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "straz-graniczna": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "minv-sk": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "chmi-cap": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
   },
   "pizza-index": {
     "posledniUspech": "2026-12-18T09:00:48.051Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "chyba",
     "chyba": "HTTP 402",
-    "neuspechuZaSebou": 647
+    "neuspechuZaSebou": 648
   },
   "kyber": {
-    "posledniUspech": "2026-12-30T21:31:25.792Z",
-    "posledniPokus": "2026-12-30T21:31:25.792Z",
+    "posledniUspech": "2026-12-30T22:01:26.127Z",
+    "posledniPokus": "2026-12-30T22:01:26.127Z",
     "posledniVysledek": "ok",
     "chyba": null,
     "neuspechuZaSebou": 0
