@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-30T02:31:28.693Z",
+  "kdy": "2026-12-30T11:41:33.929Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -238,14 +238,14 @@
       "klic": "chmi-cap",
       "ok": true,
       "stav": 200,
-      "pocetPolozek": 0,
+      "pocetPolozek": 1,
       "vysledek": "ok"
     },
     {
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 10,
+      "pocetPolozek": 11,
       "chyba": "policie-rss: HTTP 503; mvcr: HTTP 503",
       "vysledek": "ok"
     },

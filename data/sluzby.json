@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2026-12-30T02:33:35.851Z",
+  "aktualizovano": "2026-12-30T11:43:36.022Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -7,9 +7,9 @@
       "popis": "Partially Degraded Service",
       "incidenty": [
         {
-          "nazev": "Errors on some R2 custom domains",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/0f4y1p51axmn",
-          "aktualizovano": "2026-12-30T01:35:32.232Z"
+          "nazev": "Network Interconnect issues in Phoenix",
+          "odkaz": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
+          "aktualizovano": "2026-12-30T10:01:58.466Z"
         },
         {
           "nazev": "Incorrect geo location for some Cloudflare WARP users",
@@ -28,7 +28,7 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2026-12-30T02:33:35.851Z",
+      "zkontrolovano": "2026-12-30T11:43:36.022Z",
       "chyba": null
     },
     {
@@ -37,7 +37,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-30T02:33:35.851Z",
+      "zkontrolovano": "2026-12-30T11:43:36.022Z",
       "chyba": null
     },
     {
@@ -46,7 +46,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2026-12-30T02:33:35.851Z",
+      "zkontrolovano": "2026-12-30T11:43:36.022Z",
       "chyba": null
     }
   ]
