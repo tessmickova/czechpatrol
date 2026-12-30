@@ -1,6 +1,47 @@
 {
-  "nacteno": "2026-12-30T09:01:32.749Z",
-  "odeslano": "2026-12-29T08:59:44.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261229085944.XOCZ50_OKPR_000453",
-  "vystrahy": []
+  "nacteno": "2026-12-30T09:31:29.550Z",
+  "odeslano": "2026-12-30T09:10:22.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.261230091022.XOCZ50_OKPR_000454",
+  "vystrahy": [
+    {
+      "id": "chmi:Výhled jevů:2027-01-01T20:00:00.000Z:2027-01-02T11:00:00.000Z:Hlavní město Praha,Středočeský,Jihočeský,Plzeňský,Karlovarský,Ústecký,Liberecký,Královéhradecký,Pardubický,Vysočina,Jihomoravský,Olomoucký,Zlínský,Moravskoslezský",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "kraje",
+        "kraje": [
+          "Hlavní město Praha",
+          "Středočeský",
+          "Jihočeský",
+          "Plzeňský",
+          "Karlovarský",
+          "Ústecký",
+          "Liberecký",
+          "Královéhradecký",
+          "Pardubický",
+          "Vysočina",
+          "Jihomoravský",
+          "Olomoucký",
+          "Zlínský",
+          "Moravskoslezský"
+        ]
+      },
+      "titulek": "Výhled jevů",
+      "text": "Nárazy větru jižních směrů se mohou místy pohybovat kolem 70 km/h, v horských a exponovaných polohách i kolem 90 km/h. Na horách se mohou místy tvořit sněhové jazyky a závěje. Předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "vydavatel": "ČHMÚ, Petra Sýkorová",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2026-12-30T09:10:22.000Z",
+      "platiOd": "2027-01-01T20:00:00.000Z",
+      "platiDo": "2027-01-02T11:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Unknown",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null,
+      "stupen": "nizky",
+      "predbezne": true
+    }
+  ]
 }
