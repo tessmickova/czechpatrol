@@ -2005,38 +2005,134 @@
     }
   },
   {
-    "id": "k-815220294c26d5a1",
-    "zachyceno": "2026-12-09T10:03:22.461Z",
-    "publikovano": "2026-12-09T09:42:00.000Z",
+    "id": "k-c7a200eefe1c6549",
+    "zachyceno": "2026-12-30T10:03:27.217Z",
+    "publikovano": null,
     "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/kraj/art45610851-koniec-alertu-dla-zamoscia-chelma-i-okolic-syreny-zawyly-w-11-powiatach",
+      "nazev": "RTL Today (Lucembursko)",
+      "url": "https://today.rtl.lu/news/luxembourg/which-luxembourg-municipalities-allow-fireworks-in-2026-247847461",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Koniec alertu dla Zamościa, Chełma i okolic. Syreny zawyły w 11 powiatach",
-    "titulekPuvodni": "Koniec alertu dla Zamościa, Chełma i okolic. Syreny zawyły w 11 powiatach",
-    "shrnuti": "„UWAGA! UWAGA! UWAGA! Zagrożenie atakiem z powietrza. Znajdź bezpieczne miejsce\" - taki alert RCB trafił w środę po godz. 10. na telefony komórkowe mieszkańców części województwa lubelskiego. Ok. 10.55 alert została odwołany.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "New Year's Eve Which Luxembourg municipalities allow fireworks in 2026?",
+    "titulekPuvodni": "New Year's Eve Which Luxembourg municipalities allow fireworks in 2026?",
+    "shrnuti": "",
+    "kodZeme": "LU",
+    "zeme": "Lucembursko",
     "kategorie": [
-      "drony"
+      "sabotaz"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "atakiem z powietrza"
+      "fire+munic"
     ],
-    "naliehave": {
-      "druh": "letecky-poplach-nato",
-      "stupen": 2,
-      "proc": "alert+atakiem z powietrza"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Koniec alertu dla Zamościa, Chełma i okolic. Syreny zawyły w 11 powiatach - rp.pl\nReklama\nWydarzenia\nKraj\nKoniec alertu dla Zamościa, Chełma i okolic. Syreny zawyły w 11 powiatach\n„UWAGA! UWAGA! UWAGA! Zagrożenie atakiem z powietrza. Znajdź bezpieczne miejsce\" - taki alert RCB trafił w środę po godz. 10. na telefony komórkowe mieszkańców części województwa lubelskiego. Ok. 10.55 alert została odwołany.\nAktualizacja:\n09.12.2026 11:02\nPublikacja:\n09.12.2026 10:42\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nAlert RCB to system SMS-owego powiadamiania ludności o zagrożeniach i sytuacjach nadzwyczajnych.\nFoto: shutterstock.com\nReklama\nReklama\nReklama\nDorota Gajos-Kaniewska\nAlert RCB został wysłany do odbiorców na terenie części województwa lubelskiego - powiaty: włodawski, łęczyński, świdnicki, Chełm, chełmski, krasnostawski, hrubieszowski, Zamość, zamojski, tomaszowski, biłgorajski.\nReklama\nReklama\nDowództwo Operacyjne RSZ przekazało, że w związku z uderzeniami Federacji Rosyjskiej na cele na terytorium Ukrainy uruchomiono niezbędne siły i środki systemu obrony powietrznej. Natomiast Polska Agencja Żeglugi Powietrznej przekazała, że lotnisko w Lublinie…",
-      "stazeno": "2026-12-09T10:03:25.036Z",
+      "text": "New Year's Eve: Which Luxembourg municipalities allow fireworks in 2026? - RTL Today\nNew Year's Eve Which Luxembourg municipalities allow fireworks in 2026?\nRTL Lëtzebuerg\nadapted for RTL Today\nWith New Year's Eve approaching, RTL is asking Luxembourg's municipalities to clarify their fireworks rules for 2026, giving residents a guide to what is and is not permitted in their commune.\nPublished: 16.12.26 12:55\n© RTL Grafik\nSetting off fireworks is a popular New Year's Eve tradition,⁬ but regulations vary across Luxembourg's communes.﻿ As the holiday approaches,︃ RTL is tracking local policies to keep the public informed.‬\nIn recent years,⁬ a growing number of municipalities have banned fireworks and other pyrotechnics on account of safety,︂ environmental, and animal welfare concerns.‬\nTo provide a comprehensive guide,︈ RTL is asking all municipalities to clarify their regulations for the 2026 New Year's Eve celebrations.⁫ Authorities are invited to specify whether fireworks are entirely prohibited,︄ limited to specific timeframes and conditions,⁮ or permitted without limitation.⁤\nYou can find the complete list and map at the bottom of this article.\nEnforcement and penalties\nThe use…",
+      "stazeno": "2026-12-30T10:03:30.487Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-ec27a068b07e6b82",
+    "zachyceno": "2026-12-30T10:03:27.434Z",
+    "publikovano": "2026-12-30T09:45:30.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/video/2026/12/30/rubble-flames-and-smoke-the-aftermath-of-deadly-russian-strikes-on-zaporizhzhia",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Rubble, flames and smoke: the aftermath of deadly Russian strikes on Zaporizhzhia",
+    "titulekPuvodni": "Rubble, flames and smoke: the aftermath of deadly Russian strikes on Zaporizhzhia",
+    "shrnuti": "Russian strikes on Zaporizhzhia killed three and injured several, including a child, damaging homes and power lines and causing a fresh blackout.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "infrastruktura",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "blackout",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Video. Rubble, flames and smoke: the aftermath of deadly Russian strikes on Zaporizhzhia | Euronews\nLoading the video\nNo Comment\nVideo.\nRubble, flames and smoke: the aftermath of deadly Russian strikes on Zaporizhzhia\nCopy/paste the link below:\nCopy\nCopy/paste the article video embed link below:\nCopy\nUpdated: 30 December 2026 - 10:45 GMT+1\nRussian strikes on Zaporizhzhia killed three and injured several, including a child, damaging homes and power lines and causing a fresh blackout.\n&hellip; More\nRussian strikes on Zaporizhzhia, southern Ukraine, killed three people and injured several others, including a child, on Tuesday, 29 December 2026, according to Ukrainian authorities.\nADVERTISEMENT\nADVERTISEMENT\nFootage shows firefighters battling flames, smoke rising from damaged residential buildings and emergency workers searching through rubble.\nLocal resident Iryna Pastyiovska described the fear caused by the attack and the force of the blast, which scattered debris into neighbouring areas. She said emergency services arrived immediately.\nAccording to the regional administration, the strikes also damaged a power line, disrupting electricity supplies.\nThe latest blackout came just…",
+      "stazeno": "2026-12-30T10:03:30.784Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-6aa32605705e5d8f",
+    "zachyceno": "2026-12-30T10:03:27.380Z",
+    "publikovano": "2026-12-30T09:34:05.000Z",
+    "zdroj": {
+      "nazev": "France 24 (anglicky)",
+      "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Tanker hit at Saudi Arabian port",
+    "titulekPuvodni": "Tanker hit at Saudi Arabian port",
+    "shrnuti": "Yemen’s Houthi rebels say they have attacked energy facilities in Saudi Arabia, while calling for the evacuation of Red Sea ports. The group claims to have targeted the southern regions of Najran and Jazan, as well as an Aramco pumping station east of Yanbu. The announcement follows a report by a Br",
+    "kodZeme": "GB",
+    "zeme": "Spojené království",
+    "kategorie": [
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "tanker+seized"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Tanker hit at Saudi Arabian port - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n01:15\nVideo content\nVideo\nTanker hit at Saudi Arabian port\nIssued on: 30/12/2026 - 10:34\nShare\nYemen’s Houthi rebels say they have attacked energy facilities in Saudi Arabia, while calling for the evacuation of Red Sea ports. The group claims to have targeted the southern regions of Najran and Jazan, as well as an Aramco pumping station east of Yanbu. The announcement follows a report by a British maritime agency that an unidentified projectile struck a tanker at the Aramco Jazan refinery on Wednesday, although its crew were unharmed. Fighting between the Iran-backed Houthis and the Saudi-backed coalition has intensified since the rebels seized strategic positions along Yemen’s Red Sea coast in September.\nVideo by:\nMorgan AYRE\nKeywords for this article\nSaudi Arabia\nYemen\nRead more\nRead less\nAdd France 24 to your…",
+      "stazeno": "2026-12-30T10:03:30.799Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-2a02893c9e90ce33",
+    "zachyceno": "2026-12-30T10:03:27.389Z",
+    "publikovano": "2026-12-30T09:29:33.000Z",
+    "zdroj": {
+      "nazev": "France 24 (anglicky)",
+      "url": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Donald Trump defends Cuba strikes at Summit",
+    "titulekPuvodni": "Donald Trump defends Cuba strikes at Summit",
+    "shrnuti": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His comments come after Monday’s attack on a Cuban shipyard sparked international condemnation. The US president nevertheless insisted the site had been producing “very p",
+    "kodZeme": "CU",
+    "zeme": "Kuba",
+    "kategorie": [
+      "sabotaz",
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "attack on"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Donald Trump defends Cuba strikes at Summit - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n01:46\nVideo content\nVideo\nDonald Trump defends Cuba strikes at Summit\nIssued on: 30/12/2026 - 10:29\nShare\nDonald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. His comments come after Monday’s attack on a Cuban shipyard sparked international condemnation. The US president nevertheless insisted the site had been producing “very powerful” weapons, some of which he claimed could have been destined for Iran. Trump made the remarks at his Mar-a-Lago estate, where he was hosting a group of Latin American leaders. Bryan Quinn reports.\nVideo by:\nBryan QUINN\nKeywords for this article\nAmericas\nDonald Trump\nCuba\nUSA\nStrikes\nair strikes\nRead more\nRead less\nAdd France 24 to your favorites on Google\nto see France 24 content appear first in…",
+      "stazeno": "2026-12-30T10:03:30.839Z",
       "stav": 200
     }
   },
@@ -4571,6 +4667,44 @@
     "vyrez": {
       "text": "Burnham stops short of saying US breached international law with strikes on Cuba | Foreign policy | The Guardian\nSkip to main content Skip to navigation\nAndy Burnham said he had seen no evidence to justify the US president’s actions. Photograph: Henry Nicholls/PA\nView image in fullscreen\nAndy Burnham said he had seen no evidence to justify the US president’s actions. Photograph: Henry Nicholls/PA\nBurnham stops short of saying US breached international law with strikes on Cuba\nPrime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy\nUS attack on Cuba – live updates\nAndy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear breach of international law.\nThe prime minister gave his first statement on Cuba 24 hours after the US launched missile attacks on Havana , saying the UK had seen no evidence to justify the American president’s actions.\nWhat next for Cuba’s government and could Trump’s attack backfire? What you need to know\nRead more\nIt represents a hardening of the UK’s position against the American operation but is not as tough a line as that of…",
       "stazeno": "2026-12-29T15:33:19.468Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-c178800a4b8d38a7",
+    "zachyceno": "2026-12-30T10:03:27.151Z",
+    "publikovano": "2026-12-29T14:56:55.000Z",
+    "zdroj": {
+      "nazev": "Notes from Poland",
+      "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial",
+    "titulekPuvodni": "Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial",
+    "shrnuti": "Tusk displayed photographs of the wreckage.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "wreckage+dron",
+      "dron",
+      "drone",
+      "russia",
+      "kreml",
+      "kremlin"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial | Notes From Poland\n\r\n\r\nDowned drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial\nDec 29, 2026 | Defence , Featured\nKeep our news free from paywalls by making a donation to support our work!\nNotes from Poland is run by a small editorial team and is published by an independent, non-profit foundation that is funded through donations from our readers. We cannot do what we do without your support.\nPrime Minister Donald Tusk has rejected Vladimir Putin’s denial that the drone which hit Poland on Saturday, damaging nearby buildings, was Russian. He publicly presented photographs indicating that the object was Russian, and said that he would forward the evidence to the Kremlin.\nTusk also warned that Russia was trying to divide NATO by accepting responsibility for the missile which recently hit Finland but denying that its drone landed in Poland.\n💬 Premier @donaldtusk ⤵️\nNa dronie, który spadł na nasze terytorium, widnieje data wskazująca, że został on wyprodukowany tuż przed tym zdarzeniem. Próby wmówienia opinii publicznej, że był to…",
+      "stazeno": "2026-12-30T10:03:30.888Z",
       "stav": 200
     }
   },
@@ -10265,145 +10399,6 @@
     "vyrez": {
       "text": "Online: Trump se chystá před kamerami vysvětlit útok na Kubu - Seznam Zprávy\nHlavní obsah\nOnline živě\nOnline: Trump se chystá před kamerami vysvětlit útok na Kubu\nSeznam Zprávy\nSdílet\nŽivě: Havana po americkém útoku. Video: Reuters\n8:19\naktualizováno  • 15:30\nUSA zaútočily na Kubu. Podle Donalda Trumpa zničily vojenské zařízení a loděnici námořnictva v přístavu v Havaně. Kuba označila útok za neopodstatněný a vyhrazuje si právo na reakci. Dění sledujeme v online zpravodajství.\nČlánek\nNejdůležitější informace\nAmerický prezident Donald Trump v pondělí ráno oznámil, že USA zničily vojenské zařízení a loděnici námořnictva v přístavu v Havaně , píše o přesném úderu na Kubu.\nPodle něj Spojené státy další údery momentálně nechystají. Ministr obrany Pete Hegseth ale řekl, že USA jsou připraveny tvrdě odpovědět na kubánskou reakci.\nKuba útok odsoudila jako agresi v rozporu s mezinárodním právem. Prezident Miguel Díaz-Canel odmítl, že by Kuba vyvíjela nebo vlastnila zbraně ohrožující USA. Podle něj se ostrov bude snažit vyhnout eskalaci.\n„Vlast, nebo smrt – zvítězíme!“, napsal na síti X náměstek kubánského ministerstva zahraničí Carlos Fernández de Cossio. Připomněl heslo kubánských…",
       "stazeno": "2026-12-28T14:33:41.341Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-181c3a92b4e777cd",
-    "zachyceno": "2026-12-28T07:33:27.544Z",
-    "publikovano": "2026-12-28T07:14:24.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/zahranicni-usa-provedly-utok-na-kubu-40615596",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "USA udeřily na Kubu",
-    "titulekPuvodni": "USA udeřily na Kubu",
-    "shrnuti": "Spojené státy provedly útok na Kubu, oznámil v pondělí americký prezident Donald Trump. Cílem úderů bylo podle něj zlikvidovat rozsáhlý kubánský zbrojní program.",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "hybridni"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "USA udeřily na Kubu - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nUSA udeřily na Kubu\nJitka Zadražilová , Martin Dohnal\nvybrat autory ke sledování\neBook\nSdílet\nDnes 28. 12., 8:14 Aktualizováno dnes 8:31\nSpojené státy provedly útok na Kubu, oznámil v pondělí americký prezident Donald Trump. Cílem úderů bylo podle něj zlikvidovat rozsáhlý kubánský zbrojní program.\nFoto: Donald Trump / Truth Social\nDonald Trump oznámil americké údery v Havaně. Tento snímek zveřejnil na sociální síti\nČlánek\n„Zničili jsme vojenské zařízení a námořní loděnici v havanském přístavu, kde kubánský režim vyvíjel, sestavoval a testoval různé útočné bezpilotní prostředky, a to jak obojživelné, tak vzdušné, které mohly přímo ohrožovat Spojené státy,“ oznámil Trump na síti Truth Social.\nReklama\n„Jde pouze o některé z velmi ničivých zbraní, jejichž zásoby Kuba budovala a které mohly být potenciálně použity proti Spojeným státům americkým, našim lodím a námořním obchodním trasám, letadlům a dalším cílům,“ dodal americký prezident, který s příspěvkem zveřejnil fotografie údajných kubánských zbraní.\nJděte do exilu v Turecku, jinak dopadnete jako Maduro, vzkázal Trump kubánskému vedení\nZahraniční\n„Veškeré…",
-      "stazeno": "2026-12-28T07:33:32.312Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-ac637888e3b27568",
-    "zachyceno": "2026-12-28T06:33:18.109Z",
-    "publikovano": null,
-    "zdroj": {
-      "nazev": "The Kyiv Independent",
-      "url": "https://kyivindependent.com/russian-drones-attack-kyiv-setting-fires-during-waves-of-air-raid-alerts/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian drones attack Kyiv, setting fires during waves of air raid alerts.",
-    "titulekPuvodni": "Russian drones attack Kyiv, setting fires during waves of air raid alerts.",
-    "shrnuti": "",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "air raid alert",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian drones attack Kyiv, setting fires during waves of air raid alerts Matching winter looks with Ukrainian symbols for the whole family\nKeep the whole family warm this winter\nMatching winter looks with Ukrainian symbols, made for everyone from babies to grown-ups\nShop now\nWar Russian drones attack Kyiv, setting fires during waves of air raid alerts\nDecember 28, 2026 8:06 am • 2 min read\nPrefer on Google\nby Volodymyr Ivanyshyn\nA firefighter extinguishes a blaze in the aftermath of a Russian drone attack on Kyiv overnight on Dec. 28, 2026. (State Emergency Service/ Telegram)\nEditor's note: This is a developing story and is being updated.\nRussian drones targeted Kyiv overnight on Dec. 28, setting fires across the city in an attack that set off multiple air raid alerts through the night.\nKyiv and cities across Ukraine face Russian drone and missile attacks day after day. In a daytime attack on Dec. 27, Russia killed at least one person and injured eight others, including a child.\nReporters on the ground reported explosions at around 4:40 a.m. local time as drones targeted Ukraine's capital.\nA non-residential building was damaged and set ablaze in the city's Dniprovskyi district…",
-      "stazeno": "2026-12-28T06:33:21.364Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c63b5019530cedea",
-    "zachyceno": "2026-12-28T13:03:45.027Z",
-    "publikovano": "2026-12-28T06:32:12.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-rusky-uder-na-zaporozi-si-v-noci-vyzadal-tri-obeti-323795",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ruské údery na Ukrajině zabily čtyři lidi, přerušily dodávku elektřiny v Kyjevě",
-    "titulekPuvodni": "Ruské údery na Ukrajině zabily čtyři lidi, přerušily dodávku elektřiny v Kyjevě",
-    "shrnuti": "Ruský útok na Záporoží zabil tři lidi. Čtvrtá osoba při útoku na dopravní infrastrukturu v Žytomyrské oblasti na severozápadě země.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ruské údery na Ukrajině zabily čtyři lidi, přerušily dodávku elektřiny v Kyjevě - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nRuské údery na Ukrajině zabily čtyři lidi, přerušily dodávku elektřiny v Kyjevě\nČTK\n2:02\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Reuters\nUkrajina se už téměř pět let brání rozsáhlé ruské invazi.\n7:32\naktualizováno  • 13:57\nRuský útok na Záporoží zabil tři lidi. Čtvrtá osoba při útoku na dopravní infrastrukturu v Žytomyrské oblasti na severozápadě země.\nČlánek\nČtyři lidé zahynuli v noci na pondělí při ruských útocích na Ukrajinu, které také přerušily dodávky elektřiny v ukrajinském hlavním městě Kyjevě. Informovala o tom agentura Reuters.\nReklama\nTři lidé zemřeli při ruském úderu na Záporoží na jihu Ukrajiny, uvedl úřadující náčelník oblastní správy Mychajlo Semikin. Útok tam zničil dům a poškodil několik dalších. Následně vypukl požár, který se podařilo uhasit. Čtvrtá osoba zemřela při útoku na dopravní infrastrukturu v Žytomyrské oblasti na severozápadě země.\nV Kyjevě a v některých částech okolního regionu způsobily ruské útoky výpadky elektřiny, uvedla největší ukrajinská soukromá energetická společnost DTEK. Po měsících…",
-      "stazeno": "2026-12-28T13:03:54.522Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-9880dd18af24d767",
-    "zachyceno": "2026-12-28T07:03:15.864Z",
-    "publikovano": "2026-12-28T06:21:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/28/8069685/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russia attacks Ukraine with almost 200 drones: air defences down 165 UAVs, strikes recorded",
-    "titulekPuvodni": "Russia attacks Ukraine with almost 200 drones: air defences down 165 UAVs, strikes recorded",
-    "shrnuti": "Ukraine's Air Force reports strikes at 15 locations and falling drone debris at 14 others following a Russian attack involving Shahed, Gerbera and Parodiya drones.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "debris+dron",
-      "dron",
-      "drone",
-      "uav",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russia launches 197 drones overnight, with 165 destroyed or jammed by Ukrainian air defence | Ukrainska Pravda\nMobile fire group. Photo: Ukrainian Ground Forces\nRussian forces attacked Ukraine with 197 Shahed (155 jet-powered) and Gerbera attack drones and Parodiya decoy UAVs on the night of 27-28 December.\nSource: Ukraine's Air Force\nDetails: Early reports indicated that as of 08:00, Ukrainian air defence forces had destroyed or jammed 165 Shaheds (129 jet-powered), Gerberas and drones of other types.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nHits by drones have been recorded at 15 locations and the fall of downed UAVs (debris) at 14 locations.\nAircraft, anti-aircraft missile units, electronic warfare assets, unmanned systems units and mobile fire groups from Ukraine's defence forces have been involved in repelling the attack.\nThe attack is ongoing, with up to 10 Russian attack UAVs still in the air.\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nair defence\ndrones\nShahed drone\nRussia-Ukraine war\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nair defence\nUkrainian air defence downs 127 strike drones on 27 December: hits recorded at 17 locations\nRussia attacks Ukraine with 229 drones, with…",
-      "stazeno": "2026-12-28T07:03:16.011Z",
       "stav": 200
     }
   }
