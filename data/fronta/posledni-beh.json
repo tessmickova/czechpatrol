@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-31T18:01:23.474Z",
+  "kdy": "2026-12-31T18:31:31.604Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -18,10 +18,11 @@
     },
     {
       "klic": "psp",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "The operation was aborted due to timeout",
+      "vysledek": "chyba"
     },
     {
       "klic": "senat",
@@ -245,7 +246,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 9,
+      "pocetPolozek": 10,
       "chyba": "policie-rss: HTTP 503; mvcr: HTTP 503",
       "vysledek": "ok"
     },
