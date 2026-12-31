@@ -1,5 +1,5 @@
 {
-  "kdy": "2026-12-31T15:38:26.866Z",
+  "kdy": "2026-12-31T16:01:27.982Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -210,7 +210,7 @@
       "ok": false,
       "stav": null,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
+      "chyba": "The operation was aborted due to timeout",
       "vysledek": "chyba"
     },
     {
@@ -245,7 +245,7 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 12,
+      "pocetPolozek": 11,
       "chyba": "policie-rss: HTTP 503; mvcr: HTTP 503",
       "vysledek": "ok"
     },
