@@ -1,5 +1,21 @@
 [
   {
+    "id": "k-7dc47c01c5cfe173",
+    "zachyceno": "2026-12-31T01:33:38.164Z",
+    "publikovano": "2026-12-31T01:18:45.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+    "shrnuti": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire locale.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-bd465f0aa737caa1",
     "zachyceno": "2026-12-31T01:03:37.345Z",
     "publikovano": "2026-12-31T01:00:32.000Z",
@@ -32,6 +48,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-2e243a3a027885f9",
+    "zachyceno": "2026-12-31T01:33:34.615Z",
+    "publikovano": "2026-12-31T00:49:42.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/126719/6418589",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "LPI-EF: alkoholbedingt enthemmt",
+    "shrnuti": "Erfurt (ots) - Am Abend des 30.12.2026, gegen 21:45 Uhr, fiel ein 38-jähriger Erfurter im Bereich des Herrenbergs unangenehm auf. Offensichtlich stark berauscht schlug er mehrfach auf die Motorhaube eines geparkten Transporters. Glücklicherweise ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-a804d472ef58ade9",
     "zachyceno": "2026-12-31T01:03:38.766Z",
     "publikovano": "2026-12-31T00:47:45.000Z",
@@ -45,6 +77,58 @@
     "shrnuti": "De gitarist van The Amazing Stroopwafels, Arie van der Graaf, is overleden. Hij overleed maandagavond op 75-jarige leeftijd. Van der Graaf sloot zich in 1979 aan bij de Rotterdamse band, die twee jaar later een hit scoorde met het nummer Oude Maasweg . Op dat nummer wordt gezongen in het Engels en N",
     "duvod": "bez-skutku",
     "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-2a19880f5183a996",
+    "zachyceno": "2026-12-31T01:33:34.617Z",
+    "publikovano": "2026-12-31T00:41:00.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/108747/6418588",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-NB: Verkehrsunfall mit schwer verletzter Person",
+    "shrnuti": "Neubrandenburg (ots) - Am 30.12.206, gegen 18:10 Uhr ereignete sich in Neubrandenburg ein Verkehrsunfall mit einer schwer verletzten Person. Nach ersten Erkenntnissen befuhr der 28-jährige Deutsche mit seinem Elektroscooter den Gehweg der ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ef7168db44baf7f5",
+    "zachyceno": "2026-12-31T01:33:34.619Z",
+    "publikovano": "2026-12-31T00:38:39.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117696/6418587",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-PPRP: Raubüberfall auf Supermarkt - Täter flüchtig - Zeugen gesucht",
+    "shrnuti": "Bad Dürkheim (ots) - Am 30.12.2026 kam es gegen 21 Uhr zu einem Raubüberfall auf einen Supermarkt im Hausener Weg in Bad Dürkheim. Nach bisherigen Erkenntnissen bedrohten zwei bislang unbekannte Täter zwei Mitarbeiter mit einer Schusswaffe und ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-7d380b8d7c68e3bd",
+    "zachyceno": "2026-12-31T01:33:39.161Z",
+    "publikovano": "2026-12-31T00:37:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4200213-ukrainian-border-guards-destroy-russian-muromm-surveillance-system-in-southern-ukraine.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Ukrainian border guards destroy Russian Murom-M surveillance system in Southern Ukraine",
+    "shrnuti": "Ukrainian State Border Guard Service personnel have used strike drones to destroy a Russian Murom-M surveillance system, antenna equipment and enemy electronic warfare assets in the Dnipro River sector of the front.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "drony",
+      "hranice",
+      "rusko"
+    ],
     "posouzeni": null
   },
   {
@@ -112,6 +196,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-b7ad2fff1851a462",
+    "zachyceno": "2026-12-31T01:33:37.817Z",
+    "publikovano": "2026-12-31T00:16:30.000Z",
+    "zdroj": {
+      "nazev": "NRK (Norsko)",
+      "url": "https://www.nrk.no/artikkel/biler-brant-ved-bilforretning-1537284",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Biler brant ved bilforretning",
+    "shrnuti": "Nødetatene rykket ut etter at flere biler tok fyr utenfor en bilforretning på Flatåsen i Trondheim.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-98d34acd7e2be3e4",
     "zachyceno": "2026-12-31T00:33:41.631Z",
     "publikovano": "2026-12-31T00:16:30.000Z",
@@ -171,6 +271,70 @@
     },
     "titulek": "Millions of workers to gain stronger unfair dismissal rights from Friday",
     "shrnuti": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unfair dismissal from Friday. In one of the biggest shake-ups of employment law in a generation, workers w",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-bbda14dd497a38f2",
+    "zachyceno": "2026-12-31T01:33:38.423Z",
+    "publikovano": "2026-12-31T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/primarie_campo_largo_doppio_turno_marzo_voto_sedicenni-425836926/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Primarie con il doppio turno, si fa strada l’ipotesi 7 e 21 marzo",
+    "shrnuti": "In attesa delle regole si profila il ballottaggio in presenza di più di due candidati. Appello per il voto dei più giovani",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-00866498cfbb7e9e",
+    "zachyceno": "2026-12-31T01:33:38.425Z",
+    "publikovano": "2026-12-31T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/ruffini_primarie_campo_largo_centro_candidato_unico_intervista-425837032/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ruffini: “Spero ancora che per il centro ci sia un candidato unico”",
+    "shrnuti": "Il fondatore e presidente del movimento “Più Uno”: “Avere solo due opzioni ai gazebo sarebbe un suicidio politico: chi trova la porta chiusa domani resta a casa”",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-075545b850e19f9e",
+    "zachyceno": "2026-12-31T01:33:38.427Z",
+    "publikovano": "2026-12-31T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/cultura/2026/12/31/news/la_poesia_del_2027_michele_serra_dalle_primarie_al_mare_che_sforna_caciucco-425836506/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "La poesia del 2027, dalle primarie che finiscono pari e patta al mare che sforna caciucco",
+    "shrnuti": "Piccoli tiktoker crescono, la verità sulla sfida Conte-Schlein, un caldo terminale. E poi lo scenario internazionale. Ecco i versi che anticipano i prossimi dodici mesi",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-2aecd2dad6af7c36",
+    "zachyceno": "2026-12-31T01:33:38.429Z",
+    "publikovano": "2026-12-31T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/medici_processo_scudo_penale_sanita_governo_decreto-425837073/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Meno processi ai medici, lo scudo penale in sanità diventa permanente",
+    "shrnuti": "La norma nel primo decreto dell’anno che sarà discusso in cdm il 12 gennaio. Sanitari punibili solo in caso di colpa grave",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -8027,168 +8191,6 @@
     },
     "titulek": "Stranda kval i Øygarden – har slite seg",
     "shrnuti": "Den stranda kvalen i Øygarden skulle slepast vekk onsdag. No har han slite seg laus frå Kystvakta sitt fartøy.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-716627adb9492297",
-    "zachyceno": "2026-12-30T17:33:45.436Z",
-    "publikovano": "2026-12-30T17:09:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/visio/art-2000012462195.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Pörssilistautumiset | ”Aidosti ei harmita” – Timo Ahopelto uskoo Ouran arvon kasvavan entisestään",
-    "shrnuti": "Pääomasijoittaja Lifeline Ventures vei syksyllä salkustaan kolme yhtiötä pörssiin, mutta Oura jäi rannalle. Timo Ahopelto kertoo, miksi pörssilistautuminen ei välttämättä olekaan pääomasijoittajan tilipäivä.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b58ed196a767406c",
-    "zachyceno": "2026-12-30T17:33:45.141Z",
-    "publikovano": "2026-12-30T17:08:30.000Z",
-    "zdroj": {
-      "nazev": "HVG (Maďarsko)",
-      "url": "https://hvg.hu/itthon/20261230_balogh-samu-budapest-fovaros-varosepitesi-tervezo-ceg-vezeto",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Karácsony Gergely volt kabinetfőnöke lesz a főváros várostervező cégének vezetője",
-    "shrnuti": "Balogh Samu a posztot három évtizeden át betöltő Albrecht Utet váltja.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7b939da2a8e497ce",
-    "zachyceno": "2026-12-30T17:33:45.438Z",
-    "publikovano": "2026-12-30T17:07:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/urheilu/art-2000012512148.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Jääkiekko | Näihin 25 kysymykseen SM-liigan kapinaryhmä vaatii vastauksia",
-    "shrnuti": "HS sai haltuunsa pitkän kysymyslitanian.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8de2ff939947f7b7",
-    "zachyceno": "2026-12-30T19:33:38.464Z",
-    "publikovano": "2026-12-30T17:06:00.000Z",
-    "zdroj": {
-      "nazev": "la Repubblica (Itálie)",
-      "url": "https://www.repubblica.it/politica/2026/12/30/news/lega_elio_fagioli_salvini_addio-425836379/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "L’addio alla Lega del militante simbolo, Elio Fagioli: “Salvini ha abbandonato il Nord”",
-    "shrnuti": "Presente da 25 anni a tutte le feste, ha ricevuto perfino un voto nelle elezioni per il capo dello Stato. Lo strappo dopo che il segretario ha commissariato metà partito in Lombardia: “Non rinnovo la tessera e non li voto più”",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0031dcba5af88d96",
-    "zachyceno": "2026-12-30T17:33:44.390Z",
-    "publikovano": "2026-12-30T17:05:57.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/12/30/uzbekistan-opens-islamic-education-complex-in-afghanistan",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Uzbekistan opens Islamic education complex in Afghanistan",
-    "shrnuti": "A new 1,000-seat Imam Bukhari madrasa in northern Afghanistan reflects Uzbekistan's efforts to support its isolated neighbour, promote education and revive shared heritage.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-5705f85e22eb57a9",
-    "zachyceno": "2026-12-30T17:33:44.570Z",
-    "publikovano": "2026-12-30T17:04:25.000Z",
-    "zdroj": {
-      "nazev": "ORF News (Rakousko)",
-      "url": "https://orf.at/stories/3452387/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "US-Attacke lässt Sorge um Taiwan wachsen",
-    "shrnuti": "China baut seine Fähigkeiten für eine mögliche Invasion Taiwans nach Einschätzung des US-Verteidigungsministeriums weiter aus. Die chinesische Volksbefreiungsarmee habe bei ihren militärischen Vorbereitungen auf eine gewaltsame Vereinigung mit Taiwan „weitere Fortschritte“ gemacht, heißt es im neuen",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8a2e9fbdc0829ab3",
-    "zachyceno": "2026-12-30T17:33:45.440Z",
-    "publikovano": "2026-12-30T17:04:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/elama/art-2000012276028.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Testi | Mistä et joustaisi seksikumppanissa? Vertaa vastauksiasi muihin",
-    "shrnuti": "Ulkonäkö, luotettavuus ja kemia. Asiantuntijat avaavat, miksi painotamme seksikumppanin valinnassa niin erilaisia asioita. Voit myös testata, kuinka valikoiva olet, ja verrata kriteerejäsi muiden vastauksiin.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-abce42bd49b27886",
-    "zachyceno": "2026-12-31T00:33:42.489Z",
-    "publikovano": "2026-12-30T17:03:46.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/actualitate/ministerul-agriculturii-explicatii-privind-numirea-lui-costel-marius-petre-cu-doar-9-clase-ca-presedinte-al-unei-agentii-nationale-4100705",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ministerul Agriculturii, explicații privind numirea lui Costel-Marius Petre, cu doar 9 clase, ca președinte al unei agenții naționale",
-    "shrnuti": "Numirea lui Costel-Marius Petre la conducerea Agenţiei Naţionale pentru Pescuit şi Acvacultură (ANPA) s-a realizat pe baza documentelor existente la dosar la momentul emiterii ordinului de numire, Ministerul Agriculturii şi Dezvoltării Rurale neavând atribuţii de expertiză criminalistică a documente",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-ebd69033cecfbb4a",
-    "zachyceno": "2026-12-30T17:33:42.958Z",
-    "publikovano": "2026-12-30T17:03:37.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/zahranicni-drama-nad-javou-cestujici-v-letadle-se-dusili-v-dymu-z-horici-lithiove-baterie-40615874",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Drama nad Jávou: Cestující v letadle se dusili v dýmu z hořící lithiové baterie",
-    "shrnuti": "Perné chvilky zažili cestující letadla státní indonéské společnosti Pelita Air na lince z města Surabaya ve východní Jávě do Jakarty poté, co v zavazadlové skříňce nad hlavami cestujících vzplála lithiová baterie. Pasažéři natočili děsivé scény na video.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "nato"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f89b7af51e049b91",
-    "zachyceno": "2026-12-30T17:33:45.143Z",
-    "publikovano": "2026-12-30T17:03:00.000Z",
-    "zdroj": {
-      "nazev": "HVG (Maďarsko)",
-      "url": "https://hvg.hu/tudomany/20261230_lg-tv-webos-felulet-megujulas",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Megújul az LG tévék felülete, máshogy kell majd használni",
-    "shrnuti": "Az LG érkező okostévéinek megújult webOS-kezdőképernyője egyetlen felületen egyesíti a streamingtartalmakat, a játékokat, a sportközvetítéseket és a szórakozás egyéb formáit.",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
