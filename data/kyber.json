@@ -1,8 +1,17 @@
 {
-  "aktualizovano": "2026-12-31T17:31:25.563Z",
-  "nacteno": "2026-12-31T17:31:25.563Z",
+  "aktualizovano": "2026-12-31T23:31:21.851Z",
+  "nacteno": "2026-12-31T23:31:21.851Z",
   "stav": "pozor",
   "zpravy": [
+    {
+      "id": "j-t-banka-chce-po-kyberutoku-znovu-spustit-internetove-a-mob",
+      "druh": "utok",
+      "titulek": "J&T Banka chce po kyberútoku znovu spustit internetové a mobilní bankovnictví příští týden",
+      "vydavatel": "Novinky.cz",
+      "odkaz": "https://www.novinky.cz/clanek/ekonomika-j-t-banka-chce-po-kyberutoku-znovu-spustit-internetove-a-mobilni-bankovnictvi-pristi-tyden-40616276",
+      "kdy": "2026-12-31T18:11:58.000Z",
+      "uredni": false
+    },
     {
       "id": "kyberutoky-vypinaji-banky-podivejte-co-s-uctem-zvladnete-a-c",
       "druh": "utok",
@@ -10,24 +19,6 @@
       "vydavatel": "iDNES.cz",
       "odkaz": "https://www.idnes.cz/ekonomika/zahranicni/banky-kvuli-kyberutokum-vypinaji-online-sluzby.A261231_144533_eko-zahranicni_remy#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
       "kdy": "2026-12-31T14:06:00.000Z",
-      "uredni": false
-    },
-    {
-      "id": "j-t-banka-spusti-internetove-a-mobilni-bankovnictvi-pristi-t",
-      "druh": "utok",
-      "titulek": "J&T Banka spustí internetové a mobilní bankovnictví příští týden, čelila hackerům",
-      "vydavatel": "iDNES.cz",
-      "odkaz": "https://www.idnes.cz/ekonomika/domaci/j-t-banka-planuje-internetove-a-mobilni-bankovnictvi-spustit-pristi-tyden.A261231_133828_domaci_aoc#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "kdy": "2026-12-31T12:45:00.000Z",
-      "uredni": false
-    },
-    {
-      "id": "anthropic-odvratil-hackersky-utok-na-sve-systemy-uvedl-sef-f",
-      "druh": "utok",
-      "titulek": "Anthropic odvrátil hackerský útok na své systémy, uvedl šéf firmy Amodei",
-      "vydavatel": "Seznam Zprávy",
-      "odkaz": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-anthropic-odvratil-hackersky-utok-na-sve-systemy-uvedl-sef-firmy-amodei-323988",
-      "kdy": "2026-12-31T08:50:00.000Z",
       "uredni": false
     },
     {
