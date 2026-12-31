@@ -1,15 +1,33 @@
 {
-  "aktualizovano": "2026-12-31T01:01:28.402Z",
-  "nacteno": "2026-12-31T01:01:28.402Z",
+  "aktualizovano": "2026-12-31T09:31:21.406Z",
+  "nacteno": "2026-12-31T09:31:21.406Z",
   "stav": "pozor",
   "zpravy": [
     {
-      "id": "spanelska-policie-zadrzela-cinana-podezreleho-z-kyberutoku-n",
+      "id": "anthropic-odvratil-hackersky-utok-na-sve-systemy-uvedl-sef-f",
       "druh": "utok",
-      "titulek": "Španělská policie zadržela Číňana podezřelého z kyberútoku na dopravní ředitelství",
-      "vydavatel": "Novinky.cz",
-      "odkaz": "https://www.novinky.cz/clanek/zahranicni-evropa-spanelska-policie-zadrzela-cinana-podezreleho-z-kyberutoku-na-dopravni-reditelstvi-40616184",
-      "kdy": "2026-12-30T17:02:35.000Z",
+      "titulek": "Anthropic odvrátil hackerský útok na své systémy, uvedl šéf firmy Amodei",
+      "vydavatel": "Seznam Zprávy",
+      "odkaz": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-anthropic-odvratil-hackersky-utok-na-sve-systemy-uvedl-sef-firmy-amodei-323988",
+      "kdy": "2026-12-31T08:50:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "po-googlu-celil-i-anthropic-hackerskemu-utoku-podle-jeho-sef",
+      "druh": "utok",
+      "titulek": "Po Googlu čelil i Anthropic hackerskému útoku. Podle jeho šéfa se mu podařilo zabránit",
+      "vydavatel": "Český rozhlas",
+      "odkaz": "https://www.irozhlas.cz/veda-technologie/technologie/po-googlu-celil-i-anthropic-hackerskemu-utoku-podle-jeho-sefa-se-mu-podarilo_2612310900_dci",
+      "kdy": "2026-12-31T08:00:00.000Z",
+      "uredni": false
+    },
+    {
+      "id": "pohled-do-zakulisi-uniku-dat-190-tisic-pokusu-na-jediny-e-sh",
+      "druh": "utok",
+      "titulek": "Pohled do zákulisí úniků dat: 190 tisíc pokusů na jediný e-shop za měsíc. Hackeři fungují na AI steroidech",
+      "vydavatel": "Lupa.cz",
+      "odkaz": "https://www.lupa.cz/clanky/pohled-do-zakulisi-uniku-dat-190-tisic-pokusu-na-jediny-e-shop-za-mesic-hackeri-funguji-na-ai-steroidech/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+      "kdy": "2026-12-31T05:30:01.000Z",
       "uredni": false
     },
     {
@@ -22,30 +40,12 @@
       "uredni": false
     },
     {
-      "id": "po-kybernetickem-utoku-spustila-j-t-banka-cast-sluzeb-intern",
-      "druh": "utok",
-      "titulek": "Po kybernetickém útoku spustila J&T Banka část služeb. Internetového bankovnictví se to zatím netýká",
-      "vydavatel": "iROZHLAS",
-      "odkaz": "https://www.irozhlas.cz/zpravy-domov/po-kybernetickem-utoku-spustila-jt-banka-cast-sluzeb-internetoveho-bankovnictvi_2612301721_brz",
-      "kdy": "2026-12-30T16:21:00.000Z",
-      "uredni": false
-    },
-    {
       "id": "j-t-banka-obnovila-cast-sluzeb-po-kybernetickem-utoku",
       "druh": "utok",
       "titulek": "J&T Banka obnovila část služeb po kybernetickém útoku",
       "vydavatel": "ČTK",
       "odkaz": "https://www.ceskenoviny.cz/zpravy/jt-banka-obnovila-cast-sluzeb-po-kybernetickem-utoku/2920731?utm_source=rss&utm_medium=feed",
       "kdy": "2026-12-30T15:45:00.000Z",
-      "uredni": false
-    },
-    {
-      "id": "evropske-banky-omezuji-online-sluzby-zakaznikum-boji-se-kybe",
-      "druh": "utok",
-      "titulek": "Evropské banky omezují online služby zákazníkům, bojí se kyberútoků",
-      "vydavatel": "iDNES.cz",
-      "odkaz": "https://www.idnes.cz/ekonomika/zahranicni/kyberneticke-utoky-kyberbezpecnost-ai-degroof-petercam-nibc.A261230_152315_eko-zahranicni_aya#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "kdy": "2026-12-30T14:23:00.000Z",
       "uredni": false
     },
     {
@@ -73,15 +73,6 @@
       "vydavatel": "Deník N",
       "odkaz": "https://denikn.cz/2535544/co-kdyz-hackeri-ukradnou-vase-penize-a-je-lepsi-vybrat-si-ted-hotovost-otazky-a-odpovedi-k-vlne-kyberutoku/",
       "kdy": "2026-12-29T12:59:35.000Z",
-      "uredni": false
-    },
-    {
-      "id": "rada-firem-v-cesku-celi-v-poslednich-dnech-kybernetickym-uto",
-      "druh": "utok",
-      "titulek": "Řada firem v Česku čelí v posledních dnech kybernetickým útokům",
-      "vydavatel": "ČT24",
-      "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/rada-firem-v-cesku-celila-v-poslednich-dnech-kybernetickym-utokum-380808",
-      "kdy": "2026-12-29T07:17:01.000Z",
       "uredni": false
     },
     {
