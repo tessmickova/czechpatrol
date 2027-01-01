@@ -1932,6 +1932,39 @@
     }
   },
   {
+    "id": "k-1ab5682ef7bc82db",
+    "zachyceno": "2027-01-01T07:03:48.859Z",
+    "publikovano": "2027-01-01T06:33:01.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/trump-tvrdi-ze-novy-utok-na-iran-bezprostredne-nehrozi?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Trump tvrdí, že nový útok na Irán bezprostredne nehrozí",
+    "titulekPuvodni": "Trump tvrdí, že nový útok na Irán bezprostredne nehrozí",
+    "shrnuti": "USA zaistili ďalšie kryptomeny spojené s Iránom v hodnote 114 miliónov eur.",
+    "kodZeme": "US",
+    "zeme": "USA",
+    "kategorie": [
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "utok na"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2027-01-01T07:03:51.280Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-6744cd24039294d4",
     "zachyceno": "2026-12-31T21:49:08.312Z",
     "publikovano": "2026-12-31T21:44:59.000Z",
@@ -10324,38 +10357,6 @@
     "vyrez": {
       "text": "UN Security Council to meet over U.S. strike on Cuba\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 29 December 2026, 20:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThe UN Security Council will hold an emergency meeting on Tuesday, December 29, to discuss the U.S. military strike on Cuba.\nThe Security Council secretariat said the meeting was convened at Cuba&rsquo;s request, with support from China and Russia, an Ukrinform correspondent reports.\n\r\n\r\nUN Secretary-General Ant&oacute;nio Guterres is expected to address the meeting on behalf of the UN Secretariat.\n\r\n\r\nAssistant Secretary-General Mohamed Khiari and economist Jeffrey Sachs, Director of the Center for Sustainable Development at Columbia University, will also deliver…",
       "stazeno": "2026-12-29T18:33:31.055Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-1dd9dcf1cce6bf3d",
-    "zachyceno": "2026-12-29T14:03:17.557Z",
-    "publikovano": "2026-12-29T13:45:00.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-prisel-vam-e-mail-o-uniku-dat-na-nic-neklikejte-a-postupujte-podle-navodu-323922",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Přišel vám e-mail o úniku dat? Na nic neklikejte a postupujte podle návodu",
-    "titulekPuvodni": "Přišel vám e-mail o úniku dat? Na nic neklikejte a postupujte podle návodu",
-    "shrnuti": "České banky i služby jako GoOut hlásí vlnu kyberútoků a úniků dat. Co dělat, pokud se vaše osobní údaje dostanou do rukou hackerů? Seznam Zprávy připravily návod v šesti krocích.",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberutok"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Přišel vám e-mail o úniku dat? Na nic neklikejte a postupujte podle návodu - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nPřišel vám e-mail o úniku dat? Na nic neklikejte a postupujte podle návodu\nJan Hladík\n6:01\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Shutterstock.com\nIlustrační foto.\n14:45\nČeské banky i služby jako GoOut hlásí vlnu kyberútoků a úniků dat. Co dělat, pokud se vaše osobní údaje dostanou do rukou hackerů? Seznam Zprávy připravily návod v šesti krocích.\nČlánek\nČeský online prostor zasáhla vlna kybernetických útoků. S jejich následky se v posledních dnech musela vyrovnávat řada finančních institucí, včetně J&T Banky, skupiny Roklen, Penta Bank či Patria Finance ze skupiny ČSOB. Útoky se navíc nevyhnuly ani službám mimo bankovnictví. Incident ohlásila i vstupenková platforma GoOut, kde mohl útočník získat přístup ke jménům, příjmením, e-mailům a zašifrovaným heslům zákazníků.\nHackeři ukradli klientům J&T Banky peníze, ústav jim je vrátil\n7:20\nRostoucí počet kyberútoků přitom podle spoluzakladatele bezpečnostní platformy Exaforce Jakuba Pavlíka není překvapením. „Žádosti o pomoc s běžícím útokem nám chodí každý den. Vidíme stále se opakující…",
-      "stazeno": "2026-12-29T14:03:22.338Z",
       "stav": 200
     }
   }
