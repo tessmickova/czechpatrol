@@ -1,5 +1,46 @@
 [
   {
+    "id": "k-a3b4b3df01c11d12",
+    "zachyceno": "2027-01-01T16:33:41.529Z",
+    "publikovano": "2027-01-01T15:57:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070371/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Poland sends Russia note of protest backed by photographic evidence after Russian drone crash",
+    "titulekPuvodni": "Poland sends Russia note of protest backed by photographic evidence after Russian drone crash",
+    "shrnuti": "Poland has handed Russia a note of protest with photographic evidence confirming the Russian origin of the drone that entered Polish airspace on 26 December.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "drone crash",
+      "dron",
+      "drone",
+      "airspace",
+      "russia"
+    ],
+    "naliehave": {
+      "druh": "vzdusny-prostor-nato",
+      "stupen": 2,
+      "proc": "entered+airspace"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Poland formally protests Russian drone incursion, submits photographic evidence | Ukrainska Pravda\nStock Photo: Getty Images\nMaciej Wewiór, spokesperson for the Polish Foreign Ministry, has said that the ministry handed Russia a note of protest after a Russian attack drone violated Polish airspace on 26 December.\nSource: Polish public broadcaster TVP , as reported by European Pravda\nDetails: On Thursday, Wewiór said the ministry had delivered a note of protest to Russian officials in both Moscow and Warsaw over the violation of Polish airspace by a Russian attack drone on 26 December.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nHe said the photographs attached to the note conclusively established the drone's origin.\n\"We strongly condemn Russia's actions, which violate international law and threaten the security of Poland and its citizens. We demand that such actions cease. We reserve the right to take all necessary measures under international law to protect our territory and the security of our citizens,\" the spokesperson said.\nBackground:\nOn the evening of 26 December, during another Russian aerial attack on Ukraine, a Russian drone entered Polish airspace near the town of Hrubieszów in the Lublin…",
+      "stazeno": "2027-01-01T16:33:41.682Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-e32a0c5b4e2aeba5",
     "zachyceno": "2027-01-01T04:33:27.425Z",
     "publikovano": "2027-01-01T04:30:03.000Z",
@@ -1888,47 +1929,944 @@
     }
   },
   {
-    "id": "k-3d49f0d0780c8d95",
-    "zachyceno": "2026-12-11T12:22:30.873Z",
-    "publikovano": "2026-12-11T12:17:00.000Z",
+    "id": "k-a9832aa60cbaa8fb",
+    "zachyceno": "2027-01-01T16:33:38.077Z",
+    "publikovano": "2027-01-01T16:17:00.000Z",
     "zdroj": {
       "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-domov/hayato-okamura-nevim-jestli-spd-nesabotuje-pripravu-na-krize-samas-neni-jen_2612111317_cen",
+      "url": "https://www.irozhlas.cz/zpravy-svet/nektere-zemske-snemy-v-nemecku-nejspis-zasahl-kyberneticky-utok-braniborsko_2701011717_vaa",
       "typ": "media",
       "primarni": false
     },
-    "titulek": "Hayato Okamura: Nevím, jestli SPD nesabotuje přípravu na krize. Samaš: Není to jen otázka armády",
-    "titulekPuvodni": "Hayato Okamura: Nevím, jestli SPD nesabotuje přípravu na krize. Samaš: Není to jen otázka armády",
-    "shrnuti": "Česko čelí hackerskému útoku. Polsko řeší, jak zasahovat proti ruským dronům a raketám. Estonsko kvůli sabotážím uzavřelo hraniční přechody s Ruskem. „V současné situaci pokládám za velmi důležité, abychom se v české společnosti navzájem povzbudili,“ apeluje v Pro a proti poslanec KDU-ČSL Hayato Oka",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
+    "titulek": "Některé zemské sněmy v Německu nejspíš zasáhl kybernetický útok. Braniborsko odpojilo část služeb",
+    "titulekPuvodni": "Některé zemské sněmy v Německu nejspíš zasáhl kybernetický útok. Braniborsko odpojilo část služeb",
+    "shrnuti": "Několik zemských sněmů v Německu možná zasáhl kybernetický útok na společnost Glomas, která jim poskytuje služby. Zemský parlament v Braniborsku podle tiskové agentury DPA kvůli podezření na útok preventivně odpojil část svých internetových služeb. Problém se možná týká i zemského parlamentu v Berlí",
+    "kodZeme": "DE",
+    "zeme": "Německo",
     "kategorie": [
-      "sabotaz",
-      "hranice",
-      "drony",
+      "kyber",
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberneticky utok",
+      "utok na",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2027-01-01T16:33:41.731Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-9a0e8674d0e913e4",
+    "zachyceno": "2027-01-01T16:03:51.693Z",
+    "publikovano": "2027-01-01T15:55:52.000Z",
+    "zdroj": {
+      "nazev": "Meduza (anglicky)",
+      "url": "https://meduza.io/en/news/2027/01/01/russian-streaming-service-kinopoisk-apologizes-for-new-year-s-eve-outage-that-cost-viewers-the-kremlin-chimes-at-midnight",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russian streaming service Kinopoisk apologizes for New Year’s Eve outage that cost viewers the Kremlin chimes at midnight",
+    "titulekPuvodni": "Russian streaming service Kinopoisk apologizes for New Year’s Eve outage that cost viewers the Kremlin chimes at midnight",
+    "shrnuti": "The Russian streaming service Kinopoisk suffered a major outage a few minutes before midnight on New Year’s Eve.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "infrastruktura",
       "rusko"
     ],
     "druhOdhad": "neurceno",
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "sabotaz",
-      "hranic+uzavr",
-      "dron",
-      "hranicni prechod",
-      "rusk"
+      "major outage",
+      "russia",
+      "kreml",
+      "kremlin"
     ],
-    "naliehave": {
-      "druh": "hranice-cr",
-      "stupen": 1,
-      "proc": "uzavrel+hranic"
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian streaming service crashed just before New Year's\nSkip to main content\nRussian streaming service Kinopoisk apologizes for New Year’s Eve outage that cost viewers the Kremlin chimes at midnight\nJanuary 1, 2027, 3:55 pm\nSource: Meduza\nThe Russian streaming service Kinopoisk suffered a major outage a few minutes before midnight on New Year’s Eve.\nSocial media users watching Vladimir Putin’s address on the service said the stream cut out at 11:59 p.m., and the message “Server error 504” appeared on their screens.\nThe picture didn’t come back until several minutes later, after the clock had struck midnight.\nKinopoisk apologized for the outage and promised each affected user 500 Plus points as compensation.\n“We understand that this isn’t about missing a few minutes of the broadcast. It’s about a moment you’d waited for all year, one you can never get back. We are truly sorry. Please forgive us,” the company said in a statement.\nRussians also complained of disruptions at Yandex, Rostelecom, and Channel One on New Year’s Eve.\nDisruptions to Russian online services\n‘Alice is still chugging along, though she’s showing clear signs of a personality breakdown’: Meduza readers describe…",
+      "stazeno": "2027-01-01T16:03:51.860Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-6423ce996a2b2666",
+    "zachyceno": "2027-01-01T15:33:34.293Z",
+    "publikovano": "2027-01-01T15:08:17.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-nekolik-zemskych-snemu-v-nemecku-mozna-zasahl-kyberneticky-utok-40616382",
+      "typ": "media",
+      "primarni": false
     },
+    "titulek": "Několik zemských sněmů v Německu možná zasáhl kybernetický útok",
+    "titulekPuvodni": "Několik zemských sněmů v Německu možná zasáhl kybernetický útok",
+    "shrnuti": "Několik zemských sněmů v Německu možná zasáhl kybernetický útok na společnost Glomas, která jim poskytuje služby. Zemský parlament v Braniborsku podle tiskové agentury DPA kvůli podezření na útok preventivně odpojil část svých internetových služeb. Problém se možná týká i zemského parlamentu v Berlí",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "kyber",
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberneticky utok",
+      "utok na",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Několik zemských sněmů v Německu možná zasáhl kybernetický útok - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nNěkolik zemských sněmů v Německu možná zasáhl kybernetický útok\nČTK\n1:32\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 1. 1., 16:08\nNěkolik zemských sněmů v Německu možná zasáhl kybernetický útok na společnost Glomas, která jim poskytuje služby. Zemský parlament v Braniborsku podle tiskové agentury DPA kvůli podezření na útok preventivně odpojil část svých internetových služeb. Problém se možná týká i zemského parlamentu v Berlíně.\nFoto: Kacper Pempel, Reuters\nIlustrační foto\nČlánek\nFirma Glomas podle interního e-mailu správy braniborského parlamentu všem zákazníkům naléhavě doporučila, aby své aplikace odpojili od sítě. Zemský sněm proto dočasně vypnul databázi parlamentních dokumentů, například zákonů a interpelací, a také svou knihovnu a registr lobbistů. Většina jeho internetových služeb dál funguje a neodkladné návrhy mohou poslanci posílat e-mailem. Nic zatím podle sněmu nenasvědčuje tomu, že by útok mířil přímo na něj nebo že by unikla data.\nReklama\nFirma Glomas z Balingenu v Bádensku-Württembersku dodává systém pro správu parlamentních…",
+      "stazeno": "2027-01-01T15:33:37.148Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-bca69fc8f29647cb",
+    "zachyceno": "2027-01-01T15:03:41.475Z",
+    "publikovano": "2027-01-01T14:46:35.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-la-treve-du-nouvel-an-semble-globalement-tenir-malgre-des-accusations-reciproques-de-violer-le-cessez-le-feu_6825724_3210.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
+    "titulekPuvodni": "EN DIRECT, guerre en Ukraine : la trêve du Nouvel An semble globalement tenir, malgré des accusations réciproques de violation du cessez-le-feu",
+    "shrnuti": "Accusée par l’armée ukrainienne d’avoir rompu la trêve par des attaques de drones et des bombardements, qui ont fait six morts parmi les civils, l’armée russe accuse l’Ukraine d’avoir violé le cessez-le-feu à « 4 007 reprises ».",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "dron",
+      "drone"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
+      "stazeno": "2027-01-01T15:03:42.467Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-0a7d2443716ae5db",
+    "zachyceno": "2027-01-01T14:33:39.711Z",
+    "publikovano": "2027-01-01T14:29:55.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/nemecke-krajinske-parlamenty-obmedzili-online-systemy-pre-podozrenie-z-kyberutoku?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nemecké krajinské parlamenty obmedzili online systémy pre podozrenie z kyberútoku",
+    "titulekPuvodni": "Nemecké krajinské parlamenty obmedzili online systémy pre podozrenie z kyberútoku",
+    "shrnuti": "Externý dodávateľ softvéru upozornil na podozrivé aktivity, dôkazy o úniku dát zatiaľ nie sú.",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberutok"
+    ],
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
       "text": "",
-      "stazeno": "2026-12-11T12:22:33.784Z",
+      "stazeno": "2027-01-01T14:33:42.198Z",
       "stav": 403,
       "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-a11d9b30798f42e8",
+    "zachyceno": "2027-01-01T14:33:41.514Z",
+    "publikovano": "2027-01-01T14:19:48.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/ue/artificiile-de-revelion-au-ucis-cel-putin-doi-oameni-in-germania-o-traditie-de-600-de-ani-contestata-de-15-milioane-de-persoane-4102451",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Artificiile de Revelion au ucis cel puțin doi oameni în Germania. O tradiție de 600 de ani, contestată de 1,5 milioane de persoane",
+    "titulekPuvodni": "Artificiile de Revelion au ucis cel puțin doi oameni în Germania. O tradiție de 600 de ani, contestată de 1,5 milioane de persoane",
+    "shrnuti": "Cel puțin două persoane au murit în Germania din cauza artificiilor, în timpul festivităților de Anul Nou, iar un apartament din Berlin a fost devastat de explozii. Incidentele au readus în atenția publică dezbaterea privind interzicerea artificiilor la nivel național, măsură susținută printr-o peti",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explozi",
+      "explozii"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Artificiile de Revelion au ucis cel puțin doi oameni în Germania. O tradiție de 600 de ani, contestată de 1,5 milioane de persoane | Digi24\nHOME\nȘtiri\nExterne\nEuropa\nArtificiile de Revelion au ucis cel puțin doi oameni în Germania. O tradiție de 600 de ani, contestată de 1,5 milioane de persoane\nArtificiile de Revelion au ucis cel puțin doi oameni în Germania. O tradiție de 600 de ani, contestată de 1,5 milioane de persoane\nData publicării: 01.01.2027 16:19\nPompierii intervin în cartierul Schöneberg din Berlin, în noaptea de Revelion, 1 ianuarie 2027. Foto: Profimedia Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nDin articol\n„Artificiile ar fi trebuit interzise de mult” Industria pirotehnică apără o tradiție veche de peste 600 de ani\nCel puțin două persoane au murit în Germania din cauza artificiilor, în timpul festivităților de Anul Nou, iar un apartament din Berlin a fost devastat de explozii. Incidentele au readus în atenția publică dezbaterea privind interzicerea artificiilor la nivel național, măsură susținută printr-o petiție semnată de peste 1,5 milioane de persoane, relatează Euronews .\nSpre deosebire de țări precum Franța, Australia sau…",
+      "stazeno": "2027-01-01T14:33:42.271Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-025a568c889ce5d6",
+    "zachyceno": "2027-01-01T14:03:43.280Z",
+    "publikovano": "2027-01-01T14:02:41.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/actualitate/explozii-misterioase-semnalate-in-iran-in-noaptea-de-revelion-sua-si-teheranul-neaga-ca-ar-fi-avut-loc-atacuri-militare-4102377",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Explozii misterioase, semnalate în Iran în noaptea de Revelion. SUA și Teheranul neagă că ar fi avut loc atacuri militare",
+    "titulekPuvodni": "Explozii misterioase, semnalate în Iran în noaptea de Revelion. SUA și Teheranul neagă că ar fi avut loc atacuri militare",
+    "shrnuti": "Mai multe explozii de origine necunoscută au fost semnalate în noaptea de Revelion pe coasta de sud a Iranului și în centrul țării, potrivit mărturiilor și imaginilor publicate de localnici pe rețelele sociale. Atât Washingtonul, cât și Teheranul au negat că ar fi avut loc operațiuni militare. Infor",
+    "kodZeme": "US",
+    "zeme": "USA",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explozi",
+      "explozii"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Explozii misterioase, semnalate în Iran în noaptea de Revelion. SUA și Teheranul neagă că ar fi avut loc atacuri militare | Digi24\nHOME\nȘtiri\nActualitate\nExplozii misterioase, semnalate în Iran în noaptea de Revelion. SUA și Teheranul neagă că ar fi avut loc atacuri militare\nExplozii misterioase, semnalate în Iran în noaptea de Revelion. SUA și Teheranul neagă că ar fi avut loc atacuri militare\nData publicării: 01.01.2027 16:02\nUrmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nDin articol\nExplozii misterioase, semnalate în Iran în noaptea de Revelion Donald Trump: „Nimic iminent, dar Iranul se comportă necorespunzător” Teheranul avertizează: „Suntem mai pregătiți pentru război ca niciodată” Mișcări ale avioanelor militare americane în Orientul Mijlociu Eforturile diplomatice continuă pe fondul temerilor privind o nouă escaladare Convorbire telefonică între Donald Trump și emirul Qatarului\nMai multe explozii de origine necunoscută au fost semnalate în noaptea de Revelion pe coasta de sud a Iranului și în centrul țării, potrivit mărturiilor și imaginilor publicate de localnici pe rețelele sociale. Atât Washingtonul, cât și Teheranul au negat că ar fi…",
+      "stazeno": "2027-01-01T14:03:43.837Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-f56d59cfdffd3e0a",
+    "zachyceno": "2027-01-01T14:03:43.651Z",
+    "publikovano": "2027-01-01T13:47:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-emergencies/4200971-three-men-injured-in-grenade-explosion-near-residential-building-in-kyiv.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Three men injured in grenade explosion near residential building in Kyiv",
+    "titulekPuvodni": "Three men injured in grenade explosion near residential building in Kyiv",
+    "shrnuti": "Three men were injured in an explosion near a residential building in Kyiv's Darnytskyi district.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explosion"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Three men injured in grenade explosion near residential building in Kyiv\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nFriday, 01 January 2027, 16:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThree men were injured in an explosion near a residential building in Kyiv's Darnytskyi district.\nThe Kyiv Police reported this on Facebook , Ukrinform says.\n\r\n\r\n&ldquo;At around 14:40, police received a report of an explosion involving an unknown object near a residential building on Zdolbunivska Street,&rdquo; the statement said.\n\r\n\r\nAccording to preliminary information, a grenade exploded, injuring three men. All three were taken to hospital.\n\r\n\r\nAn investigative team and police explosives experts were dispatched to the scene of the…",
+      "stazeno": "2027-01-01T14:03:44.194Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-af8240d906561beb",
+    "zachyceno": "2027-01-01T14:03:40.238Z",
+    "publikovano": "2027-01-01T13:41:07.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-je-to-absolutni-lez-poprel-iran-ze-by-poslal-zbrane-na-kubu-324026",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Je to absolutní lež, popřel Írán, že by poslal zbraně na Kubu",
+    "titulekPuvodni": "Je to absolutní lež, popřel Írán, že by poslal zbraně na Kubu",
+    "shrnuti": "Írán odmítl obvinění ze strany činitelů USA, podle kterých Teherán poskytl Havaně zbraně.",
+    "kodZeme": "CU",
+    "zeme": "Kuba",
+    "kategorie": [
+      "zpravodajske"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "obvin+zbran"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Je to absolutní lež, popřel Írán, že by poslal zbraně na Kubu - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nJe to absolutní lež, popřel Írán, že by poslal zbraně na Kubu\nČTK\n2:14\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Norlys Perez, Reuters\nIlustrační snímek.\n14:41\nÍrán odmítl obvinění ze strany činitelů USA, podle kterých Teherán poskytl Havaně zbraně.\nČlánek\nÍrán popřel, že by poslal zbraně na Kubu. Odmítl tak obvinění ze strany amerických činitelů, podle kterých Teherán poskytl Havaně útočné drony a vojenské poradce. Americký prezident Donald Trump v úterý na schůzce se spojenci z latinskoamerických zemí naznačil, že Írán mohl Kubě dodat některé ze zbraní, na které se Spojené státy zaměřily při svém pondělním útoku na Havanu.\nReklama\n„Tvrdí, že Kubánci získali drony a další útočné zbraně z Íránu. Je to naprostá lež,“ řekl podle agentury AFP ve čtvrtek večer mluvčí íránského ministerstva zahraničí Esmáíl Baghájí.\nKuba není Írán. Analytici říkají, co by po americkém úderu vyplašilo trhy\n28. 12. 2026 21:57\nTrump letecký útok na Havanu odůvodnil tím, že Kuba představovala přímé ohrožení Spojených států a byla základnou pro jejich nepřátele. Kubánský režim…",
+      "stazeno": "2027-01-01T14:03:44.979Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-c87b3d5dc6b76f08",
+    "zachyceno": "2027-01-01T13:33:29.297Z",
+    "publikovano": "2027-01-01T13:25:12.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-iran-poprel-ze-by-na-kubu-poslal-zbrane-40616369",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Írán popřel, že by na Kubu poslal zbraně",
+    "titulekPuvodni": "Írán popřel, že by na Kubu poslal zbraně",
+    "shrnuti": "Írán popřel, že by poslal zbraně na Kubu. Odmítl tak obvinění ze strany amerických činitelů, podle kterých Teherán poskytl Havaně útočné drony a vojenské poradce. Americký prezident Donald Trump v úterý na schůzce se spojenci z latinskoamerických zemí naznačil, že Írán mohl Kubě dodat některé ze zbr",
+    "kodZeme": "CU",
+    "zeme": "Kuba",
+    "kategorie": [
+      "zpravodajske",
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "obvin+dron",
+      "dron"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Írán popřel, že by na Kubu poslal zbraně - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nÍrán popřel, že by na Kubu poslal zbraně\nČTK\n2:05\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 1. 1., 14:25\nÍrán popřel, že by poslal zbraně na Kubu. Odmítl tak obvinění ze strany amerických činitelů, podle kterých Teherán poskytl Havaně útočné drony a vojenské poradce. Americký prezident Donald Trump v úterý na schůzce se spojenci z latinskoamerických zemí naznačil, že Írán mohl Kubě dodat některé ze zbraní, na které se Spojené státy zaměřily při svém pondělním útoku na Havanu.\nFoto: Profimedia.cz\nMluvčí íránského ministerstva zahraničí Esmáíl Baghájí\nČlánek\n„Tvrdí, že Kubánci získali drony a další útočné zbraně z Íránu. Je to naprostá lež,“ řekl podle agentury AFP ve čtvrtek večer mluvčí íránského ministerstva zahraničí Esmáíl Baghájí.\nReklama\nTrump letecký útok na Havanu odůvodnil tím, že Kuba představovala přímé ohrožení Spojených států a byla základnou pro jejich nepřátele. Kubánský režim podle šéfa Bílého domu vyvíjel drony, rakety i sofistikovaná torpéda. Trump řekl, že část vojenské techniky, na kterou USA zaútočily, byla vybavená novou technologií a že Spojené…",
+      "stazeno": "2027-01-01T13:33:33.677Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-b7e6197acfd0752a",
+    "zachyceno": "2027-01-01T13:33:33.438Z",
+    "publikovano": "2027-01-01T13:23:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-polytics/4200964-trump-does-not-rule-out-sending-us-troops-to-cuba.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Trump does not rule out sending U.S. troops to Cuba",
+    "titulekPuvodni": "Trump does not rule out sending U.S. troops to Cuba",
+    "shrnuti": "U.S. President Donald Trump has not ruled out the possibility of deploying American ground troops into Cuba amid mounting pressure on the country's leadership following U.S. strikes that targeted their drone and missile program.",
+    "kodZeme": "CU",
+    "zeme": "Kuba",
+    "kategorie": [
+      "vojsko",
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "troops+deploy",
+      "dron",
+      "drone"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Trump does not rule out sending U.S. troops to Cuba\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nFriday, 01 January 2027, 15:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nU.S. President Donald Trump has not ruled out the possibility of deploying American ground troops into Cuba amid mounting pressure on the country's leadership following U.S. strikes that targeted their drone and missile program.\nCNN reported this, Ukrinform says.\n\r\n\r\n&ldquo;All options are open,&rdquo; Trump said on Thursday in response to a CNN question about whether he believed it was possible to &ldquo;free Cuba&rdquo; without putting boots on the ground.\n\r\n\r\nThe statement came just days after the United States struck a shipbuilding facility in Cuba where, according…",
+      "stazeno": "2027-01-01T13:33:34.287Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-5a7dd7ed129c8aec",
+    "zachyceno": "2027-01-01T14:33:42.007Z",
+    "publikovano": "2027-01-01T13:14:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070361/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Trump has not ruled out sending US ground troops to Cuba",
+    "titulekPuvodni": "Trump has not ruled out sending US ground troops to Cuba",
+    "shrnuti": "Donald Trump has refused to rule out deploying US ground troops to Cuba as he seeks to increase pressure on the country's communist leadership.",
+    "kodZeme": "CU",
+    "zeme": "Kuba",
+    "kategorie": [
+      "vojsko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "troops+deploy"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Trump declines to rule out sending US ground troops to Cuba | Ukrainska Pravda\nDonald Trump. Photo: Getty Images\nUS President Donald Trump has not ruled out the possibility of sending American ground troops to Cuba.\nSource: CNN , as reported by European Pravda\nDetails: Trump wants to increase pressure on Cuba's political leadership following strikes on facilities linked to the country's drone and missile development programme.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\" All options are open ,\" Trump said in response to a CNN journalist who asked whether he believes he could \" free Cuba \" without sending ground troops there.\nThe president's remarks came just days after the US struck military facilities on the island that US officials said housed Cuban attack drones and missiles.\nSince then, Trump has given no clear answer as to when or whether the US will launch further strikes. He has said both that he is willing to let the situation \" play out\" and that his ultimate goal is to end the communist regime and bring about a \" free Cuba \".\n\r\n\r\n\r\n\r\n\r\n\r\nIn a world flooded with AI-generated content, journalism you can trust matters more than ever.\n\r\nEvery Ukrainska Pravda story is verified by experienced…",
+      "stazeno": "2027-01-01T14:33:43.382Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-7a1bc29d5cf437c4",
+    "zachyceno": "2027-01-01T13:33:31.027Z",
+    "publikovano": "2027-01-01T13:13:11.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000356541/banken-online-dienste-in-italien-und-niederlanden-eingeschr228nkt?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Aus Sorge vor Hacker-Angriffen: Banken-Dienste in Italien und Niederlanden eingeschränkt",
+    "titulekPuvodni": "Aus Sorge vor Hacker-Angriffen: Banken-Dienste in Italien und Niederlanden eingeschränkt",
+    "shrnuti": "Zum Jahreswechsel setzen einige italienische und niederländische Banken sicherheitshalber ihre Online-Dienste aus, da sie während der Feiertage verstärkte Cyberangriffe befürchten",
+    "kodZeme": "IT",
+    "zeme": "Itálie",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "cyberangriff",
+      "cyber"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Aus Sorge vor Hacker-Angriffen: Banken-Dienste in Italien und Niederlanden eingeschränkt - Web - derStandard.at › Web \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nKI-Tools machen das Auffinden von Schwachstellen einfacher.\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nRom/Amsterdam – Der italienische Bankentechnologie-Anbieter CSE setzt aus Sorge vor Hacker-Angriffen seine Online-Dienste über Neujahr für rund drei Tage aus. Der Zeitung \"La Repubblica\" zufolge betreut CSE Institute wie die Banca Generali und die Banca Popolare Pugliese. Deren Infrastruktur war über Weihnachten Ziel eines Cyberangriffs. In den Niederlanden teilte die ASN Bank mit, sie habe die Eröffnung neuer Konten sowohl online als vor Ort aufgrund von Cybersicherheitsrisiken ausgesetzt.\n\r\n\r\n\r\n\r\nWillkommen bei DER STANDARD\n\r\n\r\nSie entscheiden darüber, wie Sie unsere Inhalte nutzen wollen. Ihr Gerät erlaubt uns derzeit leider nicht, die entsprechenden Optionen anzuzeigen. \r\n\r\nBitte deaktivieren Sie sämtliche Hard- und Software-Komponenten, die in der Lage sind Teile unserer Website zu blockieren.…",
+      "stazeno": "2027-01-01T13:33:35.424Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-b75ecce1b118e420",
+    "zachyceno": "2027-01-01T13:33:33.442Z",
+    "publikovano": "2027-01-01T13:00:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-crime/4200957-car-arson-poisoning-of-military-personnel-on-russias-orders-19yearold-woman-charged-in-mykolaiv.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Car arson, poisoning of military personnel on Russia's orders: 19-year-old woman charged in Mykolaiv",
+    "titulekPuvodni": "Car arson, poisoning of military personnel on Russia's orders: 19-year-old woman charged in Mykolaiv",
+    "shrnuti": "Law enforcement officers have notified a 19-year-old resident of Mykolaiv of suspicion after she set fire to a military serviceman's car on orders from Russia.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "sabotaz",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "arson",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Car arson, poisoning of military personnel on Russia's orders: 19-year-old woman charged in Mykolaiv\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nFriday, 01 January 2027, 15:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nLaw enforcement officers have notified a 19-year-old resident of Mykolaiv of suspicion after she set fire to a military serviceman's car on orders from Russia.\nThe Mykolaiv Regional Prosecutor's Office said this in a Telegram post , Ukrinform reports.\n\r\n\r\n\"A 19-year-old Mykolaiv resident has been notified of suspicion of obstructing the lawful activities of the Ukrainian Armed Forces during a special period (Part 1, Article 114-1 of the Criminal Code of Ukraine). She faces up to eight years in prison,\" the statement…",
+      "stazeno": "2027-01-01T13:33:35.615Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-bfeca9ff016577da",
+    "zachyceno": "2027-01-01T12:03:38.299Z",
+    "publikovano": "2027-01-01T12:00:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4200934-zelensky-russia-loses-over-50000-troops-a-month-but-mobilizes-more-than-40000.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Zelensky: Russia loses over 50,000 troops a month but mobilizes more than 40,000",
+    "titulekPuvodni": "Zelensky: Russia loses over 50,000 troops a month but mobilizes more than 40,000",
+    "shrnuti": "Russian forces are losing more than 50,000 troops per month while mobilizing over 40,000.",
+    "kodZeme": "RU",
+    "zeme": "Rusko",
+    "kategorie": [
+      "vojsko",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "troops+mobiliz",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Zelensky: Russia loses over 50,000 troops a month but mobilizes more than 40,000\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nFriday, 01 January 2027, 14:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nRussian forces are losing more than 50,000 troops per month while mobilizing over 40,000.\nUkrainian President Volodymyr Zelensky said this in an interview with The Atlantic, excerpts from which were published on the president's Telegram channel.\n\r\n\r\n\"Last year was difficult, with many horrific Russian attacks on civilians. But on the battlefield, we can see Russia's losses: they are now losing thousands more people each month than they mobilize. Russians lose more than 50,000 people a month, while mobilizing over 40,000. They are running at…",
+      "stazeno": "2027-01-01T12:03:38.491Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-9c303d301138dce3",
+    "zachyceno": "2027-01-01T12:03:38.302Z",
+    "publikovano": "2027-01-01T11:38:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-emergencies/4200929-bad-weather-leaves-over-230-settlements-in-two-regions-without-power.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Bad weather leaves over 230 settlements in two regions without power",
+    "titulekPuvodni": "Bad weather leaves over 230 settlements in two regions without power",
+    "shrnuti": "As of the morning of January 1, more than 230 settlements in the Sumy and Kyiv regions remained without electricity due to adverse weather conditions. Power outage schedules are also in effect in some regions.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "infrastruktura"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "power outage"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Bad weather leaves over 230 settlements in two regions without power\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nFriday, 01 January 2027, 14:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nAs of the morning of January 1, more than 230 settlements in the Sumy and Kyiv regions remained without electricity due to adverse weather conditions. Power outage schedules are also in effect in some regions.\nAccording to Ukrinform, the Ukrainian Energy Ministry said this in a Telegram post .\n\r\n\r\n\"More than 230 settlements in the Sumy and Kyiv regions are without electricity due to adverse weather conditions. Repair crews are working to restore power supply,\" the statement said.\n\r\n\r\nMeanwhile, energy workers continue to restore infrastructure damaged…",
+      "stazeno": "2027-01-01T12:03:38.798Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-0b1ad10da769d882",
+    "zachyceno": "2027-01-01T11:33:20.829Z",
+    "publikovano": "2027-01-01T11:30:01.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/zdjsgRZ/druha-faza-sviatocneho-primeria-na-ukrajine-sprevadzana-tisickami-poruseni-aj-obetami/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Druhá fáza sviatočného prímeria na Ukrajine sprevádzaná tisíckami porušení aj obeťami",
+    "titulekPuvodni": "Druhá fáza sviatočného prímeria na Ukrajine sprevádzaná tisíckami porušení aj obeťami",
+    "shrnuti": "Ukrajinská armáda hlási tisíce ruských porušení prímeria a ďalšie obete medzi civilistami. Moskva naopak obviňuje Kyjev a tvrdí že paľba zoslabla.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "zpravodajske",
+      "vojsko",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "obvin+rusk",
+      "armada",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Druhá fáza sviatočného prímeria na Ukrajine sprevádzaná tisíckami porušení aj obeťami | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n8 °C -\nBratislava\nSvet dnes 01. Jan 2027 o 12:30\n2 min. čítania\nPridať do Google\nDruhá fáza sviatočného prímeria na Ukrajine sprevádzaná tisíckami porušení aj obeťami\n1 fotka v galérii\nŽeriav zdvíha trosky auta, ktoré bolo zničené pri ruskom raketovom útoku v obytnej štvrti Kyjeva. Zdroj: AP\nTASR\nAktuality.sk\nUložiť článok\nUkrajinská armáda hlási tisíce ruských porušení prímeria a ďalšie obete medzi civilistami. Moskva naopak obviňuje Kyjev a tvrdí že paľba zoslabla.\nOd začiatku druhej fázy prímeria do 8.00 h miestneho času 1. januára bolo zaznamenaných 5726 prípadov jeho porušenia zo strany Ruskej federácie, v dôsledku čoho zahynulo šesť civilistov a ďalších 15 utrpelo zranenia. TASR o tom informuje s odvolaním sa na vyhlásenie generálneho štábu ukrajinských ozbrojených síl.\nRusko počas prímeria porušilo prímerie 5726-krát.\nZomrelo šesť civilistov, 15 utrpelo zranenia.\nNajtvrdšie boje prebiehali pri Pokrovsku a Huljajpole.\nRusko tvrdí, že Ukrajina prímerie porušila 4007-krát.\nTretie sviatočné prímerie je plánované na 6.…",
+      "stazeno": "2027-01-01T11:33:23.288Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-73b6063e2ce2ca5e",
+    "zachyceno": "2027-01-01T11:33:22.418Z",
+    "publikovano": "2027-01-01T11:09:03.000Z",
+    "zdroj": {
+      "nazev": "El País (Španělsko, anglicky)",
+      "url": "https://english.elpais.com/international/2027-01-01/cuba-marks-68-years-of-the-revolution-under-heavy-security-with-trumps-threat-looming-and-uncertainty-running-high.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Cuba marks 68 years of the Revolution under heavy security, with Trump’s threat looming and uncertainty running high",
+    "titulekPuvodni": "Cuba marks 68 years of the Revolution under heavy security, with Trump’s threat looming and uncertainty running high",
+    "shrnuti": "Military deployment in Havana after US bombing marks a grim end to the year, as fear mixes with frustration among residents of the island",
+    "kodZeme": "CU",
+    "zeme": "Kuba",
+    "kategorie": [
+      "sabotaz",
+      "vojsko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "military deployment"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Cuba marks 68 years of the Revolution under heavy security, with Trump’s threat looming and uncertainty running high | International | EL PAÍS English Skip to content _\n_\n_\n_\nSergio Murguía\nHavana - Jan 01, 2027 - 12:09 CET\nShare on Whatsapp\nShare on Facebook\nShare on Twitter\nDesplegar Redes Sociales\nPrefer EL PAÍS on Google\nCompartir:\nWhatsapp\nFacebook\nTwitter\nBluesky\nLinkedin\nCopy link\nFew things are more unsettling than seeing an armed man standing in front of you, whether he is a soldier or a civilian. That is why Cubans, accustomed to living in a country without guns in the streets, have been startled to find that they can suddenly come across a soldier or police officer carrying an AKM rifle on a street corner, in an alley, or outside a building. On December 31, as many residents made their way through the area around Revolution Square to run their last errands for New Year’s Eve dinner or visit a relative, they were alarmed to see armored vehicles and pickup trucks fitted with machine guns parked on the plaza outside the building that symbolizes the political power of Fidel Castro’s Revolution , which marks 68 years in control of the island on January 1.\nThe military…",
+      "stazeno": "2027-01-01T11:33:24.358Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-4b3ea27349c21a59",
+    "zachyceno": "2027-01-01T10:33:57.851Z",
+    "publikovano": "2027-01-01T10:19:12.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/international/live/2027/01/01/en-direct-guerre-en-ukraine-des-attaques-de-drones-et-des-bombardements-malgre-la-treve-du-nouvel-an-instauree-avec-la-russie_6825724_3210.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
+    "titulekPuvodni": "EN DIRECT, guerre en Ukraine : des attaques de drones et des bombardements malgré la trêve du Nouvel An instaurée avec la Russie",
+    "shrnuti": "Six civils ont été tués depuis le début de la trêve en raison de violations commises par la Russie, a affirmé l’armée ukrainienne vendredi matin.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "sabotaz",
+      "drony"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "dron",
+      "drone"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
+      "stazeno": "2027-01-01T10:33:58.779Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-f2f6cc1966d347d5",
+    "zachyceno": "2027-01-01T10:33:55.773Z",
+    "publikovano": "2027-01-01T10:14:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-rusko-sest-civilistu-novorocni-primeri.A270101_104043_zahranicni_aha#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Příměří platí jen v týlu. V Donbasu se dál bojuje, Rusové zabili šest civilistů",
+    "titulekPuvodni": "Příměří platí jen v týlu. V Donbasu se dál bojuje, Rusové zabili šest civilistů",
+    "shrnuti": "Od začátku novoročního příměří zemřelo kvůli ruským útokům šest civilistů. Uvedl to ukrajinský generální štáb. Rusko zároveň obvinil z řady případů narušení klidu zbraní. Velitelství ozbrojených sil USA pro Evropu (EUCOM) uvedlo, že během příměří nejsou hlášeny vzdušné údery dlouhého doletu, ale že ",
+    "kodZeme": "US",
+    "zeme": "USA",
+    "kategorie": [
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "obvin+rusk",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Rusové během novoročního příměří zabili šest civilistů, tvrdí Kyjev - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m…",
+      "stazeno": "2027-01-01T10:33:58.986Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-ad7620dff48ccf5b",
+    "zachyceno": "2027-01-01T10:09:40.455Z",
+    "publikovano": "2027-01-01T09:46:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-ato/4200904-russian-army-violated-ceasefire-shelled-border-guard-positions-about-140-times-over-past-day-demchenko.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Russian army violated ceasefire, shelled border guard positions about 140 times over past day – Demchenko",
+    "titulekPuvodni": "Russian army violated ceasefire, shelled border guard positions about 140 times over past day – Demchenko",
+    "shrnuti": "Russian troops, as on the previous occasion, failed to observe the ceasefire and shelled the positions of Ukraine's State Border Guard Service (SBGS) units about 140 times over the past 24 hours.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hranice",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "border+troops",
+      "border",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Russian army violated ceasefire, shelled border guard positions about 140 times over past day – Demchenko\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nFriday, 01 January 2027, 12:09\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nRussian troops, as on the previous occasion, failed to observe the ceasefire and shelled the positions of Ukraine's State Border Guard Service (SBGS) units about 140 times over the past 24 hours.\nSBGS spokesperson Andrii Demchenko announced this on television, Ukrinform reports.\n\r\n\r\n\"Just as last time, the enemy effectively failed to observe the ceasefire. Of course, the number of shelling attacks decreased somewhat, but overall, about 140 attacks were recorded over the past day against our positions and our Defense…",
+      "stazeno": "2027-01-01T10:09:40.704Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-dc9196df382e5b4a",
+    "zachyceno": "2027-01-01T10:03:35.351Z",
+    "publikovano": "2027-01-01T09:42:07.000Z",
+    "zdroj": {
+      "nazev": "G4Media (Rumunsko)",
+      "url": "https://www.g4media.ro/trump-dezgroapa-o-lege-anticomunista-din-perioada-razboiului-rece-dupa-lovitura-sa-in-cuba.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba",
+    "titulekPuvodni": "Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba",
+    "shrnuti": "Preşedintele american Donald Trump a scos din sertare o lege anticomunistă datând din 1954 pentru a ţinti potenţial „persoane legate de regimul cubanez”, la patru zile după ce ordonase un bombardament în Cuba, relatează France Presse preluată de Agerpres. Communist Control Act, un text care interzic",
+    "kodZeme": "CU",
+    "zeme": "Kuba",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Articole » Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTrump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n01 ian. 2027 \r\n\r\n\r\n\r\n\r\nRedacția &bull;\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSursa foto: Mandel NGAN / AFP / Profimedia\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nPreşedintele american Donald Trump a scos din sertare o lege anticomunistă datând din 1954 pentru a ţinti potenţial „persoane legate de regimul cubanez”, la patru zile după ce ordonase un bombardament în Cuba, relatează France Presse preluată de Agerpres.\nCommunist Control Act, un text care interzicea Partidul Comunist în SUA şi incrimina apartenenţa la organizaţii ducând la „acţiuni comuniste” a fost dezgropat de Donald Trump într-o notă prezidenţială.\nAcesta „limitează drepturile Partidului Comunist al SUA şi ale oricărui (grup) succesor al…",
+      "stazeno": "2027-01-01T10:03:35.657Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-dcb2d28156dd13ef",
+    "zachyceno": "2027-01-01T10:03:34.921Z",
+    "publikovano": "2027-01-01T09:40:06.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/trump-reactiveaza-comunist-control-act-dupa-atacul-asupra-cubei-starnind-controverse-4102055",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Trump reactivează Comunist Control Act după atacul asupra Cubei, stârnind controverse",
+    "titulekPuvodni": "Trump reactivează Comunist Control Act după atacul asupra Cubei, stârnind controverse",
+    "shrnuti": "Preşedintele american Donald Trump a scos din sertare o lege anticomunistă datând din 1954 pentru a ţinti potenţial \"persoane legate de regimul cubanez\", la patru zile după ce ordonase un bombardament în Cuba, relatează France Presse, preluată de Agerpres.",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Trump reactivează Comunist Control Act după atacul asupra Cubei, stârnind controverse | Digi24\nHOME\nȘtiri\nExterne\nTrump reactivează Comunist Control Act după atacul asupra Cubei, stârnind controverse\nTrump reactivează Comunist Control Act după atacul asupra Cubei, stârnind controverse\nData publicării: 01.01.2027 11:40\nDonald Trump. Foto: Profimedia Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nPreşedintele american Donald Trump a scos din sertare o lege anticomunistă datând din 1954 pentru a ţinti potenţial \"persoane legate de regimul cubanez\", la patru zile după ce ordonase un bombardament în Cuba, relatează France Presse, preluată de Agerpres. Communist Control Act, un text care interzicea Partidul Comunist în SUA şi incrimina apartenenţa la organizaţii ducând la \"acţiuni comuniste\", a fost dezgropat de Donald Trump într-o notă prezidenţială. Acesta \"limitează drepturile Partidului Comunist al SUA şi ale oricărui (grup) succesor al cărui obiectiv este răsturnarea guvernului american\", se poate citi pe site-ul Casei Albe şi expune urmăriri împotriva \"oricărei persoane care, conştient şi deliberat, aderă la aceasta sau rămâne membru\". Preşedintele…",
+      "stazeno": "2027-01-01T10:03:36.581Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-3ed61a846e1775ae",
+    "zachyceno": "2027-01-01T09:03:33.887Z",
+    "publikovano": "2027-01-01T08:52:22.000Z",
+    "zdroj": {
+      "nazev": "ČT24 — hlavní zprávy",
+      "url": "https://ct24.ceskatelevize.cz/clanek/svet/ukrajina-obvinila-rusko-ze-zabiti-sesti-civilistu-behem-novorocniho-primeri-380879",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ukrajina obvinila Rusko ze zabití šesti civilistů během novoročního příměří",
+    "titulekPuvodni": "Ukrajina obvinila Rusko ze zabití šesti civilistů během novoročního příměří",
+    "shrnuti": "Od začátku novoročního příměří zemřelo kvůli ruským útokům šest civilistů, uvedl v pátek dopoledne ukrajinský generální štáb. Rusko zároveň obvinil z řady případů narušení klidu zbraní. Moskva na to nereagovala, ruské ministerstvo obrany naopak o den dříve obvinilo ukrajinskou armádu z porušování př",
+    "kodZeme": "US",
+    "zeme": "USA",
+    "kategorie": [
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "obvin+rusk",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Ukrajina obvinila Rusko ze zabití šesti civilistů během novoročního příměří — ČT24 — Česká televize\nŽivé vysílání\nTV program\nPočasí\nTeletext\nE-shop\nVše o ČT\nTV poplatky\nKontakty\nSpravovat účet\nOblíbené pořady\nRozkoukaná videa\nPřihlásit se do TV\nOdhlásit se\nUkrajina obvinila Rusko ze zabití šesti civilistů během novoročního příměří\nČTK\n, pez\npřed 11 m minutami | Zdroj: ČTK\nIlustrační foto\nZdroj: ČT24\nOd začátku novoročního příměří zemřelo kvůli ruským útokům šest civilistů, uvedl v pátek dopoledne ukrajinský generální štáb. Rusko zároveň obvinil z řady případů narušení klidu zbraní. Moskva na to nereagovala, ruské ministerstvo obrany naopak o den dříve obvinilo ukrajinskou armádu z porušování příměří. Velitelství ozbrojených sil USA pro Evropu (EUCOM) v noci na pátek SEČ sdělilo, že v rámci rusko-ukrajinského konfliktu nejsou hlášeny vzdušné údery dlouhého doletu, ale že má informace o vojenské aktivitě u frontové linie.\nPřipravujeme podrobnosti.\nodkaz\nRusko porušilo trvající příměří v tisících případů, tvrdí Kyjev\nŠtítky\nSvět\nRuská invaze na Ukrajinu\nPříměří\nRusko\nUkrajina\nVálka\nÚder\nGenerální štáb\nKlid zbraní\nEUCOM\nUSA\nÚmrtí\nOběti\nCivilisté\nVýběr\nVýběr redakce\nHlavní…",
+      "stazeno": "2027-01-01T09:03:37.273Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-961eb95f56be9073",
+    "zachyceno": "2027-01-01T09:03:35.421Z",
+    "publikovano": "2027-01-01T08:46:33.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/iJLwjLD/nudzovy-stav-vo-virginii-pre-kyberutoky-s-umelou-inteligenciou-do-boja-nasadzuju-aj-narodnu-gardu/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Núdzový stav vo Virgínii pre kyberútoky s umelou inteligenciou. Do boja nasadzujú aj Národnú gardu",
+    "titulekPuvodni": "Núdzový stav vo Virgínii pre kyberútoky s umelou inteligenciou. Do boja nasadzujú aj Národnú gardu",
+    "shrnuti": "Americkú Virgíniu zasiahli cielené kybernetické útoky na osem štátnych systémov a kľúčové ministerstvá. Guvernérka reaguje núdzovým stavom a nasadením gardy.",
+    "kodZeme": "US",
+    "zeme": "USA",
+    "kategorie": [
+      "kyber"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberutok",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Núdzový stav vo Virgínii pre kyberútoky s umelou inteligenciou. Do boja nasadzujú aj Národnú gardu | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n5 °C -\nBratislava\nKrimi dnes 01. Jan 2027 o 09:46\n2 min. čítania\nPridať do Google\nNúdzový stav vo Virgínii pre kyberútoky s umelou inteligenciou. Do boja nasadzujú aj Národnú gardu\n1 fotka v galérii\nKybernetický útok, ilustračná foto. Zdroj: reuters\nTASR\nAktuality.sk\nUložiť článok\nAmerickú Virgíniu zasiahli cielené kybernetické útoky na osem štátnych systémov a kľúčové ministerstvá. Guvernérka reaguje núdzovým stavom a nasadením gardy.\nGuvernérka amerického štátu Virgínia Abigail Spanbergerová vo štvrtok v reakcii na kybernetické hrozby vyhlásila núdzový stav. Virgínia je tak ďalším štátom americkej Únie, ktoré pristúpili k tomuto kroku v súvislosti s vlnou kybernetických incidentov využívajúcich umelú inteligenciu (AI).\nVirgínia vyhlásila núdzový stav pre kybernetické hrozby.\nDo riešenia zapojila aj príslušníkov Národnej gardy.\nVirgínia je piatym štátom s núdzovým stavom tento mesiac.\nÚtoky využívajú umelú inteligenciu a zasiahli viaceré systémy.\nAmerické úrady intenzívne vyšetrujú kybernetické útoky a…",
+      "stazeno": "2027-01-01T09:03:38.365Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-aa8025d713854eb3",
+    "zachyceno": "2027-01-01T08:33:26.302Z",
+    "publikovano": "2027-01-01T08:23:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/vybuch-pri-novorocni-vatre-ve-francii-zranil-23-lidi-sest-je-v-kritickem-stavu.A270101_085923_zahranicni_aha#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Výbuch vatry zranil ve Francii dvě desítky lidí, v Nizozemsku pyrotechnika zabíjela",
+    "titulekPuvodni": "Výbuch vatry zranil ve Francii dvě desítky lidí, v Nizozemsku pyrotechnika zabíjela",
+    "shrnuti": "Výbuch, který nastal ve čtvrtek krátce před půlnocí při novoroční vatře v obci Montataire severně od Paříže, zranil 23 lidí. Tlaková vlna po explozi vyrazila okna domů v okolí sportoviště, na kterém oheň hořel. Odpalování pyrotechniky provázelo i silvestrovské oslavy v Nizozemsku, navzdory tomu, že ",
+    "kodZeme": "NL",
+    "zeme": "Nizozemsko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch",
+      "explozi"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Výbuch při novoroční vatře ve Francii zranil 23 lidí, šest je v kritickém stavu - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy),…",
+      "stazeno": "2027-01-01T08:33:30.479Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-a87454ede679965d",
+    "zachyceno": "2027-01-01T07:33:29.905Z",
+    "publikovano": "2027-01-01T07:32:25.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-vybuch-pri-novorocni-vatre-ve-francii-zranil-23-lidi-sest-je-v-kritickem-stavu-40616334",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Výbuch při novoroční vatře ve Francii zranil 23 lidí, šest je v kritickém stavu",
+    "titulekPuvodni": "Výbuch při novoroční vatře ve Francii zranil 23 lidí, šest je v kritickém stavu",
+    "shrnuti": "Výbuch, který nastal ve čtvrtek krátce před půlnocí při novoroční vatře v obci Montataire severně od Paříže, zranil 23 lidí. V pátek o tom informovala agentura AFP.",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Výbuch při novoroční vatře ve Francii zranil 23 lidí, šest je v kritickém stavu - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nVýbuch při novoroční vatře ve Francii zranil 23 lidí, šest je v kritickém stavu\nČTK\neBook\nSdílet\nDnes 1. 1., 8:32 Montataire\nVýbuch, který nastal ve čtvrtek krátce před půlnocí při novoroční vatře v obci Montataire severně od Paříže, zranil 23 lidí. V pátek o tom informovala agentura AFP.\nFoto: Shutterstock\nPo výbuchu skončilo šest lidí v kritickém stavu. (ilustrační foto)\nČlánek\nTlaková vlna po explozi vyrazila okna domů v okolí sportoviště, na kterém oheň hořel.\nReklama\nMontataire leží 70 kilometrů severně od Paříže. Šest lidí je s popáleninami či jinými poraněními v kritickém stavu v nemocnicích v Lille a v Paříži. Sedmnáct osob utrpělo lehká zranění. Některé z nich poranily úlomky skla, jiné mají protržené ušní bubínky.\n🚨🇫🇷🔥 ALERTE INFO | Une violente EXPLOSION lors d'un feu de joie du Nouvel An à Montataire, près de Creil, aurait fait une DIZAINE DE BLESSÉS, dont certains GRAVEMENT BRÛLÉS. L'homme qui a allumé le feu se serait retrouvé EN FLAMMES. (ministère de l'Intérieur)…\n&mdash; Cerfia (@CerfiaFR) January 1, 2027\nMístní politik Oualid…",
+      "stazeno": "2027-01-01T07:33:32.922Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-84dc535430d82ba3",
+    "zachyceno": "2027-01-01T07:33:32.425Z",
+    "publikovano": "2027-01-01T07:20:50.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/revelion-tragic-intr-o-localitate-din-franta-explozie-la-un-foc-de-tabara-cu-20-de-raniti-dintre-care-sase-in-stare-grava-4101865",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Revelion tragic într-o localitate din Franța: explozie la un foc de tabără, cu 20 de răniți, dintre care șase în stare gravă",
+    "titulekPuvodni": "Revelion tragic într-o localitate din Franța: explozie la un foc de tabără, cu 20 de răniți, dintre care șase în stare gravă",
+    "shrnuti": "Peste 20 de persoane au fost rănite într-o explozie survenită în cursul unui foc de tabără cu ocazia Anului Nou la Montataire, oraş situat la nord de Paris, pulverizând geamurile ferestrelor de la imobilele din apropiere, potrivit prefecturii, citate de Le Figaro.",
+    "kodZeme": "FR",
+    "zeme": "Francie",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "explozi"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Revelion tragic într-o localitate din Franța: explozie la un foc de tabără, cu 20 de răniți, dintre care șase în stare gravă | Digi24\nHOME\nȘtiri\nExterne\nRevelion tragic într-o localitate din Franța: explozie la un foc de tabără, cu 20 de răniți, dintre care șase în stare gravă\nVideo Revelion tragic într-o localitate din Franța: explozie la un foc de tabără, cu 20 de răniți, dintre care șase în stare gravă\nData publicării: 01.01.2027 09:20\nScena exploziei, surprinsă de o înregistrare video. Foto: captură video Urmărește Digi24 în Google Discover Adaugă Digi24 ca sursă preferată în Google\nPeste 20 de persoane au fost rănite într-o explozie survenită în cursul unui foc de tabără cu ocazia Anului Nou la Montataire, oraş situat la nord de Paris, pulverizând geamurile ferestrelor de la imobilele din apropiere, potrivit prefecturii, citate de Le Figaro . „Nu există niciun deces, niciun pronostic vital angajat”, a precizat prefectura, dar şase persoane grav rănite au fost evacuate spre spitale din Lille şi Paris, a adăugat aceasta. Celelalte victime „sunt rănite uşor”, potrivit prefecturii.\nSetarile tale privind cookie-urile nu permit afisarea continutul din aceasta sectiune. Poti…",
+      "stazeno": "2027-01-01T07:33:33.603Z",
+      "stav": 200
     }
   },
   {
@@ -1962,6 +2900,39 @@
       "stazeno": "2027-01-01T07:03:51.280Z",
       "stav": 403,
       "chyba": "HTTP 403"
+    }
+  },
+  {
+    "id": "k-48458bd5dcf9ddc8",
+    "zachyceno": "2027-01-01T10:33:55.828Z",
+    "publikovano": "2027-01-01T00:00:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/policii-v-praze-na-silvestra-pribylo-prace-muz-zemrel-po-vybuchu-pyrotechniky/2921467?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Policii v Praze na silvestra přibylo práce, muž zemřel po výbuchu pyrotechniky",
+    "titulekPuvodni": "Policii v Praze na silvestra přibylo práce, muž zemřel po výbuchu pyrotechniky",
+    "shrnuti": "Praha - Policistům v Praze o silvestrovské noci proti loňsku přibylo práce. Zabývali se 855 událostmi, což bylo o 90 víc než před rokem. Muž v Riegrových sadech zemřel podle svědků po explozi pyrotechniky...",
+    "kodZeme": "CZ",
+    "zeme": "Česko",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "vybuch",
+      "explozi"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Policii v Praze na silvestra přibylo práce, muž zemřel po výbuchu pyrotechniky | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPolicii v Praze na silvestra přibylo práce, muž zemřel po výbuchu pyrotechniky\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n1.01.2027, 01:00 \r\n● aktualizace 1.1., 11:18 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSilvestrovské oslavy, noc z 31. prosince 2026 na 1. ledna 2027, Praha. Záchranářský modul Golem v dolní části Václavského náměstí. \r\nČTK/Šimánek Vít \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - Policistům v Praze o silvestrovské noci proti loňsku přibylo práce. Zabývali se 855 událostmi, což bylo o 90 víc než před rokem. Muž v Riegrových sadech zemřel podle svědků po explozi pyrotechniky do obličeje, odpálení…",
+      "stazeno": "2027-01-01T10:34:01.643Z",
+      "stav": 200
     }
   },
   {
@@ -9368,996 +10339,6 @@
       "stazeno": "2026-12-29T18:33:27.482Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-39c15ccb439ff5b0",
-    "zachyceno": "2026-12-29T18:33:23.034Z",
-    "publikovano": "2026-12-29T18:03:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/po-zriceni-domu-v-leverkusenu-nejmene-tri-mrtvi-je-vysetrovan-jeden-z-obyvatel.A261229_183613_zahranicni_ptac#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zřícení domu v Leverkusenu má třetí oběť, policie vyšetřuje 56letého muže",
-    "titulekPuvodni": "Zřícení domu v Leverkusenu má třetí oběť, policie vyšetřuje 56letého muže",
-    "shrnuti": "Z trosek domu, který se v pondělí zřítil v německém Leverkusenu, v úterý záchranáři podle agentury DPA vyprostili třetí tělo. Místní prokuratura zároveň oznámila, že jeden z obyvatelů objektu, 56letý muž, je vyšetřován kvůli podezření, že způsobil s pomocí trhavin výbuch. Motiv činu zůstává nejasný.",
-    "kodZeme": "DE",
-    "zeme": "Německo",
-    "kategorie": [
-      "sabotaz",
-      "vojsko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "policie"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Po zřícení domu v Leverkusenu nejméně tři mrtví; je vyšetřován jeden z obyvatel - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy),…",
-      "stazeno": "2026-12-29T18:33:27.556Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-3d307ed4831d05c4",
-    "zachyceno": "2026-12-29T18:03:32.918Z",
-    "publikovano": "2026-12-29T17:51:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/jt-banka-od-stredy-obnovi-cast-sluzeb-po-kyberutoku/2920731?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "J&T Banka od středy obnoví část služeb po kyberútoku",
-    "titulekPuvodni": "J&T Banka od středy obnoví část služeb po kyberútoku",
-    "shrnuti": "Praha - Klienti J&T Banky, která v minulých dnech čelila kybernetickým útokům, budou moci od středy zadávat odchozí platby, nakupovat a prodávat investice i zakládat vklady v ČR. Tyto služby budou...",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberutok",
-      "kybernetickym utok",
-      "kybernetick"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "J&T Banka od středy obnoví část služeb po kyberútoku | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nJ&T Banka od středy obnoví část služeb po kyberútoku\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n29.12.2026, 18:51 \r\n● aktualizace 29.12., 18:51 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSídlo společnosti J&T v Pobřežní ulici v Praze. \r\nČTK/Kamaryt Michal, ČTK \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - Klienti J&T Banky, která v minulých dnech čelila kybernetickým útokům, budou moci od středy zadávat odchozí platby, nakupovat a prodávat investice i zakládat vklady v ČR. Tyto služby budou moci využívat prostřednictvím svého bankéře nebo klientské linky. Spuštění internetového a mobilního bankovnictví banka očekává v následujících několika…",
-      "stazeno": "2026-12-29T18:03:35.763Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-569b871fe5646923",
-    "zachyceno": "2026-12-29T17:33:20.263Z",
-    "publikovano": "2026-12-29T17:31:55.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/12/29/putin-expresses-firm-solidarity-with-cuba-after-us-strikes-on-havana",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-    "titulekPuvodni": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana",
-    "shrnuti": "Maria Zakharova, a spokesperson for Russia's foreign ministry, has described the attack on Havana as an \"unprovoked act of aggression.\"",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana | Euronews\nAdvertisement\nBy&nbsp Rafael Salido\nPublished on\n29 December 2026 - 18:31 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nMaria Zakharova, a spokesperson for Russia's foreign ministry, has described the attack on Havana as an \"unprovoked act of aggression.\"\nRussian President Vladimir Putin on Tuesday expressed his \"firm solidarity\" with Cuba following US strikes on Havana, Moscow said.\nADVERTISEMENT\nADVERTISEMENT\nPutin made the comments in a call with Cuban President Miguel Díaz-Canel Bermúdez, according to the Kremlin.\n\"The Russian Side gave a principled assessment of the US military action against a sovereign and independent UN Member State in violation of the fundamental principles and norms of international law and expressed firm solidarity with the Government and friendly people of Cuba,\" the Russian foreign ministry said in a statement posted on Telegram.\nIt said the pair also discussed ways to \"further strengthen bilateral cooperation between Moscow and Havana\" across a range of areas.\nSpeaking to Russia's Tass state news agency, Maria…",
-      "stazeno": "2026-12-29T17:33:23.265Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0a84dba54a49f7de",
-    "zachyceno": "2026-12-29T17:33:19.615Z",
-    "publikovano": "2026-12-29T17:21:43.000Z",
-    "zdroj": {
-      "nazev": "Deník N",
-      "url": "https://denikn.cz/2535705/hackerum-staci-najit-jednu-diru-v-plote-zatimco-ai-pracuje-muzou-si-zajit-treba-na-kafe-rika-kyberexpert/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Hackerům stačí najít jednu díru v plotě. Zatímco AI pracuje, můžou si zajít třeba na kafe, říká kyberexpert",
-    "titulekPuvodni": "Hackerům stačí najít jednu díru v plotě. Zatímco AI pracuje, můžou si zajít třeba na kafe, říká kyberexpert",
-    "shrnuti": "České banky a další instituce čelí sérii kyberútoků. Klientům některých z nich zmizely miliony korun. Odborník na kyberbezpečnost Michal Špaček v rozhovoru popisuje, zda za incidenty vidí koordinovanou operaci a jakou roli v nich mohla sehrát umělá inteligence.",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberutok"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Hackerům stačí najít jednu díru v plotě. Zatímco AI pracuje, můžou si zajít třeba na kafe, říká kyberexpert &mdash; Deník N\nStrach o peníze není na místě, říká odborník na kyberbezpečnost Michal Špaček. Foto: Archiv Michala Špačka\nČeské banky a další instituce čelí sérii kyberútoků. Klientům některých z nich zmizely miliony korun. Odborník na kyberbezpečnost Michal Špaček v rozhovoru popisuje, zda za incidenty vidí koordinovanou operaci a jakou roli v nich mohla sehrát umělá inteligence.\nVíce o poslechu Deníku N\nPřidat Deník N mezi oblíbené zdroje\nNa co se v rozhovoru také ptáme:\nMají se klienti napadených bank bát o své peníze?\nV čem mají „obránci“ složitější postavení než kyberútočníci?\nJsou aktuální útoky na finanční instituce nebo aplikace ministerstva vnitra koordinované?\nO co hackerům jde?\nProč bude útoků dramaticky přibývat a jakou roli v nich hraje umělá inteligence?\nČeské banky a další instituce v posledních dnech čelí sérii kybernetických incidentů. Mají se klienti bát o peníze?\nBanky se řídí zákony a mají povinnost peníze pojišťovat, takže bát se o ně není třeba. Pokud je lidé budou mít pod polštářem, také jim mohou zmizet. Může se k vám někdo vloupat nebo něco…",
-      "stazeno": "2026-12-29T17:33:23.292Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-123e11aac85cfaff",
-    "zachyceno": "2026-12-29T17:33:19.422Z",
-    "publikovano": "2026-12-29T17:12:00.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/zahranicni-velvyslanec-usa-hajil-utok-na-kubu-kriticke-je-rusko-cina-i-sef-osn-40616006",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Velvyslanec USA hájil útok na Kubu. Kritické je Rusko, Čína i šéf OSN",
-    "titulekPuvodni": "Velvyslanec USA hájil útok na Kubu. Kritické je Rusko, Čína i šéf OSN",
-    "shrnuti": "Generální tajemník OSN António Guterres v úterý na mimořádném zasedání Rady bezpečnosti vyzval všechny zúčastněné strany, aby se zdržely jakýchkoli dalších vojenských akcí na Kubě, píše agentura AFP. Síla práva musí podle Guterrese zvítězit nad právem síly. Americký velvyslanec při OSN uvedl, že USA",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Velvyslanec USA hájil útok na Kubu. Kritické je Rusko, Čína i šéf OSN - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nVelvyslanec USA hájil útok na Kubu. Kritické je Rusko, Čína i šéf OSN\nČTK\n2:20\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 29. 12., 18:12\nGenerální tajemník OSN António Guterres v úterý na mimořádném zasedání Rady bezpečnosti vyzval všechny zúčastněné strany, aby se zdržely jakýchkoli dalších vojenských akcí na Kubě, píše agentura AFP. Síla práva musí podle Guterrese zvítězit nad právem síly. Americký velvyslanec při OSN uvedl, že USA nebudou v blízkosti svých břehů tolerovat útočné zbraně.\nFoto: Heather Khalifa, ČTK/AP\nAmerický velvyslanec při OSN Michael Waltz na jednání Rady bezpečnosti.\nČlánek\nRada bezpečnosti se sešla na žádost Ruska a Číny, dlouhodobých spojenců Kuby, na kterou v pondělí časně ráno zaútočily Spojené státy s odůvodněním, že kubánské zbraně pro ně představovaly bezprostřední nebezpečí.\nReklama\nVelvyslanec USA při OSN Mike Waltz při obhajobě útoků v úterý uvedl, že kubánské drony, rakety a další zbraně přímo ohrožovaly Spojené státy a také námořní obchodní trasy. Tyto zbraně podle něj představovaly hrozbu mimo jiné pro…",
-      "stazeno": "2026-12-29T17:33:23.978Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-4ca4b179d0d49a27",
-    "zachyceno": "2026-12-29T17:03:18.339Z",
-    "publikovano": "2026-12-29T17:00:45.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-putin-chysta-mobilizaci-milionu-muzu-tvrdi-ukrajinsky-velitel-40615997",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Putin chystá mobilizaci milionu mužů, tvrdí ukrajinský velitel",
-    "titulekPuvodni": "Putin chystá mobilizaci milionu mužů, tvrdí ukrajinský velitel",
-    "shrnuti": "Rusko plánuje během příštího roku mobilizovat milion lidí, aby se doplnily stavy na frontě, tvrdí Robert Brovdi, velitel dronových systémů ukrajinské armády. Každý měsíc by mělo být podle jeho slov mobilizováno 80 tisíc mužů.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "vojsko",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "armad+mobiliz",
-      "dron",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Putin chystá mobilizaci milionu mužů, tvrdí ukrajinský velitel - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nPutin chystá mobilizaci milionu mužů, tvrdí ukrajinský velitel\nJitka Zadražilová\neBook\nSdílet\nDnes 29. 12., 18:00\nRusko plánuje během příštího roku mobilizovat milion lidí, aby se doplnily stavy na frontě, tvrdí Robert Brovdi, velitel dronových systémů ukrajinské armády. Každý měsíc by mělo být podle jeho slov mobilizováno 80 tisíc mužů.\nFoto: Sergey Pivovarov, Reuters\nRuský tank T-72, ilustrační foto\nČlánek\nBrovdi, zvaný Maďar, tvrdí, že Moskva bude doplňovat vojáky na frontě prostřednictvím smluvního náboru, zahraničních žoldnéřů, zajatců a dalších.\nReklama\nV letech 2024 až 2026 se tempo ruského náboru do armády lišilo. Během tohoto období se toto číslo pohybovalo mezi 412 tisíci až 420 tisíci lidmi ročně, tedy 35 tisíci měsíčně. Od začátku letošního září bylo podle Brovdiho na frontě znát, že Rusové zvýšili svůj měsíční nábor na 50 až 60 tisíc lidí.\nTvrdí, že to vedlo ke zvýšeným ztrátám na ruské straně. Likvidace ruských vojáků bude v lednu pokračovat, předpovídá velitel.\nPříští rok zničíme Rusům vojenské kapacity na Krymu, hlásí Ukrajinci\nVálka na…",
-      "stazeno": "2026-12-29T17:03:21.363Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-504a4e13098e54a3",
-    "zachyceno": "2026-12-29T17:51:29.410Z",
-    "publikovano": "2026-12-29T16:58:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069966/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russia attacks Ukraine with 130 drones during day: hits recorded at 17 locations",
-    "titulekPuvodni": "Russia attacks Ukraine with 130 drones during day: hits recorded at 17 locations",
-    "shrnuti": "Ukraine's air defences have shot down or jammed 96 of 130 Russian drones launched during the day; strikes have hit 17 locations.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "shot down",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russia launches 130 drones against Ukraine in daytime | Ukrainska Pravda\nA mobile fire group. Photo: National Guard of Ukraine\nRussian forces attacked Ukraine with 130 strike drones during the day on 29 December. Ukrainian air defences shot down or jammed 96 of the drones.\nSource: Ukraine's Air Force\nQuote: \"Between 07:30 and 18:30 on 29 December 2026, the enemy attacked with 130 Shahed-type attack UAVs (103 of them jet-powered), Gerbera drones and Parodiya decoy drones.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nAs of 18:30, air defence forces had shot down or jammed 96 Shahed-type enemy UAVs (72 of them jet-powered).\"\nDetails: Hits were recorded at 17 locations.\nSupport Ukrainska Pravda on Patreon to help us keep reporting!\nUkraine's Air Force\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nUkraine's Air Force\nUkraine's air defence downs 130 out of 169 Russian drones overnight, with strikes recorded at 23 locations\nUkrainian air defence downs 127 strike drones on 27 December: hits recorded at 17 locations\nRussia attacks Ukraine with 229 drones, with strikes and falling debris reported at over 30 locations\nLatest news\nAdvertisement:\n\r\n\r\n\r\nAdvertisement:",
-      "stazeno": "2026-12-29T17:51:29.536Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-90a2ab31431935d8",
-    "zachyceno": "2026-12-29T17:03:21.147Z",
-    "publikovano": "2026-12-29T16:54:15.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/premierul-desemnat-al-serbiei-dejan-soskic-anunta-ca-rusia-ar-putea-participa-la-ancheta-privind-explozia-de-la-baric-a-calificat-drept-interesanta-propunerea-moscovei.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Premierul desemnat al Serbiei, Dejan Soskic anunță că Rusia ar putea participa la ancheta privind explozia de la Baric / A calificat drept „interesantă” propunerea Moscovei",
-    "titulekPuvodni": "Premierul desemnat al Serbiei, Dejan Soskic anunță că Rusia ar putea participa la ancheta privind explozia de la Baric / A calificat drept „interesantă” propunerea Moscovei",
-    "shrnuti": "Premierul desemnat al Serbiei, Dejan Soskic, a declarat că nu exclude participarea Rusiei la ancheta internaţională privind explozia produsă în decembrie la o fabrică de muniţii din Baric, în apropiere de Belgrad, deşi există suspiciuni privind o posibilă implicare a Moscovei, relatează Agerpres, ca",
-    "kodZeme": "RS",
-    "zeme": "Srbsko",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "explozi",
-      "explozia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Premierul desemnat al Serbiei, Dejan Soskic anunță că Rusia ar putea participa la ancheta privind explozia de la Baric / A calificat drept \"interesantă\" propunerea Moscovei\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nHome » Analize » Premierul desemnat al Serbiei, Dejan Soskic anunță că Rusia ar putea participa la ancheta privind explozia de la Baric / A calificat drept „interesantă” propunerea Moscovei\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPremierul desemnat al Serbiei, Dejan Soskic anunță că Rusia ar putea participa la ancheta privind explozia de la Baric / A calificat drept „interesantă” propunerea Moscovei\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n29 dec. 2026 \r\n\r\n\r\n\r\n\r\nAugustin Majearu &bull;\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSHARE: \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSursa foto: Captură video\n\r\n\r\n\r\n\r\n\r\n\r\nAdaugă-ne ca sursă preferată\n\r\n\r\nAscultă articolul\n\r\n\r\n\r\n\r\n\r\n\r\nPremierul desemnat al Serbiei, Dejan Soskic, a declarat că nu exclude participarea Rusiei la ancheta internaţională privind explozia produsă în decembrie la o fabrică de muniţii din Baric, în apropiere de Belgrad, deşi există suspiciuni privind o posibilă implicare a Moscovei, relatează Agerpres, care citează Reuters…",
-      "stazeno": "2026-12-29T17:03:21.932Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0a8eca64c6eaeb78",
-    "zachyceno": "2026-12-29T17:03:19.400Z",
-    "publikovano": "2026-12-29T16:51:46.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/E2LeDny/putin-v-telefonate-s-kubanskym-prezidentom-vyjadril-solidaritu-po-utokoch-usa/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Putin v telefonáte s kubánskym prezidentom vyjadril solidaritu po útokoch USA",
-    "titulekPuvodni": "Putin v telefonáte s kubánskym prezidentom vyjadril solidaritu po útokoch USA",
-    "shrnuti": "Rusko nazýva americký letecký útok na Kubu porušením zásad medzinárodného práva. Aj Ruská federácia v rozpore s medzinárodným právom zaútočila na Ukrajinu vo februári 2022.",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Putin v telefonáte s kubánskym prezidentom vyjadril solidaritu po útokoch USA | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n10 °C -\nBratislava\nutorok 29. 12.\n29. 12.\nMilada\nSprávy dnes 29. Dec 2026 o 17:51\n1 min. čítania\nPridať do Google\nPutin v telefonáte s kubánskym prezidentom vyjadril solidaritu po útokoch USA\n1 fotka v galérii\nVladimír Putin Zdroj: Reuters\nTASR\nAktuality.sk\nUložiť článok\nRusko nazýva americký letecký útok na Kubu porušením zásad medzinárodného práva. Aj Ruská federácia v rozpore s medzinárodným právom zaútočila na Ukrajinu vo februári 2022.\nRuský prezident Vladimir Putin v utorok telefonoval so svojím kubánskym náprotivkom Miguelom Díazom-Canelom a vyjadril mu solidaritu po pondelňajších amerických útokoch v Havane. TASR o tom informuje na základe správ agentúr AFP a TASS.\n„Ruská strana tlmočila svoje zásadové hodnotenie použitia sily zo strany USA voči suverénnemu a nezávislému členskému štátu OSN, čo je porušením základných princípov a noriem medzinárodného práva, a vyjadrila pevnú solidaritu s vládou a spriateleným kubánskym ľudom,“ uviedol vo vyhlásení Kremeľ.\nMoskva v pondelok americké útoky odsúdila a označila ich za…",
-      "stazeno": "2026-12-29T17:03:22.896Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-aea47d07eab6f3a8",
-    "zachyceno": "2026-12-29T18:33:24.114Z",
-    "publikovano": "2026-12-29T16:48:03.000Z",
-    "zdroj": {
-      "nazev": "France 24 (anglicky)",
-      "url": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-    "titulekPuvodni": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-    "shrnuti": "UN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council. \"All concerned must step back from further military action, exercise maximum restraint, and act with the ut",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "diplomacie"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "emergency meeting"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "REPLAY: UN chief urges end to military action in Cuba after US strikes - France 24\nSkip to main content\nTo display this content from YouTube, you must enable advertisement tracking and audience measurement.\nAccept\nManage my choices\nOne of your browser extensions seems to be blocking the video player from loading. To watch this content, you may need to disable it on this site.\nTry again\nCover image: © France 24\n10:09\nVideo content\nVideo\nREPLAY: UN chief urges end to military action in Cuba after US strikes\nIssued on: 29/12/2026 - 17:48\nShare\nUN Secretary-General Antonio Guterres called Tuesday for halting any further military conflict in Cuba after US strikes in the island, speaking at an emergency meeting of the Security Council. \"All concerned must step back from further military action, exercise maximum restraint, and act with the utmost care to avoid miscalculation,\" Guterres said. He added that at a time of growing division and dangerous confrontation, \"the force of law must prevail over the law of force.\"\nRead more\nRead less\nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search results.\nCuba's Díaz-Canel: From low-profile leader to the…",
-      "stazeno": "2026-12-29T18:33:29.950Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-656fb6683595766d",
-    "zachyceno": "2026-12-29T18:33:23.545Z",
-    "publikovano": "2026-12-29T16:45:00.000Z",
-    "zdroj": {
-      "nazev": "The Record — kyberbezpečnost",
-      "url": "https://therecord.media/starlink-hack-vienna-students",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-    "titulekPuvodni": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-    "shrnuti": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
-    "kodZeme": "AT",
-    "zeme": "Rakousko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "hacked"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty | The Record from Recorded Future News\nImage: Johannes Berndorfer (left) and Georg Felber (right) with a Starlink dish. Credit: CySec TU Wien Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty\nTwo university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.\nGeorg Felber and Johannes Berndorfer of the Vienna University of Technology (TU Wien) presented their research at the Chaos Communication Congress in Hamburg on Sunday.\nThey reported the unauthenticated remote code execution flaw to SpaceX last March and the company patched it within hours, they told Recorded Future News.\n“I haven’t seen that any company would respond so quickly,” Berndorfer said.\nThe attack, which required access to the dish’s local network, saw the pair chain two vulnerabilities to bypass SpaceX’s security protections and gain control of the terminal’s operating system. It is not known whether anyone else exploited the vulnerabilities before they were fixed.\nFelber called the…",
-      "stazeno": "2026-12-29T18:33:30.083Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0f30a57e2efeaa97",
-    "zachyceno": "2026-12-29T17:33:23.087Z",
-    "publikovano": "2026-12-29T16:39:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069956/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Power situation particularly difficult in four districts in Kyiv Oblast",
-    "titulekPuvodni": "Power situation particularly difficult in four districts in Kyiv Oblast",
-    "shrnuti": "DTEK has reported worsening power outages in the Bucha, Vyshhorod, Boryspil and Brovary districts due to extensive damage to Ukraine's energy system.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "infrastruktura"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "power outage"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Emergency power cuts introduced more often in four districts in Kyiv Oblast | Ukrainska Pravda\nPower engineers. Stock photo: DTEK\nEmergency power cuts remain in place in Kyiv Oblast due to extensive damage to the energy system following Russian attacks, and the scale of the outages has increased during the day.\nSource: DTEK , the largest private energy company in Ukraine\nDetails: The power situation is particularly difficult in the Bucha, Vyshhorod, Boryspil and Brovary districts.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\n\"Power engineers are trying to repair power supply to all homes in turns. However, due to equipment overload,\nUkrenergo\nUkraine's state-owned electricity transmission operator\nchanges its instructions several times a day, increasing the scale of the outages,\" DTEK explained.\n\"We understand how difficult it is to stay without electricity for so long. Power engineers are doing everything possible to ensure that every home has as many hours of electricity as possible,\" the company said.\nDTEK urged people who have electricity to use it as sparingly as possible.\nBackground:\nOn 29 December, emergency power cuts remain in place in Kyiv, and scheduled power outages with significant…",
-      "stazeno": "2026-12-29T17:33:24.529Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-423c5c5ce4f6a3c3",
-    "zachyceno": "2026-12-29T16:33:57.976Z",
-    "publikovano": "2026-12-29T16:32:12.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4200041-russia-drops-glide-bomb-on-apartment-building-in-dnipropetrovsk-region.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russia drops glide bomb on apartment building in Dnipropetrovsk region",
-    "titulekPuvodni": "Russia drops glide bomb on apartment building in Dnipropetrovsk region",
-    "shrnuti": "Russian forces have struck a five-story apartment building with an aerial bomb in the Shakhtarske community of the Dnipropetrovsk region’s Synelnykove district.",
-    "kodZeme": "RU",
-    "zeme": "Rusko",
-    "kategorie": [
-      "sabotaz",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russia drops glide bomb on apartment building in Dnipropetrovsk region\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 29 December 2026, 18:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nRussian forces have struck a five-story apartment building with an aerial bomb in the Shakhtarske community of the Dnipropetrovsk region&rsquo;s Synelnykove district.\nOleksandr Hanzha, head of the Dnipropetrovsk Regional Military Administration, reported the attack in a Telegram post, according to Ukrinform.\n\r\n\r\n&ldquo;In the Shakhtarske community of the Synelnykove district, Russian forces dropped a guided glide bomb on a five-story apartment building. Part of the building was destroyed, and three floors were damaged,&rdquo; Hanzha said.\n\r\n\r\nTen…",
-      "stazeno": "2026-12-29T16:33:58.204Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-a3672d43ad3ca263",
-    "zachyceno": "2026-12-29T16:33:55.140Z",
-    "publikovano": "2026-12-29T16:07:07.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2026/12/29/un-chief-guterres-says-us-strikes-on-cuba-violated-international-law",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "UN chief Guterres says US strikes on Cuba violated international law",
-    "titulekPuvodni": "UN chief Guterres says US strikes on Cuba violated international law",
-    "shrnuti": "The attack on Havana sparked widespread condemnation from the international community and led to protests in a number of major European cities, including Paris, Berlin and Madrid.",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "hybridni"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "UN chief Guterres says US strikes on Cuba violated international law | Euronews\nAdvertisement\nBy&nbsp Nathan Rennolds\nPublished on\n29 December 2026 - 17:07 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nThe attack on Havana sparked widespread condemnation from the international community and led to protests in a number of major European cities, including Paris, Berlin and Madrid.\nUnited Nations Secretary-General António Guterres said US strikes on Havana on Monday morning violated international law.\nADVERTISEMENT\nADVERTISEMENT\nSpeaking at an emergency meeting of the UN Security Council in New York on Tuesday, Guterres condemned the US attack and urged \"all concerned\" to \"step back from further military action, exercise maximum restraint and act with the utmost care to avoid miscalculation.\"\n\"We must also keep at the centre of our attention the people of Cuba,\" he continued, adding that they were \"suffering through profound economic and humanitarian difficulties\" and that they should not be \"made to bear the consequences of a widening military confrontation.\"\nThe emergency meeting was called by Cuba, with backing from…",
-      "stazeno": "2026-12-29T16:33:58.690Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-b5fe3e6ff6b01a4b",
-    "zachyceno": "2026-12-29T16:03:24.670Z",
-    "publikovano": "2026-12-29T15:54:55.000Z",
-    "zdroj": {
-      "nazev": "France 24 (anglicky)",
-      "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
-    "titulekPuvodni": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
-    "shrnuti": "Polish Prime Minister Donald Tusk said Tuesday that Warsaw had confirmed a drone that fell in its territory over Christmas was Russian, which Moscow denies. Tusk also warned that Russia was attempting to sow division among NATO allies by using differential treatment after President Vladimir Putin ex",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "drony",
-      "hybridni",
-      "nato",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "airspace violation",
-      "putin+poland+war",
-      "violat+airspace",
-      "dron+fell",
-      "dron",
-      "drone",
-      "airspace",
-      "nato",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-29T16:03:26.669Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-ef0a5d5db50f2866",
-    "zachyceno": "2026-12-29T18:33:23.012Z",
-    "publikovano": "2026-12-29T15:53:52.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-nekdy-by-se-neco-stalo-trumpovo-zduvodneni-utoku-na-kubu-pravne-neobstoji-323916",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Trumpovo zdůvodnění útoku na Kubu ve stylu - někdy by se něco mohlo stát",
-    "titulekPuvodni": "Trumpovo zdůvodnění útoku na Kubu ve stylu - někdy by se něco mohlo stát",
-    "shrnuti": "Kdyby šla protiprávnost stupňovat, útok na Kubu by byl ze všech Trumpových protiprávních útoků ten nejprotiprávnější. Ve Venezuele bylo nařčení z narkoterorismu, v Íránu z výroby jaderných zbraní, ale na Kubě? Nic.",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "hybridni"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Trumpovo zdůvodnění útoku na Kubu ve stylu - někdy by se něco mohlo stát - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nTrumpovo zdůvodnění útoku na Kubu ve stylu - někdy by se něco mohlo stát\nMatyáš Michálek redaktor\n7:54\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Reuters\nAmerický prezident Donald Trump na tiskové konferenci po úderech na Kubu prohlásil, že USA měly velmi silné náznaky, že „někdy by se něco stalo“.\n16:53\nKdyby šla protiprávnost stupňovat, útok na Kubu by byl ze všech Trumpových protiprávních útoků ten nejprotiprávnější. Ve Venezuele bylo nařčení z narkoterorismu, v Íránu z výroby jaderných zbraní, ale na Kubě? Nic.\nČlánek\nCílem amerického útoku na Kubu bylo podle prezidenta Donalda Trumpa zničit tamní „útočný program bezpilotních letounů a raket“. Zasažené místo podle jeho slov sloužilo k vývoji dronů, které „by mohly přímo ohrožovat Spojené státy“.\nReklama\n„Našli jsme někde prohlášení, že zaútočí? Ne,“ vysvětloval na pondělní tiskové konferenci Donald Trump několik hodin poté, co americké letouny F-35 na jeho rozkaz zasáhly přístav v Havaně. Spojené státy ale prý měly velmi silné náznaky, že „někdy by se něco stalo“ ( V originále :…",
-      "stazeno": "2026-12-29T18:33:30.158Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-d43d04d3059cbcd3",
-    "zachyceno": "2026-12-29T16:03:26.599Z",
-    "publikovano": "2026-12-29T15:53:32.000Z",
-    "zdroj": {
-      "nazev": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/29/putin-voices-solidarity-with-cuba-in-call-with-president-diaz-canel-a812637",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Putin Voices Solidarity With Cuba in Call With President Díaz-Canel",
-    "titulekPuvodni": "Putin Voices Solidarity With Cuba in Call With President Díaz-Canel",
-    "shrnuti": "The president conveyed Russia’s “principled assessment” that the U.S. attack on Cuba this week represented a violation of international law.",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Putin Voices Solidarity With Cuba in Call With President Díaz-Canel — The Moscow Times Skip to main content\nVladimir Putin.\nkremlin.ru\nRussian President Vladimir Putin expressed solidarity with the Cuban government and its people in a phone call with its president Miguel Díaz-Canel, the Kremlin said Tuesday.\nMoscow has condemned U.S. strikes on a Havana naval shipyard on Monday as an “illegal” and “unprovoked” act of aggression. Kremlin spokesman Dmitry Peskov said earlier Tuesday that U.S. President Donald Trump had not notified Putin ahead of the airstrike, which injured at least one person, according to Cuban officials.\n“[Putin] expressed firm solidarity with the government and friendly people of Cuba,\" the Kremlin said in a statement following the Russian leader’s call with Díaz-Canel.\nIt noted that Putin conveyed Russia’s “principled assessment” that the U.S. attack represented a violation of international law.\nTrump said the strike destroyed drones and other weaponry as the White House accused Cuba of building, assembling and testing attack drones that posed a direct and immediate threat to the United States. Experts have cast doubt on that assessment, suggesting that the…",
-      "stazeno": "2026-12-29T16:03:26.751Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-b34702655012ac91",
-    "zachyceno": "2026-12-29T15:33:16.883Z",
-    "publikovano": "2026-12-29T14:57:07.000Z",
-    "zdroj": {
-      "nazev": "The Guardian — World",
-      "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Burnham stops short of saying US breached international law with strikes on Cuba",
-    "titulekPuvodni": "Burnham stops short of saying US breached international law with strikes on Cuba",
-    "shrnuti": "Prime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear breach of internationa",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "hybridni"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Burnham stops short of saying US breached international law with strikes on Cuba | Foreign policy | The Guardian\nSkip to main content Skip to navigation\nAndy Burnham said he had seen no evidence to justify the US president’s actions. Photograph: Henry Nicholls/PA\nView image in fullscreen\nAndy Burnham said he had seen no evidence to justify the US president’s actions. Photograph: Henry Nicholls/PA\nBurnham stops short of saying US breached international law with strikes on Cuba\nPrime minister says UK ‘can’t support’ Trump’s military strikes and is focusing on de-escalation and diplomacy\nUS attack on Cuba – live updates\nAndy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba while stopping short of saying they were a clear breach of international law.\nThe prime minister gave his first statement on Cuba 24 hours after the US launched missile attacks on Havana , saying the UK had seen no evidence to justify the American president’s actions.\nWhat next for Cuba’s government and could Trump’s attack backfire? What you need to know\nRead more\nIt represents a hardening of the UK’s position against the American operation but is not as tough a line as that of…",
-      "stazeno": "2026-12-29T15:33:19.468Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-c178800a4b8d38a7",
-    "zachyceno": "2026-12-30T10:03:27.151Z",
-    "publikovano": "2026-12-29T14:56:55.000Z",
-    "zdroj": {
-      "nazev": "Notes from Poland",
-      "url": "https://notesfrompoland.com/2026/12/29/downed-drone-unequivocally-russian-and-ill-send-evidence-to-kremlin-says-polish-pm-after-putin-denial/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial",
-    "titulekPuvodni": "Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial",
-    "shrnuti": "Tusk displayed photographs of the wreckage.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "wreckage+dron",
-      "dron",
-      "drone",
-      "russia",
-      "kreml",
-      "kremlin"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Downed drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial | Notes From Poland\n\r\n\r\nDowned drone “unequivocally Russian and I’ll send evidence to Kremlin,” says Polish PM after Putin denial\nDec 29, 2026 | Defence , Featured\nKeep our news free from paywalls by making a donation to support our work!\nNotes from Poland is run by a small editorial team and is published by an independent, non-profit foundation that is funded through donations from our readers. We cannot do what we do without your support.\nPrime Minister Donald Tusk has rejected Vladimir Putin’s denial that the drone which hit Poland on Saturday, damaging nearby buildings, was Russian. He publicly presented photographs indicating that the object was Russian, and said that he would forward the evidence to the Kremlin.\nTusk also warned that Russia was trying to divide NATO by accepting responsibility for the missile which recently hit Finland but denying that its drone landed in Poland.\n💬 Premier @donaldtusk ⤵️\nNa dronie, który spadł na nasze terytorium, widnieje data wskazująca, że został on wyprodukowany tuż przed tym zdarzeniem. Próby wmówienia opinii publicznej, że był to…",
-      "stazeno": "2026-12-30T10:03:30.888Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-064f0c70e214b100",
-    "zachyceno": "2026-12-29T15:33:19.285Z",
-    "publikovano": "2026-12-29T14:55:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4199979-russia-preparing-largescale-missile-strike-on-ukraine-in-coming-days-military.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russia preparing large-scale missile strike on Ukraine in coming days – military",
-    "titulekPuvodni": "Russia preparing large-scale missile strike on Ukraine in coming days – military",
-    "shrnuti": "According to the military, Russia is preparing a massive attack on Ukraine within the next two days.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russia preparing large-scale missile strike on Ukraine in coming days – military\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 29 December 2026, 17:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nAccording to the military, Russia is preparing a massive attack on Ukraine within the next two days.\nCommander of the Unmanned Systems Forces of the Armed Forces of Ukraine, Lieutenant Colonel Robert &ldquo;Madyar&rdquo; Brovdi, said this at a briefing, an Ukrinform correspondent reports.\n\r\n\r\n&ldquo;We expect a massive missile attack within the next two days,&rdquo; Madyar said.\n\r\n\r\nRead also: Russian attack on Zaporizhzhia student dormitory causes casualties \r\n\r\nAs Ukrinform reported, on December 28, President Volodymyr Zelensky said…",
-      "stazeno": "2026-12-29T15:33:19.592Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-e73d2a4f8a164d80",
-    "zachyceno": "2026-12-29T15:03:17.685Z",
-    "publikovano": "2026-12-29T14:49:40.000Z",
-    "zdroj": {
-      "nazev": "Deník N",
-      "url": "https://denikn.cz/2535534/zni-to-silene-ale-vetsina-kubancu-ma-z-americkeho-bombardovani-radost-rika-aktivistka-z-domaciho-vezeni/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zní to šíleně, ale většina Kubánců má z amerického bombardování radost, říká aktivistka z domácího vězení",
-    "titulekPuvodni": "Zní to šíleně, ale většina Kubánců má z amerického bombardování radost, říká aktivistka z domácího vězení",
-    "shrnuti": "Kubánská aktivistka Yamilka Lafita Cancio zažila vězení, bití a dnes nesmí opustit svůj dům. Americké bombardování vojenské základny v Havaně ji vzbudilo uprostřed noci. O pár hodin později po telefonu hovořila s Deníkem N o svých pocitech z bombardování i o naději či beznaději, kterou v ní život na",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Zní to šíleně, ale většina Kubánců má z amerického bombardování radost, říká aktivistka z domácího vězení &mdash; Deník N\nYamilka Lafita Cancio (44) je historička umění, kubánská disidentka a sociální pracovnice. Foto: Účet Lara Crofs, Instagram\nKubánská aktivistka Yamilka Lafita Cancio zažila vězení, bití a dnes nesmí opustit svůj dům. Americké bombardování vojenské základny v Havaně ji vzbudilo uprostřed noci. O pár hodin později po telefonu hovořila s Deníkem N o svých pocitech z bombardování i o naději či beznaději, kterou v ní život na Kubě vyvolává.\nVíce o poslechu Deníku N\nPřidat Deník N mezi oblíbené zdroje\nNa co se v rozhovoru také ptáme:\nJak lidé na Kubě vnímají americké bombardování?\nVítali by americké vojáky?\nJak vypadá dnešní život na Kubě?\nJak se dá fungovat v domácím vězení?\nČeho se nyní nejvíc bojí?\nJaká je teď, hodiny po americkém bombardování, na Kubě atmosféra? Mají lidé strach z invaze, nebo jsou například rádi, že se něco děje?\nZní to šíleně, když slyšíte, že by někdo mohl mít radost z toho, že do jeho země vpadla vojska. Zní to jako čiré bláznovství. Ale ve skutečnosti naprostá většina obyvatel skutečně radost má. Ne ze samotného bombardování, ale z toho, že…",
-      "stazeno": "2026-12-29T15:03:20.125Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-09c81eef5f7a4ffe",
-    "zachyceno": "2026-12-29T15:03:18.045Z",
-    "publikovano": "2026-12-29T14:43:12.000Z",
-    "zdroj": {
-      "nazev": "France 24 (anglicky)",
-      "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
-    "titulekPuvodni": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
-    "shrnuti": "Russian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed three people and wounded eight, police said on Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for s",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire - France 24\nSkip to main content\nAdvertising\nRussian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire\nRussian drone and rocket attacks on the Ukrainian city of Zaporizhzhia killed three people and wounded eight, police said on Tuesday, ahead of the second of three planned holiday truces. The city, which straddles the Dnipro river near the front line, has been facing intensified Russian bombing for several weeks.\nAdd France 24 to your favorites on Google\nto see France 24 content appear first in your search results.\nIssued on: 29/12/2026 - 15:43\n1 min Reading time\nShare\nBy:\nFRANCE 24\nA firefighter works at the site of a gas station hit by a Russian drone strike in Zaporizhzhia, Ukraine on December 29, 2026. © Stringer, Reuters\nRussian strikes on the Ukrainian city of Zaporizhzhia on Tuesday killed three people and left at least eight wounded, Ukraine 's police said.\nResidents of the city – with a pre-war population of around 700,000 – have experienced near-continuous bombardment in recent weeks as Russia has intensified its aerial attacks .\nRussia's…",
-      "stazeno": "2026-12-29T15:03:21.086Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-214925db77e49c4b",
-    "zachyceno": "2026-12-29T15:03:18.426Z",
-    "publikovano": "2026-12-29T14:36:26.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/YDMJpTp/v-europe-mali-nakupovat-vybavenie-pre-rusov-litva-zadrzala-pat-ludi-podozrivych-zo-zasobovania-ruskej-armady/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "V Európe mali nakupovať vybavenie pre Rusov. Litva zadržala päť ľudí podozrivých zo zásobovania ruskej armády",
-    "titulekPuvodni": "V Európe mali nakupovať vybavenie pre Rusov. Litva zadržala päť ľudí podozrivých zo zásobovania ruskej armády",
-    "shrnuti": "Medzi zadržanými zo zásobovania ruskej armády sú dvaja Litovčania a traja Rusi.",
-    "kodZeme": "LT",
-    "zeme": "Litva",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "zadrz+rusk",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "V Európe mali nakupovať vybavenie pre Rusov. Litva zadržala päť ľudí podozrivých zo zásobovania ruskej armády | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n9 °C -\nBratislava\nutorok 29. 12.\n29. 12.\nMilada\nSprávy dnes 29. Dec 2026 o 15:36\n1 min. čítania\nPridať do Google\nV Európe mali nakupovať vybavenie pre Rusov. Litva zadržala päť ľudí podozrivých zo zásobovania ruskej armády\n1 fotka v galérii\nRuská armáda Zdroj: REUTERS/Anton Vaganov\nTASR\nAktuality.sk\nUložiť článok\nMedzi zadržanými zo zásobovania ruskej armády sú dvaja Litovčania a traja Rusi.\nLitovské úrady zadržali päť ľudí pre podozrenie, že organizovali dodávky vybavenia pre ruskú armádu. V utorok to oznámila litovská Služba pre vyšetrovanie finančnej kriminality (FNTT). TASR o tom informuje na základe správy agentúry Reuters.\nMedzi zadržanými sú traja Rusi a dvaja Litovčania. Podľa vyšetrovateľov sú podozriví z obchádzania medzinárodných sankcií, rozsiahleho porušovania vnútroštátnych obmedzení a z pomoci inému štátu pri konaní proti Litve. Hrozí im až desať rokov vo väzení.\nSkupina mala podľa FNTT založiť v Litve dve firmy, ktoré slúžili ako zásterka na dodávky prioritného vybavenia pre ruský…",
-      "stazeno": "2026-12-29T15:03:21.208Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-df49e9b03877f711",
-    "zachyceno": "2026-12-29T14:33:38.608Z",
-    "publikovano": null,
-    "zdroj": {
-      "nazev": "TASR (Slovensko)",
-      "url": "https://www.teraz.sk/zahranicie/litva-zadrzala-pat-ludi-pre-podozre/1018745-clanok.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Litva zadržala päť ľudí pre podozrenie zo zásobovania ruskej armády",
-    "titulekPuvodni": "Litva zadržala päť ľudí pre podozrenie zo zásobovania ruskej armády",
-    "shrnuti": "",
-    "kodZeme": "LT",
-    "zeme": "Litva",
-    "kategorie": [
-      "zpravodajske",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "zadrz+rusk",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Litva zadržala päť ľudí pre podozrenie zo zásobovania ruskej armády\nIlustračná snímka. Foto: TASR\nMedzi zadržanými sú traja Rusi a dvaja Litovčania.\nAutor TASR\ndnes 15:18\nVilnius 29. decembra (TASR) - Litovsk&eacute; &uacute;rady zadržali p&auml;ť ľud&iacute; pre podozrenie, že organizovali dod&aacute;vky vybavenia pre rusk&uacute; arm&aacute;du. V utorok to ozn&aacute;mila litovsk&aacute; Služba pre vy&scaron;etrovanie finančnej kriminality (FNTT). TASR o tom informuje na z&aacute;klade spr&aacute;vy agent&uacute;ry Reuters. \r\n\r\nMedzi zadržan&yacute;mi s&uacute; traja Rusi a dvaja Litovčania. Podľa vy&scaron;etrovateľov s&uacute; podozriv&iacute; z obch&aacute;dzania medzin&aacute;rodn&yacute;ch sankci&iacute;, rozsiahleho poru&scaron;ovania vn&uacute;tro&scaron;t&aacute;tnych obmedzen&iacute; a z pomoci in&eacute;mu &scaron;t&aacute;tu pri konan&iacute; proti Litve. Hroz&iacute; im až desať rokov vo v&auml;zen&iacute;. \r\n\r\nSkupina mala podľa FNTT založiť v Litve dve firmy, ktor&eacute; sl&uacute;žili ako z&aacute;sterka na dod&aacute;vky prioritn&eacute;ho vybavenia pre rusk&yacute; vojensko-priemyseln&yacute; komplex. Zriadiť mali aj spoločnosti v Hongkongu, Č&iacute;ne,…",
-      "stazeno": "2026-12-29T14:33:41.363Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-7f556f9310e8fc55",
-    "zachyceno": "2026-12-29T15:03:19.977Z",
-    "publikovano": "2026-12-29T14:32:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4199975-russian-drone-crashes-into-car-repair-shop-in-kyivs-darnytskyi-district.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russian drone crashes into car repair shop in Kyiv’s Darnytskyi district",
-    "titulekPuvodni": "Russian drone crashes into car repair shop in Kyiv’s Darnytskyi district",
-    "shrnuti": "A non-residential building was reported damaged in an enemy attack in Kyiv’s Darnytskyi district.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "drone crash",
-      "dron+crashes",
-      "dron",
-      "drone",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Russian drone crashes into car repair shop in Kyiv’s Darnytskyi district\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 29 December 2026, 17:03\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nA non-residential building was reported damaged in an enemy attack in Kyiv&rsquo;s Darnytskyi district.\nThe Kyiv City Military Administration reported this on Telegram , according to Ukrinform.\n\r\n\r\n&ldquo;Relevant emergency services are heading to the scene,&rdquo; the statement said.\n\r\n\r\nKyiv Mayor Vitali Klitschko separately reported that, according to preliminary information, a Russian drone had crashed into a car repair shop building in the capital&rsquo;s Darnytskyi district.\n\r\n\r\nRead also: Russian attack sets cars and fuel tanker ablaze at…",
-      "stazeno": "2026-12-29T15:03:22.582Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-237b7d4961c01a8f",
-    "zachyceno": "2026-12-29T14:33:38.179Z",
-    "publikovano": "2026-12-29T14:20:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/kuba-usa-utok-konflikt-scenare-trump-castro.A261229_122604_zahranicni_dtt#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Co se teď stane na Kubě? Ve hře je několik scénářů, hrozí válka i exodus",
-    "titulekPuvodni": "Co se teď stane na Kubě? Ve hře je několik scénářů, hrozí válka i exodus",
-    "shrnuti": "Americký útok na Havanu může být začátkem širšího střetu, ale také „jen“ další kapitolou dlouholetého napětí mezi oběma zeměmi. Ve hře je několik možných scénářů: od kubánské odvety a pokusu o svržení tamního režimu až po diplomatické uklidnění situace či novou migrační vlnu.",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "hybridni"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "utok na"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Možné scénáře po útoku USA na Kubě - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy), \r\nbudou V�m zobrazov�ny v r�mci na�ich web�…",
-      "stazeno": "2026-12-29T14:33:42.177Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-6dd2e2c356f06011",
-    "zachyceno": "2026-12-29T14:03:17.563Z",
-    "publikovano": "2026-12-29T13:53:35.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-polsky-premier-tusk-upozornil-ze-se-rusko-snazi-rozdelit-spojence-v-nato-323926",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Polský premiér Tusk po omluvě Finsku: Putin se snaží rozdělit spojence v NATO",
-    "titulekPuvodni": "Polský premiér Tusk po omluvě Finsku: Putin se snaží rozdělit spojence v NATO",
-    "shrnuti": "Polský premiér Donald Tusk reagoval na omluvu ruského prezidenta Vladimira Putina. Ten se omluvil Finsku za narušení vzdušného prostoru. Ruský dron na polském území ale popřel.",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
-    "kategorie": [
-      "drony",
-      "nato",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "naruseni vzdusneho prostoru",
-      "dron",
-      "nato",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Polský premiér Tusk po omluvě Finsku: Putin se snaží rozdělit spojence v NATO - Seznam Zprávy\nZobrazení snímku 1 z 0\nHlavní obsah\nPolský premiér Tusk po omluvě Finsku: Putin se snaží rozdělit spojence v NATO\nČTK\n1:55\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nFoto: Repro SZ/Kancelaria Premiera\nDonald Tusk před zasedáním vlády ukázal fotografie ruského dronu, 29. prosince 2026.\n14:53\nPolský premiér Donald Tusk reagoval na omluvu ruského prezidenta Vladimira Putina. Ten se omluvil Finsku za narušení vzdušného prostoru. Ruský dron na polském území ale popřel.\nČlánek\nRusko se podle polského premiéra Donalda Tuska snaží spojence v NATO rozdělit tím, že k nim přistupuje různým způsobem. Tusk to v úterý podle agentury Reuters řekl poté, co se ruský prezident Vladimir Putin omluvil Finsku za narušení jeho vzdušného prostoru, ale popřel, že by se v Polsku zřítil ruský dron.\nReklama\nPolští vyšetřovatelé potvrdili, že dron, který se na jihovýchodě Polska zřítil o Vánocích, byl ruský, oznámil v úterý Tusk. Rusko ale popírá, že by jeho nepilotovaný letoun narušil polský vzdušný prostor.\n„Chci jasně a důrazně prohlásit, že naše služby… v úterý opět jednoznačně potvrdily, že dron,…",
-      "stazeno": "2026-12-29T14:03:21.438Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-9d16d6ac8d4f606b",
-    "zachyceno": "2026-12-29T19:03:23.139Z",
-    "publikovano": "2026-12-29T13:46:03.000Z",
-    "zdroj": {
-      "nazev": "Le Monde (Francie)",
-      "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-la-pologne-craint-un-desinteret-de-la-part-des-etats-unis-apres-leur-attaque-sur-cuba_6825724_3210.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "EN DIRECT, guerre en Ukraine : l’UE s’indigne de l’intensification des bombardements russes entre « les cessez-le-feu de fin d’année »",
-    "titulekPuvodni": "EN DIRECT, guerre en Ukraine : l’UE s’indigne de l’intensification des bombardements russes entre « les cessez-le-feu de fin d’année »",
-    "shrnuti": "Ces répits « devaient non seulement constituer un geste humanitaire, mais devaient également être considérés comme un point de départ concret vers une désescalade. Malheureusement, la Russie a agi à l’inverse », regrette le porte-parole de la Commission européenne chargé des affaires étrangères et d",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "bomb"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
-      "stazeno": "2026-12-29T19:03:28.182Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-1da37a4c12cc72ba",
-    "zachyceno": "2026-12-29T18:33:26.402Z",
-    "publikovano": "2026-12-29T13:45:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-polytics/4199957-un-security-council-to-meet-over-us-strike-on-cuba.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "UN Security Council to meet over U.S. strike on Cuba",
-    "titulekPuvodni": "UN Security Council to meet over U.S. strike on Cuba",
-    "shrnuti": "The UN Security Council will hold an emergency meeting on Tuesday, December 29, to discuss the U.S. military strike on Cuba.",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "diplomacie"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "emergency meeting"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "UN Security Council to meet over U.S. strike on Cuba\n\r\nSubscription\nNewsletters\nPhotobank\nUkrinform - Ukrainian National News Agency\nFounded in 1918\nTuesday, 29 December 2026, 20:33\nWar\nEconomy\nSports\nMore ☰\nContacts\nEng\nУкр\nEng\nEsp\nDeu\nعربي\nFra\n日本語\nPol\n&times;\nAll topics\nWar\nRecovery of Ukraine\nPolitics\nEconomy\nFact checks\nDefense\nSociety and Culture\nSports\nCrime\nAccidents and Emergencies\nAgency\nInformation on Agency\nOur Contacts\nSubscribtion Terms\nOur Services\nPrivacy policy and personal data protection\nAdditional\nPublications\nInterviews\nPhoto\nVideo\nLongreads\nReleases\nServices\nSubscription\nNewsletters\nPhotobank\n\r\n\r\n\r\nThe UN Security Council will hold an emergency meeting on Tuesday, December 29, to discuss the U.S. military strike on Cuba.\nThe Security Council secretariat said the meeting was convened at Cuba&rsquo;s request, with support from China and Russia, an Ukrinform correspondent reports.\n\r\n\r\nUN Secretary-General Ant&oacute;nio Guterres is expected to address the meeting on behalf of the UN Secretariat.\n\r\n\r\nAssistant Secretary-General Mohamed Khiari and economist Jeffrey Sachs, Director of the Center for Sustainable Development at Columbia University, will also deliver…",
-      "stazeno": "2026-12-29T18:33:31.055Z",
-      "stav": 200
     }
   }
 ]
