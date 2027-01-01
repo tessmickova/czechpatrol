@@ -1,5 +1,5 @@
 {
-  "kdy": "2027-01-01T03:01:21.493Z",
+  "kdy": "2027-01-01T03:31:51.781Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -245,7 +245,7 @@
       "ok": true,
       "stav": null,
       "pocetPolozek": 8,
-      "chyba": "policie-rss: HTTP 503; mvcr: HTTP 503",
+      "chyba": "policie-rss: HTTP 503; mvcr: HTTP 503; ctk: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
     {
