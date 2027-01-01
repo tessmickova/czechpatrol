@@ -1888,50 +1888,6 @@
     }
   },
   {
-    "id": "k-3d49f0d0780c8d95",
-    "zachyceno": "2026-12-11T12:22:30.873Z",
-    "publikovano": "2026-12-11T12:17:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-domov/hayato-okamura-nevim-jestli-spd-nesabotuje-pripravu-na-krize-samas-neni-jen_2612111317_cen",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Hayato Okamura: Nevím, jestli SPD nesabotuje přípravu na krize. Samaš: Není to jen otázka armády",
-    "titulekPuvodni": "Hayato Okamura: Nevím, jestli SPD nesabotuje přípravu na krize. Samaš: Není to jen otázka armády",
-    "shrnuti": "Česko čelí hackerskému útoku. Polsko řeší, jak zasahovat proti ruským dronům a raketám. Estonsko kvůli sabotážím uzavřelo hraniční přechody s Ruskem. „V současné situaci pokládám za velmi důležité, abychom se v české společnosti navzájem povzbudili,“ apeluje v Pro a proti poslanec KDU-ČSL Hayato Oka",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "sabotaz",
-      "hranice",
-      "drony",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "sabotaz",
-      "hranic+uzavr",
-      "dron",
-      "hranicni prechod",
-      "rusk"
-    ],
-    "naliehave": {
-      "druh": "hranice-cr",
-      "stupen": 1,
-      "proc": "uzavrel+hranic"
-    },
-    "stav": "ceka",
-    "vyrez": {
-      "text": "",
-      "stazeno": "2026-12-11T12:22:33.784Z",
-      "stav": 403,
-      "chyba": "HTTP 403"
-    }
-  },
-  {
     "id": "k-bfeca9ff016577da",
     "zachyceno": "2027-01-01T12:03:38.299Z",
     "publikovano": "2027-01-01T12:00:00.000Z",
@@ -10337,6 +10293,40 @@
     "vyrez": {
       "text": "UN chief Guterres says US strikes on Cuba violated international law | Euronews\nAdvertisement\nBy&nbsp Nathan Rennolds\nPublished on\n29 December 2026 - 17:07 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nThe attack on Havana sparked widespread condemnation from the international community and led to protests in a number of major European cities, including Paris, Berlin and Madrid.\nUnited Nations Secretary-General António Guterres said US strikes on Havana on Monday morning violated international law.\nADVERTISEMENT\nADVERTISEMENT\nSpeaking at an emergency meeting of the UN Security Council in New York on Tuesday, Guterres condemned the US attack and urged \"all concerned\" to \"step back from further military action, exercise maximum restraint and act with the utmost care to avoid miscalculation.\"\n\"We must also keep at the centre of our attention the people of Cuba,\" he continued, adding that they were \"suffering through profound economic and humanitarian difficulties\" and that they should not be \"made to bear the consequences of a widening military confrontation.\"\nThe emergency meeting was called by Cuba, with backing from…",
       "stazeno": "2026-12-29T16:33:58.690Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-d43d04d3059cbcd3",
+    "zachyceno": "2027-01-01T12:33:50.515Z",
+    "publikovano": "2026-12-29T15:53:32.000Z",
+    "zdroj": {
+      "nazev": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/29/putin-voices-solidarity-with-cuba-in-call-with-president-diaz-canel-a812637",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Putin Voices Solidarity With Cuba in Call With President Díaz-Canel",
+    "titulekPuvodni": "Putin Voices Solidarity With Cuba in Call With President Díaz-Canel",
+    "shrnuti": "The president conveyed Russia’s “principled assessment” that the U.S. attack on Cuba this week represented a violation of international law.",
+    "kodZeme": "CU",
+    "zeme": "Kuba",
+    "kategorie": [
+      "hybridni",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "attack on",
+      "russia"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Putin Voices Solidarity With Cuba in Call With President Díaz-Canel — The Moscow Times Skip to main content\nVladimir Putin.\nkremlin.ru\nRussian President Vladimir Putin expressed solidarity with the Cuban government and its people in a phone call with its president Miguel Díaz-Canel, the Kremlin said Tuesday.\nMoscow has condemned U.S. strikes on a Havana naval shipyard on Monday as an “illegal” and “unprovoked” act of aggression. Kremlin spokesman Dmitry Peskov said earlier Tuesday that U.S. President Donald Trump had not notified Putin ahead of the airstrike, which injured at least one person, according to Cuban officials.\n“[Putin] expressed firm solidarity with the government and friendly people of Cuba,\" the Kremlin said in a statement following the Russian leader’s call with Díaz-Canel.\nIt noted that Putin conveyed Russia’s “principled assessment” that the U.S. attack represented a violation of international law.\nTrump said the strike destroyed drones and other weaponry as the White House accused Cuba of building, assembling and testing attack drones that posed a direct and immediate threat to the United States. Experts have cast doubt on that assessment, suggesting that the…",
+      "stazeno": "2027-01-01T12:33:50.583Z",
       "stav": 200
     }
   }
