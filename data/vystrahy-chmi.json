@@ -1,17 +1,15 @@
 {
-  "nacteno": "2027-01-01T09:31:17.564Z",
-  "odeslano": "2026-12-31T10:19:12.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.261231101912.XOCZ50_OKPR_000455",
+  "nacteno": "2027-01-01T10:01:22.690Z",
+  "odeslano": "2027-01-01T09:54:26.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.270101095426.XOCZ50_OKPR_000001",
   "vystrahy": [
     {
-      "id": "chmi:Silný vítr:2027-01-01T19:00:00.000Z:2027-01-02T12:00:00.000Z:Hlavní město Praha,Karlovarský,Ústecký,Liberecký,Královéhradecký,Pardubický,Vysočina,Zlínský",
+      "id": "chmi:Silný vítr:2027-01-01T18:00:00.000Z:2027-01-02T12:00:00.000Z:Hlavní město Praha,Liberecký,Královéhradecký,Pardubický,Vysočina,Zlínský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "kraje",
         "kraje": [
           "Hlavní město Praha",
-          "Karlovarský",
-          "Ústecký",
           "Liberecký",
           "Královéhradecký",
           "Pardubický",
@@ -25,8 +23,8 @@
       "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-31T10:19:12.000Z",
-      "platiOd": "2027-01-01T19:00:00.000Z",
+      "vydano": "2027-01-01T09:54:26.000Z",
+      "platiOd": "2027-01-01T18:00:00.000Z",
       "platiDo": "2027-01-02T12:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -37,15 +35,16 @@
       "stupen": "nizky"
     },
     {
-      "id": "chmi:Silný vítr:2027-01-01T19:00:00.000Z:2027-01-02T12:00:00.000Z:cast:Středočeský,Jihočeský,Plzeňský,Olomoucký,Moravskoslezský",
+      "id": "chmi:Silný vítr:2027-01-01T18:00:00.000Z:2027-01-02T12:00:00.000Z:cast:Středočeský,Jihočeský,Ústecký,Jihomoravský,Olomoucký,Moravskoslezský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "cast",
-        "popis": "Středočeský kraj (Benešov, Beroun, Brandýs nad Labem-Stará Boleslav, Čáslav, Černošice, Český Brod, Dobříš, Kladno, Kolín, Kralupy nad Vltavou, Kutná Hora, Lysá nad Labem, Mělník, Mladá Boleslav, Mnichovo Hradiště, Neratovice, Nymburk, Poděbrady, Rakovník, Říčany, Sedlčany, Slaný, Vlašim, Votice), Jihočeský kraj (České Budějovice, Dačice, Jindřichův Hradec, Milevsko, Písek, Soběslav, Tábor, Trhové Sviny, Třeboň, Týn nad Vltavou, Vodňany), Plzeňský kraj (Kralovice, Nýřany, Stříbro, Tachov), Olomoucký kraj (Hranice, Lipník nad Bečvou, Mohelnice, Přerov, Šumperk, Zábřeh), Moravskoslezský kraj (Bílovec, Bohumín, Český Těšín, Havířov, Hlučín, Karviná, Nový Jičín, Odry, Orlová, Ostrava, Rýmařov, Vítkov)",
+        "popis": "Středočeský kraj (Benešov, Beroun, Brandýs nad Labem-Stará Boleslav, Čáslav, Černošice, Český Brod, Dobříš, Kladno, Kolín, Kralupy nad Vltavou, Kutná Hora, Lysá nad Labem, Mělník, Mladá Boleslav, Mnichovo Hradiště, Neratovice, Nymburk, Poděbrady, Říčany, Sedlčany, Slaný, Vlašim, Votice), Jihočeský kraj (České Budějovice, Dačice, Jindřichův Hradec, Milevsko, Písek, Soběslav, Tábor, Trhové Sviny, Třeboň, Týn nad Vltavou, Vodňany), Ústecký kraj (Bílina, Děčín, Litoměřice, Litvínov, Louny, Lovosice, Most, Roudnice nad Labem, Rumburk, Teplice, Ústí nad Labem, Varnsdorf, Žatec), Jihomoravský kraj (Boskovice, Veselí nad Moravou, Znojmo), Olomoucký kraj (Hranice, Lipník nad Bečvou, Mohelnice, Přerov, Šumperk, Zábřeh), Moravskoslezský kraj (Bílovec, Bohumín, Český Těšín, Havířov, Hlučín, Karviná, Nový Jičín, Odry, Orlová, Ostrava, Rýmařov, Vítkov)",
         "kraje": [
           "Středočeský",
           "Jihočeský",
-          "Plzeňský",
+          "Ústecký",
+          "Jihomoravský",
           "Olomoucký",
           "Moravskoslezský"
         ],
@@ -71,7 +70,6 @@
               "Neratovice",
               "Nymburk",
               "Poděbrady",
-              "Rakovník",
               "Říčany",
               "Sedlčany",
               "Slaný",
@@ -96,12 +94,29 @@
             ]
           },
           {
-            "kraj": "Plzeňský",
+            "kraj": "Ústecký",
             "mista": [
-              "Kralovice",
-              "Nýřany",
-              "Stříbro",
-              "Tachov"
+              "Bílina",
+              "Děčín",
+              "Litoměřice",
+              "Litvínov",
+              "Louny",
+              "Lovosice",
+              "Most",
+              "Roudnice nad Labem",
+              "Rumburk",
+              "Teplice",
+              "Ústí nad Labem",
+              "Varnsdorf",
+              "Žatec"
+            ]
+          },
+          {
+            "kraj": "Jihomoravský",
+            "mista": [
+              "Boskovice",
+              "Veselí nad Moravou",
+              "Znojmo"
             ]
           },
           {
@@ -140,8 +155,8 @@
       "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-31T10:19:12.000Z",
-      "platiOd": "2027-01-01T19:00:00.000Z",
+      "vydano": "2027-01-01T09:54:26.000Z",
+      "platiOd": "2027-01-01T18:00:00.000Z",
       "platiDo": "2027-01-02T12:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -152,15 +167,42 @@
       "stupen": "nizky"
     },
     {
-      "id": "chmi:Velmi silný vítr:2027-01-01T19:00:00.000Z:2027-01-02T12:00:00.000Z:cast:Středočeský,Jihočeský,Plzeňský,Olomoucký,Moravskoslezský",
+      "id": "chmi:Velmi silný vítr:2027-01-01T18:00:00.000Z:2027-01-02T12:00:00.000Z:Plzeňský,Karlovarský",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "kraje",
+        "kraje": [
+          "Plzeňský",
+          "Karlovarský"
+        ]
+      },
+      "titulek": "Velmi silný vítr",
+      "text": "Velmi silný jižní, později až západní vítr s nárazy kolem 25 m/s (90 km/h).\n\nČetné komplikace zejména v energetice, lesním hospodářství a dopravě. Četná poškození stromů a lesních porostů, vyvracení stromů. Škody na energetické infrastruktuře, výpadky v dodávkách elektřiny. Možné škody na majetku a zejména starších budovách. Ztížená chůze, nebezpečí úrazů a ohrožení životů uvolněnými předměty, zlomenými větvemi nebo vyvracenými stromy. Komplikace v dopravě z důvodu silných poryvů větru a popadaných stromů, neprůjezdnost komunikací a železničních tratí, zvýšený výskyt uzavírek, výluk, zpoždění a rušení spojů. Částečné omezení zásobování a služeb.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce apod. Omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství. Nezdržovat se a neparkovat zejména v okolí starších budov, v blízkosti větších stromů a vysokých stožárů. Nechodit do lesa a nepřibližovat se k spadlým drátům elektrického vedení. Být připraven na možné výpadky elektřiny. Na horách omezit vycházení a nevydávat se na túry, sledovat a dodržovat pokyny Horské služby.",
+      "vydavatel": "ČHMÚ, František Šopko",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2027-01-01T09:54:26.000Z",
+      "platiOd": "2027-01-01T18:00:00.000Z",
+      "platiDo": "2027-01-02T12:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null,
+      "stupen": "vysoky"
+    },
+    {
+      "id": "chmi:Velmi silný vítr:2027-01-01T18:00:00.000Z:2027-01-02T12:00:00.000Z:cast:Středočeský,Jihočeský,Ústecký,Olomoucký,Moravskoslezský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "cast",
-        "popis": "Středočeský kraj (Hořovice, Příbram), Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk), Plzeňský kraj (Blovice, Domažlice, Horažďovice, Horšovský Týn, Klatovy, Nepomuk, Plzeň, Přeštice, Rokycany, Stod, Sušice), Olomoucký kraj (Jeseník), Moravskoslezský kraj (Bruntál, Frenštát pod Radhoštěm, Frýdek-Místek, Frýdlant nad Ostravicí, Jablunkov, Kopřivnice, Kravaře, Krnov, Opava, Třinec)",
+        "popis": "Středočeský kraj (Hořovice, Příbram, Rakovník), Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk), Ústecký kraj (Chomutov, Kadaň, Podbořany), Olomoucký kraj (Jeseník), Moravskoslezský kraj (Bruntál, Frenštát pod Radhoštěm, Frýdek-Místek, Frýdlant nad Ostravicí, Jablunkov, Kopřivnice, Kravaře, Krnov, Opava, Třinec)",
         "kraje": [
           "Středočeský",
           "Jihočeský",
-          "Plzeňský",
+          "Ústecký",
           "Olomoucký",
           "Moravskoslezský"
         ],
@@ -169,7 +211,8 @@
             "kraj": "Středočeský",
             "mista": [
               "Hořovice",
-              "Příbram"
+              "Příbram",
+              "Rakovník"
             ]
           },
           {
@@ -184,19 +227,11 @@
             ]
           },
           {
-            "kraj": "Plzeňský",
+            "kraj": "Ústecký",
             "mista": [
-              "Blovice",
-              "Domažlice",
-              "Horažďovice",
-              "Horšovský Týn",
-              "Klatovy",
-              "Nepomuk",
-              "Plzeň",
-              "Přeštice",
-              "Rokycany",
-              "Stod",
-              "Sušice"
+              "Chomutov",
+              "Kadaň",
+              "Podbořany"
             ]
           },
           {
@@ -228,8 +263,8 @@
       "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce apod. Omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství. Nezdržovat se a neparkovat zejména v okolí starších budov, v blízkosti větších stromů a vysokých stožárů. Nechodit do lesa a nepřibližovat se k spadlým drátům elektrického vedení. Být připraven na možné výpadky elektřiny. Na horách omezit vycházení a nevydávat se na túry, sledovat a dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-31T10:19:12.000Z",
-      "platiOd": "2027-01-01T19:00:00.000Z",
+      "vydano": "2027-01-01T09:54:26.000Z",
+      "platiOd": "2027-01-01T18:00:00.000Z",
       "platiDo": "2027-01-02T12:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -240,17 +275,15 @@
       "stupen": "vysoky"
     },
     {
-      "id": "chmi:Rizikové sněhové jevy:2027-01-01T17:00:00.000Z:2027-01-02T14:00:00.000Z:cast:Jihočeský,Plzeňský,Ústecký,Liberecký,Královéhradecký,Olomoucký,Moravskoslezský",
+      "id": "chmi:Rizikové sněhové jevy:2027-01-01T18:00:00.000Z:2027-01-02T14:00:00.000Z:cast:Jihočeský,Plzeňský,Ústecký,Olomoucký,Moravskoslezský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "cast",
-        "popis": "Jihočeský kraj (Prachatice, Vimperk), Plzeňský kraj (Klatovy, Sušice), Ústecký kraj (Chomutov, Kadaň, Litvínov, Teplice), Liberecký kraj (Jilemnice, Tanvald), Královéhradecký kraj (Trutnov, Vrchlabí), Olomoucký kraj (Jeseník, Šumperk), Moravskoslezský kraj (Bruntál, Krnov, Rýmařov)",
+        "popis": "Jihočeský kraj (Prachatice, Vimperk), Plzeňský kraj (Klatovy, Sušice), Ústecký kraj (Chomutov, Kadaň, Litvínov, Teplice), Olomoucký kraj (Jeseník, Šumperk), Moravskoslezský kraj (Bruntál, Krnov, Rýmařov)",
         "kraje": [
           "Jihočeský",
           "Plzeňský",
           "Ústecký",
-          "Liberecký",
-          "Královéhradecký",
           "Olomoucký",
           "Moravskoslezský"
         ],
@@ -279,20 +312,6 @@
             ]
           },
           {
-            "kraj": "Liberecký",
-            "mista": [
-              "Jilemnice",
-              "Tanvald"
-            ]
-          },
-          {
-            "kraj": "Královéhradecký",
-            "mista": [
-              "Trutnov",
-              "Vrchlabí"
-            ]
-          },
-          {
             "kraj": "Olomoucký",
             "mista": [
               "Jeseník",
@@ -315,8 +334,8 @@
       "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-31T10:19:12.000Z",
-      "platiOd": "2027-01-01T17:00:00.000Z",
+      "vydano": "2027-01-01T09:54:26.000Z",
+      "platiOd": "2027-01-01T18:00:00.000Z",
       "platiDo": "2027-01-02T14:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -327,7 +346,7 @@
       "stupen": "nizky"
     },
     {
-      "id": "chmi:Rizikové sněhové jevy:2027-01-01T17:00:00.000Z:2027-01-02T05:00:00.000Z:Karlovarský",
+      "id": "chmi:Rizikové sněhové jevy:2027-01-01T18:00:00.000Z:2027-01-02T08:00:00.000Z:Karlovarský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "kraje",
@@ -341,9 +360,9 @@
       "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-31T10:19:12.000Z",
-      "platiOd": "2027-01-01T17:00:00.000Z",
-      "platiDo": "2027-01-02T05:00:00.000Z",
+      "vydano": "2027-01-01T09:54:26.000Z",
+      "platiOd": "2027-01-01T18:00:00.000Z",
+      "platiDo": "2027-01-02T08:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
@@ -353,7 +372,7 @@
       "stupen": "nizky"
     },
     {
-      "id": "chmi:Rizikové sněhové jevy:2027-01-01T17:00:00.000Z:2027-01-02T05:00:00.000Z:cast:Plzeňský",
+      "id": "chmi:Rizikové sněhové jevy:2027-01-01T18:00:00.000Z:2027-01-02T08:00:00.000Z:cast:Plzeňský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "cast",
@@ -377,9 +396,9 @@
       "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2026-12-31T10:19:12.000Z",
-      "platiOd": "2027-01-01T17:00:00.000Z",
-      "platiDo": "2027-01-02T05:00:00.000Z",
+      "vydano": "2027-01-01T09:54:26.000Z",
+      "platiOd": "2027-01-01T18:00:00.000Z",
+      "platiDo": "2027-01-02T08:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
       "coNevime": [],
@@ -387,6 +406,50 @@
       "puvod": "ČHMÚ, výstražná služba (CAP)",
       "detail": null,
       "stupen": "nizky"
+    },
+    {
+      "id": "chmi:Velmi rizikové sněhové jevy:2027-01-01T18:00:00.000Z:2027-01-02T14:00:00.000Z:cast:Liberecký,Královéhradecký",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "cast",
+        "popis": "Liberecký kraj (Jilemnice, Tanvald), Královéhradecký kraj (Trutnov, Vrchlabí)",
+        "kraje": [
+          "Liberecký",
+          "Královéhradecký"
+        ],
+        "mista": [
+          {
+            "kraj": "Liberecký",
+            "mista": [
+              "Jilemnice",
+              "Tanvald"
+            ]
+          },
+          {
+            "kraj": "Královéhradecký",
+            "mista": [
+              "Trutnov",
+              "Vrchlabí"
+            ]
+          }
+        ]
+      },
+      "titulek": "Velmi rizikové sněhové jevy",
+      "text": "Vydatné sněžení s tvorbou vysoké sněhové pokrývky o výšce 15 až 40 cm. V kombinaci prachového sněhu a silného větru se budou tvořit sněhové jazyky a závěje. Riziko silného sněžení se sníženou dohledností a rychlou tvorbou sněhové pokrývky. \n\nČetné komplikace v dopravě, energetice a ve službách. Špatně sjízdné a schůdné trasy a komunikace, špatná viditelnost, řízení vozidla problematické. Omezení nebo přerušení provozu na velkém počtu dopravních cest, zvýšené množství uzavírek, výluk, zpoždění spojů a zvýšený výskyt dopravních nehod. Riziko škod na stavbách, narušení statiky plochých střech. Riziko úrazu v důsledku pádu sněhu ze střech. Riziko lámání větví stromů a pádu na elektrická vedení, následné výpadky v dodávkách elektřiny. Částečné omezení zásobování a služeb.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Omezit nebo přeplánovat cestování, pokud je to možné. Vyjíždět autem jen v nutných případech a počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky a sněhové řetězy. Zajistit úklid sněhu ze střech. Dbát na bezpečnost s ohledem na nebezpečí pádu většího objemu sněhu ze střech. Nepřibližovat se k spadlým drátům elektrického vedení a být připraven na možné výpadky elektřiny. Na horách omezit túry, sledovat a dodržovat pokyny Horské služby. Aktuální situaci sledovat na výstupu z meteorologických radarů v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "vydavatel": "ČHMÚ, František Šopko",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2027-01-01T09:54:26.000Z",
+      "platiOd": "2027-01-01T18:00:00.000Z",
+      "platiDo": "2027-01-02T14:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Likely",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null,
+      "stupen": "vysoky"
     }
   ]
 }
