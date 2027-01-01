@@ -1,5 +1,46 @@
 [
   {
+    "id": "k-a3b4b3df01c11d12",
+    "zachyceno": "2027-01-01T16:33:41.529Z",
+    "publikovano": "2027-01-01T15:57:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070371/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Poland sends Russia note of protest backed by photographic evidence after Russian drone crash",
+    "titulekPuvodni": "Poland sends Russia note of protest backed by photographic evidence after Russian drone crash",
+    "shrnuti": "Poland has handed Russia a note of protest with photographic evidence confirming the Russian origin of the drone that entered Polish airspace on 26 December.",
+    "kodZeme": "PL",
+    "zeme": "Polsko",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "drone crash",
+      "dron",
+      "drone",
+      "airspace",
+      "russia"
+    ],
+    "naliehave": {
+      "druh": "vzdusny-prostor-nato",
+      "stupen": 2,
+      "proc": "entered+airspace"
+    },
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Poland formally protests Russian drone incursion, submits photographic evidence | Ukrainska Pravda\nStock Photo: Getty Images\nMaciej Wewiór, spokesperson for the Polish Foreign Ministry, has said that the ministry handed Russia a note of protest after a Russian attack drone violated Polish airspace on 26 December.\nSource: Polish public broadcaster TVP , as reported by European Pravda\nDetails: On Thursday, Wewiór said the ministry had delivered a note of protest to Russian officials in both Moscow and Warsaw over the violation of Polish airspace by a Russian attack drone on 26 December.\nAdvertisement:\n\r\n\r\n\r\n\r\n\r\nHe said the photographs attached to the note conclusively established the drone's origin.\n\"We strongly condemn Russia's actions, which violate international law and threaten the security of Poland and its citizens. We demand that such actions cease. We reserve the right to take all necessary measures under international law to protect our territory and the security of our citizens,\" the spokesperson said.\nBackground:\nOn the evening of 26 December, during another Russian aerial attack on Ukraine, a Russian drone entered Polish airspace near the town of Hrubieszów in the Lublin…",
+      "stazeno": "2027-01-01T16:33:41.682Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-e32a0c5b4e2aeba5",
     "zachyceno": "2027-01-01T04:33:27.425Z",
     "publikovano": "2027-01-01T04:30:03.000Z",
@@ -1885,6 +1926,42 @@
       "text": "Rosyjskie ataki w Ukrainie. Komunikat polskiego wojska - TVN24\nSUBSKRYBUJ Przejdź do\nSzukaj\nZnaleziono 0 materiałów zawierających:\nRedakcja poleca:\nZobacz więcej wyników\nMoje konto\nPobrane materiały\nOglądaj dalej\nObserwowane\nNewslettery\nPreferencje treści\nMoje zakupy i karty\nSklep\nZrealizuj voucher\nPomoc\nZgłoś problem\nEdytuj dane\nWyloguj się\nZaloguj się\nMenu\nZamknij\nOglądaj TVN24\nNajnowsze\nFakty\nŚwiat\nPolska\nRegionalne\nWarszawa\nŁódź\nKatowice\nKraków\nPoznań\nTrójmiasto\nWrocław\nKielce\nKujawsko-pomorskie\nLublin\nLubuskie\nOlsztyn\nOpole\nRzeszów\nSzczecin\nBiałystok\nWięcej\nBiznes\nMeteo\nSport\nZdrowie\nTechnologia\nKultura i styl\nKonkret24\nKontakt24\nCiekawostki\nNewslettery\nQuizy\nTematy\nChińska ekspansja\nMęskie zdrowie\nWybory w USA\nCzytaj\nSłuchaj\nOglądaj\nRosja atakuje Ukrainę. Komunikat polskiego wojska\nŹródło wideo: TVN24\nŹródło zdj. gł.: mjr R.Siemaszko/MON\nPosłuchaj artykułu Czyta lektor AI\nWykup subskrypcję TVN24+, aby posłuchać artykułu. Masz subskrypcję? Zaloguj się.\nDowiedz się więcej\nUdostępnij Facebook Kopiuj link\nDodaj do preferowanych źródeł w Google Dodaj nas do listy preferowanych źródeł w Google, aby nasze materiały częściej pojawiały się w Twoich wynikach wyszukiwania.\nW związku z…",
       "stazeno": "2026-12-12T10:33:21.457Z",
       "stav": 200
+    }
+  },
+  {
+    "id": "k-a9832aa60cbaa8fb",
+    "zachyceno": "2027-01-01T16:33:38.077Z",
+    "publikovano": "2027-01-01T16:17:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/nektere-zemske-snemy-v-nemecku-nejspis-zasahl-kyberneticky-utok-braniborsko_2701011717_vaa",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Některé zemské sněmy v Německu nejspíš zasáhl kybernetický útok. Braniborsko odpojilo část služeb",
+    "titulekPuvodni": "Některé zemské sněmy v Německu nejspíš zasáhl kybernetický útok. Braniborsko odpojilo část služeb",
+    "shrnuti": "Několik zemských sněmů v Německu možná zasáhl kybernetický útok na společnost Glomas, která jim poskytuje služby. Zemský parlament v Braniborsku podle tiskové agentury DPA kvůli podezření na útok preventivně odpojil část svých internetových služeb. Problém se možná týká i zemského parlamentu v Berlí",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "kyber",
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberneticky utok",
+      "utok na",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2027-01-01T16:33:41.731Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
     }
   },
   {
@@ -10262,74 +10339,6 @@
       "stazeno": "2026-12-29T18:33:27.482Z",
       "stav": 403,
       "chyba": "HTTP 403"
-    }
-  },
-  {
-    "id": "k-39c15ccb439ff5b0",
-    "zachyceno": "2026-12-29T18:33:23.034Z",
-    "publikovano": "2026-12-29T18:03:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/po-zriceni-domu-v-leverkusenu-nejmene-tri-mrtvi-je-vysetrovan-jeden-z-obyvatel.A261229_183613_zahranicni_ptac#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zřícení domu v Leverkusenu má třetí oběť, policie vyšetřuje 56letého muže",
-    "titulekPuvodni": "Zřícení domu v Leverkusenu má třetí oběť, policie vyšetřuje 56letého muže",
-    "shrnuti": "Z trosek domu, který se v pondělí zřítil v německém Leverkusenu, v úterý záchranáři podle agentury DPA vyprostili třetí tělo. Místní prokuratura zároveň oznámila, že jeden z obyvatelů objektu, 56letý muž, je vyšetřován kvůli podezření, že způsobil s pomocí trhavin výbuch. Motiv činu zůstává nejasný.",
-    "kodZeme": "DE",
-    "zeme": "Německo",
-    "kategorie": [
-      "sabotaz",
-      "vojsko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "vybuch",
-      "policie"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Po zřícení domu v Leverkusenu nejméně tři mrtví; je vyšetřován jeden z obyvatel - iDNES.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES.cz\n\r\n\r\n\r\nP�ihl�sit \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nAbyste mohli pokra�ovat, pot�ebujeme v�d�t, jakou formou v�m m��eme zobrazovat reklamu \r\n\r\n\r\n\r\n\r\n\r\nV�mi zvolen� nastaven� \r\nneobsahuje souhlas se zobrazov�n�m c�len� reklamy . \r\nVyberte pros�m znovu, \r\njakou formou v�m m�me zobrazovat obsah. \r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES Premium\n\r\nBez reklam\n\r\n\r\n199 K� m�s��n�\n\r\nM��ete neomezen� ��st iDNES.cz, Lidovky.cz, Expres.cz a Antiyoutuber.cz. K tomu dostanete tak� noviny a �asopisy v elektronick� podob�. To v�e bez reklam. 1\n\r\n\r\nP�edplatit\n\r\n\r\nU� m�te ��et? P�ihlaste se\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nS c�lenou reklamou\n\r\n\r\n\r\nZdarma \r\n\r\nZachov�me v�m v�e tak, jak jste zvykl� a reklamu p�izp�sob�me va�im z�jm�m. Bez omezen� si m��ete d�l ��st, p�ehr�vat videa, sout�it �i p�isp�vat do v�ech diskus�. 2\n\r\n\r\nSouhlas�m\n\r\nPodrobn� nastaven�\n\r\n\r\n\r\n\r\n\r\n\r\n\r\niDNES a reklama\n\r\nPokud vyu�ijete m�sto platby ud�len� souhlasu s reklamou (tj. souhlas s vyu�it�m cookies a dal��ch s�ov�ch identifik�tor� pro ��ely c�len� reklamy),…",
-      "stazeno": "2026-12-29T18:33:27.556Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-3d307ed4831d05c4",
-    "zachyceno": "2026-12-29T18:03:32.918Z",
-    "publikovano": "2026-12-29T17:51:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/jt-banka-od-stredy-obnovi-cast-sluzeb-po-kyberutoku/2920731?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "J&T Banka od středy obnoví část služeb po kyberútoku",
-    "titulekPuvodni": "J&T Banka od středy obnoví část služeb po kyberútoku",
-    "shrnuti": "Praha - Klienti J&T Banky, která v minulých dnech čelila kybernetickým útokům, budou moci od středy zadávat odchozí platby, nakupovat a prodávat investice i zakládat vklady v ČR. Tyto služby budou...",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberutok",
-      "kybernetickym utok",
-      "kybernetick"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "J&T Banka od středy obnoví část služeb po kyberútoku | ČeskéNoviny.cz \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPřejít k obsahu \r\n| \r\nPřejít k hlavnímu menu \r\n| \r\nPřejít k vyhledávání \r\n\r\n\r\n\r\n\r\n\r\n\r\nČeské noviny \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMenu \r\n\r\n\r\n\r\n\r\n\r\n\r\nÚvod \r\n\r\n\r\nČR\n\r\nSvět\n\r\nEkonomika\n\r\nKultura\n\r\nSport\n\r\nMagazín\n\r\nSpeciál\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTémata:\n\r\n\r\nFinancování ČT a ČRo\n\r\n\r\n\r\n\r\nBlízký Východ\n\r\n\r\n\r\n\r\nInvaze na Ukrajinu\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nJ&T Banka od středy obnoví část služeb po kyberútoku\n\r\n\r\n\r\n\r\nKomerční prezentace \r\n29.12.2026, 18:51 \r\n● aktualizace 29.12., 18:51 \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nSídlo společnosti J&T v Pobřežní ulici v Praze. \r\nČTK/Kamaryt Michal, ČTK \r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nPraha - Klienti J&T Banky, která v minulých dnech čelila kybernetickým útokům, budou moci od středy zadávat odchozí platby, nakupovat a prodávat investice i zakládat vklady v ČR. Tyto služby budou moci využívat prostřednictvím svého bankéře nebo klientské linky. Spuštění internetového a mobilního bankovnictví banka očekává v následujících několika…",
-      "stazeno": "2026-12-29T18:03:35.763Z",
-      "stav": 200
     }
   }
 ]
