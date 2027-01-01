@@ -1,5 +1,774 @@
 [
   {
+    "id": "k-1af61dc07782bfb7",
+    "zachyceno": "2027-01-01T14:33:39.902Z",
+    "publikovano": "2027-01-01T14:33:14.000Z",
+    "zdroj": {
+      "nazev": "Telex (Maďarsko)",
+      "url": "https://telex.hu/belfold/2027/01/01/zalaszentbalazs-gyilkossag-gyertyagyujtas",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Országszerte és külföldön is is gyertyát gyújtanak a zalaszentbalázsi gyilkosság áldozatáért",
+    "shrnuti": "A Kossuth téren péntek este hatkor emlékeznek meg a Zalaszentbalázson megölt kislányról, akiért az angliai Boltonban is gyertyát gyújtanak a roma közösség szervezésében.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8c2105e150f786d9",
+    "zachyceno": "2027-01-01T14:33:37.801Z",
+    "publikovano": "2027-01-01T14:32:00.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-varovani-z-estonska-rusove-jsou-vynalezavi-323012",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Varování z Estonska: Rusové jsou vynalézaví",
+    "shrnuti": "Estonci jsou ochotnější připravovat se na krize, protože považují ruskou hrozbu za reálnou, říká v rozhovoru pro Seznam Zprávy český velvyslanec v Tallinnu Zdeněk Beránek.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "rusko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f85108eba5ffc767",
+    "zachyceno": "2027-01-01T14:33:39.406Z",
+    "publikovano": "2027-01-01T14:30:21.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3452563/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Magyar kündigt zahlreiche Reformen in Ungarn an",
+    "shrnuti": "",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-1900c36cccbba58b",
+    "zachyceno": "2027-01-01T14:33:39.991Z",
+    "publikovano": "2027-01-01T14:29:56.000Z",
+    "zdroj": {
+      "nazev": "HVG (Maďarsko)",
+      "url": "https://hvg.hu/itthon/20270101_kapitany-istvan-elarulta-mire-szamit-a-gazdasagban-iden-es-mire-koltik-majd-az-unios-penzeket",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Kapitány István elárulta, mire számít a gazdaságban idén, és mire költik majd az uniós pénzeket",
+    "shrnuti": "A gazdasági élénkülés jeleiről, a Tisza-kormány gazdaságfejlesztési terveiről és beruházási céljairól beszélt a gazdasági és energetikai miniszter újévi üzenetében.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f635adc5c8081a0e",
+    "zachyceno": "2027-01-01T14:33:41.535Z",
+    "publikovano": "2027-01-01T14:27:51.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/actualitate/romania-implineste-20-de-ani-in-ue-mesajele-liderilor-politici-nicusor-dan-este-momentul-sa-facem-un-pas-mai-departe-4102071",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "România împlinește 20 de ani în UE. Mesajele liderilor politici. Nicușor Dan: „Este momentul să facem un pas mai departe”",
+    "shrnuti": "România marchează vineri, 1 ianuarie 2027, două decenii de la aderarea la Uniunea Europeană. Președintele Nicușor Dan a transmis că este momentul ca România să facă „un pas mai departe” și să participe activ la definirea politicilor europene, în timp ce premierul Luca Niculescu a subliniat că ceea c",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-b586a5c3a18f4ad2",
+    "zachyceno": "2027-01-01T14:33:39.216Z",
+    "publikovano": "2027-01-01T14:27:43.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Four people, 60 days: Could this new AI model challenge the tech giants?",
+    "shrnuti": "A US start-up has developed a new artificial intelligence model in around two months. Could its approach make advanced AI development cheaper and reduce dependence on the world's largest technology companies?",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-be1fca9154121431",
+    "zachyceno": "2027-01-01T14:33:39.878Z",
+    "publikovano": "2027-01-01T14:27:17.000Z",
+    "zdroj": {
+      "nazev": "Rzeczpospolita (Polsko)",
+      "url": "https://www.rp.pl/komentarze/art45706341-jacek-marczynski-klopotliwy-gosc-noworocznego-koncertu-z-wiednia",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Jacek Marczyński: Kłopotliwy gość noworocznego koncertu z Wiednia",
+    "shrnuti": "Mimo głosów sprzeciwu oraz bojkotu przez państwa bałtyckie i Ukrainę słynny koncert noworoczny z Wiednia prowadzony w tym roku przez rosyjskiego dyrygenta odbył się normalnie. Niesmak jednak pozostał, czego zdaje się nie dostrzegać TVP.",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-73734a8515a93d4f",
+    "zachyceno": "2027-01-01T14:33:40.293Z",
+    "publikovano": "2027-01-01T14:26:00.000Z",
+    "zdroj": {
+      "nazev": "Helsingin Sanomat (Finsko)",
+      "url": "https://www.hs.fi/urheilu/art-2000012513755.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Golf | East Potomacin tilanne ratkesi: Donald Trumpin ökykenttä junailtiin läpi",
+    "shrnuti": "Suunnitelma golfkentästä nuijittiin läpi taktisesti uudenvuodenaattona.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ac70d8db21876ce2",
+    "zachyceno": "2027-01-01T14:33:39.408Z",
+    "publikovano": "2027-01-01T14:23:32.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3452562/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Britisches Tabakverbot in Kraft getreten",
+    "shrnuti": "",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-070f0a068d3382c8",
+    "zachyceno": "2027-01-01T14:33:41.880Z",
+    "publikovano": "2027-01-01T14:22:36.000Z",
+    "zdroj": {
+      "nazev": "G4Media (Rumunsko)",
+      "url": "https://www.g4media.ro/pe-frig-sau-ceata-partiile-de-schi-din-tara-au-fost-luate-cu-asalt-si-in-prima-zi-din-2027.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Pe frig sau ceață, pârtiile de schi din țară au fost luate cu asalt și în prima zi din 2027",
+    "shrnuti": "Turiștii români au ocupat pârtiile de schi din țară și în prima zi a anului 2027. Imaginile live surprinse pe freecam.ro arată că se schiază pe mai multe pârtii, chiar și pe culoarele dedicate începătorilor, fie că e vorba de resorturi private sau administrate de primării. Destul de multă lume se af",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5532a55b2d17fa0c",
+    "zachyceno": "2027-01-01T14:33:39.780Z",
+    "publikovano": "2027-01-01T14:22:33.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://tvn24.pl/poznan/rezerwat-meteoryt-morasko-poznan-chce-przyciagnac-turystow-do-kraterow-meteorytowych-st9412585",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Siedem kraterów po meteorycie. Teraz będzie łatwiej je odkryć",
+    "shrnuti": "To miejsce unikatowe w skali światowej. Nie ma drugiego takiego miasta, jak Poznań, w którym można zobaczyć kilka kraterów i wykopany meteoryt. Teraz, dzięki drobnej zmianie, dotrzeć może tu znacznie więcej osób.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f4c92672ecb2eff4",
+    "zachyceno": "2027-01-01T14:33:39.713Z",
+    "publikovano": "2027-01-01T14:21:51.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/domov/c/vojaci-si-vznik-slovenska-pripomenuli-vypalenim-21-delostreleckych-salv?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Vojaci si vznik Slovenska pripomenuli vypálením 21 delostreleckých sálv",
+    "shrnuti": "Vypálenie sálv patrí k tradičným slávnostným aktom.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "vojsko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-aae1f17bdae0bc3f",
+    "zachyceno": "2027-01-01T14:33:37.846Z",
+    "publikovano": "2027-01-01T14:20:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/ekonomika/domaci/vlada-ukonceni-regulaci-ceny-pohonnych-hmot-zdrazeni-nafty.A270101_150710_ekonomika_jira#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Část čerpacích stanic mírně zdražila. Skončily vládní regulace",
+    "shrnuti": "Některé čerpací stanice v Česku zdražily po ukončení cenové regulace naftu zhruba o dvě koruny, což odpovídá zvýšení spotřební daně po konci vládní úlevy, která platila od začátku října. Jinak se ceny paliv změnily oproti čtvrtku minimálně. Benzin byl dražší na některých místech o halíře. Na většině",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8b41f4d0fcc7bdb3",
+    "zachyceno": "2027-01-01T14:33:39.758Z",
+    "publikovano": "2027-01-01T14:19:51.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/DoOgUJS/peter-pellegrini-tlaci-na-vladu-pre-kyberutoky-ziada-rokovanie-rezortov-a-jasne-odpovede-o-ochrane-dat-obcanov/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Peter Pellegrini tlačí na vládu pre kyberútoky. Žiada rokovanie rezortov a jasné odpovede o ochrane dát občanov",
+    "shrnuti": "Prezident tlačí na vyššiu aktivitu vlády v oblasti kyberbezpečnosti a žiada jasné uistenie, že registre obyvateľov, zdravotné záznamy či údaje detí sú spoľahlivo chránené.",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "kyber"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-76cc12aea9021649",
+    "zachyceno": "2027-01-01T14:33:37.698Z",
+    "publikovano": "2027-01-01T14:17:58.000Z",
+    "zdroj": {
+      "nazev": "ČT24 — hlavní zprávy",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/kvalita-ovzdusi-pri-novorocnich-oslavach-byla-opet-nejlepsi-za-dobu-mereni-380887",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Kvalita ovzduší při novoročních oslavách byla opět nejlepší za dobu měření",
+    "shrnuti": "Konec roku byl spolu s předcházejícím přelomem z 2025 na 2026 z hlediska prachu v ovzduší nejlepší minimálně za 23 let, pro která byla analýza provedena. Dopady používání zábavní pyrotechniky pomohly snížit vítr a srážky a vliv pravděpodobně měla také změna legislativy, po níž lidé pyrotechniku odpa",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-1749c3ae89f1bdd9",
+    "zachyceno": "2027-01-01T14:33:39.409Z",
+    "publikovano": "2027-01-01T14:17:33.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3452561/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Wiener Sternsinger feierten Neujahrsmesse mit Papst",
+    "shrnuti": "",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-3391d678f3fed505",
+    "zachyceno": "2027-01-01T14:33:37.848Z",
+    "publikovano": "2027-01-01T14:17:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/zpravy/domaci/zemrela-publicista-jana-klusakova.A270101_144933_domaci_jira#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Zemřela publicista Jana Klusáková. Havlovi tlumočila při odchodu sovětských vojsk",
+    "shrnuti": "V poslední den roku 2026 ve věku 85 let zemřela rozhlasová publicistka a překladatelka Jana Klusáková. Laureátka Ceny Ferdinanda Peroutky na následky dlouhodobé nemoci zemřela doma, v přítomnosti svých blízkých. V pátek o tom za rodinu informovali její synové, publicista Pavel Klusák a režisér Vít K",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "cr"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5a91bca6b95f12b2",
+    "zachyceno": "2027-01-01T14:33:39.760Z",
+    "publikovano": "2027-01-01T14:16:32.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/Y6Xfvzf/na-juhu-sr-rano-tlelo-auto-s-ludskymi-pozostatkami-policia-pripad-vysetruje-ako-usmrtenie/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Na juhu SR ráno tlelo auto s ľudskými pozostatkami. Polícia prípad vyšetruje ako usmrtenie",
+    "shrnuti": "Polícia nariadila súdnu pitvu. Príčinu požiaru zisťujú.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-401423e798facd75",
+    "zachyceno": "2027-01-01T14:33:39.762Z",
+    "publikovano": "2027-01-01T14:15:20.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/G7h8lI4/nezvycajna-expedicia-stado-950-oviec-preslo-peso-150-kilometrov-cez-rumunske-hory/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nezvyčajná expedícia: stádo 950 oviec prešlo pešo 150 kilometrov cez rumunské hory",
+    "shrnuti": "Stádo zvládlo za 12 dní výpravu, ktorá pripomínala sťahovanie ako za starých čias.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-672e786ff2d15646",
+    "zachyceno": "2027-01-01T14:33:40.295Z",
+    "publikovano": "2027-01-01T14:15:00.000Z",
+    "zdroj": {
+      "nazev": "Helsingin Sanomat (Finsko)",
+      "url": "https://www.hs.fi/mielipide/art-2000012277238.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Medialukutaito | Mitä kaikkea on poliittisen keskustelun takana?",
+    "shrnuti": "Median pitäisi tehdä näkyväksi, miten poliittinen viestintä syntyy ja millaisia rakenteita sen taustalla toimii.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e01908775410b76a",
+    "zachyceno": "2027-01-01T14:33:39.715Z",
+    "publikovano": "2027-01-01T14:14:42.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/domov/c/lavina-pod-chopkom-nizke-tatry?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Pod Chopkom spadla lavína, na mieste zasahujú záchranári",
+    "shrnuti": "Presný počet zasypaných nie je známy.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5a2228155eb79704",
+    "zachyceno": "2027-01-01T14:33:37.851Z",
+    "publikovano": "2027-01-01T14:14:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/zpravy/domaci/pavel-nabizi-vlade-pomocnou-ruku-na-ukoly-pro-sebe-ale-zapomnel-mini-politologove.A270101_140326_domaci_tty#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Pavel nabízí vládě pomoc. Na úkoly pro sebe však zapomněl, míní politologové",
+    "shrnuti": "Prezident Petr Pavel postavil svůj novoroční projev na třech tématech, kterým jsou solidarita, odvaha čelit výzvám a podpora vlády v nepopulárních krocích. Projev podle politologů zároveň odráží i to, že prezidentovi bude brzy končit mandát. Politolog Jan Kubáček upozorňuje, že Pavel v proslovu neuv",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-83e6d77a17c10b89",
+    "zachyceno": "2027-01-01T14:33:39.782Z",
+    "publikovano": "2027-01-01T14:13:39.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://eurosport.tvn24.pl/skoki-narciarskie/turniej-czterech-skoczni/2026-2027/noworoczny-konkurs-w-garmisch-partenkirchen-wyniki-na-zywo-i-relacja-live_lci50032740/liveevent.shtml",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Noworoczny konkurs w Ga-Pa. Trzech Polaków rusza do walki",
+    "shrnuti": "Noworoczny konkurs w Ga-Pa. Trzech Polaków rusza do walki",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-b71d008d1a370e0b",
+    "zachyceno": "2027-01-01T14:33:39.484Z",
+    "publikovano": "2027-01-01T14:12:50.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000356548/aryna-sabalenka-heuert-federers-ex-trainer-an?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Aryna Sabalenka heuert Federers Ex-Trainer an",
+    "shrnuti": "Der Schweizer Davis-Cup-Kapitän Severin Lüthi hatte einst Tennis-Legende Roger Federer viele Jahre betreut und zu riesigen Erfolgen geführt",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d18f543927ffbe5d",
+    "zachyceno": "2027-01-01T14:33:39.411Z",
+    "publikovano": "2027-01-01T14:12:37.000Z",
+    "zdroj": {
+      "nazev": "ORF News (Rakousko)",
+      "url": "https://orf.at/stories/3452560/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Militär im Libanon warnt Demonstranten nach Zusammenstößen",
+    "shrnuti": "",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-1e4532503545b5d4",
+    "zachyceno": "2027-01-01T14:33:37.759Z",
+    "publikovano": "2027-01-01T14:12:02.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/historie-leonid-breznev-vudce-ktery-nasmeroval-sovetske-imperium-k-padu-40616256",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Leonid Brežněv - vůdce, který nasměroval sovětské impérium k pádu",
+    "shrnuti": "V české a slovenské historické paměti zůstává Leonid Iljič Brežněv především okupantem, v postsovětském prostoru však jeho éra dodnes vzbuzuje i nostalgii. Od narození milovníka luxusních automobilů, vášnivého lovce a obratného mocenského hráče uplynulo 120 let. Nejvyšším představitelem Sovětského s",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-75c77e50ae18f584",
+    "zachyceno": "2027-01-01T14:33:39.162Z",
+    "publikovano": "2027-01-01T14:11:33.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+    "shrnuti": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encoura",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "kyber"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-0347c3dc79441bb3",
+    "zachyceno": "2027-01-01T14:33:39.685Z",
+    "publikovano": "2027-01-01T14:10:23.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/wirtschaft/vergeltung-statt-versoehnung-donald-trump-erhoeht-die-zoelle-fuer-kanadische-autos-auf-35-prozent-kanada-schiesst-zurueck-ld.10105730",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Vergeltung statt Versöhnung: Donald Trump erhöht die Zölle für kanadische Autos auf 35 Prozent, Kanada schiesst zurück",
+    "shrnuti": "Der Handelsstreit zwischen Kanada und den USA geht 2027 mit unverminderter Härte weiter. Die Demokraten wollen gegen Trumps Zölle vorgehen; ob sie Erfolg haben, ist offen.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f84d32fe23b17593",
+    "zachyceno": "2027-01-01T14:33:40.483Z",
+    "publikovano": "2027-01-01T14:09:48.000Z",
+    "zdroj": {
+      "nazev": "SVT Nyheter (Švédsko)",
+      "url": "https://www.svt.se/nyheter/utrikes/2027-handlar-forst-och-framst-om-overlevnad",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "”2027 handlar först och främst om överlevnad”",
+    "shrnuti": "Ryssland är inte berett till någon som helst kompromiss om vapenvila eller fred. Istället uppvaktar och opinionsbildar Kreml framgångsrikt i världen utanför Europa. Samtidigt blir allt fler ukrainska städer rena helveten att leva i, när glidbomber och drönare terroriserar gatorna.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "drony",
+      "rusko"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-a9d488dc4cdc3e84",
+    "zachyceno": "2027-01-01T14:33:39.687Z",
+    "publikovano": "2027-01-01T14:09:41.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/zuerich/das-ende-des-zeitungsdrucks-in-zuerich-um-23-uhr-51-steht-jolanda-fuer-immer-still-ld.10105152",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Das Ende des Zeitungsdrucks in Zürich: Um 23 Uhr 51 steht Jolanda für immer still",
+    "shrnuti": "Über vier Jahrzehnte ist die Druckerei der Tamedia AG in Wiedikon zur grössten Zeitungsdruckerei der Schweiz geworden. Doch der Rückgang der Printmedien macht die Schliessung unumgänglich. Eine letzte Schicht mit den Nachtarbeitern, die alles geben – und noch einmal Nervenkitzel erleben.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-4c0c021aa5cb63fc",
+    "zachyceno": "2027-01-01T14:33:39.880Z",
+    "publikovano": "2027-01-01T14:09:09.000Z",
+    "zdroj": {
+      "nazev": "Rzeczpospolita (Polsko)",
+      "url": "https://www.rp.pl/konflikty-zbrojne/art45706331-nocne-ataki-izraela-w-strefie-gazy-zginelo-co-najmniej-14-osob-w-tym-dzieci",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nocne ataki Izraela w Strefie Gazy. Zginęło co najmniej 14 osób, w tym dzieci",
+    "shrnuti": "Co najmniej 14 osób, w tym dzieci, zginęło w nocy z czwartku na piątek w ataku izraelskiego wojska na cele na zarządzanym przez palestyński Hamas obszarze Strefy Gazy - przekazała agencja AP, powołując się na lokalny resort zdrowia.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d2956088eb3aa2e8",
+    "zachyceno": "2027-01-01T14:33:37.652Z",
+    "publikovano": "2027-01-01T14:09:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/pri-bleskovych-zaplavach-na-sulawesi-zahynuli-ctyri-lide-dalsi-se-pohresuji_2701011509_cen",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Při bleskových záplavách na Sulawesi zahynuli čtyři lidé, další se pohřešují",
+    "shrnuti": "Bleskové záplavy vyvolané přívalovými dešti na indonéském ostrově Sulawesi připravily o život nejméně čtyři lidi, dalších 13 osob se pohřešuje. S odvoláním na místní úřady pro řešení následků katastrof to v pátek napsala agentura AP. Záplavy podle ní zasáhly tři obce v provincii Střední Sulawesi.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8f36f491303b1540",
+    "zachyceno": "2027-01-01T14:33:41.959Z",
+    "publikovano": "2027-01-01T14:08:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-polytics/4200987-ukraine-and-turkiye-establishing-direct-communication-channels-to-prevent-incidents-in-black-sea-fm-sybiha.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Ukraine and Türkiye establishing direct communication channels to prevent incidents in Black Sea – FM Sybiha",
+    "shrnuti": "Ukraine and Türkiye are establishing direct communication channels between relevant agencies to prevent incidents in the Black Sea and ensure the necessary exchange of information.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-bc45476d5609b3ef",
+    "zachyceno": "2027-01-01T14:33:37.888Z",
+    "publikovano": "2027-01-01T14:07:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/poslanec-turek-vyzval-prezidenta-pavla-aby-se-omluvil-za-vyroky-o-nem/2921635?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Poslanec Turek vyzval prezidenta Pavla, aby se omluvil za výroky o něm",
+    "shrnuti": "Praha - Poslanec a čestný předseda Motoristů Filip Turek dnes vyzval prezidenta Petra Pavla, aby se omluvil za výroky o něm. Podle Turka prezident tvrdil, že nynější poslanec v minulosti podnikal bez...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-55b42b74666e6196",
+    "zachyceno": "2027-01-01T14:33:37.797Z",
+    "publikovano": "2027-01-01T14:06:28.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/kultura-zemrela-publicistka-klusakova-byla-tlumocnici-rozhovoru-havla-s-gorbacovem-324028",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Zemřela publicistka Klusáková, byla tlumočnicí rozhovorů Havla s Gorbačovem",
+    "shrnuti": "Zásadní roli v životě Jany Klusákové sehrálo pašování samizdatové literatury na mikrofilmech ze Sovětského svazu, textů nobelisty Alexandra Solženicyna a básnířky Natalji Gorbaněvské.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-7c4aa93c17f50cdd",
+    "zachyceno": "2027-01-01T14:33:39.785Z",
+    "publikovano": "2027-01-01T14:06:26.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://tvn24.pl/biznes/ze-swiata/zmiana-waluty-na-euro-minister-podal-date-st9413367",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Zmiana waluty na euro. Minister podał datę",
+    "shrnuti": "Euro może stać się oficjalnym środkiem płatniczym na Węgrzech już w 2032 roku - stwierdził minister finansów Andras Karman w wywiadzie dla tygodnika \"HVG\".",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f1eada82874f4f10",
+    "zachyceno": "2027-01-01T14:33:39.319Z",
+    "publikovano": "2027-01-01T14:06:00.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+    "shrnuti": "Millionen Menschen haben um Mitternacht das Jahr 2027 begrüßt - die größte Silvesterfeier gab es in Berlin. Die Feiern fanden meist friedlich statt, aber es gab auch Zwischenfälle und Festnahmen. Zwei Menschen starben.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e3810152a8e2f763",
+    "zachyceno": "2027-01-01T14:33:39.474Z",
+    "publikovano": "2027-01-01T14:05:57.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000356547/hoene223-252ber-musiala-ich-bin-realist?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Uli Hoeneß über Causa Musiala: \"Es wurde niemand angegriffen\"",
+    "shrnuti": "Bayerns Ehrenpräsident betont: \"Wir alle stehen voll und ganz hinter Jamal Musiala.\" Gleichzeitig sagt er: \"Aber ich bin auch Realist\"",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-c5b01baf5e4bb650",
+    "zachyceno": "2027-01-01T14:33:39.904Z",
+    "publikovano": "2027-01-01T14:05:54.000Z",
+    "zdroj": {
+      "nazev": "Telex (Maďarsko)",
+      "url": "https://telex.hu/belfold/2027/01/01/zalaszentbalazs-gyilkossag-nyomozocsoport-nemzeti-nyomozo-iroda",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Zalaszentbalázsi gyerekgyilkosság: nyomozócsoportot hozott létre az NNI",
+    "shrnuti": "A nyomozócsoport a rossz szomszédi viszony mellett a rasszista és etnikai indíték lehetőségét is vizsgálja.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-50ed9779a0312fba",
+    "zachyceno": "2027-01-01T14:33:37.762Z",
+    "publikovano": "2027-01-01T14:05:12.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/domaci-zpravy-moravskoslezsky-kraj-prvnim-ditetem-roku-je-amalka-na-svet-prisla-v-karvinskem-raji-40616373",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Prvním dítětem roku je Amálka, na svět přišla v karvinském Ráji",
+    "shrnuti": "Amálka z Českého Těšína, kterou minutu po silvestrovské půlnoci přivedli na svět porodníci z krajské nemocnice v Karviné-Ráji, je prvním dítětem roku 2027 v Česku.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f14d89c088bc045c",
+    "zachyceno": "2027-01-01T14:33:41.385Z",
+    "publikovano": "2027-01-01T14:05:01.000Z",
+    "zdroj": {
+      "nazev": "El País (Španělsko, anglicky)",
+      "url": "https://english.elpais.com/travel/2027-01-01/rugen-the-german-island-where-myth-and-history-meet.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Rügen, the German island where myth and history meet",
+    "shrnuti": "Germany’s largest island rises from the Baltic Sea with the beauty and allure of a Greek island. But its appeal goes beyond its dramatic cliffs and grand seaside resorts: it also bears the mark of one of the darkest chapters in European history",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-71f4896d83478344",
+    "zachyceno": "2027-01-01T14:33:40.297Z",
+    "publikovano": "2027-01-01T14:05:00.000Z",
+    "zdroj": {
+      "nazev": "Helsingin Sanomat (Finsko)",
+      "url": "https://www.hs.fi/visio/art-2000012513706.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Työllisyys | FT: Ekonomistit eivät usko teko­älyn juuri tuhoavan työ­paikkoja",
+    "shrnuti": "Sanomalehti Financial Timesin kyselyyn vastasi 193 ekonomistia Yhdysvalloista, Aasian ja Tyynenmeren alueelta, euroalueelta ja Britanniasta.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-2e823805d6eda55b",
+    "zachyceno": "2027-01-01T14:33:41.380Z",
+    "publikovano": "2027-01-01T14:04:58.000Z",
+    "zdroj": {
+      "nazev": "El País (Španělsko, anglicky)",
+      "url": "https://english.elpais.com/international/2027-01-01/ten-stories-of-hope-in-a-world-in-crisis.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ten stories of hope in a world in crisis",
+    "shrnuti": "As 2026 draws to a close, here is a look at the good news from the year: acts of resistance in the face of daily horrors, safe havens where people can live more freely, examples of courageous women and initiatives that defy the odds amid sweeping funding cuts",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-1fa157ca6a84f17b",
+    "zachyceno": "2027-01-01T14:33:39.716Z",
+    "publikovano": "2027-01-01T14:04:27.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/svet/c/iran-poprel-dodavky-dronov-a-zbrani-na-kubu-ktore-mu-pripisuju-usa?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Irán poprel dodávky dronov a zbraní na Kubu, ktoré mu pripisujú USA",
+    "shrnuti": "Teherán označil americké tvrdenia za lož, zároveň však nevylúčil obrannú spoluprácu s Havanou.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "drony"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-a89b9a58b91c0c2a",
+    "zachyceno": "2027-01-01T14:33:39.472Z",
+    "publikovano": "2027-01-01T14:04:07.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000356546/mutma223licher-cyberangriff-auf-mehrere-deutsche-landtage?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Mutmaßlicher Cyberangriff auf mehrere deutsche Landtage",
+    "shrnuti": "Die Internetangebote der Verwaltungen wurde vorsorglich vom Netz genommen. Ein IT-Dienstleister der Landtage dürfte von einem Cyberangriff betroffen sein",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "kyber"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-083af11e507f9e65",
+    "zachyceno": "2027-01-01T14:33:37.699Z",
+    "publikovano": "2027-01-01T14:03:21.000Z",
+    "zdroj": {
+      "nazev": "ČT24 — hlavní zprávy",
+      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/opozicni-politici-kladne-hodnoti-pavlovy-apely-na-solidaritu-380884",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Opoziční politici kladně hodnotí Pavlovy apely na solidaritu",
+    "shrnuti": "Opoziční politici hodnotí novoroční projev prezidenta Petra Pavla kladně. Vyzdvihli zejména jeho apely na solidaritu a na řešení problémů přesahující horizont volebního období. Dali také najevo, že jsou ochotni vyslyšet prezidentovu výzvu k podpoře nepopulárních, ale potřebných vládních kroků. Zárov",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-18774f2fdf4c4957",
+    "zachyceno": "2027-01-01T14:33:37.456Z",
+    "publikovano": "2027-01-01T14:02:55.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/70238/6419083",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "BPOLD-B: Bilanz der Bundespolizeidirektion Berlin zum Jahreswechsel 2027",
+    "shrnuti": "Berlin - Treptow (ots) - Anlässlich der Veranstaltungen und Feierlichkeiten zum Jahreswechsel setzte die Bundespolizeidirektion Berlin mehr als 1300 Einsatzkräfte, einschließlich unterstützender Einsatzkräfte aus der Bundesbereitschaftspolizei ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-9449e8c5d6f7c868",
     "zachyceno": "2027-01-01T14:03:40.203Z",
     "publikovano": "2027-01-01T14:02:47.000Z",
@@ -48,6 +817,38 @@
     "posouzeni": null
   },
   {
+    "id": "k-1214fe2a139c7672",
+    "zachyceno": "2027-01-01T14:33:39.787Z",
+    "publikovano": "2027-01-01T14:01:34.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://tvn24.pl/lubuskie/lubuskie-samochod-owinal-sie-wokol-drzewa-nie-zyje-17-latek-st9413612",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Samochód owinął się wokół drzewa. Nie żyje 17-latek",
+    "shrnuti": "W miejscowości Kaczlin-Lesionki (woj. lubuskie).",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-370a2adfbde02298",
+    "zachyceno": "2027-01-01T14:33:37.459Z",
+    "publikovano": "2027-01-01T14:01:28.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/56520/6419082",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-WOB: Polizei verzeichnet eher ruhigen Einsatzverlauf im Landkreis Helmstedt",
+    "shrnuti": "Helmstedt (ots) - Helmstedt, Königslutter, Schöningen, 01.01.2027 Die Polizei im Landkreis Helmstedt blickt auf einen weitgehend ruhigen und friedlichen Jahreswechsel zurück. Das im Vorfeld ausgearbeitete Einsatzkonzept ist aufgegangen. Zu den ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-6204e739056b6696",
     "zachyceno": "2027-01-01T14:03:42.818Z",
     "publikovano": "2027-01-01T14:01:23.000Z",
@@ -59,6 +860,22 @@
     },
     "titulek": "Opnieuw waterlek op Diestersteenweg in Maaseik",
     "shrnuti": "Op de Diestersteenweg in Maaseik is er opnieuw een waterlek ontstaan. Vorige week was er enkele meters verderop ook al een lek. Ongeveer 10 gezinnen zitten ondertussen zonder water. De problemen zouden rond 20 uur vanavond moeten opgelost zijn.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-54e18955502c05e0",
+    "zachyceno": "2027-01-01T14:33:37.461Z",
+    "publikovano": "2027-01-01T14:01:01.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/128354/6419081",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "FW Tönisvorst: Gefahrguteinsatz - Feuerwehr führt umfangreiche Messungen durch",
+    "shrnuti": "Tönisvorst (ots) - Am Neujahrstag wurde die Freiwillige Feuerwehr Tönisvorst um 11:36 Uhr zu einem gemeldeten Gefahrgutaustritt an der Schelthofer Straße im Ortsteil St. Tönis alarmiert. Nach dem Eintreffen der ersten Einsatzkräfte wurde die ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -93,6 +910,22 @@
     },
     "titulek": "Game on! How a tiny Swedish city became a video game colossus",
     "shrnuti": "A playful mix of hard work, artistic creativity, technical knowhow, academic complicity, political commitment, entrepreneurial vision and sense of community has turned Skövde into a world reference in the video game industry. What can other small EU cities learn from its success?",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-c600ca6bb2c3fa97",
+    "zachyceno": "2027-01-01T14:33:39.153Z",
+    "publikovano": "2027-01-01T14:00:20.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
+    "shrnuti": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use its movement as an extension of her body. She can glide across ",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -162,6 +995,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-51ad4a949bf58121",
+    "zachyceno": "2027-01-01T14:33:37.463Z",
+    "publikovano": "2027-01-01T13:58:50.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/117710/6419080",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-PDMT: Silvester 2026 - Gemeinsame Pressemitteilung der Dienststellen im Bereich der Polizeidirektion Montabaur",
+    "shrnuti": "Montabaur (ots) - Die Polizeidirektion Montabaur zieht ein durchwachsenes Fazit zum Verlauf der diesjährigen Silvesternacht. Es wurden vermehrt Anrufe und Beschwerden hinsichtlich des unsachgemäßen Umgangs mit Feuerwerkskörpern verzeichnet, ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-398822b0914a75f3",
     "zachyceno": "2027-01-01T14:03:42.823Z",
     "publikovano": "2027-01-01T13:58:38.000Z",
@@ -189,6 +1038,22 @@
     },
     "titulek": "Ein dirigierender Genussmensch für den Goldesel",
     "shrnuti": "Der lettische Dirigent Andris Nelsons leitet 2028 das Neujahrskonzert der Wiener Philharmoniker",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-3bbbf883b6989da1",
+    "zachyceno": "2027-01-01T14:33:37.466Z",
+    "publikovano": "2027-01-01T13:57:18.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/69247/6419079",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "FW-EN: Bilanz der Silvesternacht: Unruhiger Jahreswechsel im Ennepe-Ruhr-Kreis - Wohnungsbrand in Hattinger Hochhaus: vier Menschen im Krankenhaus",
+    "shrnuti": "Schwelm (ots) - Feuerwehr und Rettungsdienst im Ennepe-Ruhr-Kreis haben eine unruhige Silvesternacht hinter sich. Von Mitternacht bis 6 Uhr rückten die Feuerwehren 27-mal und der Rettungsdienst 35-mal aus. Besonders viel zu tun gab es zwischen 0 ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -310,6 +1175,40 @@
     "posouzeni": null
   },
   {
+    "id": "k-297d89977fb5a8f1",
+    "zachyceno": "2027-01-01T14:33:39.118Z",
+    "publikovano": "2027-01-01T13:49:01.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+    "shrnuti": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski ",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-4dbb6596c1ce32fe",
+    "zachyceno": "2027-01-01T14:33:42.002Z",
+    "publikovano": "2027-01-01T13:49:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070363/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russia attacked Naftogaz facilities over 500 times in 2026",
+    "shrnuti": "Russian forces attacked Naftogaz facilities 506 times in 2026, compared with 229 attacks the previous year, the company's acting CEO has said.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "rusko"
+    ],
+    "posouzeni": null
+  },
+  {
     "id": "k-dd91f2aeda8e7462",
     "zachyceno": "2027-01-01T14:03:43.280Z",
     "publikovano": "2027-01-01T13:48:53.000Z",
@@ -369,6 +1268,38 @@
     },
     "titulek": "Stumpf István: Orbántól nem volt idegen a pártvezetés átadásának gondolata",
     "shrnuti": "Kövér László társadalmi érzékenysége vitán felül áll a korábbi alkotmánybíró szerint.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5b25cdcfdad8df87",
+    "zachyceno": "2027-01-01T14:33:37.468Z",
+    "publikovano": "2027-01-01T13:45:39.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/43777/6419078",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-ME: Über 3,7 Promille: Frau bei Verkehrsunfall schwer verletzt - 2701002",
+    "shrnuti": "Mettmann (ots) - In Mettmann ist am Silvestertag (31. Dezember 2026) eine erheblich betrunkene Frau bei einem selbst verschuldeten Autounfall schwer verletzt worden. Zudem entstand ein hoher Sachschaden. Folgendes war geschehen: Nach dem derzeitigen ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-46f05704d48ec117",
+    "zachyceno": "2027-01-01T14:33:37.470Z",
+    "publikovano": "2027-01-01T13:45:01.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/126721/6419076",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "LPI-GTH: Feststellung bei Verkehrskontrolle",
+    "shrnuti": "Gotha - Landkreis Gotha (ots) - Am 01.01.2027 kontrollierten Angehörige der Polizei Gotha einen 57-jährigen Fahrer eines Pkw Skoda. Dabei stellte sich heraus, dass der Mann nicht im Besitz einer gültigen Fahrerlaubnis war und zudem unter ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -438,6 +1369,38 @@
     "posouzeni": null
   },
   {
+    "id": "k-0fb57adeda65a27e",
+    "zachyceno": "2027-01-01T14:33:37.472Z",
+    "publikovano": "2027-01-01T13:42:25.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/50153/6419075",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-LM: +++ Angriff auf Rettungskräfte +++ Angriff auf Pflegekraft +++ Verstoß gegen das Waffengesetz +++ Körperverletzung +++ Bedrohung +++ Automat aufgebrochen +++ Verkehrsunfallflucht +++",
+    "shrnuti": "Limburg (ots) - 1.Tätlicher Angriff, Widerstand Limburg-Eschhofen, Wiesbadener Straße, Donnerstag, 31.12.2026, 18:20 Uhr, Am frühen Donnerstagabend hat ein alkoholisierter Mann in Limburg-Eschhofen bei einem Rettungseinsatz einen Polizisten und ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-92678c0c1c06a3bc",
+    "zachyceno": "2027-01-01T14:33:37.854Z",
+    "publikovano": "2027-01-01T13:41:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/zpravy/domaci/prvni-miminko-2027-novy-rok-porodnice-rodicovsky-prispevek.A270101_092521_domaci_aya#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Česko má první miminka roku 2027. Minutu po půlnoci se narodila Amálka z Karviné",
+    "shrnuti": "Prvním dítětem narozeným v roce 2027 v České republice je Amálka, která přišla na svět minutu po silvestrovské půlnoci v karvinské porodnici. Krátce po ní následovali další novorozenci v Karlovarském kraji, Středočeském kraji i v Praze. Rodiny dětí narozených od dnešního dne navíc poprvé dosáhnou na",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-16a05f6af67357ec",
     "zachyceno": "2027-01-01T14:03:42.885Z",
     "publikovano": "2027-01-01T13:40:34.000Z",
@@ -465,6 +1428,22 @@
     },
     "titulek": "California starts new year drenched by powerful winter storm",
     "shrnuti": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains. A",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ecf06aa95901ca45",
+    "zachyceno": "2027-01-01T14:33:37.475Z",
+    "publikovano": "2027-01-01T13:40:01.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/126721/6419074",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "LPI-GTH: Verkehrsunfallflucht",
+    "shrnuti": "Waltershausen - Landkreis Gotha (ots) - Am Neujahrsmorgen wurde der Polizei in Gotha eine Unfallflucht in der Fichtestraße gemeldet. Dort wurde in der Silvesternacht durch ein noch unbekanntes Fahrzeug ein Lichtmast und der Zaun des Friedhofs ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -536,6 +1515,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-a49a4e6ff2d4e88c",
+    "zachyceno": "2027-01-01T14:33:37.477Z",
+    "publikovano": "2027-01-01T13:37:13.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/110969/6419073",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-AA: Backnang: versuchte Brandstiftung in Gemeinschaftsunterkunft",
+    "shrnuti": "Aalen (ots) - Am Donnerstag gegen 21:30 Uhr zündeten bislang unbekannte Täter in der Gemeinschaftsunterkunft in der Fabrikstraße Feuerwerkskörper. Nach ersten Ermittlungen könnte es sich dabei um Jugendliche/Heranwachsende gehandelt haben. ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-47cec2eef47657b9",
     "zachyceno": "2027-01-01T14:03:41.834Z",
     "publikovano": "2027-01-01T13:35:44.000Z",
@@ -552,6 +1547,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-aff4c8e26ba4c31d",
+    "zachyceno": "2027-01-01T14:33:37.479Z",
+    "publikovano": "2027-01-01T13:35:38.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/62459/6419072",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-RBK: Rhein.-Berg. Kreis - Einsatzbilanz der Polizei Rhein-Berg zum Jahreswechsel 2026 / 2027",
+    "shrnuti": "Rheinisch-Bergischer Kreis (ots) - Der Jahreswechsel 2026/2027 verlief für die Polizei im Rheinisch-Bergischen Kreis weitestgehend ruhig. Die Einsatzbelastung zwischen 18:00 Uhr und 06:00 Uhr ist mit insgesamt 79 Einsätzen im Vergleich zum Vorjahr ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-95698b87551db143",
     "zachyceno": "2027-01-01T14:03:41.512Z",
     "publikovano": "2027-01-01T13:35:37.000Z",
@@ -563,6 +1574,22 @@
     },
     "titulek": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
     "shrnuti": "Erst Venezuela, jetzt Kuba: Unter der Trump-Regierung versuchen die USA, in Lateinamerika ihren Einfluss massiv auszubauen. Politologe Tobias Lambert erklärt beide Fälle - und wie sich Venezuela seit dem Politikwechsel entwickelt hat.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-2ab96072b0f9c34d",
+    "zachyceno": "2027-01-01T14:33:37.481Z",
+    "publikovano": "2027-01-01T13:35:01.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/126721/6419071",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "LPI-GTH: Aufgesprengter Zigarettenautomat",
+    "shrnuti": "Bad Tabarz - Landkreis Gotha (ots) - Am Neujahrsmorgen wurde der Polizei in Gotha ein aufgesprengter Zigarettenautomat in der Straße Am Mönchshof gemeldet. Die Tatzeit ließ sich auf den Zeitraum zwischen 01.00 Uhr und 01.30 Uhr eingrenzen. Am ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -611,6 +1638,22 @@
     },
     "titulek": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
     "shrnuti": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-57a87c8f8919f637",
+    "zachyceno": "2027-01-01T14:33:37.484Z",
+    "publikovano": "2027-01-01T13:34:25.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/68438/6419070",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-DEL: Sprengung eines Zigarettenautomats in Delmenhorst",
+    "shrnuti": "Delmenhorst (ots) - Am Donnerstag, den 31.12.2026, gegen 20:00 Uhr kam es im Brookweg in Delmenhorst zu der Sprengung eines Zigarettenautomats. Die Täter sprengten den Automaten vermutlich mithilfe mehrerer Knallkörper und entwendeten ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -7077,1041 +8120,6 @@
     },
     "titulek": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
     "shrnuti": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo has agreed to a one-month ceasefire with rebel groups in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceas",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7233109fb7444fa7",
-    "zachyceno": "2027-01-01T11:33:18.603Z",
-    "publikovano": "2027-01-01T10:45:03.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/68438/6418983",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-DEL: Brand eines Außenlagers an einem Supermarkt in Delmenhorst",
-    "shrnuti": "Delmenhorst (ots) - In der Silvesternacht kommt es am 01.01.2027, gegen 00:55 Uhr zu einem Brand in einem Außenlager des Inkoop Supermarktes an der Oldenburger Straße in Delmenhorst. Bislang unbekannte Täter entzünden Feuerwerksraketen in ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-4f23085366078ea7",
-    "zachyceno": "2027-01-01T13:03:25.735Z",
-    "publikovano": "2027-01-01T10:45:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/helsinki/art-2000012513386.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Vuodenvaihde | Raketit aiheuttaneet poikkeuksellisen paljon silmä­vammoja",
-    "shrnuti": "Kymmenestä silmävamman saaneesta kaksi on alaikäisiä. Neljä aikuista sai vammoja molempiin silmiinsä.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c7e5e4d8438fccad",
-    "zachyceno": "2027-01-01T11:03:22.051Z",
-    "publikovano": "2027-01-01T10:45:00.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-stredni-evropa-je-to-jako-serial-na-netflixu-jak-se-madarsko-uci-zit-bez-orbana-322446",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "„Je to jako seriál na Netflixu.“ Jak se Maďarsko učí žít bez Orbána",
-    "shrnuti": "Systémový strach v Maďarsku ani po porážce Orbána nezmizel. Nový premiér Magyar má navíc mimořádnou moc. „Skutečná zkouška teprve přijde,“ říká právnička Márta Pardavi z Maďarského helsinského výboru.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8ac9d3c55444259d",
-    "zachyceno": "2027-01-01T11:03:22.101Z",
-    "publikovano": "2027-01-01T10:44:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/domaci/dopravni-nehody-statistika-nehod-silnice-umrti-cesko.A270101_110210_domaci_aya#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Na českých silnicích loni přibylo obětí. I tak je to druhý nejnižší počet v historii",
-    "shrnuti": "Loňské dopravní nehody v Česku si vyžádaly 429 lidských životů, o osm víc než o rok dříve. V samotném prosinci obětí meziročně ubylo o dvě na 30, vyplývá z předběžných čísel, která ČTK v pátek poskytl Jan Straka z dopravní policie. Loňská bilance je druhá nejnižší od roku 1961, odkdy policie vede so",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "vojsko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c5949dae60759984",
-    "zachyceno": "2027-01-01T13:03:25.339Z",
-    "publikovano": "2027-01-01T10:42:48.000Z",
-    "zdroj": {
-      "nazev": "NZZ (Švýcarsko)",
-      "url": "https://www.nzz.ch/schweiz/ein-jahr-danach-die-grosse-trauerfeier-von-crans-montana-ld.10105278",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Trauerfeier zu Crans-Montana: «Es gibt ein Recht auf Wahrheit», sagt Bundespräsident Ignazio Cassis",
-    "shrnuti": "Ein Jahr nach der Tragödie haben Opfer und Angehörige an der Feier ihrem Schmerz Ausdruck gegeben. Der Bundespräsident Ignazio Cassis verspricht volle Transparenz und mahnt, dass die juristische Aufarbeitung lange dauern werde. Der Liveticker zum Nachlesen.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0333a384fde07426",
-    "zachyceno": "2027-01-01T11:03:24.001Z",
-    "publikovano": "2027-01-01T10:42:42.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/WZaenDA/britania-zavadza-prelomovy-zakaz-predaja-cigariet-mladym-generacia-narodena-po-roku-2009-si-uz-legalne-nekupi-tabak/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Británia zavádza prelomový zákaz predaja cigariet mladým. Generácia narodená po roku 2009 si už legálne nekúpi tabak",
-    "shrnuti": "Od dneška platí v Británii prísny zákaz predaja tabaku všetkým narodeným po 1. januári 2009. Krajina chce zastaviť nábor nových fajčiarov a zraziť úmrtnosť na minimum.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-68386444db57c4d0",
-    "zachyceno": "2027-01-01T11:33:23.096Z",
-    "publikovano": "2027-01-01T10:42:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2027/01/01/8070336/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Canadian MP submits petition calling for end of aid for \"corrupt Ukraine\"",
-    "shrnuti": "Canadian MP Bardish Chagger has submitted a constituent's petition calling for an end to financial and military aid to Ukraine, despite personally supporting Kyiv.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7684bc11180c27be",
-    "zachyceno": "2027-01-01T11:33:18.801Z",
-    "publikovano": "2027-01-01T10:41:32.000Z",
-    "zdroj": {
-      "nazev": "ČT24 — hlavní zprávy",
-      "url": "https://ct24.ceskatelevize.cz/clanek/domaci/okamura-v-novorocnim-projevu-popral-mirovy-rok-zminil-i-nizkou-porodnost-380881",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Okamura v novoročním projevu popřál mírový rok, zmínil i nízkou porodnost",
-    "shrnuti": "Předseda sněmovny Tomio Okamura (SPD) popřál v novoročním projevu občanům hlavně mírový rok. V proslovu na sociálních sítích mimo jiné ocenil loňské úspěchy českých sportovců i vědců. Státníci by se podle něj měli spíše předhánět v tom, kolik lidských životů dokážou zachránit, a ne v tom, kolik peně",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-ae1882ec96f080bc",
-    "zachyceno": "2027-01-01T11:33:20.846Z",
-    "publikovano": "2027-01-01T10:41:29.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/szczecin/police-awantura-w-mieszkaniu-trzy-osoby-ranne-jedna-w-ciezkim-stanie-st9413168",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Awantura domowa w Policach. Trzy osoby ranne, jedna ciężko",
-    "shrnuti": "W Policach (woj. zachodniopomorskie).",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-41294f9386d1f4ee",
-    "zachyceno": "2027-01-01T11:03:24.021Z",
-    "publikovano": "2027-01-01T10:41:00.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/plus-minus/art45674991-nie-pierwszy-raz-stoimy-u-progu-apokalipsy-w-2013-r-mial-ja-wywolac-polak-michal-zalewski",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "„Nie pierwszy raz stoimy u progu apokalipsy”. W 2013 r. miał ją wywołać Polak, Michał Zalewski",
-    "shrnuti": "Pogodziłem się z tym, że moje dane są gdzieś dostępne. Nawet gdyby ktoś poznał historię moich recept – trudno. Żartuję, że jak ktoś chce mi ukraść dane, to może po prostu zadzwonić, będzie szybciej. Rozmowa z Adamem Haertle, specjalistą ds. bezpieczeństwa informatycznego.",
-    "duvod": "vylouceno-tematem",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1a85a04ac3b93c97",
-    "zachyceno": "2027-01-01T11:33:20.848Z",
-    "publikovano": "2027-01-01T10:40:18.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://eurosport.tvn24.pl/sporty-walki/marcin-rozalski-nie-zyje.-byly-mistrz-ksw-mial-48-lat_sto23368789/story.shtml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Marcin Różalski nie żyje",
-    "shrnuti": "Polskie środowisko sportów walki pogrążone w żałobie. W sylwestrową noc zmarł jeden z najbardziej charakterystycznych, ale i kontrowersyjnych zawodników, mocno zaangażowany w ratowanie zwierząt Marcin Różalski. Były mistrz federacji KSW miał 48 lat.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-9a57241250d6170d",
-    "zachyceno": "2027-01-01T11:03:24.046Z",
-    "publikovano": "2027-01-01T10:39:31.000Z",
-    "zdroj": {
-      "nazev": "Telex (Maďarsko)",
-      "url": "https://telex.hu/after/2027/01/01/emily-parizsban-lily-collins-lucas-bravo-darren-star-veget-er-a-sorozat-amit-mindenki-utalt-de-nezett",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Végignéztem az Emily Párizsban hat évadát. Szégyellem, de nagyon jól szórakoztam",
-    "shrnuti": "Véget ért a Netflix sorozata, ami annyira rossz, hogy már bőven jó, és amiben nincs az a baj, amit ne oldana meg egy pohár prosecco.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0d814c2dbb8e53ca",
-    "zachyceno": "2027-01-01T11:33:22.359Z",
-    "publikovano": "2027-01-01T10:39:26.000Z",
-    "zdroj": {
-      "nazev": "la Repubblica (Itálie)",
-      "url": "https://www.repubblica.it/esteri/2027/01/01/news/chi_comanda_davvero_kiev_gruppo_monaco_pressioni_ukrainska_pravda_inchieste-425839394/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Chi comanda davvero a Kiev: le ombre sul “gruppo Monaco” e le pressioni sulla stampa ucraina",
-    "shrnuti": "L’Ukrainska Pravda denuncia le intimidazione dopo le inchieste su David Arakhamia, capogruppo in Parlamento del partito di Zelennsky e sulla rete di influenza di cui fa parte: politici e imprenditori che hanno acquisito un’influenza crescente sull’economia e la politica ucraine",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-06c91ecb041a8861",
-    "zachyceno": "2027-01-01T11:03:22.015Z",
-    "publikovano": "2027-01-01T10:39:15.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-hrozi-muskovi-utokem-na-starlink-40616348",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rusko hrozí Muskovi útokem na Starlink",
-    "shrnuti": "Ruská federace opakovaně pohrozila miliardáři Elonu Muskovi útokem na jeho satelity Starlink, které Ukrajina používá k obraně země i k útokům na ruském území. Informoval o tom deník The Wall Street Journal (WJS), který hrozby spojil s limitací Starlinku pro ukrajinskou armádu. Ta se potýká s omezení",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6838086b46dedd77",
-    "zachyceno": "2027-01-01T11:03:21.899Z",
-    "publikovano": "2027-01-01T10:39:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/veda-technologie/technologie/operatori-lide-si-k-novemu-roku-prali-line-ubylo-telefonatu-i-sms_2701011139_cen",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Operátoři: Lidé si k novému roku přáli on-line, ubylo telefonátů i SMS",
-    "shrnuti": "Lidé si k novému roku přáli hlavně on-line, počet vyčerpaných dat na přelomu roku meziročně vzrostl. Opět klesl počet telefonických hovorů a odeslaných SMS. Prvních 15 minut nového roku ale stále patří telefonátům, vyplývá z informací, které ČTK poskytly telekomunikační společnosti Vodafone a T-Mobi",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-21a311967d71b7f5",
-    "zachyceno": "2027-01-01T11:03:23.497Z",
-    "publikovano": "2027-01-01T10:37:11.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2027/01/01/you-have-a-right-to-justice-swiss-president-tells-victims-year-after-bar-fire-killed-41",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "'You have a right to justice,' Swiss president tells victims year after bar fire killed 41",
-    "shrnuti": "The fire at Le Constellation bar broke out in the early hours of 1 January 2026 as partygoers, mostly teenagers and young adults, celebrated the New Year.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-5cbc2ee22d8b99a6",
-    "zachyceno": "2027-01-01T11:03:25.074Z",
-    "publikovano": "2027-01-01T10:36:47.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/jongeren-in-maaseik-steken-auto-s-en-containers-in-brand-op-oud.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Jongeren in Maaseik steken auto's en containers in brand op woelige oudejaarsnacht",
-    "shrnuti": "Een groep jongeren heeft tijdens Oudejaarsnacht vernielingen aangericht in Maaseik. Ze zochten ook de confrontatie met de politie. 3 voertuigen en 2 containers zouden ze in brand gestoken hebben. Politie Maasland kreeg bijstand van de federale politie en ploegen uit naburige zones om opnieuw rust te",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2c9b52650bb82d74",
-    "zachyceno": "2027-01-01T11:03:24.135Z",
-    "publikovano": "2027-01-01T10:35:41.000Z",
-    "zdroj": {
-      "nazev": "HVG (Maďarsko)",
-      "url": "https://hvg.hu/gazdasag/20270101_jaksity-kata-tavozott-a-miniszteriumi-sajtofonoki-posztjarol",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Jaksity Kata távozott a minisztériumi sajtófőnöki posztjáról",
-    "shrnuti": "Jaksity Kata a Tudományos és Technológiai Minisztérium sajtós posztját hagyta ott, míg az Igazságügyi Minisztérium sajtófőnöke, Merhej Raulla januártól távozik - tudta meg az Index.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8553725573aaae02",
-    "zachyceno": "2027-01-01T11:03:24.024Z",
-    "publikovano": "2027-01-01T10:34:23.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45705891-ukrainscy-komandosi-w-sudanie-wsj-pomagali-rebeliantom-oskarzanym-o-ludobojstwo",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ukraińscy komandosi w Sudanie. „WSJ”: pomagali rebeliantom oskarżanym o ludobójstwo",
-    "shrnuti": "Ukraińskie siły specjalne wspierały oskarżane o ludobójstwo sudańskie paramilitarne Siły Szybkiego Wsparcia (RSF), odgrywając kluczową rolę w zdobyciu przez nie w październiku 2025 r. miasta El-Faszir — wynika ze śledztwa dziennikarskiego przeprowadzonego przez „Wall Street Journal”.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-59c84d43488f8c69",
-    "zachyceno": "2027-01-01T11:03:23.621Z",
-    "publikovano": "2027-01-01T10:33:56.000Z",
-    "zdroj": {
-      "nazev": "Tagesschau (Německo)",
-      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1709248.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "tagesschau in 100 Sekunden",
-    "shrnuti": "tagesschau in 100 Sekunden",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-662e5b06dd6582da",
-    "zachyceno": "2027-01-01T11:33:22.091Z",
-    "publikovano": "2027-01-01T10:33:35.000Z",
-    "zdroj": {
-      "nazev": "Le Monde (Francie)",
-      "url": "https://www.lemonde.fr/international/article/2027/01/01/l-iran-dement-toute-aide-militaire-a-cuba-contrairement-a-ce-qu-ont-affirme-les-etats-unis_6827298_3210.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "L’Iran dément toute aide militaire à Cuba, contrairement à ce qu’ont affirmé les Etats-Unis",
-    "shrnuti": "Dans son communiqué justifiant l’attaque, la Maison Blanche avait affirmé que Cuba était devenue une base pour les « adversaires étrangers » des Etats-Unis, tout près des côtes américaines.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-22d659759827ea8e",
-    "zachyceno": "2027-01-01T11:33:20.850Z",
-    "publikovano": "2027-01-01T10:33:09.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://tvn24.pl/swiat/kenia-pozar-hotelu-w-sylwestrowa-noc-relacja-polakow-st9413161",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "\"W dziesięć minut wszystko stało w ogniu\". Polacy o pożarze hotelu w Kenii",
-    "shrnuti": "W hotelu Neptune Beach Paradise w rejonie Diani Beach w Kenii w sylwestrową noc wybuchł pożar. Według relacji świadków wiatr najprawdopodobniej zniósł jeden z fajerwerków, który spadł na słomiany dach.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-d73f5fbc962ba8bf",
-    "zachyceno": "2027-01-01T11:03:26.123Z",
-    "publikovano": "2027-01-01T10:33:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4200913-russians-attack-rescuers-in-zaporizhzhia-donetsk-regions-one-injured.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Russians attack rescuers in Zaporizhzhia, Donetsk regions, one injured",
-    "shrnuti": "Russian forces have attacked emergency workers in the Zaporizhzhia and Donetsk regions, injuring one rescuer.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-eed706c3f906be49",
-    "zachyceno": "2027-01-01T11:03:21.702Z",
-    "publikovano": "2027-01-01T10:32:25.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/117688/6418967",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-PDLU: Wohnungseinbruchdiebstahl",
-    "shrnuti": "Speyer (ots) - #LuRpSp1 Speyer - Wohnungseinbruchdiebstahl (795/2027) Am Freitag, den 01.01.2027 um 03:30 Uhr informierte eine Anwohnerin eines Mehrfamilienhauses in der Jahnstraße die Polizei Speyer, bezüglich eines Einbruchs in ihre Wohnung. ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8bafa71895c1f2c1",
-    "zachyceno": "2027-01-01T10:33:58.223Z",
-    "publikovano": "2027-01-01T10:32:01.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/meteo/vreme-de-primavara-in-primele-zile-din-2027-cu-maxime-de-16-grade-cand-revine-frigul-si-in-ce-zone-ar-putea-ninge-4102113",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Vreme de primăvară în primele zile din 2027, cu maxime de 16 grade. Când revine frigul și în ce zone ar putea ninge",
-    "shrnuti": "Anul 2027 începe cu temperaturi neobișnuit de ridicate pentru această perioadă, cu maxime de până la 16 grade Celsius în sudul și sud-estul țării. Vremea se va răci însă după Bobotează, când sunt așteptate temperaturi de până la minus 8 grade în depresiuni și sunt posibile ninsori în mai multe regiu",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-96bbfd4ddb267b0d",
-    "zachyceno": "2027-01-01T11:03:22.104Z",
-    "publikovano": "2027-01-01T10:32:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/domaci/pane-prezidente-omluvte-se-vyzyva-hlavu-statu-poslanec-za-motoristy-turek.A270101_105918_domaci_kop#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Pane prezidente, omluvte se, vyzývá hlavu státu poslanec za Motoristy Turek",
-    "shrnuti": "Poslanec Filip Turek se rozhodl dál přiživovat spor s prezidentem Petrem Pavlem, který ho odmítl jmenovat členem vlády, když ho Motoristé sobě do kabinetu Andreje Babiše navrhli. „Pane prezidente, omluvte se,“ vyzval Turek prezidenta Pavla na své facebookové stránce.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6994e8a45a0c58f1",
-    "zachyceno": "2027-01-01T10:33:57.582Z",
-    "publikovano": "2027-01-01T10:32:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/politiikka/art-2000012512736.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Uudenvuodenpuhe | Stubb korosti tulevaisuuden olevan omissa käsissämme: ”Ei jäänyt vellomaan myrskyihin”",
-    "shrnuti": "Pyysimme kahta tutkijaa arvioimaan Stubbin uudenvuodenpuhetta. Tutkija Jussi Lassilan mielestä presidentti kommentoi viisaasti Suomeen tunkeutunutta venäläistä risteilyohjusta.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e24aa6adc16c05b3",
-    "zachyceno": "2027-01-01T10:33:56.273Z",
-    "publikovano": "2027-01-01T10:30:38.000Z",
-    "zdroj": {
-      "nazev": "Zdopravy.cz",
-      "url": "https://zdopravy.cz/american-airlines-omezi-lety-do-evropy-skrty-se-dotknou-i-prahy-314339/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "American Airlines omezí lety do Evropy, škrty se dotknou i Prahy",
-    "shrnuti": "Provoz na sezónní lince mezi Prahou a Filadelfií má podle upraveného letového řádu skončit o téměř měsíc dříve, než dopravce původně plánoval.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0d388ca1c2388b84",
-    "zachyceno": "2027-01-01T10:33:57.180Z",
-    "publikovano": "2027-01-01T10:30:31.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/YNDwm2n/tymto-potravinam-sa-chirurg-vyhyba-v-zaujme-zdravia-svojich-criev/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Týmto potravinám sa chirurg vyhýba v záujme zdravia svojich čriev",
-    "shrnuti": "Čo máva na tanieri kolorektálny chirurg namiesto klobásy a sladkostí? Uvádza orechy, bobuľové ovocie a ryby ako alternatívy k potravinám, ktorým sa podľa vlastných slov vyhýba.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-ab91e9f25795bf66",
-    "zachyceno": "2027-01-01T11:03:21.704Z",
-    "publikovano": "2027-01-01T10:30:02.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/110979/6418966",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-UL: (BC)(GP)(HDH)(UL) Region - Ulmer Polizei bilanziert nach Silvester / Einige Einsätze verzeichnete die Polizei anlässlich des Jahreswechsels in der Region. Insgesamt war es ein ruhiger Jahreswechsel.",
-    "shrnuti": "Ulm (ots) - Neben zahlreiche Ruhestörungen über den gesamten Tag, kam es an mehreren Örtlichkeiten im Bereich des Polizeipräsidiums Ulm zu kleineren Heckenbränden und Sachbeschädigungen durch Feuerwerkskörper. Ein vierjähriges Kind kam in ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2b869d82913cb3b8",
-    "zachyceno": "2027-01-01T10:33:57.725Z",
-    "publikovano": "2027-01-01T10:30:01.000Z",
-    "zdroj": {
-      "nazev": "NOS Nieuws (Nizozemsko)",
-      "url": "https://nos.nl/l/2646075",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Geen nieuwjaarsduik, maar naar een clubfeest: 'Knallend het nieuwe jaar in'",
-    "shrnuti": "New Year's Marathon of The First Dance of 2027: wie tijdens oudjaarsnacht het feesten heeft overgeslagen, kan vandaag in genoeg clubs terecht om het nieuwe jaar in te luiden. En dat zijn er dit jaar in de grote steden opvallend veel. Nieuwjaarsdag valt op een vrijdag, waardoor voor velen het lange w",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-416a6b9cbdef4f75",
-    "zachyceno": "2027-01-01T11:03:22.106Z",
-    "publikovano": "2027-01-01T10:30:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ukrajina-rusko-valka-jednotka-tymur-zelenskyj.A261215_191032_zahranicni_dtt#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Berou jen na doporučení. Jednotka Tymur podniká tajné akce i hlídá Zelenského",
-    "shrnuti": "Dostat se do ukrajinské speciální formace Tymur není jen tak. Nestačí odvaha ani zkušenosti z fronty, každý zájemce potřebuje osobní doporučení. Pak ho čeká náročný výcvik. Její příslušníci mají za sebou boje o Bachmut i osvobození Hadího ostrova.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-22ebe9fbc6d5705a",
-    "zachyceno": "2027-01-01T10:33:55.619Z",
-    "publikovano": "2027-01-01T10:30:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-domov/v-cele-libereckeho-kraje-skoncil-martin-puta-ze-starostu-pro-liberecky-kraj-miri_2701010600_mkm",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "V čele Libereckého kraje skončil Martin Půta ze Starostů pro Liberecký kraj, míří do Senátu",
-    "shrnuti": "S posledním dnem roku 2026 skončil v čele Libereckého kraje Martin Půta ze Starostů pro Liberecký kraj (SLK). Od Nového roku ho nahradí stranický kolega – poslanec Jan Sviták, který chce v lednu Sněmovnu opustit. Půta uspěl v podzimních volbách do Senátu na Českolipsku, už při oznámení kandidatury u",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1d2ec52c64cfa016",
-    "zachyceno": "2027-01-01T10:33:56.137Z",
-    "publikovano": "2027-01-01T10:30:00.000Z",
-    "zdroj": {
-      "nazev": "Defence24 (Polsko)",
-      "url": "https://defence24.pl/sily-zbrojne/koniec-ery-radzieckich-zabytkow-moldawia-otrzyma-nowoczesna-obrone-powietrzna-z-europy",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Koniec ery radzieckich zabytków? Mołdawia otrzyma nowoczesną obronę powietrzną z Europy",
-    "shrnuti": "Szwedki koncern Saab podpisał umowę z Estońskim Centrum Inwestycji Obronnych na dostawę systemów obrony powietrznej krótkiego zasięgu dla Republiki Mołdawii. Wartość kontraktu to ponad 28 mln USD.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1e939115e24a0d2f",
-    "zachyceno": "2027-01-01T10:33:57.583Z",
-    "publikovano": "2027-01-01T10:30:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/nakemys/art-2000012510324.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Muut lehdet | Uusi vuosi panee miettimään, mitä voi tehdä toisin",
-    "shrnuti": "Palstalle kootaan kiinnostavia näkemyksiä muusta mediasta.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-4913f3215a1f91ae",
-    "zachyceno": "2027-01-01T11:03:21.706Z",
-    "publikovano": "2027-01-01T10:29:59.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/68438/6418965",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-DEL: Landkreis Wesermarsch: Einbruch in Wohnhaus in Berne +++ Zeugen gesucht",
-    "shrnuti": "Delmenhorst (ots) - Am Donnerstag, 31. Dezember 2026, ca. 22:37 Uhr, verschafften sich bislang unbekannte Täter gewaltsam Zutritt zu einem Einfamilienhaus in der Deichstraße in Berne. Sie entwendeten Schmuck. Die Täter flüchteten in unbekannte ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-a7175f50edbdf662",
-    "zachyceno": "2027-01-01T11:03:21.708Z",
-    "publikovano": "2027-01-01T10:29:54.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/117686/6418964",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-PDLD: Zigarettenautomat gesprengt",
-    "shrnuti": "Germersheim (ots) - In der Nacht vom 31.12.2026 auf den 01.01.2027 wurde durch bislang unbekannte Täter ein Zigarettenautomat in der Jungholzstraße in Germersheim Sondernheim aufgesprengt und die darin befindlichen Zigaretten entwendet. Zeugen, ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7ffb1939920c2704",
-    "zachyceno": "2027-01-01T10:33:57.274Z",
-    "publikovano": "2027-01-01T10:29:22.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/wypadki/art45705921-wybuch-podczas-sylwestrowego-spotkania-we-francji-ranne-23-osoby-szesc-ciezko",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Wybuch podczas sylwestrowego spotkania we Francji. Ranne 23 osoby, sześć ciężko",
-    "shrnuti": "W Montataire na północy Francji doszło do eksplozji, podczas sylwestrowego spotkania. Według wstępnego bilansu ranne zostały 23 osoby, w tym sześć ciężko. Siła wybuchu wybiła okna w pobliskich budynkach.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b782248effbad504",
-    "zachyceno": "2027-01-01T11:03:22.147Z",
-    "publikovano": "2027-01-01T10:29:00.000Z",
-    "zdroj": {
-      "nazev": "ČTK — České noviny",
-      "url": "https://www.ceskenoviny.cz/zpravy/operatori-lide-si-k-novemu-roku-prali-on-line-ubylo-telefonatu-i-sms/2921588?utm_source=rss&utm_medium=feed",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Operátoři: Lidé si k novému roku přáli on-line, ubylo telefonátů i SMS",
-    "shrnuti": "Praha - Lidé si k novému roku přáli hlavně on-line, počet vyčerpaných dat na přelomu roku meziročně vzrostl. Opět klesl počet telefonických hovorů a odeslaných SMS. Prvních 15 minut nového roku ale stále...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-26e6296d01327a06",
-    "zachyceno": "2027-01-01T10:33:57.275Z",
-    "publikovano": "2027-01-01T10:28:56.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/bezpieczenstwo/art45705911-wyciek-danych-klientow-hoteli-accor-oszusci-juz-wykorzystuja-je-do-wyludzania-pieniedzy",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Wyciek danych klientów hoteli Accor. Oszuści już wykorzystują je do wyłudzania pieniędzy",
-    "shrnuti": "Goście hoteli należących do grupy Accor padli ofiarą kradzieży danych. Wśród przejętych informacji znalazły się szczegóły rezerwacji, dane kontaktowe i zamaskowane numery kart płatniczych. Cyberprzestępcy wykorzystują już te informacje do wysyłania Polakom fałszywych wiadomości z żądaniem potwierdze",
-    "duvod": "vylouceno-tematem",
-    "kategorie": [
-      "kyber",
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0de6a324ea620597",
-    "zachyceno": "2027-01-01T11:03:21.711Z",
-    "publikovano": "2027-01-01T10:28:51.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/11187/6418963",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-MS: Münsteraner begrüßen das Jahr 2027 - Überwiegend friedliche Silvesternacht - Polizei zieht Bilanz",
-    "shrnuti": "Münster (ots) - Die Silvesterfeierlichkeiten zum Jahreswechsel 2026/2027 sind überwiegend friedlich verlaufen. Zahlreiche Münsteranerinnen und Münsteraner waren auf den Straßen unterwegs, um das neue Jahr zu begrüßen. In der Nacht war die ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-681b29eb7d2d0848",
-    "zachyceno": "2027-01-01T11:03:21.713Z",
-    "publikovano": "2027-01-01T10:28:34.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/122045/6418962",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "FW-NE: Sehr ruhiger Jahreswechsel 2026/2027 | 16 Alarmierungen in 24 Stunden",
-    "shrnuti": "Neuss (ots) - Die Feuerwehr Neuss blickt auf einen sehr ruhigen Jahreswechsel zurück. Im Zeitraum vom 31.12.2026, 07:00 Uhr, bis zum 01.01.2027, 07:00 Uhr, wurde die Feuerwehr nach bisherigem Stand insgesamt 16 Mal alarmiert. Im vergangenen Jahr ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-5b18a7ef685521d7",
-    "zachyceno": "2027-01-01T10:33:57.291Z",
-    "publikovano": "2027-01-01T10:26:53.000Z",
-    "zdroj": {
-      "nazev": "Telex (Maďarsko)",
-      "url": "https://telex.hu/belfold/2027/01/01/idojaras-hungaromet-eso-csapadek-elorejelzes",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rengeteg esővel indul az év, aztán megérkezik a hó is az ország déli részére",
-    "shrnuti": "A Mecsek magasabb részein akár 5-8 centiméternyi hó is lehet.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-de53287083ca3422",
-    "zachyceno": "2027-01-01T10:33:58.225Z",
-    "publikovano": "2027-01-01T10:26:46.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/avertismentul-lituaniei-dupa-ce-a-preluat-presedintia-ue-invazia-rusiei-e-de-fapt-un-atac-impotriva-intregii-europe-4102115",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Avertismentul Lituaniei după ce a preluat preşedinţia UE: Invazia Rusiei e de fapt un atac împotriva întregii Europe",
-    "shrnuti": "Lituania a preluat vineri, de la Irlanda, preşedinţia prin rotaţie a Consiliului Uniunii Europene, propunându-şi ca, în următoarele şase luni, să consolideze capacităţile de apărare ale Europei şi să avanseze procesul de aderare a Ucrainei la blocul comunitar, relatează dpa, potrivit Agerpres.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-a07090204ef99295",
-    "zachyceno": "2027-01-01T11:03:21.715Z",
-    "publikovano": "2027-01-01T10:26:39.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/43561/6418961",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-OF: Bilanz der Silvesternacht: Überwiegend silvestertypische Einsätze",
-    "shrnuti": "Südosthessen (ots) - (cl) Das Polizeipräsidium Südosthessen zieht eine erste Bilanz der Silvesternacht. Der weitaus überwiegende Teil der Einsatzanlässe, mit denen sich die Beamtinnen und Beamten beschäftigten, waren silvestertypische ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-225099fe7bfbff52",
-    "zachyceno": "2027-01-01T10:33:56.968Z",
-    "publikovano": "2027-01-01T10:26:24.000Z",
-    "zdroj": {
-      "nazev": "Der Standard (Rakousko)",
-      "url": "https://www.derstandard.at/story/3000000354753/rauhnaechte-warum-wir-die-tage-zwischen-den-jahren-mehr-zelebrieren-sollten?ref=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rauhnächte: Warum wir die Tage zwischen den Jahren mehr zelebrieren sollten",
-    "shrnuti": "Weniger aufs Handy schauen, mehr Zeit in der Natur verbringen und sich bewusst machen, was im Leben wichtig ist. Dafür ist jetzt die beste Gelegenheit, findet unsere Autorin",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-c266021ff90e1362",
-    "zachyceno": "2027-01-01T10:33:57.762Z",
-    "publikovano": "2027-01-01T10:26:03.000Z",
-    "zdroj": {
-      "nazev": "VRT NWS (Belgie)",
-      "url": "https://www.vrt.be/vrtnws/nl/2027/01/01/politie-brandweer-nieuwjaar-leuven-brussel-ziekenhuizen.rss.xml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Dit was oudejaarsnacht voor de hulpdiensten in Brussel en Leuven: \"Minder woelig dan vorig jaar\"",
-    "shrnuti": "Oudejaarsnacht is in Brussel aanzienlijk rustiger verlopen dan vorig jaar. Dat bevestigen de politie, de brandweer en de spoeddienst van het ziekenhuis. Ook in Leuven deden zich geen grote incidenten voor.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-08330113526bab57",
-    "zachyceno": "2027-01-01T10:33:56.966Z",
-    "publikovano": "2027-01-01T10:25:37.000Z",
-    "zdroj": {
-      "nazev": "Der Standard (Rakousko)",
-      "url": "https://www.derstandard.at/story/3000000355506/neujahrsvorsaetze-sind-verzichtbar?ref=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Neujahrsvorsätze sind verzichtbar",
-    "shrnuti": "Nur weil sich die Jahreszahl ändert, funktioniert das Gehirn nicht auf einmal anders. Darum scheitern die meisten an hehren Plänen. Statt sich Großes vorzunehmen, könnte man Gewohnheiten aufbrechen",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-19138a02ef9280d0",
-    "zachyceno": "2027-01-01T11:03:23.941Z",
-    "publikovano": "2027-01-01T10:25:26.000Z",
-    "zdroj": {
-      "nazev": "NZZ (Švýcarsko)",
-      "url": "https://www.nzz.ch/zuerich/silvester-in-zuerich-viel-feuerwerk-und-scharmuetzel-im-kreis-4-ld.10105187",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Das Zürcher Silvesterfeuerwerk ist auch von weitem gut zu sehen – doch es kommt zu Scharmützeln im Kreis 4",
-    "shrnuti": "Bei klarer Luft und im Glitzerregen begrüssen die Stadtbewohner und Touristen das Jahr 2027. Derweil setzt die Polizei in Aussersihl einen Wasserwerfer ein und verhaftet mehrere Personen.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-9eb9c343d028d7ec",
-    "zachyceno": "2027-01-01T10:33:58.538Z",
-    "publikovano": "2027-01-01T10:25:13.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/video-zeci-de-mii-de-oameni-au-sarbatorit-revelionul-in-centrul-timisoarei-artificii-lansate-de-pe-nacele-vunk-inainte-de-miezul-noptii-si-germanii-de-la-fun-factory-dupa-intrarea-in-noul-an.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "VIDEO | Zeci de mii de oameni au sărbătorit Revelionul în centrul Timișoarei. Artificii lansate de pe nacele, Vunk înainte de miezul nopții și germanii de la Fun Factory după intrarea în noul an",
-    "shrnuti": "Centrul Timișoarei a fost mai aglomerat ca niciodată în noaptea de Revelion. Zeci de mii de oameni, timișoreni de toate vârstele, turiști, în special din Serbia vecină, dar și muncitori asiatici, au umplut Piața Victoriei și zona Târgului de Crăciun. Mulți au ales să petreacă în stradă, fără să chel",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-5cd75ce2bd54c823",
-    "zachyceno": "2027-01-01T11:03:21.717Z",
-    "publikovano": "2027-01-01T10:24:20.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/13248/6418960",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-D: Jahreswechsel in der Landeshauptstadt - Vorläufige Bilanz der Polizei zu Silvester 2026/2027 - Hohes Einsatzaufkommen - Bislang keine schweren Straftaten bekannt - Einsatzstrategie geht auf",
-    "shrnuti": "Düsseldorf (ots) - Die Düsseldorfer Polizei zieht nach der Silvesternacht in der Landeshauptstadt eine erste Bilanz. Mehrere Hundert Beamtinnen und Beamte waren während des Jahreswechsels 2026/2027 im Düsseldorfer Stadtgebiet im Einsatz und ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-4eedf582a35109b7",
-    "zachyceno": "2027-01-01T11:03:21.720Z",
-    "publikovano": "2027-01-01T10:23:05.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/65857/6418959",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-VIE: Kreis Viersen: Silvesterbilanz",
-    "shrnuti": "Kreis Viersen (ots) - Die Polizei im Kreis Viersen hat in der Silvesternacht zwischen 18 Uhr am Abend und 6 Uhr am Neujahrsmorgen 143 Einsätze gefahren. Rund 50 davon hatten einen direkten Bezug zu Silvester. Mit Blick auf die Auswirkungen, auf ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-cce99ffda4a1192c",
-    "zachyceno": "2027-01-01T11:03:21.722Z",
-    "publikovano": "2027-01-01T10:22:38.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/43735/6418958",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-RZ: Vorläufige Bilanz zum Jahreswechsel 2026/2027 - Einsatzgeschehen in der Polizeidirektion Ratzeburg",
-    "shrnuti": "Ratzeburg (ots) - 01.01.2027 | Polizeidirektion Ratzeburg Der Jahreswechsel verlief in der Polizeidirektion Ratzeburg erwartungsgemäß einsatzreich. Zwischen 06.00 Uhr am Silvestertag und 6.00 Uhr am Neujahrsmorgen mussten Polizeibeamte zu 91 ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f49062e0acf21da4",
-    "zachyceno": "2027-01-01T11:03:21.724Z",
-    "publikovano": "2027-01-01T10:22:33.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/126725/6418957",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "LPI-SHL: Fahrzeugbrand in der Silversternacht",
-    "shrnuti": "Suhl (ots) - In der Nacht zum 1. Januar 2027 kam es gegen 01:00 Uhr in der Dr.-Salvador-Allende-Straße zu einem Fahrzeugbrand. Eine aufmerksame Bürgerin hatte das in Brand geratene Fahrzeug bemerkt und den Notruf verständigt. Bei dem Pkw handelte ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-faddc94d0068c88f",
-    "zachyceno": "2027-01-01T10:33:58.227Z",
-    "publikovano": "2027-01-01T10:22:17.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/externe/zeci-de-morti-si-zeci-de-disparuti-in-urma-unei-avalanse-din-kashmir-care-a-ingropat-un-sat-4102111",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zeci de morți și zeci de dispăruți în urma unei avalanșe din Kashmir, care a îngropat un sat",
-    "shrnuti": "Operațiunile de salvare au intrat în a doua zi după ce o avalanșă de proporții a lovit un sat izolat din Kashmirul administrat de India, provocând moartea a peste 30 de persoane și dispariția a zeci de alte persoane, a declarat armata indiană. Se preconizează că numărul victimelor va crește - un min",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-63051a43b4216241",
-    "zachyceno": "2027-01-01T11:03:24.832Z",
-    "publikovano": "2027-01-01T10:22:10.000Z",
-    "zdroj": {
-      "nazev": "NRK (Norsko)",
-      "url": "https://www.nrk.no/artikkel/nyttarsbarnet-fodt-klokken-0001-1537370",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Nyttårsbarnet født klokken 00.01",
-    "shrnuti": "Årets første verdensborger kom til verden på St. Olavs i Trondheim med minst mulig margin.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7ae3dc5e74fbab8d",
-    "zachyceno": "2027-01-01T14:03:42.314Z",
-    "publikovano": "2027-01-01T10:22:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/politiikka/art-2000012494358.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Uudenvuodenpuhe | Stubb: Suurin uhkamme on Venäjä",
-    "shrnuti": "Tasavallan presidentti painotti uudenvuodenpuheessaan, että Suomen menestyminen tulevaisuudessa on omissa käsissämme.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-de948b612b898600",
-    "zachyceno": "2027-01-01T11:03:21.726Z",
-    "publikovano": "2027-01-01T10:20:43.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/69788/6418956",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "FW-EN: Feuerwehr mit 85 Einsatzkräften in der Silvesternacht im Einsatz",
-    "shrnuti": "Sprockhövel (ots) - In der Silvesternacht rückte die Feuerwehr Sprockhövel zu diversen Einsätzen aus. In Summe waren bei diesem Jahreswechsel 85 ehrenamtliche Feuerwehrkräfte eingesetzt. Den Beginn machte eine Meldung um 18:24 Uhr in der ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6035e880082baab0",
-    "zachyceno": "2027-01-01T11:03:21.729Z",
-    "publikovano": "2027-01-01T10:20:20.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/65841/6418955",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-EU: Vorläufige Bilanz zum Jahreswechsel",
-    "shrnuti": "Kreis Euskirchen (ots) - Im gesamten Kreisgebiet registrierte die Kreispolizeibehörde Euskirchen im Zeitraum von Silvesterabend (31. Dezember, 18 Uhr) bis zum Neujahrsmorgen (1. Januar, 6 Uhr) nach derzeitigem Stand insgesamt 38 Einsätze mit ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-668fbb21d40a38f8",
-    "zachyceno": "2027-01-01T10:33:55.707Z",
-    "publikovano": "2027-01-01T10:20:15.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/krimi-dve-patnactilete-divky-v-plzni-v-noci-spolecne-skocily-z-mostu-40616354",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Dvě patnáctileté dívky v noci společně skočily z mostu v Plzni",
-    "shrnuti": "Plzeňští policisté vyšetřují od čtvrteční noci pokus o sebevraždu dvou patnáctiletých dívek. Skočily společně z mostu Milénia přes řeku Radbuzu. Jedna dopadla do vody a druhá na břeh. Obě pád z asi 10 metrů přežily a skončily v nemocnici.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-804779a9f4a9ca1e",
-    "zachyceno": "2027-01-01T11:03:21.731Z",
-    "publikovano": "2027-01-01T10:19:42.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/156944/6418954",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "FW Moers: Silvesterbilanz der Feuerwehr Moers / Zimmerbrand mit Menschenrettung",
-    "shrnuti": "Moers (ots) - Die Feuerwehr Moers wurde ab dem Silvesterabend zu insgesamt 15 Brand- und Hilfeleistungseinsätzen alarmiert. Meist infolge eines unsachgemäßen Umgangs mit Feuerwerkskörpern mussten brennende Mülltonnen, Sträucher und Hecken ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-162dc414b027de0c",
-    "zachyceno": "2027-01-01T14:03:41.817Z",
-    "publikovano": "2027-01-01T10:19:17.000Z",
-    "zdroj": {
-      "nazev": "NZZ (Švýcarsko)",
-      "url": "https://www.nzz.ch/zuerich/zwei-deutsche-nach-angriff-am-bahnhof-oberglatt-verhaftet-ld.10096637",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "MELDUNGEN POLIZEI - Zwei Deutsche nach Angriff am Bahnhof Oberglatt verhaftet",
-    "shrnuti": "Die neusten Polizeimeldungen aus der Schweiz.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-5a1ca2eb1394819f",
-    "zachyceno": "2027-01-01T13:03:25.341Z",
-    "publikovano": "2027-01-01T10:19:17.000Z",
-    "zdroj": {
-      "nazev": "NZZ (Švýcarsko)",
-      "url": "https://www.nzz.ch/zuerich/unruhige-silvesternacht-in-zuerich-ld.10096637",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "MELDUNGEN POLIZEI - Zwei Deutsche nach Angriff am Bahnhof Oberglatt verhaftet",
-    "shrnuti": "Die neusten Polizeimeldungen aus der Schweiz.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-60ffbd25b376e4d8",
-    "zachyceno": "2027-01-01T11:03:21.733Z",
-    "publikovano": "2027-01-01T10:19:17.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/116243/6418953",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "FW-Erkrath: Silvesterbilanz der Feuerwehr Erkrath zum Jahreswechsel 2026/2027",
-    "shrnuti": "Erkrath (ots) - Die Feuerwehr Erkrath zieht in diesem Jahr eine positive Bilanz zum Einsatzgeschehen in der Silvesternacht. Insgesamt war der Rettungsdienst zu 31 Einsatzstellen unterwegs. Glücklicherweise hatte davon kein Einsatz einen ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
