@@ -1888,6 +1888,41 @@
     }
   },
   {
+    "id": "k-6423ce996a2b2666",
+    "zachyceno": "2027-01-01T15:33:34.293Z",
+    "publikovano": "2027-01-01T15:08:17.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/zahranicni-evropa-nekolik-zemskych-snemu-v-nemecku-mozna-zasahl-kyberneticky-utok-40616382",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Několik zemských sněmů v Německu možná zasáhl kybernetický útok",
+    "titulekPuvodni": "Několik zemských sněmů v Německu možná zasáhl kybernetický útok",
+    "shrnuti": "Několik zemských sněmů v Německu možná zasáhl kybernetický útok na společnost Glomas, která jim poskytuje služby. Zemský parlament v Braniborsku podle tiskové agentury DPA kvůli podezření na útok preventivně odpojil část svých internetových služeb. Problém se možná týká i zemského parlamentu v Berlí",
+    "kodZeme": "DE",
+    "zeme": "Německo",
+    "kategorie": [
+      "kyber",
+      "hybridni"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "kyberneticky utok",
+      "utok na",
+      "kybernetick"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Několik zemských sněmů v Německu možná zasáhl kybernetický útok - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nNěkolik zemských sněmů v Německu možná zasáhl kybernetický útok\nČTK\n1:32\nChcete-li článek poslouchat, přihlaste se\neBook\nSdílet\nDnes 1. 1., 16:08\nNěkolik zemských sněmů v Německu možná zasáhl kybernetický útok na společnost Glomas, která jim poskytuje služby. Zemský parlament v Braniborsku podle tiskové agentury DPA kvůli podezření na útok preventivně odpojil část svých internetových služeb. Problém se možná týká i zemského parlamentu v Berlíně.\nFoto: Kacper Pempel, Reuters\nIlustrační foto\nČlánek\nFirma Glomas podle interního e-mailu správy braniborského parlamentu všem zákazníkům naléhavě doporučila, aby své aplikace odpojili od sítě. Zemský sněm proto dočasně vypnul databázi parlamentních dokumentů, například zákonů a interpelací, a také svou knihovnu a registr lobbistů. Většina jeho internetových služeb dál funguje a neodkladné návrhy mohou poslanci posílat e-mailem. Nic zatím podle sněmu nenasvědčuje tomu, že by útok mířil přímo na něj nebo že by unikla data.\nReklama\nFirma Glomas z Balingenu v Bádensku-Württembersku dodává systém pro správu parlamentních…",
+      "stazeno": "2027-01-01T15:33:37.148Z",
+      "stav": 200
+    }
+  },
+  {
     "id": "k-bca69fc8f29647cb",
     "zachyceno": "2027-01-01T15:03:41.475Z",
     "publikovano": "2027-01-01T14:46:35.000Z",
@@ -10292,38 +10327,6 @@
     "vyrez": {
       "text": "Putin expresses 'firm solidarity' with Cuba after US strikes on Havana | Euronews\nAdvertisement\nBy&nbsp Rafael Salido\nPublished on\n29 December 2026 - 18:31 GMT+1\nShare\nFacebook\nTwitter\nFlipboard\nSend\nReddit\nLinkedin\nMessenger\nTelegram\nVK\nBluesky\nThreads\nWhatsapp\nMaria Zakharova, a spokesperson for Russia's foreign ministry, has described the attack on Havana as an \"unprovoked act of aggression.\"\nRussian President Vladimir Putin on Tuesday expressed his \"firm solidarity\" with Cuba following US strikes on Havana, Moscow said.\nADVERTISEMENT\nADVERTISEMENT\nPutin made the comments in a call with Cuban President Miguel Díaz-Canel Bermúdez, according to the Kremlin.\n\"The Russian Side gave a principled assessment of the US military action against a sovereign and independent UN Member State in violation of the fundamental principles and norms of international law and expressed firm solidarity with the Government and friendly people of Cuba,\" the Russian foreign ministry said in a statement posted on Telegram.\nIt said the pair also discussed ways to \"further strengthen bilateral cooperation between Moscow and Havana\" across a range of areas.\nSpeaking to Russia's Tass state news agency, Maria…",
       "stazeno": "2026-12-29T17:33:23.265Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-0a84dba54a49f7de",
-    "zachyceno": "2026-12-29T17:33:19.615Z",
-    "publikovano": "2026-12-29T17:21:43.000Z",
-    "zdroj": {
-      "nazev": "Deník N",
-      "url": "https://denikn.cz/2535705/hackerum-staci-najit-jednu-diru-v-plote-zatimco-ai-pracuje-muzou-si-zajit-treba-na-kafe-rika-kyberexpert/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Hackerům stačí najít jednu díru v plotě. Zatímco AI pracuje, můžou si zajít třeba na kafe, říká kyberexpert",
-    "titulekPuvodni": "Hackerům stačí najít jednu díru v plotě. Zatímco AI pracuje, můžou si zajít třeba na kafe, říká kyberexpert",
-    "shrnuti": "České banky a další instituce čelí sérii kyberútoků. Klientům některých z nich zmizely miliony korun. Odborník na kyberbezpečnost Michal Špaček v rozhovoru popisuje, zda za incidenty vidí koordinovanou operaci a jakou roli v nich mohla sehrát umělá inteligence.",
-    "kodZeme": "CZ",
-    "zeme": "Česko",
-    "kategorie": [
-      "kyber"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "kyberutok"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Hackerům stačí najít jednu díru v plotě. Zatímco AI pracuje, můžou si zajít třeba na kafe, říká kyberexpert &mdash; Deník N\nStrach o peníze není na místě, říká odborník na kyberbezpečnost Michal Špaček. Foto: Archiv Michala Špačka\nČeské banky a další instituce čelí sérii kyberútoků. Klientům některých z nich zmizely miliony korun. Odborník na kyberbezpečnost Michal Špaček v rozhovoru popisuje, zda za incidenty vidí koordinovanou operaci a jakou roli v nich mohla sehrát umělá inteligence.\nVíce o poslechu Deníku N\nPřidat Deník N mezi oblíbené zdroje\nNa co se v rozhovoru také ptáme:\nMají se klienti napadených bank bát o své peníze?\nV čem mají „obránci“ složitější postavení než kyberútočníci?\nJsou aktuální útoky na finanční instituce nebo aplikace ministerstva vnitra koordinované?\nO co hackerům jde?\nProč bude útoků dramaticky přibývat a jakou roli v nich hraje umělá inteligence?\nČeské banky a další instituce v posledních dnech čelí sérii kybernetických incidentů. Mají se klienti bát o peníze?\nBanky se řídí zákony a mají povinnost peníze pojišťovat, takže bát se o ně není třeba. Pokud je lidé budou mít pod polštářem, také jim mohou zmizet. Může se k vám někdo vloupat nebo něco…",
-      "stazeno": "2026-12-29T17:33:23.292Z",
       "stav": 200
     }
   }
