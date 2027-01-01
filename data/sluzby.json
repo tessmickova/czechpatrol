@@ -1,5 +1,5 @@
 {
-  "aktualizovano": "2027-01-01T07:33:35.206Z",
+  "aktualizovano": "2027-01-01T08:03:57.601Z",
   "stavy": [
     {
       "klic": "cloudflare",
@@ -18,22 +18,16 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2027-01-01T07:33:35.206Z",
+      "zkontrolovano": "2027-01-01T08:03:57.601Z",
       "chyba": null
     },
     {
       "klic": "zoom",
       "stav": "provoz",
       "popis": "All Systems Operational",
-      "incidenty": [
-        {
-          "nazev": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
-          "odkaz": "https://stspg.io/2gy7bfrhxx48",
-          "aktualizovano": "2026-12-31T23:21:43.091-08:00"
-        }
-      ],
+      "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2027-01-01T07:33:35.206Z",
+      "zkontrolovano": "2027-01-01T08:03:57.601Z",
       "chyba": null
     },
     {
@@ -42,7 +36,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2027-01-01T07:33:35.206Z",
+      "zkontrolovano": "2027-01-01T08:03:57.601Z",
       "chyba": null
     }
   ]
