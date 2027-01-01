@@ -1,5 +1,5 @@
 {
-  "kdy": "2027-01-01T01:31:21.346Z",
+  "kdy": "2027-01-01T02:01:38.629Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -126,10 +126,11 @@
     },
     {
       "klic": "hzs",
-      "ok": true,
-      "stav": 200,
+      "ok": false,
+      "stav": null,
       "pocetPolozek": 0,
-      "vysledek": "ok"
+      "chyba": "fetch failed",
+      "vysledek": "chyba"
     },
     {
       "klic": "dopravni-info",
