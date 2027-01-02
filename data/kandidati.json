@@ -1967,6 +1967,43 @@
     }
   },
   {
+    "id": "k-d34ef519d7fe683c",
+    "zachyceno": "2027-01-02T07:33:22.197Z",
+    "publikovano": "2027-01-02T07:15:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zpravy-svet/online-novorocni-primeri-mezi-ruskem-a-ukrajinou-skonciloukrajina-v-noci-hlasila_2701020815_cen",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "ONLINE: Novoroční příměří mezi Ruskem a Ukrajinou skončilo.Ukrajina v noci hlásila ruský útok na Sumy",
+    "titulekPuvodni": "ONLINE: Novoroční příměří mezi Ruskem a Ukrajinou skončilo.Ukrajina v noci hlásila ruský útok na Sumy",
+    "shrnuti": "Novoroční příměří mezi Ruskem a Ukrajinou skončilo. Obě země se obvinily z jeho porušování. Podle Kyjeva během dvoudenního klidu zbraní zahynulo při ruských útocích 16 civilistů na různých místech země.",
+    "kodZeme": "UA",
+    "zeme": "Ukrajina",
+    "kategorie": [
+      "hybridni",
+      "zpravodajske",
+      "rusko"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "utok na",
+      "obvin+rusk",
+      "rusk"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "",
+      "stazeno": "2027-01-02T07:33:26.662Z",
+      "stav": 403,
+      "chyba": "HTTP 403"
+    }
+  },
+  {
     "id": "k-8c9ceed661831e6d",
     "zachyceno": "2027-01-02T07:03:20.770Z",
     "publikovano": "2027-01-02T06:44:54.000Z",
@@ -10285,40 +10322,6 @@
     "vyrez": {
       "text": "Client Challenge\nA required part of this site couldn’t load. This may be due to a browser\nextension, network issues, or browser settings. Please check your\nconnection, disable any ad blockers, or try using a different browser.",
       "stazeno": "2026-12-30T08:03:57.393Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-b575f1bd83195076",
-    "zachyceno": "2026-12-30T07:33:38.330Z",
-    "publikovano": "2026-12-30T07:10:06.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/xnaLR8B/rusky-utok-sposobil-v-kryvom-rihu-uplny-blackout-pod-zemou-uviazlo-223-banikov/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ruský útok spôsobil v Kryvom Rihu úplný blackout, pod zemou uviazlo 223 baníkov",
-    "titulekPuvodni": "Ruský útok spôsobil v Kryvom Rihu úplný blackout, pod zemou uviazlo 223 baníkov",
-    "shrnuti": "Len niekoľko hodín pred začiatkom 48-hodinového novoročného prímeria zaútočilo Rusko na ukrajinskú energetickú infraštruktúru. Úplný výpadok elektriny paralyzoval verejnú dopravu v Kryvom Rihu, uväznil stovky baníkov v baniach a spôsobil systémovú poruchu aj v ďalších regiónoch krajiny.",
-    "kodZeme": "UA",
-    "zeme": "Ukrajina",
-    "kategorie": [
-      "infrastruktura",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "blackout",
-      "rusk"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Ruský útok spôsobil v Kryvom Rihu úplný blackout, pod zemou uviazlo 223 baníkov | Aktuality.sk\nAktuality\nŠport\nDiva\nNajmama\nŽivé\nRecepty\nDobrú chuť\nSlovník\n8 °C -\nBratislava\nstreda 30. 12.\n30. 12.\nDávid\nSprávy dnes 30. Dec 2026 o 08:10\n2 min. čítania\nPridať do Google\nRuský útok spôsobil v Kryvom Rihu úplný blackout, pod zemou uviazlo 223 baníkov\n1 fotka v galérii\nRuský dron - ilustračné foto Zdroj: REUTERS/Gleb Garanich\nTASR\nAktuality.sk\nUložiť článok\nLen niekoľko hodín pred začiatkom 48-hodinového novoročného prímeria zaútočilo Rusko na ukrajinskú energetickú infraštruktúru. Úplný výpadok elektriny paralyzoval verejnú dopravu v Kryvom Rihu, uväznil stovky baníkov v baniach a spôsobil systémovú poruchu aj v ďalších regiónoch krajiny.\nRuský útok na mesto Kryvyj Rih v strednej časti Ukrajiny mal za následok rozsiahly výpadok elektriny, v ktorého dôsledku pod zemou uviazlo 223 baníkov. V stredu to oznámil šéf vojenskej správy Dnepropetrovskej oblasti Oleksandr Vilkul, podľa ktorého banskí záchranári už pracujú na ich vyslobodení.\nRuský útok na Kryvyj Rih spôsobil masívny výpadok elektriny a uväznil stovky baníkov pod zemou.\nÚtoky na energetickú infraštruktúru vyvolali celkový…",
-      "stazeno": "2026-12-30T07:33:41.084Z",
       "stav": 200
     }
   }
