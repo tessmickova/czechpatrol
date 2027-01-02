@@ -1858,20 +1858,20 @@
     }
   },
   {
-    "id": "k-c09b43cb30b75710",
-    "zachyceno": "2026-12-12T22:02:52.789Z",
-    "publikovano": "2026-12-12T16:38:00.000Z",
+    "id": "k-efbc9c4662115022",
+    "zachyceno": "2027-01-02T17:03:13.374Z",
+    "publikovano": null,
     "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/spoleczenstwo/art45628181-podniesiono-gotowosc-systemu-obrony-powietrznej-dwa-alerty-dla-lubelszczyzny",
-      "typ": "media",
+      "nazev": "AGERPRES (státní agentura Rumunska)",
+      "url": "https://agerpres.ro/english/2027/01/02/formin-neculaescu-congratulates-french-troops-for-shooting-down-drone-that-violated-romanian-airspac--1627038",
+      "typ": "wire",
       "primarni": false
     },
-    "titulek": "„Podniesiono gotowość Systemu Obrony Powietrznej”. Dwa alerty dla Lubelszczyzny",
-    "titulekPuvodni": "„Podniesiono gotowość Systemu Obrony Powietrznej”. Dwa alerty dla Lubelszczyzny",
-    "shrnuti": "Dowództwo Operacyjne Rodzajów Sił Zbrojnych poinformowało w sobotę wieczorem, że podczas kolejnej tego dnia fali uderzeń Rosji na cele w Ukrainie nie zaobserwowano naruszenia polskiej przestrzeni powietrznej. Wojsko podało, że najbliższe uderzenie miało miejsce ok. 15 km od naszej granicy na wysokoś",
-    "kodZeme": "PL",
-    "zeme": "Polsko",
+    "titulek": "ForMin Neculaescu congratulates French troops for shooting down drone that violated Romanian airspace",
+    "titulekPuvodni": "ForMin Neculaescu congratulates French troops for shooting down drone that violated Romanian airspace",
+    "shrnuti": "",
+    "kodZeme": "FR",
+    "zeme": "Francie",
     "kategorie": [
       "drony"
     ],
@@ -1879,17 +1879,50 @@
     "klasifikace": "pravidla",
     "zeSite": null,
     "shody": [
-      "narusz+przestrzeni powietrzn"
+      "violat+airspace",
+      "dron",
+      "drone",
+      "airspace"
     ],
-    "naliehave": {
-      "druh": "vzdusny-prostor-nato",
-      "stupen": 2,
-      "proc": "narusz+przestrzeni powietrzn"
-    },
+    "naliehave": null,
     "stav": "ceka",
     "vyrez": {
-      "text": "Alert RCB dla Lubelszczyzny. „Podniesiono gotowość Systemu Obrony Powietrznej” - rp.pl\nReklama\nWydarzenia\nKraj\nSpołeczeństwo\n„Podniesiono gotowość Systemu Obrony Powietrznej”. Dwa alerty dla Lubelszczyzny\nDowództwo Operacyjne Rodzajów Sił Zbrojnych poinformowało w sobotę wieczorem, że podczas kolejnej tego dnia fali uderzeń Rosji na cele w Ukrainie nie zaobserwowano naruszenia polskiej przestrzeni powietrznej. Wojsko podało, że najbliższe uderzenie miało miejsce ok. 15 km od naszej granicy na wysokości przejścia w Dorohusku.\nAktualizacja:\n12.12.2026 22:47\nPublikacja:\n12.12.2026 17:38\nUstaw „Rzeczpospolitą” jako swoje ulubione źródło informacji w Google\nAlert RCB to system SMS-owego powiadamiania ludności o zagrożeniach i sytuacjach nadzwyczajnych.\nFoto: shutterstock.com\nReklama\nReklama\nReklama\nmat\nAlert rozesłano w sobotę po godzinie 17. W treści alertu przekazano: „UWAGA! Rosyjski atak powietrzny na Ukrainie. Sytuacja jest monitorowana. Podniesiono gotowość Systemu Obrony Powietrznej RP. Oczekuj dalszych komunikatów”.\nReklama\nReklama\nAlert otrzymali odbiorcy na terenie następujących powiatów województwa lubelskiego: włodawskiego, łęczyńskiego, świdnickiego, chełmskiego,…",
-      "stazeno": "2026-12-12T22:02:55.016Z",
+      "text": "ForMin Neculaescu congratulates French troops for shooting down drone that violated Romanian airspace - AGERPRES\nAgerpres – National News Agency: Current news with reliable information for a well-informed society.\nHome\nPaid news feed\nFoto Agerpres\nPress Monitoring\nBucharest\nPiaţa Presei Libere nr. 1, sector 1\nPhone: +4 021.2076.110\noffice@agerpres.ro\nForMin Neculaescu congratulates French troops for shooting down drone that violated Romanian airspace\nCategory: English\nDate: 2027-01-02 18:33:38\nFoto: Grigore POPESCU / AGERPRES Photo\nMinister of Foreign Affairs Dan Neculaescu congratulated the French troops deployed in Romania who shot down, using a Mistral system, a drone that violated Romanian airspace in Tulcea County, stressing that efforts to strengthen NATO's Eastern Flank will continue. \r\n\r\n'At a time when tensions are rising in several regions of the world, we remain just as vigilant here, along Romania's borders and in the Black Sea region. I congratulate the French troops deployed in Romania on today's intervention, in which they shot down, using a Mistral system, a drone that violated Romanian airspace in the area of Plauru, Tulcea County. Once again, we can see how much…",
+      "stazeno": "2027-01-02T17:03:15.530Z",
+      "stav": 200
+    }
+  },
+  {
+    "id": "k-f9ce1b7e4e9c9f13",
+    "zachyceno": "2027-01-02T17:03:14.992Z",
+    "publikovano": "2027-01-02T16:25:31.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/cultura/2027/01/02/news/ardone_presepe_quarta_il_bambino_nato_sotto_le_bombe_usa_a_cuba-425841963/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nel nuovo presepe un posto anche per Jesùs il bambino nato a Cuba sotto le bombe Usa",
+    "titulekPuvodni": "Nel nuovo presepe un posto anche per Jesùs il bambino nato a Cuba sotto le bombe Usa",
+    "shrnuti": "La quarta puntata della serie ci porta nella capanna di Betlemme dove quest’anno si dovrà fare spazio ai troppi innocenti vittime delle guerre in giro per il mondo. Da Gaza al Myanmar fino al Sudan",
+    "kodZeme": "CU",
+    "zeme": "Kuba",
+    "kategorie": [
+      "sabotaz",
+      "nato"
+    ],
+    "druhOdhad": "neurceno",
+    "klasifikace": "pravidla",
+    "zeSite": null,
+    "shody": [
+      "bomb",
+      "nato"
+    ],
+    "naliehave": null,
+    "stav": "ceka",
+    "vyrez": {
+      "text": "Nel nuovo presepe un posto anche per Jesùs il bambino nato a Cuba sotto le bombe Usa - la Repubblica\n\r\n\r\n\r\nPromo 2027\nOfferta 2x1\nScarica l'app\nMenu\nRicerca\nNotifiche\nPromo 2027\nOfferta 2x1\nPromo 2027\nOfferta 2x1\nEdicola\nRedazione\nScriveteci\nCultura\n02 Gennaio 2027 alle 17:25\n3 minuti di lettura\nAbbonati per leggere anche\nLeggi i commenti\nRubriche\nPassaparola\ndi Silvana Mazzocchi\nChiude Passaparola, il saluto di Silvana Mazzocchi ai lettori\nVedi tutte",
+      "stazeno": "2027-01-02T17:03:15.723Z",
       "stav": 200
     }
   },
@@ -10268,40 +10301,6 @@
     "vyrez": {
       "text": "Konec sporu. Pozemky bývalých jatek ve Znojmě jsou opět v rukou města - Novinky\nZobrazení snímku 1 z 0\nzáhlaví\nHlavní obsah\nKonec sporu. Pozemky bývalých jatek ve Znojmě jsou opět v rukou města\nHana Černohorská\neBook\nSdílet\nDnes 30. 12., 12:58 Znojmo\nVíce než pět let trval soudní spor o pozemky v areálu bývalých jatek na ulici Průmyslová ve Znojmě. Krajský soud v Brně nyní potvrdil, že vlastníkem pozemků je město a jeho odstoupení od kupní smlouvy se společností K-Produkt Holding v roce 2021 bylo oprávněné. Jak radnice se znovunabytým pozemkem naloží, není ještě jasné.\nFoto: Archiv Znojemská beseda\nZnojmo získalo zpět lukrativní pozemky bývalých jatek.\nČlánek\nAreál bývalých jatek prodalo Znojmo v roce 2014. Nový majitel měl chátrající lokalitu oživit a vytvořit tady nová pracovní místa. „Investor měl i díky vstřícnosti města celkem sedm let na to, aby své závazky splnil. Přesto se tak nestalo,“ řekl místostarosta města Znojma Jakub Malačka (Naše Znojmo), který v době odstoupení od smlouvy zastával funkci starosty.\nReklama\nMěsto prodalo firmě pozemek výhodně, a to za 40 procent odhadní ceny. „Bylo to v rámci podpory zaměstnanosti s tím, že tam vznikne výrobní hala a pracovní místa.…",
       "stazeno": "2026-12-30T12:03:22.799Z",
-      "stav": 200
-    }
-  },
-  {
-    "id": "k-d43d04d3059cbcd3",
-    "zachyceno": "2027-01-02T16:33:38.895Z",
-    "publikovano": "2026-12-29T15:53:32.000Z",
-    "zdroj": {
-      "nazev": "The Moscow Times",
-      "url": "https://www.themoscowtimes.com/2026/12/29/putin-voices-solidarity-with-cuba-in-call-with-president-diaz-canel-a812637",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Putin Voices Solidarity With Cuba in Call With President Díaz-Canel",
-    "titulekPuvodni": "Putin Voices Solidarity With Cuba in Call With President Díaz-Canel",
-    "shrnuti": "The president conveyed Russia’s “principled assessment” that the U.S. attack on Cuba this week represented a violation of international law.",
-    "kodZeme": "CU",
-    "zeme": "Kuba",
-    "kategorie": [
-      "hybridni",
-      "rusko"
-    ],
-    "druhOdhad": "neurceno",
-    "klasifikace": "pravidla",
-    "zeSite": null,
-    "shody": [
-      "attack on",
-      "russia"
-    ],
-    "naliehave": null,
-    "stav": "ceka",
-    "vyrez": {
-      "text": "Putin Voices Solidarity With Cuba in Call With President Díaz-Canel — The Moscow Times Skip to main content\nVladimir Putin.\nkremlin.ru\nRussian President Vladimir Putin expressed solidarity with the Cuban government and its people in a phone call with its president Miguel Díaz-Canel, the Kremlin said Tuesday.\nMoscow has condemned U.S. strikes on a Havana naval shipyard on Monday as an “illegal” and “unprovoked” act of aggression. Kremlin spokesman Dmitry Peskov said earlier Tuesday that U.S. President Donald Trump had not notified Putin ahead of the airstrike, which injured at least one person, according to Cuban officials.\n“[Putin] expressed firm solidarity with the government and friendly people of Cuba,\" the Kremlin said in a statement following the Russian leader’s call with Díaz-Canel.\nIt noted that Putin conveyed Russia’s “principled assessment” that the U.S. attack represented a violation of international law.\nTrump said the strike destroyed drones and other weaponry as the White House accused Cuba of building, assembling and testing attack drones that posed a direct and immediate threat to the United States. Experts have cast doubt on that assessment, suggesting that the…",
-      "stazeno": "2027-01-02T16:33:38.952Z",
       "stav": 200
     }
   }
