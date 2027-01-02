@@ -1,16 +1,11 @@
 {
-  "aktualizovano": "2027-01-01T23:31:52.589Z",
+  "aktualizovano": "2027-01-02T00:04:01.912Z",
   "stavy": [
     {
       "klic": "cloudflare",
       "stav": "omezeni",
       "popis": "Partially Degraded Service",
       "incidenty": [
-        {
-          "nazev": "Elevated R2 Latency",
-          "odkaz": "https://www.cloudflarestatus.com/incidents/j3evxpmhjttq",
-          "aktualizovano": "2027-01-01T20:36:00.228Z"
-        },
         {
           "nazev": "Incorrect geo location for some Cloudflare WARP users",
           "odkaz": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
@@ -23,7 +18,7 @@
         "Arica, Chile - (ARI)",
         "Annaba, Algeria - (AAE)"
       ],
-      "zkontrolovano": "2027-01-01T23:31:52.589Z",
+      "zkontrolovano": "2027-01-02T00:04:01.912Z",
       "chyba": null
     },
     {
@@ -32,7 +27,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2027-01-01T23:31:52.589Z",
+      "zkontrolovano": "2027-01-02T00:04:01.912Z",
       "chyba": null
     },
     {
@@ -41,7 +36,7 @@
       "popis": "All Systems Operational",
       "incidenty": [],
       "postizene": [],
-      "zkontrolovano": "2027-01-01T23:31:52.589Z",
+      "zkontrolovano": "2027-01-02T00:04:01.912Z",
       "chyba": null
     }
   ]
