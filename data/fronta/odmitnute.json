@@ -1,5 +1,465 @@
 [
   {
+    "id": "k-73d0563dccb45f43",
+    "zachyceno": "2027-01-02T11:33:41.699Z",
+    "publikovano": null,
+    "zdroj": {
+      "nazev": "CERT-EU — hrozby pro instituce EU",
+      "url": "https://cert.europa.eu/publications/threat-intelligence/cyber-threat-intelligence-framework/",
+      "typ": "primary",
+      "primarni": true
+    },
+    "titulek": "Cyber Threat Intelligence Framework",
+    "shrnuti": "Cyber Threat Intelligence Framework",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "kyber"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d34d09cbbd7ff523",
+    "zachyceno": "2027-01-02T11:33:41.698Z",
+    "publikovano": null,
+    "zdroj": {
+      "nazev": "CERT-EU — hrozby pro instituce EU",
+      "url": "https://cert.europa.eu/publications/threat-intelligence/tlr2025/",
+      "typ": "primary",
+      "primarni": true
+    },
+    "titulek": "Threat Landscape Report 2025 - A Year In Review",
+    "shrnuti": "CERT-EU Cyber Threat Landscape Report for 2025 - Year Review",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "kyber"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-fde9a1c9cd1a44f2",
+    "zachyceno": "2027-01-02T11:33:41.696Z",
+    "publikovano": null,
+    "zdroj": {
+      "nazev": "CERT-EU — hrozby pro instituce EU",
+      "url": "https://cert.europa.eu/publications/threat-intelligence/cb26-05/",
+      "typ": "primary",
+      "primarni": true
+    },
+    "titulek": "Cyber Brief 26-05 - April 2026",
+    "shrnuti": "Cyber Briefs are monthly executive reports that aim to present an overview of the most relevant developments in cyber security, based exclusively on open sources, with a view to inform political leadership and senior management in its constituency. Additional information on any item in this Brief ca",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "kyber"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-81c15c3fb14e4285",
+    "zachyceno": "2027-01-02T11:33:43.615Z",
+    "publikovano": "2027-01-02T11:33:04.000Z",
+    "zdroj": {
+      "nazev": "NOS Nieuws (Nizozemsko)",
+      "url": "https://nos.nl/l/2646167",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Vakbonden willen cao-afspraken maken over AI, werkgevers zijn voorzichtig",
+    "shrnuti": "Minder startersbanen, ontslagrondes en vaker met de computer werken; kunstmatige intelligentie (AI) krijgt in verschillende sectoren een steeds grotere rol op de werkvloer. Daarmee is het voor de vakbonden dit jaar een thema bij de cao-onderhandelingen. Onder meer bij de klantenservice, op financiël",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5e362a699802df07",
+    "zachyceno": "2027-01-02T11:33:41.446Z",
+    "publikovano": "2027-01-02T11:31:11.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/ekonomika-svet-znovu-kupuje-vinyly-kazda-treti-deska-vznika-v-cesku-40615961",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Svět znovu kupuje vinyly. Každá třetí deska vzniká v Česku",
+    "shrnuti": "Gramofonové desky se po letech útlumu vracejí po celém světě. Ve Velké Británii mohou v novém roce předstihnout cédéčka v počtu prodaných kusů, poprvé od roku 1989. Už předloni celosvětové příjmy z prodeje vinylů vzrostly o více než osminu a trend sílí. Z jejich obliby těží i Česko.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-35e6169a70ddeaf5",
+    "zachyceno": "2027-01-02T11:33:42.643Z",
+    "publikovano": "2027-01-02T11:30:41.000Z",
+    "zdroj": {
+      "nazev": "Der Standard (Rakousko)",
+      "url": "https://www.derstandard.at/story/3000000356588/pyro-unf228lle-in-nieder246sterreich-zwei-elfj228hrige-schwer-verletzt?ref=rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Zwei Elfjährige bei Pyro-Unfällen in Niederösterreich schwer verletzt",
+    "shrnuti": "Durch Explosionen von Kugelbomben auf Spielplätzen in Maria Enzersdorf und Scheibbs wurden zwei Buben verletzt. In Leobendorf wurden zwei 13-Jährige verletzt",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-cfb739abc08ff977",
+    "zachyceno": "2027-01-02T11:33:42.918Z",
+    "publikovano": "2027-01-02T11:30:05.000Z",
+    "zdroj": {
+      "nazev": "Telex (Maďarsko)",
+      "url": "https://telex.hu/belfold/2027/01/02/fabry-sandor-interju-menczer-tamas-reakcio-korzet-meghivas",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Menczer Tamás Fábryról: Úgy beszélt Orbánról, hogy kb. ő tanította meg ezt a felcsúti suttyót késsel-villával enni",
+    "shrnuti": "A Fidesz volt kommunikációs igazgatója szerint alighanem megtébolyodott a műsorvezető.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ae94b2ce64fc1834",
+    "zachyceno": "2027-01-02T11:33:41.852Z",
+    "publikovano": "2027-01-02T11:30:01.000Z",
+    "zdroj": {
+      "nazev": "Defence24 (Polsko)",
+      "url": "https://defence24.pl/przemysl/rakietowy-wyscig-w-usa-kiedy-bedzie-tani-pocisk-do-patriota",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Rakietowy wyścig w USA. Kiedy będzie tani pocisk do Patriota?",
+    "shrnuti": "W obliczu dramatycznego uszczuplenia zapasów drogich rakiet PAC-3 MSE amerykańska armia uruchomiła „innowacyjny sprint” pod kryptonimem Low Cost Interceptor (LCI). Celem programu jest stworzenie nowego, tańszego pocisku przechwytującego dla zestawów Patriot. Choć lista chętnych podmiotów jest długa,",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-48aeda4512112ee8",
+    "zachyceno": "2027-01-02T11:33:42.986Z",
+    "publikovano": "2027-01-02T11:30:00.000Z",
+    "zdroj": {
+      "nazev": "HVG (Maďarsko)",
+      "url": "https://hvg.hu/360/20270102_hvg-orakulonlegessegek-orapiaci-trendek",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Itt az idő: mutatjuk a legszebb, legkülönlegesebb luxusórákat",
+    "shrnuti": "Arany helyett kompozit? Óramutató helyett folyadék? Patek, Audemars, Vacheron vagy Blancpain urak csodálkoznának, ha megtudnák, miből és hogyan gyártják késői utódaik a svájci és más luxusórákat.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-39fbf56e6ad17dce",
+    "zachyceno": "2027-01-02T11:33:44.307Z",
+    "publikovano": "2027-01-02T11:29:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrinform (anglicky)",
+      "url": "https://www.ukrinform.net/rubric-economy/4201153-moe-shmyhal-says-ukraine-has-connected-around-800-mw-of-distributed-gasfired-generation-to-the-power-grid.html",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "MoE Shmyhal says Ukraine has connected around 800 MW of distributed gas-fired generation to the power grid",
+    "shrnuti": "Around 800 MW of distributed gas-fired generation has already been connected to the electricity grid. In total, its capacity has reached a record 2.3 GW.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "infrastruktura"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-6b8fb2ddb4eb51a9",
+    "zachyceno": "2027-01-02T11:33:44.062Z",
+    "publikovano": "2027-01-02T11:27:47.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/externe/rusia-spune-ca-fortele-sale-au-lovit-in-marea-neagra-o-nava-care-transporta-marfa-destinata-armatei-ucrainene-4103197",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Rusia spune că forţele sale au lovit în Marea Neagră o navă care transporta marfă destinată armatei ucrainene",
+    "shrnuti": "Ministerul Apărării din Rusia a declarat sâmbătă că forţele sale au lovit o navă care transporta marfă destinată armatei ucrainene în Marea Neagră, anunţând totodată sfârşitul unui armistiţiu temporar de Anul Nou.",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-b6af689c85669007",
+    "zachyceno": "2027-01-02T11:33:41.373Z",
+    "publikovano": "2027-01-02T11:27:00.000Z",
+    "zdroj": {
+      "nazev": "Český rozhlas — domácí zprávy",
+      "url": "https://www.irozhlas.cz/zivotni-styl/zdravi/rychlejsi-nez-prijezd-zachranky-olomoucky-kraj-poskytne-obcim-dotace-na-nakup_2701021227_aln",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Rychlejší než příjezd záchranky. Olomoucký kraj poskytne obcím dotace na nákup defibrilátorů",
+    "shrnuti": "Samosprávy obcí do tří tisíc obyvatel budou moct letos získat od Olomouckého kraje příspěvek na pořízení automatických defibrilátorů. Cílem hejtmanství je podpořit dostupnost rychlé pomoci v případě náhlé srdeční příhody. Některé vesnice si už v minulosti defibrilátory pořídily.",
+    "duvod": "vylouceno-tematem",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d2630ed3acbf176a",
+    "zachyceno": "2027-01-02T11:33:42.560Z",
+    "publikovano": "2027-01-02T11:26:58.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/tagesschau/ts-82876.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "tagesschau",
+    "shrnuti": "tagesschau",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-9c1de0e941d5b607",
+    "zachyceno": "2027-01-02T11:33:42.545Z",
+    "publikovano": "2027-01-02T11:26:44.000Z",
+    "zdroj": {
+      "nazev": "Tagesschau (Německo)",
+      "url": "https://www.tagesschau.de/video/video-1709666.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Mindestlohn steigt zum Jahresbeginn auf 14,60 Euro",
+    "shrnuti": "Mindestlohn steigt zum Jahresbeginn auf 14,60 Euro",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-14f4ed7e0b28edc4",
+    "zachyceno": "2027-01-02T11:33:44.270Z",
+    "publikovano": "2027-01-02T11:26:37.000Z",
+    "zdroj": {
+      "nazev": "G4Media (Rumunsko)",
+      "url": "https://www.g4media.ro/dominic-fritz-si-a-amintit-cum-a-intrat-prima-data-in-romania-am-dat-spaga-ne-au-cerut-noua-patru-voluntari-din-germania-20-de-euro-am-dat-doar-10.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Dominic Fritz și-a amintit cum a intrat prima dată în România: ”Am dat șpagă” / ”Ne-au cerut nouă, patru voluntari din Germania, 20 de euro, am dat doar 10”",
+    "shrnuti": "Dominic Fritz a rememorat pe pagina sa de Facebook prima sa vizită în România, petrecută în 2003, la Nădlac. Președintele USR consideră că cei 20 de ani de apartenență la Uniunea Europeană au schimbat profund societatea românească și au contribuit la dezvoltarea țării. El a povestit că prima întâlni",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-18dfbab5f42db742",
+    "zachyceno": "2027-01-02T11:33:42.823Z",
+    "publikovano": "2027-01-02T11:26:33.000Z",
+    "zdroj": {
+      "nazev": "Aktuality.sk",
+      "url": "https://www.aktuality.sk/clanok/fFFAivi/novorocna-nadielka-zmien-pomoze-rodinam-seniorom-aj-odkazanym-tvrdi-erik-tomas/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Novoročná nádielka zmien pomôže rodinám, seniorom aj odkázaným, tvrdí Erik Tomáš",
+    "shrnuti": "Od 1. januára 2027 vstúpili do platnosti rozsiahle sociálne zmeny. Týkajú sa rodín s deťmi pracujúcich aj seniorov a prinášajú aj minimálnu mzdu 972 eur.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5e38a022bb46ad02",
+    "zachyceno": "2027-01-02T11:33:43.194Z",
+    "publikovano": "2027-01-02T11:25:00.000Z",
+    "zdroj": {
+      "nazev": "Helsingin Sanomat (Finsko)",
+      "url": "https://www.hs.fi/urheilu/art-2000012514768.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Tour de Ski | Suomalaisnaisten yhteislähtökisa meni penkin alle, Johanna Matintalo sadatteli maalissa",
+    "shrnuti": "Suomalaiset tippuivat kauas Tour de Skin kokonaistilanteessa.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f7c1fca5bbf12576",
+    "zachyceno": "2027-01-02T11:33:43.656Z",
+    "publikovano": "2027-01-02T11:24:40.000Z",
+    "zdroj": {
+      "nazev": "VRT NWS (Belgie)",
+      "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/nog-zeker-tot-dinsdag-winterse-buien.rss.xml",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Nog zeker tot dinsdag winterse buien",
+    "shrnuti": "Het wordt vanmiddag wisselend tot zwaarbewolkt met buien. In Laag- en Midden-België zijn dit buien van regen of eventueel korrelhagel of smeltende sneeuw. In de Ardennen, boven ongeveer 300 à 400 meter, zijn dit sneeuwbuien. De maxima liggen tussen 0 graden of -1 graad in de Hoge Venen en 6 of 7 gra",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-df80484d5f6c6f59",
+    "zachyceno": "2027-01-02T11:33:41.484Z",
+    "publikovano": "2027-01-02T11:24:39.000Z",
+    "zdroj": {
+      "nazev": "Seznam Zprávy",
+      "url": "https://www.seznamzpravy.cz/clanek/sport-slavny-rus-v-nhl-bez-vyplaty-asociace-hracu-se-ho-zastala-324085",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Slavný Rus v NHL bez výplaty. Asociace hráčů se ho zastala",
+    "shrnuti": "Klub Tampa Bay Lightning vyřadil z kádru Nikitu Kučerova a oznámil, že ho suspendoval bez nároku na mzdu. Rusa se zastala hráčská asociace NHLPA a podala v jeho prospěch stížnost k vedení NHL. Ta má deset dnů na vyřízení.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-adaab74cfd64c6e5",
+    "zachyceno": "2027-01-02T11:33:42.988Z",
+    "publikovano": "2027-01-02T11:24:00.000Z",
+    "zdroj": {
+      "nazev": "HVG (Maďarsko)",
+      "url": "https://hvg.hu/zhvg/20270102_megkezdte-munkajat-a-zold-orseg-amely-azonnal-intezkedik-ha-allatkinzasrol-vagy-kornyezetszennyezesrol-erkezik-bejelentes",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Megkezdte munkáját a Zöld Őrség, amely azonnal intézkedik, ha állatkínzásról vagy környezetszennyezésről érkezik bejelentés",
+    "shrnuti": "A szervezet maga is végez ellenőrzéseket, emellett irányítja és összefogja a főhatóságon belüli, valamint a más szervekkel közös akciókat.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-c6165c15f83039b0",
+    "zachyceno": "2027-01-02T11:33:42.797Z",
+    "publikovano": "2027-01-02T11:23:36.000Z",
+    "zdroj": {
+      "nazev": "SME (Slovensko)",
+      "url": "https://www.sme.sk/index/c/riziko-chudoby-osamelych-rodicov-sa-zvysilo-hnutie-ps-kritizuje-aj-odoberanie-davok?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Riziko chudoby osamelých rodičov sa zvýšilo. Hnutie PS kritizuje aj odoberanie dávok",
+    "shrnuti": "Činnosť ministerstva práce zhodnotila poslankyňa Simona Petrík.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e933bb010327cb6c",
+    "zachyceno": "2027-01-02T11:33:43.480Z",
+    "publikovano": "2027-01-02T11:23:09.000Z",
+    "zdroj": {
+      "nazev": "NRK (Norsko)",
+      "url": "https://www.nrk.no/nyheter/afp_-israel-sier-de-gjennomforer-omfattende-angrep-mot-iransk-atomanlegg-1.18099251",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "AFP: Israel sier de gjennomfører omfattende angrep mot iransk atomanlegg",
+    "shrnuti": "Israelske militærmyndigheter sier de gjennomfører et omfattende angrep mot atomanlegget i Natanz i Iran. Iranske kilder bekrefter at anlegget er under angrep. Statlig iransk TV melder om et angrep mot anlegget. Iran har et underjordisk anrikningsanlegg for uran på stedet, som også er blitt truffet i",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-5e387659bbf74256",
+    "zachyceno": "2027-01-02T11:33:42.472Z",
+    "publikovano": "2027-01-02T11:22:35.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/video/2027/01/02/us-releases-footage-of-mother-of-all-bombs-strike-on-iranian-island",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "US releases footage of 'mother of all bombs' strike on Iranian island",
+    "shrnuti": "US Central Command released footage of a GBU-43 bomb, known as the \"mother of all bombs\", being dropped on an Iranian island it said was used by the Revolutionary Guards.",
+    "duvod": "bez-mista",
+    "kategorie": [
+      "sabotaz"
+    ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-8a08328ceb2cf367",
+    "zachyceno": "2027-01-02T11:33:42.473Z",
+    "publikovano": "2027-01-02T11:21:41.000Z",
+    "zdroj": {
+      "nazev": "Euronews",
+      "url": "https://www.euronews.com/2027/01/02/european-leaders-call-for-maximum-restraint-as-us-and-israel-resume-strikes-on-iran",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "European leaders call for 'maximum restraint' as US and Israel resume strikes on Iran",
+    "shrnuti": "Brussels warned of serious consequences for global energy security and European industry, while the UK revealed that London had urged Donald Trump to consider alternatives to military action. Major European airlines have suspended flights across the Middle East.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e16221693d472b95",
+    "zachyceno": "2027-01-02T11:33:41.447Z",
+    "publikovano": "2027-01-02T11:21:30.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/koktejl-spanelska-vesnice-hleda-hospodskeho-musi-mit-otevreno-nejmene-40-hodin-tydne-40616220",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Španělská vesnice hledá hospodského. Musí mít otevřeno nejméně 40 hodin týdně",
+    "shrnuti": "Španělská obec Fuentes Claras se 435 stálými obyvateli hledá provozovatele baru. Ten je už delší dobu mimo provoz a lidé se nemají kde setkávat.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-d4e7288e67277483",
+    "zachyceno": "2027-01-02T11:33:41.449Z",
+    "publikovano": "2027-01-02T11:21:00.000Z",
+    "zdroj": {
+      "nazev": "Novinky.cz",
+      "url": "https://www.novinky.cz/clanek/lifestyle-osobnosti-denisa-pfauserova-potrebovala-jsem-si-sahnout-na-dno-abych-se-zahojila-40615120",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Denisa Pfauserová: Potřebovala jsem si sáhnout na dno, abych se zahojila",
+    "shrnuti": "Ve svých sedmatřiceti letech absolvovala už třetí poutní cestu do Santiaga de Compostela. Tentokrát si tam herečka Denisa Pfauserová jela srovnat myšlenky po rozchodu s partnerem a otcem své dcery. Posílila se a znovu si uvědomila, jak je důležité brát život pozitivně a neztrácet úsměv na tváři.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-0396d468d7c0f79d",
+    "zachyceno": "2027-01-02T11:33:42.779Z",
+    "publikovano": "2027-01-02T11:20:08.000Z",
+    "zdroj": {
+      "nazev": "NZZ (Švýcarsko)",
+      "url": "https://www.nzz.ch/panorama/sturm-in-frankreich-400-000-haushalte-ohne-strom-ld.10105858",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Sturmtief «Eric» sorgte in Frankreich und der Schweiz für Stromausfälle und beeinträchtigt den Flugverkehr",
+    "shrnuti": "Der Wintersturm «Eric» hat in Frankreich mindestens fünf Menschen verletzt und Hunderttausende Haushalte von der Stromversorgung abgeschnitten. In der Schweiz laufen am Samstag die Reparaturarbeiten an beschädigten Stromleitungen.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-e0a9542e309aaa18",
+    "zachyceno": "2027-01-02T11:33:42.836Z",
+    "publikovano": "2027-01-02T11:17:05.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://tvn24.pl/swiat/iranska-rakieta-zestrzelona-nad-dubajem-nie-zyje-jedna-osoba-st9414244",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Irańska rakieta zestrzelona nad Dubajem. Nie żyje jedna osoba",
+    "shrnuti": "Zginął obywatel Indii, dwie osoby zostały ranne.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-fd4315f30cdb9dac",
     "zachyceno": "2027-01-02T11:16:52.945Z",
     "publikovano": null,
@@ -142,6 +602,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-825a23a4485d3165",
+    "zachyceno": "2027-01-02T11:33:41.853Z",
+    "publikovano": "2027-01-02T11:15:00.000Z",
+    "zdroj": {
+      "nazev": "Defence24 (Polsko)",
+      "url": "https://defence24.pl/sily-zbrojne/irak-zamyka-przestrzen-powietrzna-po-ataku-na-baze-wojskowa",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Irak zamyka przestrzeń powietrzną po ataku na bazę wojskową",
+    "shrnuti": "Ministerstwo obrony Iraku poinformowało w sobotę o śmierci trzech żołnierzy w nalocie na bazę wojskową w okręgu Ar-Rutba w prowincji Al-Anbar na zachodzie kraju. Nie poinformowano, kto przeprowadził nalot. Władze zamknęły na 24 godziny przestrzeń powietrzną nad Irakiem.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-e736d9ae53693bf7",
     "zachyceno": "2027-01-02T11:16:55.203Z",
     "publikovano": "2027-01-02T11:15:00.000Z",
@@ -153,6 +629,38 @@
     },
     "titulek": "Avaruus | Avaruuspeilit uhkaavat viedä meiltä pimeät yöt",
     "shrnuti": "Suunnitteilla olevat kymmenettuhannet peilisatelliitit voisivat kirkastaa yötaivasta rajusti.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-f24f0574ef5647fc",
+    "zachyceno": "2027-01-02T11:33:41.559Z",
+    "publikovano": "2027-01-02T11:14:00.000Z",
+    "zdroj": {
+      "nazev": "ČTK — České noviny",
+      "url": "https://www.ceskenoviny.cz/zpravy/politici-se-obavaji-posileni-nestability-po-novych-uderech-na-iran/2921849?utm_source=rss&utm_medium=feed",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "Politici se obávají posílení nestability po nových úderech na Írán",
+    "shrnuti": "Praha - Obnovení útoků USA a Izraele na Írán a jeho odveta podle českých opozičních politiků může posílit nestabilitu nejen na Blízkém východě a vytvořit tlak na zvyšování cen ropy a dalších komodit....",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ec4099fb633bb35f",
+    "zachyceno": "2027-01-02T11:33:41.520Z",
+    "publikovano": "2027-01-02T11:13:00.000Z",
+    "zdroj": {
+      "nazev": "iDNES.cz — zpravodajství",
+      "url": "https://www.idnes.cz/zpravy/zahranicni/chameneiho-kanal-vudce-duchovni-reakce-utoky-usa-izrael.A270102_111351_zahranicni_fohl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Byl Chameneí v budově srovnané se zemí? Vůdce mlčí, zazněla jen súra z Koránu",
+    "shrnuti": "K novým americko-izraelské útokům na Írán se v sobotu vyjádřil i oficiální informační kanál nejvyššího íránského duchovního Modžtaby Chameneího. V první reakci zveřejnil text súry Vítězství (Pomoc) z Koránu. Osud samotného Chameneího zůstává nejasný.",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -240,6 +748,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-8646eb1c21642af8",
+    "zachyceno": "2027-01-02T11:33:42.837Z",
+    "publikovano": "2027-01-02T11:10:09.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://tvn24.pl/tvnmeteo/swiat/eric-we-francji-setki-tysiecy-gospodarstw-bez-pradu-trzy-osoby-zostaly-ranne-st9414147",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Eric we Francji. Setki tysięcy gospodarstw bez prądu, trzy osoby zostały ranne",
+    "shrnuti": "Niż Eric uderzył we Francję i doprowadził do podtopień, zalań, a także utrudnień komunikacyjnych. Trzy osoby zostały ranne. W szczytowym momencie 400 tysięcy odbiorców nie miało prądu.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-1f7e8325c9b1c6e1",
     "zachyceno": "2027-01-02T11:16:56.422Z",
     "publikovano": "2027-01-02T11:07:46.000Z",
@@ -271,6 +795,22 @@
     "kategorie": [
       "sabotaz"
     ],
+    "posouzeni": null
+  },
+  {
+    "id": "k-9ea12af5aba7fc9b",
+    "zachyceno": "2027-01-02T11:33:43.919Z",
+    "publikovano": "2027-01-02T11:07:00.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/politica/2027/01/02/news/meloni_istanbul_capodanno_rientro_anticipo_italia_usa_iran-425841373/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Meloni rientra in anticipo in Italia e chiede un vertice Ue: i giorni a Istanbul e la festa di Capodanno",
+    "shrnuti": "La sera del 31 dicembre la presidente del Consiglio aveva pubblicato una foto per gli auguri con lo sfondo di palloncini, poi il post di un caffè turco. I media locali hanno parlato anche della presenza del premier greco",
+    "duvod": "bez-skutku",
+    "kategorie": [],
     "posouzeni": null
   },
   {
@@ -468,6 +1008,54 @@
     "posouzeni": null
   },
   {
+    "id": "k-d26d546169100054",
+    "zachyceno": "2027-01-02T11:33:43.961Z",
+    "publikovano": "2027-01-02T11:02:56.000Z",
+    "zdroj": {
+      "nazev": "El País (Španělsko, anglicky)",
+      "url": "https://english.elpais.com/usa/2027-01-02/a-defiant-trump-reignites-iran-war-ahead-of-democratic-takeover-of-congress.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "A defiant Trump reignites Iran war ahead of Democratic takeover of Congress",
+    "shrnuti": "The US president challenges incoming lawmakers with fresh military strikes on Tehran and Cuba",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-c7da76c164a51db5",
+    "zachyceno": "2027-01-02T11:33:43.920Z",
+    "publikovano": "2027-01-02T11:02:17.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/esteri/2027/01/02/news/iran_burnham_contro_trump_alternative_attacco_militare-425841355/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Iran, Burnham contro Trump: “Considerare tutte le alternative prima di un attacco militare”",
+    "shrnuti": "Il primo ministro britannico critica il presidente americano dopo i nuovi raid con Israele contro Teheran – “ripercussioni anche in casa nostra” – non concede le basi di Londra per i raid e teme che i nuovi attacchi possano rovinargli i piani per essere rieletto",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-fdd1e1662ef76698",
+    "zachyceno": "2027-01-02T11:33:42.838Z",
+    "publikovano": "2027-01-02T11:01:31.000Z",
+    "zdroj": {
+      "nazev": "TVN24 (Polsko)",
+      "url": "https://eurosport.tvn24.pl/kolarstwo/katarzyna-niewiadoma-phinney-oficjalnie-zaprezentowana-w-barwach-nowego-zespolu-lidl-trek_sto23368996/story.shtml",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "\"Nowy rok, nowa ja\". Niewiadoma-Phinney wreszcie w barwach Lidla",
+    "shrnuti": "Na te obrazki kibice Katarzyny Niewiadomej-Phinney czekali od kilku miesięcy. W Nowy Rok najlepsza polska kolarka opublikowała efekty oficjalnej sesji zdjęciowej jej nowego zespołu - Lidl-Trek. \"Nowy rok, nowa ja\" - napisała.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-99866a643f3178d7",
     "zachyceno": "2027-01-02T11:03:28.989Z",
     "publikovano": "2027-01-02T11:01:14.000Z",
@@ -479,6 +1067,38 @@
     },
     "titulek": "Un nou semn rutier pe șoselele din Europa / Ce înseamnă ”rombul alb” și amenzile pentru cei care nu respectă regulile",
     "shrnuti": "Un nou semn rutier apare din ce în ce mai des pe șoselele europene, dar mulți șoferi nu îi cunosc încă bine semnificația și nici regulile de utilizare a benzii de circulație cu care este asociat, relatează Corriere della Sera. Este vorba despre un romb alb, simbol care identifică benzile dedicate ve",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-b241444854c21fc1",
+    "zachyceno": "2027-01-02T11:33:42.437Z",
+    "publikovano": "2027-01-02T11:00:47.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+    "shrnuti": "‘We did some good things, made the tax cuts permanent, but in the end, I give us a D,’ congressman Don Bacon says When Donald Trump returned to the White House, Congress’s Republican majorities appeared primed to work hand-in-hand with him on realizing a rightwing remake of the US’s laws. Instead, t",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-bf265354fa89f1dd",
+    "zachyceno": "2027-01-02T11:33:42.439Z",
+    "publikovano": "2027-01-02T11:00:46.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Doctors aim to build ‘living heart’ to help babies born with cardiac defects",
+    "shrnuti": "US-funded project plans to create tissue to repair or replace parts of organ and end need for repeated operations Doctors have begun a highly ambitious project to build a living heart in the laboratory in the hope of producing tissues and ultimately whole organs for infants and babies born with life",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -500,6 +1120,22 @@
     "posouzeni": null
   },
   {
+    "id": "k-ad8672dfa078df28",
+    "zachyceno": "2027-01-02T11:33:43.736Z",
+    "publikovano": "2027-01-02T11:00:36.000Z",
+    "zdroj": {
+      "nazev": "Le Monde (Francie)",
+      "url": "https://www.lemonde.fr/societe/article/2027/01/02/un-sapeur-pompier-meurt-dans-un-incendie-a-longwy-en-meurthe-et-moselle-un-autre-grievement-blesse-la-nation-tout-entiere-est-a-leurs-cotes-reagit-laurent-nunez_6827474_3224.html",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Un sapeur-pompier meurt dans un incendie à Longwy, en Meurthe-et-Moselle, un autre grièvement blessé ; « la nation tout entière est à leurs côtés », réagit Laurent Nuñez",
+    "shrnuti": "« Ce drame nous rappelle les risques auxquels s’exposent nos sapeurs-pompiers pour protéger nos concitoyens », a insisté le ministre de l’intérieur.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
     "id": "k-bc0fbf0d040b8653",
     "zachyceno": "2027-01-02T11:16:54.120Z",
     "publikovano": "2027-01-02T11:00:15.000Z",
@@ -511,6 +1147,38 @@
     },
     "titulek": "Latest news bulletin | January 2nd, 2027 – Midday",
     "shrnuti": "Catch up with the most important stories from around Europe and beyond this January 2nd, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-4b1a4fad83c59f8c",
+    "zachyceno": "2027-01-02T11:33:41.258Z",
+    "publikovano": "2027-01-02T11:00:05.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/110976/6419239",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-RT: Unwetterbilanz, Brände, Zigarettenautomat aufgesprengt, Verkehrsunfälle, Polizeibeamte angegriffen, Kohlenmonoxidvergiftung",
+    "shrnuti": "Reutlingen (ots) - Landkreise Reutlingen, Esslingen und Tübingen sowie Zollernalbkreis: Zahlreiche unwetterbedingte Einsätze Orkanartige Böen haben am Neujahrstag und in der darauffolgenden Nacht im Zuständigkeitsbereich des Polizeipräsidiums ...",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-190e3f525043baeb",
+    "zachyceno": "2027-01-02T11:33:41.260Z",
+    "publikovano": "2027-01-02T11:00:01.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/169083/6419238",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "FW Beverungen: Tannenbaumsammlung der Jugendfeuerwehr in Herstelle am 16. Januar",
+    "shrnuti": "Beverungen (ots) - Die Jugendfeuerwehr Herstelle sammelt am Samstag, dem 16. Januar 2027, die ausgedienten Weihnachtsbäume in Herstelle ein. Die Sammlung beginnt um 13:00 Uhr. Wie in den vergangenen Jahren werden die Tannenbäume direkt an den ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -529,6 +1197,24 @@
     "shrnuti": "W dyskusjach o budowie fortyfikacji na wschodniej granicy Polski ścierają się dwie koncepcje: klasyczne umocnienia inżynieryjne oraz wykorzystanie naturalnych przeszkód terenowych. Na obecnym etapie planowania wydaje się, że tradycyjne podejście bierze górę nad ekologią i naturą. W ramach #Top2026De",
     "duvod": "bez-skutku",
     "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-221974a5ce6fcd85",
+    "zachyceno": "2027-01-02T11:33:44.338Z",
+    "publikovano": "2027-01-02T11:00:00.000Z",
+    "zdroj": {
+      "nazev": "Ukrainska Pravda (anglicky)",
+      "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070437/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Russians used Red Cross emblem to recover bodies during ceasefire, Ukrainian military says",
+    "shrnuti": "Russian troops reportedly wore clothing bearing Red Cross symbols to retrieve bodies from the contact zone during the New Year ceasefire, Ukraine's 7th Air Assault Corps says.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "rusko"
+    ],
     "posouzeni": null
   },
   {
@@ -710,6 +1396,24 @@
     "posouzeni": null
   },
   {
+    "id": "k-11390751d63803e1",
+    "zachyceno": "2027-01-02T11:33:41.261Z",
+    "publikovano": "2027-01-02T10:57:01.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/104233/6419237",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-AUR: Pressemitteilung der Polizeiinspektion Aurich/Wittmund vom 02.01.2027",
+    "shrnuti": "Aurich/Wittmund (ots) - Altkreis Aurich Einbruch in die Grundschule Südbrookmerland - Am Freitagmittag wurde die Polizei über einen Einbruch in eine Schule im Georgsheiler Weg in Südbrookmerland informiert. Im Zeitraum vom 22.12.2026 bis Freitag ...",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "zpravodajske"
+    ],
+    "posouzeni": null
+  },
+  {
     "id": "k-e13742f1e43e10e2",
     "zachyceno": "2027-01-02T11:03:28.749Z",
     "publikovano": "2027-01-02T10:55:45.000Z",
@@ -801,6 +1505,22 @@
     },
     "titulek": "Măsură excepțională în Israel: Toate avioanele comerciale și echipajele sunt evacuate din țară, fără pasageri la bord",
     "shrnuti": "Israelul a ordonat evacuarea în străinătate a flotelor de aeronave aparţinând companiilor aeriene israeliene şi străine, după ce şi-a închis spaţiul aerian pentru zborurile civile sâmbătă dimineaţa devreme, ca răspuns la atacurile lansate în comun cu SUA împotriva Iranului, informează Agerpres, care",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-ef79b8d973161c8c",
+    "zachyceno": "2027-01-02T11:33:41.263Z",
+    "publikovano": "2027-01-02T10:50:37.000Z",
+    "zdroj": {
+      "nazev": "Presseportal — zprávy policie (Blaulicht)",
+      "url": "https://www.presseportal.de/blaulicht/pm/70090/6419236",
+      "typ": "wire",
+      "primarni": false
+    },
+    "titulek": "POL-CLP: Pressemeldungen aus dem Nordkreis Cloppenburg",
+    "shrnuti": "Cloppenburg/Vechta (ots) - Bösel, Ortsteil Petersdorf - Zigarettenautomaten aufgebrochen Zwischen Freitag, 01. Januar 2027, 23:00 Uhr, und Samstag, 02. Januar 2027, 06:00 Uhr, kam es in der Straße Am Grotegersberg Ecke Eichkamp zu einem Diebstahl. ...",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -1235,6 +1955,22 @@
     },
     "titulek": "Un ucrainean a trecut graniţa în România cu un deltaplan cu motor termic și a a cerut protecţia autorităţilor române",
     "shrnuti": "Un cetăţean ucrainean a intrat în România, dinspre Republica Moldova, trecând peste râul Prut cu un deltaplan cu motor termic. Ajuns în România, el a a cerut protecţia autorităţilor. Poliţia de Frontieră a anunțat că a demarat verificări.",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-944a4b05102680a1",
+    "zachyceno": "2027-01-02T11:33:43.923Z",
+    "publikovano": "2027-01-02T10:36:47.000Z",
+    "zdroj": {
+      "nazev": "la Repubblica (Itálie)",
+      "url": "https://www.repubblica.it/sport/calcio/mercato/2027/01/02/news/yildiz_psg_juve_milan_diallo-425841273/",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Yildiz, l’offerta del Psg: 75 milioni più bonus alla Juve. Il Milan su Diallo",
+    "shrnuti": "Le ultime di calciomercato",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -2481,6 +3217,22 @@
     },
     "titulek": "Eiskletterer in Salzburg nach sieben Stunden geborgen",
     "shrnuti": "Der 18-Jährige konnte nach sieben Stunden bei Föhnsturm und Lawinengefahr von den Einsatzkräften gerettet werden",
+    "duvod": "bez-skutku",
+    "kategorie": [],
+    "posouzeni": null
+  },
+  {
+    "id": "k-18a07f5c2553bbde",
+    "zachyceno": "2027-01-02T11:33:42.415Z",
+    "publikovano": "2027-01-02T09:56:52.000Z",
+    "zdroj": {
+      "nazev": "The Guardian — World",
+      "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+    "shrnuti": "British leader reiterated need for ‘meaningful diplomacy’ in call with US president, Downing Street spokesperson says US and Israel attack Iran – latest updates Full report Andy Burnham attempted to persuade Donald Trump to consider “alternatives” to attacking Iran during a telephone call before ren",
     "duvod": "bez-skutku",
     "kategorie": [],
     "posouzeni": null
@@ -6670,6 +7422,24 @@
     "posouzeni": null
   },
   {
+    "id": "k-3db2c4e348dc89b8",
+    "zachyceno": "2027-01-02T11:33:44.085Z",
+    "publikovano": "2027-01-02T07:45:27.000Z",
+    "zdroj": {
+      "nazev": "Digi24 (Rumunsko)",
+      "url": "https://www.digi24.ro/stiri/actualitate/alerta-privind-posibile-incursiuni-de-drone-pentru-judetul-tulcea-a-fost-emis-mesaj-ro-alert-4102907",
+      "typ": "media",
+      "primarni": false
+    },
+    "titulek": "Alertă privind posibile incursiuni de drone pentru judeţul Tulcea. Două aeronave F16, ridicate de la sol",
+    "shrnuti": "Un mesaj RO-Alert privind posibile incursiuni de drone a fost emis sâmbătă dimineaţă pentru judeţul Tulcea, locuitorii fiind sfătuiţi să se adăpostească.",
+    "duvod": "bez-skutku",
+    "kategorie": [
+      "drony"
+    ],
+    "posouzeni": null
+  },
+  {
     "id": "k-1a3dec153d2e26ea",
     "zachyceno": "2027-01-02T08:03:22.722Z",
     "publikovano": "2027-01-02T07:44:29.000Z",
@@ -7385,775 +8155,6 @@
     "kategorie": [
       "infrastruktura"
     ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f4b11e4bd176d261",
-    "zachyceno": "2027-01-02T07:33:24.562Z",
-    "publikovano": "2027-01-02T07:24:11.000Z",
-    "zdroj": {
-      "nazev": "HVG (Maďarsko)",
-      "url": "https://hvg.hu/vilag/20270102_donald-trump-legicsapasokat-rendelt-el-iran-ellen-teheran-szerint-a-fordoi-atomeromuvet-is-tamadta-az-egyesult-allamok",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Donald Trump légicsapásokat rendelt el Irán ellen, Teherán szerint a fordói atomerőművet is támadta az Egyesült Államok",
-    "shrnuti": "Az iráni vörös félhold segélyszervezet vezetője arról számolt be, hogy az ország 31 tartományából 27-et értek légicsapások. A fordói atomerőműnél nem észleltek szivárgást.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2b9d74866bdd86d0",
-    "zachyceno": "2027-01-02T08:03:20.769Z",
-    "publikovano": "2027-01-02T07:23:00.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/65847/6419181",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-HSK: Einbruch in Wohnhaus",
-    "shrnuti": "Arnsberg (ots) - Ne Am 01.01.2027, gegen 14:20 Uhr, meldet ein Nachbar einen Einbruch in ein leerstehendes Einfamilienhaus. Aufgrund der Weitläufigkeit des Grundstücks ist es schwer einsehbar. Unbekannte Täter gelangten demnach über ein Fenster ...",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-894f24cff0c365f7",
-    "zachyceno": "2027-01-02T07:33:22.366Z",
-    "publikovano": "2027-01-02T07:21:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/ceske-skialpinisty-zasahla-lavina-alpy-zraneni-novy-rok.A270102_080447_zahranicni_fohl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "České skialpinisty zasáhla v rakouských Alpách lavina. Vyvázli se zraněními",
-    "shrnuti": "Při novoroční túře v rakouských Alpách zasáhla dva české skialpinisty lavina. Záchranářům se je podařilo ze sněhu vyprostit živé a se zraněními převézt do nemocnice.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7f295b3602d50cfb",
-    "zachyceno": "2027-01-02T08:03:25.135Z",
-    "publikovano": "2027-01-02T07:20:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrainska Pravda (anglicky)",
-      "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070420/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Iran reports destruction of two bridges in US and Israeli strikes – video",
-    "shrnuti": "Iranian media outlets say two bridges connecting Urmia and Tabriz have been destroyed, while strikes have also disrupted highways in Lorestan Province and rail services to Mashhad.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-43f9435db659d0a8",
-    "zachyceno": "2027-01-02T07:33:23.885Z",
-    "publikovano": "2027-01-02T07:19:54.000Z",
-    "zdroj": {
-      "nazev": "Tagesschau (Německo)",
-      "url": "https://www.tagesschau.de/video/video-1709560.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "\"Trump wollte seine Macht zeigen\"",
-    "shrnuti": "\"Trump wollte seine Macht zeigen\"",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f3c3d08cf4c0c09c",
-    "zachyceno": "2027-01-02T07:33:22.330Z",
-    "publikovano": "2027-01-02T07:19:47.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-dva-ceske-skialpinisty-zasahla-v-alpach-lavina-vyvazli-se-zranenimi-324052",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Dva české skialpinisty zasáhla v Alpách lavina. Vyvázli se zraněními",
-    "shrnuti": "Lavina strhla oba muže zhruba o osmdesát metrů. Jednoho zasypala úplně, druhého zčásti. Tomu se podařilo přivolat pomoc. Záchranáři pro ně kvůli silnému větru museli dojít pěšky.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-bb24d1951532481c",
-    "zachyceno": "2027-01-02T07:33:24.273Z",
-    "publikovano": "2027-01-02T07:18:43.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/svet/c/ukrajina-rusko-zelenskyj-putin-trump-online-minuta-po-minute-2-1-2027?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ukrajina Rusko Online: Rusko aj Ukrajina počas novoročného prímeria hlásili prípady jeho porušovania",
-    "shrnuti": "Vojnu na Ukrajine sledujeme minútu po minúte.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f8fd4e2631b33d5c",
-    "zachyceno": "2027-01-02T07:33:24.442Z",
-    "publikovano": "2027-01-02T07:17:33.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/przeglad-wydarzen-z-nocy/art45707071-usa-i-izrael-zaatakowaly-iran-w-bangladeszu-otwarto-ogien-do-protestujacych",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "USA i Izrael zaatakowały Iran. W Bangladeszu otwarto ogień do protestujących",
-    "shrnuti": "Przedstawiamy przegląd najważniejszych wydarzeń mijającej nocy: służby bezpieczeństwa w środkowym Bangladeszu otworzyły ogień do zwolenników obalonej premier Sheikh Hasiny; USA i Izrael uderzają w Iran, a Demokraci w Kongresie przygotowują prawo, które powstrzyma ataki; prawie pół tysiąca zdarzeń w ",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7d234b38c242130c",
-    "zachyceno": "2027-01-02T07:33:24.316Z",
-    "publikovano": "2027-01-02T07:16:52.000Z",
-    "zdroj": {
-      "nazev": "Aktuality.sk",
-      "url": "https://www.aktuality.sk/clanok/mjJ96Ld/silna-az-mohutna-vichrica-na-severe-slovenska-zachranari-varuju-pred-nebezpecnymi-podmienkami-v-horach/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Silná až mohutná víchrica na severe Slovenska. Záchranári varujú pred nebezpečnými podmienkami v horách",
-    "shrnuti": "Na horách nad pásmom lesa hrozí mimoriadne silný vietor až orkán. Horská záchranná služba upozorňuje na extrémne riziko pre turistiku a horolezectvo.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-4873bab439add69e",
-    "zachyceno": "2027-01-02T07:33:22.368Z",
-    "publikovano": "2027-01-02T07:16:00.000Z",
-    "zdroj": {
-      "nazev": "iDNES.cz — zpravodajství",
-      "url": "https://www.idnes.cz/zpravy/zahranicni/trump-zduvodnil-nove-udery-i-tim-ze-iran-chce-vyvinout-zbran-z-fentanylu.A270102_080631_zahranicni_aoc#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Írán chce vyvinout zbraň z fentanylu, zdůvodnil Trump novoroční údery",
-    "shrnuti": "Rozsáhlou novou vlnu leteckých úderů na Írán, kterou v noci na dnešek spustily Spojené státy spolu s Izraelem, zdůvodnil americký prezident Donald Trump řadou hrozeb, mimo jiné údajnou snahou Teheránu vyvinout zbraň z fentanylu. Teherán podle něj hledal způsob, jak tento silný syntetický opioid rozp",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2dfc452e14439e3a",
-    "zachyceno": "2027-01-02T07:33:22.293Z",
-    "publikovano": "2027-01-02T07:14:15.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/komentare-komentar-prezident-mluvil-i-o-odvaze-podat-ruku-oponentovi-lukas-jelinek-40616390",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "KOMENTÁŘ: Prezident mluvil i o odvaze podat ruku oponentovi - Lukáš Jelínek",
-    "shrnuti": "Vnést na Nový rok do desetiminutového prezidentského projevu cokoli originálního je při už x-té repríze prakticky nemožné. On si v něm nakonec každý stejně najde to svoje… Letos se Petr Pavel několikrát dotkl odvahy. Poprvé, když se snažil občany navnadit, aby neměli malé sny a nevytyčovali si pouze",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-89b2e73cf7ee1dc3",
-    "zachyceno": "2027-01-02T07:33:26.431Z",
-    "publikovano": "2027-01-02T07:14:00.000Z",
-    "zdroj": {
-      "nazev": "Ukrinform (anglicky)",
-      "url": "https://www.ukrinform.net/rubric-ato/4201089-air-defense-neutralizes-92-drones-used-by-russia-to-attack-ukraine-overnight.html",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "Air defense neutralizes 92 drones used by Russia to attack Ukraine overnight",
-    "shrnuti": "Ukraine's air defense forces neutralized 92 drones, including 34 jet-powered ones, that Russian forces used to attack Ukraine starting on the evening of January 1.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "drony",
-      "rusko"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-68605c90fe56c65f",
-    "zachyceno": "2027-01-02T07:33:26.366Z",
-    "publikovano": "2027-01-02T07:13:25.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/2027-a-inceput-la-dublu-in-harghita-gemenele-prica-si-gyema-sunt-primii-copii-veniti-pe-lume-in-judet-in-acest-an-acasa-mai-au-3-frati.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "2027 a început ”la dublu”, în Harghita / Gemenele Prica și Gyema sunt primii copii veniți pe lume în județ, în acest an / Acasă mai au 3 frați",
-    "shrnuti": "O familie a început noul an cu o dublă bucurie. Gemenele Prica și Gyema s-au născut pe 1 ianuarie 2027, la Spitalul Municipal Odorheiu Secuiesc, la doar un minut distanță una de cealaltă, relatează Ziar Harghita. Nașterea a avut loc în primele ore ale noului an, la Secția de Obstetrică a spitalului.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6c336aee599022ba",
-    "zachyceno": "2027-01-02T07:33:25.628Z",
-    "publikovano": "2027-01-02T07:12:02.000Z",
-    "zdroj": {
-      "nazev": "Le Monde (Francie)",
-      "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "EN DIRECT, tempête Eric : Météo France annonce la fin de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en orange",
-    "shrnuti": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-370173ac3232b608",
-    "zachyceno": "2027-01-02T07:33:23.890Z",
-    "publikovano": "2027-01-02T07:10:17.000Z",
-    "zdroj": {
-      "nazev": "Tagesschau (Německo)",
-      "url": "https://www.tagesschau.de/video/video-1709556.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Mehrere Tote und Verletzte nach Angriffen von den USA und Israel auf den Iran",
-    "shrnuti": "Mehrere Tote und Verletzte nach Angriffen von den USA und Israel auf den Iran",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-a773a741b68cbe2d",
-    "zachyceno": "2027-01-02T07:33:24.275Z",
-    "publikovano": "2027-01-02T07:07:52.000Z",
-    "zdroj": {
-      "nazev": "SME (Slovensko)",
-      "url": "https://www.sme.sk/domov/c/hzs-varuje-v-horach-hrozi-vichrica-az-orkan?utm_source=rss&utm_medium=feed&utm_campaign=www-rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Horská služba varuje pred mohutnou víchricou až orkánom na horách",
-    "shrnuti": "Uvoľnenie veľkej lavíny je pravdepodobné už pri malom dodatočnom zaťažení.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-314c55f61c985f0b",
-    "zachyceno": "2027-01-02T07:33:23.289Z",
-    "publikovano": "2027-01-02T07:05:00.000Z",
-    "zdroj": {
-      "nazev": "ERR News (Estonsko)",
-      "url": "https://news.err.ee/1610238580/body-of-latvian-man-found-near-rakvere-train-station-probe-underway",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Body of Latvian man found near Rakvere train station, probe underway",
-    "shrnuti": "The body of a Latvian man was discovered on Friday afternoon near Rakvere rail station, Virumaa Teataja reported.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-3ac1e2521c91b019",
-    "zachyceno": "2027-01-02T07:33:24.334Z",
-    "publikovano": "2027-01-02T07:03:07.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://eurosport.tvn24.pl/narciarstwo-alpejskie/kranjska-gora/2027/marco-odermatt-zmienil-zdanie-i-wystartuje-w-kranjskiej-gorze.-nie-odpusci-walki-o-punkty-w-klasyfikacji-generalnej-pucharu-swiata_sto23368927/story.shtml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Odermatt zmienił zdanie. Nie odpuści walki o Kryształową Kulę",
-    "shrnuti": "Tylko 112 punktów w klasyfikacji generalnej alpejskiego Pucharu Świata dzieli Marco Odermatta od lidera Lucasa Pinheiro Braathena. Mimo że końca sezonu jeszcze nie widać, walka o Kryształową Kulę nabrała takich rumieńców, że Szwajcar postanowił zmienić zdanie i mimo wcześniejszych zapowiedzi o nieob",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-83e8e7097685d8c4",
-    "zachyceno": "2027-01-02T07:33:24.564Z",
-    "publikovano": "2027-01-02T07:03:00.000Z",
-    "zdroj": {
-      "nazev": "HVG (Maďarsko)",
-      "url": "https://hvg.hu/tudomany/20270102_okostelefon-hasznalat-veszelyeinek-csokkentese",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Ha nem szeretne telefontestet, érdemes megfontolnia pár tanácsot",
-    "shrnuti": "A telefontest kifejezés nem valamilyen elektronikus eszközre utal, hanem az emberi test, az érzékszervek egyfajta deformálódására, amelyet a folyamatos telefonnyomkodás és képernyőnézegetés vált ki. Most még nem késő tenni ez ellen.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-6e7f58bca5e24242",
-    "zachyceno": "2027-01-02T07:33:23.787Z",
-    "publikovano": "2027-01-02T07:02:46.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "31 killed in Colombian military strike on drug-trafficking group",
-    "shrnuti": "Colombian President Abelardo De La Espriella has pledged to crack down on drug traffickers since taking office in August and has received the backing of US President Donald Trump.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b1160ad626724cb2",
-    "zachyceno": "2027-01-02T11:16:56.495Z",
-    "publikovano": "2027-01-02T07:02:44.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/actualitate/zboruri-anulate-sau-intarziate-in-urma-atacului-asupra-iranului-cursele-care-ii-afecteaza-pe-pasagerii-romani-4102865",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Zboruri anulate sau întârziate în urma atacului asupra Iranului. Cursele care îi afectează pe pasagerii români",
-    "shrnuti": "Din cauza situației militare din Orientul Mijlociu, mai multe zboruri spre România din data de 2 ianuarie sunt anulate ori întârziate.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-5d64197e041c1585",
-    "zachyceno": "2027-01-02T07:33:23.906Z",
-    "publikovano": "2027-01-02T07:02:27.000Z",
-    "zdroj": {
-      "nazev": "Tagesschau (Německo)",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
-    "shrnuti": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht. Die Rente reicht oft nicht für die Grundbedürfnisse. Von Gabriele Dunkel und Yasemin Öymen.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-581fbaa57aba2e27",
-    "zachyceno": "2027-01-02T07:33:22.199Z",
-    "publikovano": "2027-01-02T07:02:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-domov/nizkoprahove-kluby-jako-pomocna-ruka-v-tizivych-situacich-pro-mladistve-funguje_2701020600_aln",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Nízkoprahové kluby jako pomocná ruka v tíživých situacích. Pro mladistvé funguje v Brně Jonáš",
-    "shrnuti": "Dětem a mladým dospělým, kteří nemají na koho se obrátit se svými problémy, pomáhají takzvané nízkoprahové kluby. Zájem o taková místa je čím dál větší, hlavně u mladších dětí. Tato sociální pracoviště jsou dostupná zdarma pro každého a na první pohled se podobají volnočasovým centrům s možností hra",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-3a67ba50f1ebe912",
-    "zachyceno": "2027-01-02T07:03:18.196Z",
-    "publikovano": "2027-01-02T07:02:00.000Z",
-    "zdroj": {
-      "nazev": "Novinky.cz",
-      "url": "https://www.novinky.cz/clanek/bydleni-zahrada-pokojovky-pro-dedu-a-babicku-40613099",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Pokojovky pro dědu a babičku",
-    "shrnuti": "Domů si vybírejte rostliny, které odpovídají vašemu životnímu stylu a schopnosti vyhovět jejich potřebám. Voskovka, břečťan nebo třeba fitónie jsou nejen krásné, ale také naprosto nenáročné na péči.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-33a5ceae12253fe2",
-    "zachyceno": "2027-01-02T07:03:18.668Z",
-    "publikovano": "2027-01-02T07:01:49.000Z",
-    "zdroj": {
-      "nazev": "Zdopravy.cz",
-      "url": "https://zdopravy.cz/34-mimoradnosti-za-13-hodin-vitr-zastavil-provoz-na-rade-trati-omezil-i-koridor-314574/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "34 mimořádností za 13 hodin. Vítr zastavil provoz na řadě tratí, omezil i koridor",
-    "shrnuti": "Z koridorových tratí je největší omezení mezi Prahou a Horním Dvořištěm.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1e13501180e6c49f",
-    "zachyceno": "2027-01-02T07:03:18.652Z",
-    "publikovano": "2027-01-02T07:00:50.000Z",
-    "zdroj": {
-      "nazev": "HlídacíPes.org",
-      "url": "https://hlidacipes.org/jste-jeste-deti-nebo-uz-dospeli-dva-pribehy-odboje-na-zlinsku/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Jste ještě děti, nebo už dospělí? Dva příběhy odboje na Zlínsku",
-    "shrnuti": "Dana Milatová pomáhala pašovat motáky ze zlínské věznice. Marie Buchtová viděla, jak gestapo zatýká její matku a babičku. Obě byly ještě děti, když se jejich rodiny zapojily do protinacistického odboje na Zlínsku. Dana Milatová, tehdy Gajdošíková, se do odboje zapojila už jako dívka. Ukrývala zbraně",
-    "duvod": "bez-mista",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-e0c86195819e79c6",
-    "zachyceno": "2027-01-02T07:03:20.571Z",
-    "publikovano": "2027-01-02T07:00:43.000Z",
-    "zdroj": {
-      "nazev": "Digi24 (Rumunsko)",
-      "url": "https://www.digi24.ro/stiri/actualitate/mesajul-ambasadei-romaniei-in-emiratele-arabe-unite-pentru-romanii-aflati-in-regiune-dupa-atacul-asupra-iranului-4102941",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Mesajul Ambasadei României în Emiratele Arabe Unite pentru românii aflați în regiune, după atacul asupra Iranului",
-    "shrnuti": "Ambasada României în Emiratele Arabe Unite a emis o atenționare de securitate, după ce SUA și Israelul au lansat un nou atac asupra Iranului, în cursul nopții trecute.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f82812d926d8dcda",
-    "zachyceno": "2027-01-02T07:33:24.296Z",
-    "publikovano": "2027-01-02T07:00:24.000Z",
-    "zdroj": {
-      "nazev": "Denník N (Slovensko)",
-      "url": "https://dennikn.sk/5735166/mam-vyhodit-sladkosti-a-pomoze-mi-aplikacia-expertka-dzuganova-radi-ako-zacat-lepsie-jest/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Mám vyhodiť sladkosti a pomôže mi aplikácia? Expertka Džuganová radí, ako začať lepšie jesť",
-    "shrnuti": "„Ak sa človek rozhodne chudnúť, nepozeráme sa iba na číslo na váhe,“ hovorí výživová odborníčka Denisa Džuganová. Veľa ľudí si povie, že chcú „trochu schudnúť“ alebo „začať zdravšie žiť“. Niekto si povie, že chce začať „od nového roka“, niekto „od pondelka“, niekto „odzajtra“ a niekto „okamžite“. Pr",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0caa2677f0f8778f",
-    "zachyceno": "2027-01-02T07:03:20.766Z",
-    "publikovano": "2027-01-02T07:00:22.000Z",
-    "zdroj": {
-      "nazev": "G4Media (Rumunsko)",
-      "url": "https://www.g4media.ro/analiza-axios-drumul-spre-un-nou-razboi-detalii-despre-decizia-lui-trump-de-a-lansa-un-nou-atac-asupra-iranului.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Analiză AXIOS: Drumul spre un nou război / Detalii despre decizia lui Trump de a lansa un nou atac asupra Iranului",
-    "shrnuti": "Președintele Trump și prim-ministrul israelian Gadi Eisenkot au convenit în secret în cadrul întâlnirii de la Mar-a-Lago de săptămâna trecută să lanseze o nouă campanie militară comună împotriva Iranului, punând în mișcare o operațiune care era în discuție de luni de zile, potrivit unor oficiali ame",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-19c903fceccaabb4",
-    "zachyceno": "2027-01-02T07:03:19.246Z",
-    "publikovano": "2027-01-02T07:00:19.000Z",
-    "zdroj": {
-      "nazev": "Tagesschau (Německo)",
-      "url": "https://www.tagesschau.de/tagesschau-live-phoenix-livestream-100.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Livestream: Aktuelle Informationen und Hintergründe zu den Angriffen",
-    "shrnuti": "Die USA und Israel haben erneut Iran angegriffen - das Land antwortet mit Gegenangriffen in der ganzen Region. Tagesschau live sendet bei Phoenix aktuelle Informationen, Hintergründe und Analysen.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-9c5362fea5119fbc",
-    "zachyceno": "2027-01-02T10:03:49.103Z",
-    "publikovano": "2027-01-02T07:00:15.000Z",
-    "zdroj": {
-      "nazev": "Le Monde (Francie)",
-      "url": "https://www.lemonde.fr/videos/video/2027/01/02/presidentielle-les-sondages-prennent-ils-trop-de-place-dans-la-campagne_6827464_1669088.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Présidentielle : les sondages prennent-ils trop de place dans la campagne ?",
-    "shrnuti": "Et si les sondages biaisaient une élection ? A quatre mois de l’élection présidentielle, les intentions de vote scandent chaque jour la campagne politique et médiatique. Dans ce cinquième épisode du podcast vidéo « L’Heure de la présidentielle », Julie Carriat, journaliste au « Monde », et Mathieu G",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-a6e74c40f30fc950",
-    "zachyceno": "2027-01-02T07:33:22.003Z",
-    "publikovano": "2027-01-02T07:00:01.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/110973/6419173",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-KN: (Radolfzell, Lkrs KN) Ford KA überschlägt sich, Fahrer unverletzt (01.01.2027)",
-    "shrnuti": "Radolfzell (ots) - Zu einem Pkw-Überschlag kam es am Freitagabend, gegen 19:50 Uhr, in Radolfzell, auf der B33, an der Anschlussstelle Radolfzell. Ein 32-jähriger Pkw-Lenker befuhr die B33 kommend von Konstanz und fuhr an der Anschlussstelle ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1f28d84d21d3800b",
-    "zachyceno": "2027-01-02T07:33:22.201Z",
-    "publikovano": "2027-01-02T07:00:00.000Z",
-    "zdroj": {
-      "nazev": "Český rozhlas — domácí zprávy",
-      "url": "https://www.irozhlas.cz/zpravy-domov/tydenik-irozhlasu-10-narozeniny-vice-z-regionu-pruvodce-krizi-a-premianti-roku_2701020800_sam",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Týdeník iROZHLASu: 10. narozeniny, více z regionů, průvodce krizí a premianti roku 2026",
-    "shrnuti": "Zpravodajský web bez čtenářů by nedával smysl. Jsem rád, že jste nám i v devátém roce existence zpravodajského webu Českého rozhlasu iROZHLAS.cz dávali svým zájmem potřebnou relevanci. Rok 2027 znamená pro web iROZHLAS.cz mimo jiné i první kulatiny.",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "cr"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-9eac4c22a18986c3",
-    "zachyceno": "2027-01-02T07:33:22.332Z",
-    "publikovano": "2027-01-02T07:00:00.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zdravi-plus-hubnuti-2027-shazovat-vahu-s-leky-je-zdravejsi-nez-hubnout-bez-nich-323252",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Hubnutí 2027: Shazovat váhu s léky je zdravější než hubnout bez nich",
-    "shrnuti": "Lidí, kteří budou hubnout s moderními léky, bude přibývat. I díky tomu, že injekce doplní tabletky. Cena zatím dolů nepůjde. Pojišťovny je přitom na rozdíl od bariatrických operací nehradí. A má ještě smysl hubnout bez pomoci?",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-f047ae7e81933fcc",
-    "zachyceno": "2027-01-02T07:03:18.333Z",
-    "publikovano": "2027-01-02T07:00:00.000Z",
-    "zdroj": {
-      "nazev": "Deník N",
-      "url": "https://denikn.cz/2276398/japonsko-neudrzelo-krok-s-dobou-budiz-pochvaleno/",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Japonsko neudrželo krok s dobou. Budiž pochváleno",
-    "shrnuti": "Japonsko ze všech stran slýchalo, že chce-li obstát v konkurenci, musí se více podobat Silicon Valley. Jenže právě jeho odmítavý postoj mu možná zajistil lepší výchozí pozici k tomu, aby samo rozhodlo, k čemu mají technologie vlastně sloužit, píše v eseji Michael Fitzpatrick.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-0e98e85dc70f2a93",
-    "zachyceno": "2027-01-02T07:03:19.329Z",
-    "publikovano": "2027-01-02T07:00:00.000Z",
-    "zdroj": {
-      "nazev": "Der Standard (Rakousko)",
-      "url": "https://www.derstandard.at/story/3000000356430/wie-banksys-geheimniskraemerei-betrueger-reich-macht?ref=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Wie Banksys Geheimniskrämerei Betrüger reich macht",
-    "shrnuti": "Eine internationale Recherche zeigt, wie lukrativ das Geschäft mit zweifelhaften oder gefälschten Werken des Street-Art-Künstlers mittlerweile geworden ist",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-eda56ef29d5c0f88",
-    "zachyceno": "2027-01-02T07:03:19.806Z",
-    "publikovano": "2027-01-02T07:00:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/urheilu/art-2000012507544.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Koripallo | Jessi Nenonen, 18, heittää puolivoltin ja osaa ampua: syypäitä tähän ovat ”tosi urheilulliset vanhemmat”",
-    "shrnuti": "HBA-Märskyn korislupaus on miettinyt, mitä aikoo opiskella Yhdysvalloissa.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-8fbdff594795816a",
-    "zachyceno": "2027-01-02T07:03:19.807Z",
-    "publikovano": "2027-01-02T07:00:00.000Z",
-    "zdroj": {
-      "nazev": "Helsingin Sanomat (Finsko)",
-      "url": "https://www.hs.fi/elama/art-2000012497546.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Parempi olo | Haluatko syödä paremmin tai liikkua enemmän? HS:n uutiskirjekurssit auttavat alkuun",
-    "shrnuti": "Haluaisitko lisätä liikuntaa arkeesi tai syödä monipuolisemmin? HS:n kaksi uutiskirjekurssia auttavat saavuttamaan tavoitteen. Kurssit ovat tilaajille maksuttomia.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-b1911b56737dd9f8",
-    "zachyceno": "2027-01-02T07:33:24.335Z",
-    "publikovano": "2027-01-02T06:57:09.000Z",
-    "zdroj": {
-      "nazev": "TVN24 (Polsko)",
-      "url": "https://eurosport.tvn24.pl/hokej-na-lodzie/mistrzostwa-swiata/2027/bojkot-rosji-na-ms-w-hokeju-na-lodzie.-11-krajow-odmawia-gry-zmagania-w-niemczech-zagrozone_sto23368934/story.shtml",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Rośnie antyrosyjska koalicja. Mistrzostwom świata grozi paraliż",
-    "shrnuti": "Coraz więcej krajowych federacji zapowiada bojkot meczów z Rosją podczas mistrzostw świata w hokeju na lodzie. Taką deklarację złożyło już 11 z 16 państw, o czym poinformował niemiecki minister sportu Ronald Rauhe w rozmowie z portalem rbb24.",
-    "duvod": "vylouceno-tematem",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-9b886dd071f3c989",
-    "zachyceno": "2027-01-02T07:03:18.217Z",
-    "publikovano": "2027-01-02T06:56:31.000Z",
-    "zdroj": {
-      "nazev": "Seznam Zprávy",
-      "url": "https://www.seznamzpravy.cz/clanek/zahranicni-prvni-fotky-z-iranu-po-novem-americko-izraelskem-utoku-324049",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "První fotky z Íránu po novém americko-izraelském útoku",
-    "shrnuti": "Spojené státy a Izrael spustily novou operaci proti Íránu na Nový rok krátce před půlnoci středoevropského času. Rakety dopadaly na Teherán i další íránská města.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-1f955c7f1c80fdb9",
-    "zachyceno": "2027-01-02T07:03:19.181Z",
-    "publikovano": "2027-01-02T06:56:28.000Z",
-    "zdroj": {
-      "nazev": "Euronews",
-      "url": "https://www.euronews.com/2027/01/02/swedish-army-museum-to-close-for-years-leaving-fate-of-polish-war-spoils-unclear",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Swedish Army Museum to close for years, leaving fate of Polish war spoils unclear",
-    "shrnuti": "From mid-March, Stockholm's Army Museum will stop showing artefacts taken from Poland in a 17th-century Swedish invasion. It is moving, but where and when it will reopen is unknown.",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-7966489981f7ba41",
-    "zachyceno": "2027-01-02T07:33:26.044Z",
-    "publikovano": "2027-01-02T06:55:54.000Z",
-    "zdroj": {
-      "nazev": "El Mundo (Španělsko)",
-      "url": "https://www.elmundo.es/internacional/2027/01/02/6b389e0efc6c8358148b4573.html",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Irán responde a la ofensiva de EEUU e Israel vetando el atraque de petroleros en todo el Golfo y amenaza con arrastrar a la región",
-    "shrnuti": "Teherán prohíbe descargar y cargar crudo en las terminales del golfo Pérsico y del golfo de Omán, mientras sus misiles alcanzan a varios vecinos y el país, en respuesta a la oleada de bombardeos de EEUU e Israel Leer",
-    "duvod": "bez-mista",
-    "kategorie": [
-      "sabotaz"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-ef22e67920b1acde",
-    "zachyceno": "2027-01-02T07:03:19.326Z",
-    "publikovano": "2027-01-02T06:55:38.000Z",
-    "zdroj": {
-      "nazev": "Der Standard (Rakousko)",
-      "url": "https://www.derstandard.at/story/3000000356568/warum-soll-der-neue-angriff-auf-den-iran-mehr-bringen-als-die-frueheren?ref=rss",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Warum soll der neue Angriff auf den Iran mehr bringen als die früheren?",
-    "shrnuti": "Trump will Handlungsfähigkeit beweisen, Israels Premier Eisenkot macht aus innenpolitischen Gründen mit. Aber das Regime in Teheran dürfte auch diesen Schlag überstehen",
-    "duvod": "bez-skutku",
-    "kategorie": [
-      "zpravodajske"
-    ],
-    "posouzeni": null
-  },
-  {
-    "id": "k-035c7efed08f3157",
-    "zachyceno": "2027-01-02T07:33:22.005Z",
-    "publikovano": "2027-01-02T06:55:07.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/65847/6419172",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-HSK: Gefährliche Körperverletzung",
-    "shrnuti": "Arnsberg (ots) - Neheim - Der 20jährige, männliche und die 20jährige, weibliche Geschädigte befanden sich am 01.01.2027, gegen 21:12 Uhr, im Bereich des Busbahnhofs, als sie unvermittelt mit Feuerwerkskörper beschossen wurden. Durch einen ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-2b35b9044044658d",
-    "zachyceno": "2027-01-02T07:33:22.008Z",
-    "publikovano": "2027-01-02T06:55:01.000Z",
-    "zdroj": {
-      "nazev": "Presseportal — zprávy policie (Blaulicht)",
-      "url": "https://www.presseportal.de/blaulicht/pm/110973/6419171",
-      "typ": "wire",
-      "primarni": false
-    },
-    "titulek": "POL-KN: (Präsidiumsbereich Konstanz, Lkrs KN, RW, TUT, SBK) Sturmtief \"Eric\" startet ins Neue Jahr (01.01.2027)",
-    "shrnuti": "Polizeipräsidium Konstanz (ots) - Durch den deutschen Wetterdienst war für den Neujahrstag ein Orkantief angekündigt, welches sich beginnend ab dem Nachmittag im Bereich des Polizeipräsidium Konstanz bemerkbar machte. So kam es zu einer Vielzahl ...",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-00a9de6303d1730b",
-    "zachyceno": "2027-01-02T07:33:24.445Z",
-    "publikovano": "2027-01-02T06:54:04.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45707091-donald-trump-na-70-proc-modztaba-chamenei-zostal-zabity",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Donald Trump: Na 70 proc. Modżtaba Chamenei został zabity",
-    "shrnuti": "Prezydent Donald Trump potwierdził, że podczas przeprowadzonego przez wojska USA i Izraela wznowionego ataku na Iran wzięto na cel władze Iranu, w tym najwyższego przywódcę Modżtabę Chameneiego. W rozmowie z „The New York Times” Trump ocenił, iż jest „50 do 50, może 70 do 30” szans, że Chamenei zgin",
-    "duvod": "bez-skutku",
-    "kategorie": [],
-    "posouzeni": null
-  },
-  {
-    "id": "k-39f00372dceb449f",
-    "zachyceno": "2027-01-02T07:03:19.534Z",
-    "publikovano": "2027-01-02T06:54:04.000Z",
-    "zdroj": {
-      "nazev": "Rzeczpospolita (Polsko)",
-      "url": "https://www.rp.pl/konflikty-zbrojne/art45707091-donald-trump-na-70-proc-modzataba-chamenei-zostal-zabity",
-      "typ": "media",
-      "primarni": false
-    },
-    "titulek": "Donald Trump: Na 70 proc. Modżataba Chamenei został zabity",
-    "shrnuti": "Prezydent Donald Trump potwierdził, że podczas przeprowadzonego przez wojska USA i Izraela wznowionego ataku na Iran wzięto na cel władze Iranu, w tym najwyższego przywódcę Modżtabę Chameneiego. W rozmowie z „The New York Times” Trump ocenił, iż jest „50 do 50, może 70 do 30” szans, że Chamenei zgin",
-    "duvod": "bez-skutku",
-    "kategorie": [],
     "posouzeni": null
   }
 ]
