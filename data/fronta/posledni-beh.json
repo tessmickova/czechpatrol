@@ -1,5 +1,5 @@
 {
-  "kdy": "2027-01-02T09:01:27.986Z",
+  "kdy": "2027-01-02T09:31:45.852Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -238,15 +238,15 @@
       "klic": "chmi-cap",
       "ok": true,
       "stav": 200,
-      "pocetPolozek": 8,
+      "pocetPolozek": 10,
       "vysledek": "ok"
     },
     {
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 5,
-      "chyba": "policie-rss: HTTP 503; mvcr: HTTP 503",
+      "pocetPolozek": 2,
+      "chyba": "policie-rss: HTTP 503; mvcr: HTTP 503; lupa: robots.txt nedostupný (RFC 9309: nestahovat)",
       "vysledek": "ok"
     },
     {

@@ -1,10 +1,10 @@
 {
-  "nacteno": "2027-01-02T09:01:27.986Z",
-  "odeslano": "2027-01-01T09:54:26.000Z",
-  "identifikator": "2.49.0.0.203.0.CZ.270101095426.XOCZ50_OKPR_000001",
+  "nacteno": "2027-01-02T09:31:45.852Z",
+  "odeslano": "2027-01-02T09:16:07.000Z",
+  "identifikator": "2.49.0.0.203.0.CZ.270102091607.XOCZ50_OKPR_000002",
   "vystrahy": [
     {
-      "id": "chmi:Silný vítr:2027-01-01T18:00:00.000Z:2027-01-02T12:00:00.000Z:Hlavní město Praha,Liberecký,Královéhradecký,Pardubický,Vysočina,Zlínský",
+      "id": "chmi:Silný vítr:2027-01-02T09:12:28.000Z:2027-01-02T12:00:00.000Z:Hlavní město Praha,Liberecký,Královéhradecký,Pardubický,Vysočina,Zlínský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "kraje",
@@ -23,8 +23,8 @@
       "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2027-01-01T09:54:26.000Z",
-      "platiOd": "2027-01-01T18:00:00.000Z",
+      "vydano": "2027-01-02T09:16:07.000Z",
+      "platiOd": "2027-01-02T09:12:28.000Z",
       "platiDo": "2027-01-02T12:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -35,7 +35,7 @@
       "stupen": "nizky"
     },
     {
-      "id": "chmi:Silný vítr:2027-01-01T18:00:00.000Z:2027-01-02T12:00:00.000Z:cast:Středočeský,Jihočeský,Ústecký,Jihomoravský,Olomoucký,Moravskoslezský",
+      "id": "chmi:Silný vítr:2027-01-02T09:12:28.000Z:2027-01-02T12:00:00.000Z:cast:Středočeský,Jihočeský,Ústecký,Jihomoravský,Olomoucký,Moravskoslezský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "cast",
@@ -155,8 +155,8 @@
       "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2027-01-01T09:54:26.000Z",
-      "platiOd": "2027-01-01T18:00:00.000Z",
+      "vydano": "2027-01-02T09:16:07.000Z",
+      "platiOd": "2027-01-02T09:12:28.000Z",
       "platiDo": "2027-01-02T12:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -167,7 +167,7 @@
       "stupen": "nizky"
     },
     {
-      "id": "chmi:Velmi silný vítr:2027-01-01T18:00:00.000Z:2027-01-02T12:00:00.000Z:Plzeňský,Karlovarský",
+      "id": "chmi:Velmi silný vítr:2027-01-02T09:12:28.000Z:2027-01-02T12:00:00.000Z:Plzeňský,Karlovarský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "kraje",
@@ -182,8 +182,8 @@
       "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce apod. Omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství. Nezdržovat se a neparkovat zejména v okolí starších budov, v blízkosti větších stromů a vysokých stožárů. Nechodit do lesa a nepřibližovat se k spadlým drátům elektrického vedení. Být připraven na možné výpadky elektřiny. Na horách omezit vycházení a nevydávat se na túry, sledovat a dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2027-01-01T09:54:26.000Z",
-      "platiOd": "2027-01-01T18:00:00.000Z",
+      "vydano": "2027-01-02T09:16:07.000Z",
+      "platiOd": "2027-01-02T09:12:28.000Z",
       "platiDo": "2027-01-02T12:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -194,7 +194,7 @@
       "stupen": "vysoky"
     },
     {
-      "id": "chmi:Velmi silný vítr:2027-01-01T18:00:00.000Z:2027-01-02T12:00:00.000Z:cast:Středočeský,Jihočeský,Ústecký,Olomoucký,Moravskoslezský",
+      "id": "chmi:Velmi silný vítr:2027-01-02T09:12:28.000Z:2027-01-02T12:00:00.000Z:cast:Středočeský,Jihočeský,Ústecký,Olomoucký,Moravskoslezský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "cast",
@@ -263,8 +263,8 @@
       "pokyn": "Zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce apod. Omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství. Nezdržovat se a neparkovat zejména v okolí starších budov, v blízkosti větších stromů a vysokých stožárů. Nechodit do lesa a nepřibližovat se k spadlým drátům elektrického vedení. Být připraven na možné výpadky elektřiny. Na horách omezit vycházení a nevydávat se na túry, sledovat a dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2027-01-01T09:54:26.000Z",
-      "platiOd": "2027-01-01T18:00:00.000Z",
+      "vydano": "2027-01-02T09:16:07.000Z",
+      "platiOd": "2027-01-02T09:12:28.000Z",
       "platiDo": "2027-01-02T12:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -275,7 +275,7 @@
       "stupen": "vysoky"
     },
     {
-      "id": "chmi:Rizikové sněhové jevy:2027-01-01T18:00:00.000Z:2027-01-02T14:00:00.000Z:cast:Jihočeský,Plzeňský,Ústecký,Olomoucký,Moravskoslezský",
+      "id": "chmi:Rizikové sněhové jevy:2027-01-02T09:12:28.000Z:2027-01-02T14:00:00.000Z:cast:Jihočeský,Plzeňský,Ústecký,Olomoucký,Moravskoslezský",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "cast",
@@ -334,8 +334,8 @@
       "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2027-01-01T09:54:26.000Z",
-      "platiOd": "2027-01-01T18:00:00.000Z",
+      "vydano": "2027-01-02T09:16:07.000Z",
+      "platiOd": "2027-01-02T09:12:28.000Z",
       "platiDo": "2027-01-02T14:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -346,69 +346,7 @@
       "stupen": "nizky"
     },
     {
-      "id": "chmi:Rizikové sněhové jevy:2027-01-01T18:00:00.000Z:2027-01-02T08:00:00.000Z:Karlovarský",
-      "typ": "oficialni-pokyn",
-      "uzemi": {
-        "druh": "kraje",
-        "kraje": [
-          "Karlovarský"
-        ]
-      },
-      "titulek": "Rizikové sněhové jevy",
-      "text": "Sněžení s tvorbou sněhové pokrývky o výšce 5 až 20 cm. \n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
-      "textJe": "zneni-vydavatele",
-      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
-      "vydavatel": "ČHMÚ, František Šopko",
-      "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2027-01-01T09:54:26.000Z",
-      "platiOd": "2027-01-01T18:00:00.000Z",
-      "platiDo": "2027-01-02T08:00:00.000Z",
-      "odvolano": null,
-      "opraveno": null,
-      "coNevime": [],
-      "jistota": "Likely",
-      "puvod": "ČHMÚ, výstražná služba (CAP)",
-      "detail": null,
-      "stupen": "nizky"
-    },
-    {
-      "id": "chmi:Rizikové sněhové jevy:2027-01-01T18:00:00.000Z:2027-01-02T08:00:00.000Z:cast:Plzeňský",
-      "typ": "oficialni-pokyn",
-      "uzemi": {
-        "druh": "cast",
-        "popis": "Plzeňský kraj (Domažlice, Tachov)",
-        "kraje": [
-          "Plzeňský"
-        ],
-        "mista": [
-          {
-            "kraj": "Plzeňský",
-            "mista": [
-              "Domažlice",
-              "Tachov"
-            ]
-          }
-        ]
-      },
-      "titulek": "Rizikové sněhové jevy",
-      "text": "Sněžení s tvorbou sněhové pokrývky o výšce 5 až 20 cm. \n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
-      "textJe": "zneni-vydavatele",
-      "pokyn": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
-      "vydavatel": "ČHMÚ, František Šopko",
-      "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2027-01-01T09:54:26.000Z",
-      "platiOd": "2027-01-01T18:00:00.000Z",
-      "platiDo": "2027-01-02T08:00:00.000Z",
-      "odvolano": null,
-      "opraveno": null,
-      "coNevime": [],
-      "jistota": "Likely",
-      "puvod": "ČHMÚ, výstražná služba (CAP)",
-      "detail": null,
-      "stupen": "nizky"
-    },
-    {
-      "id": "chmi:Velmi rizikové sněhové jevy:2027-01-01T18:00:00.000Z:2027-01-02T14:00:00.000Z:cast:Liberecký,Královéhradecký",
+      "id": "chmi:Velmi rizikové sněhové jevy:2027-01-02T09:12:28.000Z:2027-01-02T14:00:00.000Z:cast:Liberecký,Královéhradecký",
       "typ": "oficialni-pokyn",
       "uzemi": {
         "druh": "cast",
@@ -440,8 +378,8 @@
       "pokyn": "Omezit nebo přeplánovat cestování, pokud je to možné. Vyjíždět autem jen v nutných případech a počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky a sněhové řetězy. Zajistit úklid sněhu ze střech. Dbát na bezpečnost s ohledem na nebezpečí pádu většího objemu sněhu ze střech. Nepřibližovat se k spadlým drátům elektrického vedení a být připraven na možné výpadky elektřiny. Na horách omezit túry, sledovat a dodržovat pokyny Horské služby. Aktuální situaci sledovat na výstupu z meteorologických radarů v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
       "vydavatel": "ČHMÚ, František Šopko",
       "odkaz": "https://vystrahy-cr.chmi.cz/",
-      "vydano": "2027-01-01T09:54:26.000Z",
-      "platiOd": "2027-01-01T18:00:00.000Z",
+      "vydano": "2027-01-02T09:16:07.000Z",
+      "platiOd": "2027-01-02T09:12:28.000Z",
       "platiDo": "2027-01-02T14:00:00.000Z",
       "odvolano": null,
       "opraveno": null,
@@ -450,6 +388,213 @@
       "puvod": "ČHMÚ, výstražná služba (CAP)",
       "detail": null,
       "stupen": "vysoky"
+    },
+    {
+      "id": "chmi:Výhled jevů:2027-01-04T17:00:00.000Z:2027-01-05T17:00:00.000Z:Jihomoravský",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "kraje",
+        "kraje": [
+          "Jihomoravský"
+        ]
+      },
+      "titulek": "Výhled jevů",
+      "text": "Od pondělního večera 4. 1. do úterního odpoledne 5. 1. očekáváme čerstvý severní až severozápadní vítr s nárazy 15 až 20 m/s (55 až 70 km/h). Toto je předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "vydavatel": "ČHMÚ, Jana Hujslová",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2027-01-02T09:16:07.000Z",
+      "platiOd": "2027-01-04T17:00:00.000Z",
+      "platiDo": "2027-01-05T17:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Unknown",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null,
+      "stupen": "nizky",
+      "predbezne": true
+    },
+    {
+      "id": "chmi:Výhled jevů:2027-01-04T17:00:00.000Z:2027-01-05T17:00:00.000Z:cast:Vysočina,Olomoucký,Zlínský,Moravskoslezský",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "cast",
+        "popis": "Kraj Vysočina (Bystřice nad Pernštejnem, Moravské Budějovice, Náměšť nad Oslavou, Třebíč, Velké Meziříčí), Olomoucký kraj (Hranice, Lipník nad Bečvou, Přerov), Zlínský kraj (Bystřice pod Hostýnem, Holešov, Kroměříž, Luhačovice, Otrokovice, Uherské Hradiště, Uherský Brod, Valašské Klobouky, Vizovice, Zlín), Moravskoslezský kraj (Kravaře, Odry, Opava, Vítkov)",
+        "kraje": [
+          "Vysočina",
+          "Olomoucký",
+          "Zlínský",
+          "Moravskoslezský"
+        ],
+        "mista": [
+          {
+            "kraj": "Vysočina",
+            "mista": [
+              "Bystřice nad Pernštejnem",
+              "Moravské Budějovice",
+              "Náměšť nad Oslavou",
+              "Třebíč",
+              "Velké Meziříčí"
+            ]
+          },
+          {
+            "kraj": "Olomoucký",
+            "mista": [
+              "Hranice",
+              "Lipník nad Bečvou",
+              "Přerov"
+            ]
+          },
+          {
+            "kraj": "Zlínský",
+            "mista": [
+              "Bystřice pod Hostýnem",
+              "Holešov",
+              "Kroměříž",
+              "Luhačovice",
+              "Otrokovice",
+              "Uherské Hradiště",
+              "Uherský Brod",
+              "Valašské Klobouky",
+              "Vizovice",
+              "Zlín"
+            ]
+          },
+          {
+            "kraj": "Moravskoslezský",
+            "mista": [
+              "Kravaře",
+              "Odry",
+              "Opava",
+              "Vítkov"
+            ]
+          }
+        ]
+      },
+      "titulek": "Výhled jevů",
+      "text": "Od pondělního večera 4. 1. do úterního odpoledne 5. 1. očekáváme čerstvý severní až severozápadní vítr s nárazy 15 až 20 m/s (55 až 70 km/h). Toto je předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "vydavatel": "ČHMÚ, Jana Hujslová",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2027-01-02T09:16:07.000Z",
+      "platiOd": "2027-01-04T17:00:00.000Z",
+      "platiDo": "2027-01-05T17:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Unknown",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null,
+      "stupen": "nizky",
+      "predbezne": true
+    },
+    {
+      "id": "chmi:Výhled jevů:2027-01-04T11:00:00.000Z:2027-01-05T17:00:00.000Z:cast:Olomoucký,Moravskoslezský",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "cast",
+        "popis": "Olomoucký kraj (Jeseník, Šumperk), Moravskoslezský kraj (Bruntál, Krnov, Rýmařov)",
+        "kraje": [
+          "Olomoucký",
+          "Moravskoslezský"
+        ],
+        "mista": [
+          {
+            "kraj": "Olomoucký",
+            "mista": [
+              "Jeseník",
+              "Šumperk"
+            ]
+          },
+          {
+            "kraj": "Moravskoslezský",
+            "mista": [
+              "Bruntál",
+              "Krnov",
+              "Rýmařov"
+            ]
+          }
+        ]
+      },
+      "titulek": "Výhled jevů",
+      "text": "Od pondělního odpoledne 4. 1. do úterního večera 5. 1. očekáváme vydatné sněžení, napadne 5 až 15 cm sněhu, na návětří Jeseníků i kolem 25 cm. Zároveň bude vát čerstvý severní až severozápadní vítr s nárazy 15 až 20 m/s (55 až 70 km/h). V kombinaci čerstvého větru a prachového sněhu se budou tvořit sněhové jazyky a závěje. Toto je předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "vydavatel": "ČHMÚ, Jana Hujslová",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2027-01-02T09:16:07.000Z",
+      "platiOd": "2027-01-04T11:00:00.000Z",
+      "platiDo": "2027-01-05T17:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Unknown",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null,
+      "stupen": "nizky",
+      "predbezne": true
+    },
+    {
+      "id": "chmi:Výhled jevů:2027-01-04T11:00:00.000Z:2027-01-05T17:00:00.000Z:cast:Zlínský,Moravskoslezský",
+      "typ": "oficialni-pokyn",
+      "uzemi": {
+        "druh": "cast",
+        "popis": "Zlínský kraj (Rožnov pod Radhoštěm, Valašské Meziříčí, Vsetín), Moravskoslezský kraj (Bílovec, Bohumín, Český Těšín, Frenštát pod Radhoštěm, Frýdek-Místek, Frýdlant nad Ostravicí, Havířov, Hlučín, Jablunkov, Karviná, Kopřivnice, Nový Jičín, Orlová, Ostrava, Třinec)",
+        "kraje": [
+          "Zlínský",
+          "Moravskoslezský"
+        ],
+        "mista": [
+          {
+            "kraj": "Zlínský",
+            "mista": [
+              "Rožnov pod Radhoštěm",
+              "Valašské Meziříčí",
+              "Vsetín"
+            ]
+          },
+          {
+            "kraj": "Moravskoslezský",
+            "mista": [
+              "Bílovec",
+              "Bohumín",
+              "Český Těšín",
+              "Frenštát pod Radhoštěm",
+              "Frýdek-Místek",
+              "Frýdlant nad Ostravicí",
+              "Havířov",
+              "Hlučín",
+              "Jablunkov",
+              "Karviná",
+              "Kopřivnice",
+              "Nový Jičín",
+              "Orlová",
+              "Ostrava",
+              "Třinec"
+            ]
+          }
+        ]
+      },
+      "titulek": "Výhled jevů",
+      "text": "Od pondělního odpoledne 4. 1. do úterního večera 5. 1. očekáváme vydatné sněžení, napadne 5 až 15 cm sněhu, na návětří Beskyd i kolem 60 cm. Zároveň bude vát čerstvý severní až severozápadní vítr s nárazy 15 až 20 m/s (55 až 70 km/h). V kombinaci čerstvého větru a prachového sněhu se budou tvořit sněhové jazyky a závěje. Toto je předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
+      "textJe": "zneni-vydavatele",
+      "pokyn": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+      "vydavatel": "ČHMÚ, Jana Hujslová",
+      "odkaz": "https://vystrahy-cr.chmi.cz/",
+      "vydano": "2027-01-02T09:16:07.000Z",
+      "platiOd": "2027-01-04T11:00:00.000Z",
+      "platiDo": "2027-01-05T17:00:00.000Z",
+      "odvolano": null,
+      "opraveno": null,
+      "coNevime": [],
+      "jistota": "Unknown",
+      "puvod": "ČHMÚ, výstražná služba (CAP)",
+      "detail": null,
+      "stupen": "nizky",
+      "predbezne": true
     }
   ]
 }
