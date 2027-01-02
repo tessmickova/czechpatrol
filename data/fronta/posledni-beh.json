@@ -1,5 +1,5 @@
 {
-  "kdy": "2027-01-02T09:31:45.852Z",
+  "kdy": "2027-01-02T10:01:32.782Z",
   "zdroje": [
     {
       "klic": "e-sbirka",
@@ -199,11 +199,10 @@
     },
     {
       "klic": "bundespolizei",
-      "ok": false,
-      "stav": null,
+      "ok": true,
+      "stav": 200,
       "pocetPolozek": 0,
-      "chyba": "fetch failed",
-      "vysledek": "chyba"
+      "vysledek": "ok"
     },
     {
       "klic": "bmi-de",
@@ -245,8 +244,8 @@
       "klic": "kyber",
       "ok": true,
       "stav": null,
-      "pocetPolozek": 2,
-      "chyba": "policie-rss: HTTP 503; mvcr: HTTP 503; lupa: robots.txt nedostupný (RFC 9309: nestahovat)",
+      "pocetPolozek": 5,
+      "chyba": "policie-rss: HTTP 503; mvcr: HTTP 503",
       "vysledek": "ok"
     },
     {
